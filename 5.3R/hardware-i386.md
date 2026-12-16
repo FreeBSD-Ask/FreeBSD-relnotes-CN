@@ -959,7 +959,7 @@ Promise SuperTrak ATA RAID 控制器（**pst(4)** 驱动程序）
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 **ex(4)** 驱动程序支持以下以太网适配器：
 
@@ -1802,7 +1802,7 @@ PCCARD 主机控制器（**ng_bt3c(4)** 驱动程序）
 
 ### 3.15 其他设备
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0 (gsm900/dcs1800 HSCSD terminal)

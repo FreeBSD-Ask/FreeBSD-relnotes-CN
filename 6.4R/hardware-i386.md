@@ -1028,7 +1028,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持的卡包括：
 

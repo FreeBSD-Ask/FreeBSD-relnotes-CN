@@ -1949,7 +1949,7 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 - ESS ES1868、ES1869、ES1879 和 ES1888
 - Logic ALS120
 
-### 3.11 摄像机和视频捕获设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 

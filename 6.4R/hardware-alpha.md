@@ -311,7 +311,7 @@ cpu EV5
 - 21064 or 21064A CPU, 150 to 275 MHz
 - 内存：
   - 内存总线宽度：128 位
-  - PS/2 style 72 pin 33 bit Fast Page Mode SIMMs
+  - PS/2 式 72 针 33 位快速页面模式 SIMM
   - 70ns 或更快
   - 4 条一组安装
   - 8 SIMM sockets
@@ -373,7 +373,7 @@ EB164 是较新设计的评估板，基于 21164A CPU。此设计被用来“衍
   - SDRAM DIMM，2 条一组，可使用非 ECC 或 ECC [PC164SX]
   - SDRAM DIMM，2 条一组，使用 ECC [PC164LX]
 - 2 个 16550A 串口
-- PS/2 style keyboard & mouse
+- PS/2 式键盘和鼠标
 - 软盘控制器
 - 并口
 - 32 bits PCI
@@ -1586,7 +1586,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持的卡包括：
 
@@ -1961,14 +1961,14 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 键盘，包括：
 
 - AT-style keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
-- PS/2 keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
-- USB keyboards ([ukbd(4)](https://man.freebsd.org/cgi/man.cgi?query=ukbd&sektion=4&format=html) driver)
+- PS/2 键盘（[atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) 驱动）
+- USB 键盘（[ukbd(4)](https://man.freebsd.org/cgi/man.cgi?query=ukbd&sektion=4&format=html) 驱动）
 
 指点设备，包括：
 
 - PS/2 鼠标及兼容设备，包括许多笔记本电脑指点设备（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
 - 串行鼠标及兼容设备
-- USB mice ([ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) driver)
+- USB 鼠标（[ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) 驱动）
 
 > **注意**
 >

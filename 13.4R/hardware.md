@@ -1430,7 +1430,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - Intel PRO/100 VM Network Connection
 - Intel PRO/100 M Desktop Adapter
 - Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 **gem** 驱动支持以下芯片：
 
@@ -3410,7 +3410,7 @@ SafeNet 1741
 [amd64、i386] 指针设备，包括：
 
 - [amd64、i386] PS/2 mice and compatible devices, including many laptop pointing devices ([psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) driver)
-- Serial mice and compatible devices
+- 串行鼠标及兼容设备
 - [amd64、i386] USB mice ([ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) driver)
 
 > **注意**：有关在 FreeBSD 中使用指针设备的更多信息，请参阅 [moused(8)](https://man.freebsd.org/cgi/man.cgi?query=moused&sektion=8&format=html)。有关在 Xorg 中使用指针设备的信息，请见 [http://www.x.org/](http://www.x.org/)。

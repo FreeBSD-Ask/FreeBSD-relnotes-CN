@@ -50,7 +50,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 
 IDE/ATA 控制器（wdc 驱动程序）
 
-- On-board IDE controller
+- 板载 IDE 控制器
 
 [aic(4)](https://man.freebsd.org/cgi/man.cgi?query=aic&sektion=4&format=html) 驱动程序支持的适配器包括：
 
@@ -151,7 +151,7 @@ NEC PC-9801-55、92 及其兼容的 C-Bus SCSI 接口（bs 驱动程序）
   > **注意**
   >
   > 在内核配置中需要 `flags 0x30000` 才能使用总线主控传输模式。
-- All SMIT transfer type SCSI interfaces
+- 所有 SMIT 传输类型的 SCSI 接口
   > **注意**
   >
   > 在内核配置中需要 `flags 0x40000` 才能使用 SMIT 传输模式。
@@ -772,7 +772,7 @@ NEC PC-9801-55、92 及其兼容的 C-Bus SCSI 接口（bs 驱动程序）
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [ep(4)](https://man.freebsd.org/cgi/man.cgi?query=ep&sektion=4&format=html) 驱动程序支持基于 3Com 3C5x9 Etherlink III Parallel Tasking 芯片组的以太网适配器，包括：
 
@@ -1395,7 +1395,7 @@ MPU-401 及兼容接口（mpu 驱动程序）
 
 ### 3.16 其他
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0 (gsm900/dcs1800 HSCSD terminal)
@@ -1404,14 +1404,14 @@ FAX-Modem/PCCARD
 
 键盘包括：
 
-- Standard keyboards
-- USB keyboards ([ukbd(4)](https://man.freebsd.org/cgi/man.cgi?query=ukbd&sektion=4&format=html) driver)
+- 标准键盘
+- USB 键盘（[ukbd(4)](https://man.freebsd.org/cgi/man.cgi?query=ukbd&sektion=4&format=html) 驱动）
 
 定位设备包括：
 
-- Bus mice and compatible devices ([mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) driver)
-- Serial mice and compatible devices
-- USB mice ([ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) driver)
+- 总线鼠标及兼容设备（[mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) 驱动）
+- 串行鼠标及兼容设备
+- USB 鼠标（[ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) 驱动）
 
 > **注意**
 >

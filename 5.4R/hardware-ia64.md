@@ -528,7 +528,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序支持以下硬件：
 
@@ -722,12 +722,12 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 键盘包括：
 
-- PS/2 keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
+- PS/2 键盘（[atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) 驱动）
 
 定位设备包括：
 
-- PS/2 mice and compatible devices, including many laptop pointing devices ([psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) driver)
-- Serial mice and compatible devices
+- PS/2 鼠标及兼容设备，包括许多笔记本电脑的指针设备（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
+- 串行鼠标及兼容设备
 
 > **注意**
 >

@@ -47,7 +47,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 
 IDE/ATA 控制器（wdc 驱动程序）
 
-- On-board IDE controller
+- 板载 IDE 控制器
 
 [adv(4)](https://man.freebsd.org/cgi/man.cgi?query=adv&sektion=4&format=html) 驱动程序支持以下 SCSI 控制器：
 
@@ -1029,7 +1029,7 @@ MPU-401 及兼容接口（mpu 驱动程序）
 
 - Q-Vision WaveStar
 
-### 3.11 相机和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动程序支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 
@@ -1415,7 +1415,7 @@ MPU-401 及兼容接口（mpu 驱动程序）
 
 键盘，包括：
 
-- Standard keyboards
+- 标准键盘
 - USB 键盘（[ukbd(4)](https://man.freebsd.org/cgi/man.cgi?query=ukbd&sektion=4&format=html) 驱动程序）
 
 定点设备，包括：

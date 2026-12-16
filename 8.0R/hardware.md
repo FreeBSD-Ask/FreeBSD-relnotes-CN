@@ -1324,7 +1324,7 @@ AX88772：
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 
@@ -2348,7 +2348,7 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 - Creative Sound Blaster Live! 24-Bit, identified by FreeBSD as
 - Creative Sound Blaster Audigy LS / ES, identified by FreeBSD as
 - 所有其他带 -DAT 芯片组的 Creative 声卡。
-- All Creative X-Fi series sound cards.
+- 所有 Creative X-Fi 系列声卡。
 
 [i386,amd64] [snd_envy24(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_envy24&sektion=4&format=html) 驱动支持以下音频设备：
 
@@ -2600,7 +2600,7 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 
 - Q-Vision WaveStar
 
-### 3.10 摄像机和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 [i386,pc98] [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 

@@ -67,7 +67,7 @@
 
 以下系统不受 FreeBSD 支持。原因可能是缺少处理器支持（UltraSPARC III）、系统设计中的某种怪癖导致 FreeBSD 不稳定，或缺少足够的板载设备支持而使 FreeBSD 总体上不够实用。
 
-- All systems containing UltraSPARC III processor(s).
+- 所有含 UltraSPARC III 处理器的系统。
 - Ultra 1
 
 ## 3 支持的设备
@@ -394,7 +394,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序支持以下硬件：
 

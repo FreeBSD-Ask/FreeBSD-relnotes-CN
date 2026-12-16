@@ -1182,7 +1182,7 @@ Specialix SI/XIO/SX 多端口串行卡，包括较旧的 SIHOST2.x 和“enhance
 
 - S3 SonicVibes
 
-### 3.11 相机和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -1544,7 +1544,7 @@ Serial Bus Protocol 2 (SBP-2) 存储设备（[sbp(4)](https://man.freebsd.org/cg
 
 ### 3.16 其他设备
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0 (gsm900/dcs1800 HSCSD terminal)

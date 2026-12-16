@@ -21,7 +21,7 @@
 
 信息组织如下：
 
-- general hardware requirements to run FreeBSD on alpha;
+- 在 alpha 上运行 FreeBSD 的一般硬件要求；
 - FreeBSD 所支持的每种系统/主板的机型特定信息；
 - FreeBSD 扩展板的信息，包括与通用支持硬件列表不同的地方。
 
@@ -109,20 +109,20 @@ NoName 是一块基于 21066 LCA（低成本 Alpha）处理器的 baby-AT 主板
 
 - 21066 Alpha CPU，166 MHz；或 21066A CPU，233 MHz。也可以使用 21068 CPU，但速度更慢。
 - 板载 Bcache / L2 缓存：0、256 KB 或 1 MB（使用 DIL 芯片）
-- PS/2 mouse & keyboard port OR 5pin DIN keyboard (2 mainboard models)
-- memory:
-- bus width: 64 bits
-- PS/2 style 72 pin 36 bit Fast Page Mode SIMMs
+- PS/2 鼠标和键盘端口，或 5 针 DIN 键盘接口（2 种主板型号）
+- 内存：
+- 总线宽度：64 位
+- PS/2 式 72 针 36 位快速页面模式 SIMM
 - 70ns or better
 - installed in pairs of 2
 - 4 SIMM sockets
-- uses ECC
+- 使用 ECC
 - 512 KB 控制台代码用 Flash ROM。
 - 2 16550A serial ports
 - 1 parallel port
 - floppy interface
 - 1 embedded IDE interface
-- expansion:
+- 扩展：
 - 3 32 bit PCI slots (1 shared with ISA)
 - 5 ISA slots (1 shared with PCI)
 - 使用 Symbios 53C810 芯片的嵌入式 Fast SCSI
@@ -182,20 +182,20 @@ Multia 是一个小型台式机箱，旨在充当某种个人工作站。它们�
 
 - 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz
 - 板载 Bcache / L2 缓存：COAST 式 256 KB 缓存模块；233 MHz 型号有 512 KB 缓存；166 MHz 型号的 256 KB 缓存为焊接式
-- PS/2 mouse & keyboard port
-- memory:
-- bus width: 64 bits
-- PS/2 style 72 pin 36 bit Fast Page Mode SIMMs
+- PS/2 鼠标和键盘端口
+- 内存：
+- 总线宽度：64 位
+- PS/2 式 72 针 36 位快速页面模式 SIMM
 - 70ns or better
 - SIMM 成对安装（2 条一组）
 - 4 SIMM sockets
-- uses ECC
+- 使用 ECC
 - 2 16550A serial ports
 - 1 parallel port
 - floppy interface
 - Intel 82378ZB PCI to ISA bridge
 - 1 个嵌入式基于 21040 的 10 Mbit 以太网，AUI 与 10base2 接口
-- expansion:
+- 扩展：
 - 1 32 bit PCI slot
 - 2 PCMCIA slots
 - 板载 Crystal CS4231 或 AD1848 声卡芯片
@@ -272,13 +272,13 @@ Miata 是一台小巧的塔式机器，旨在放在桌子下面。Miata 有多�
 
 - 21164A EV56 Alpha CPU at 433, 500 or 600MHz
 - 21174 core logic (“Pyxis”) chip
-- on-board Bcache / L3 cache: 0, 2 or 4 Mbytes (uses a cache module)
-- memory:
-- bus width: 128 bits wide, ECC protected
+- 板载 Bcache / L3 缓存：0、2 或 4 MB（使用缓存模块）
+- 内存：
+- 总线宽度：128 位，带 ECC 保护
 - unbuffered 72 bit wide SDRAMs DIMMs, installed in pairs of 2
 - 6 DIMM sockets
 - maximum memory 1.5 GBytes
-- on-board Fast Ethernet:
+- 板载快速以太网：
 - MX5 使用 21142 或 21143 以太网芯片，具体取决于 PCI 转接卡的版本
 - MiataGL 使用 21143 芯片
 - 挡板接口可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
@@ -289,8 +289,8 @@ Miata 是一台小巧的塔式机器，旨在放在桌子下面。Miata 有多�
 - 3 个 ISA 插槽（通过 Intel 82378IB PCI 转 ISA 桥芯片与 32 位 PCI 插槽物理共用）
 - 2 16550A serial port
 - 1 parallel port
-- PS/2 keyboard & mouse port
-- USB interface [MiataGL only]
+- PS/2 键盘和鼠标端口
+- USB 接口（仅 MiataGL）
 - 基于 ESS1888 芯片的嵌入式声卡
 
 Miata 的逻辑电路分成两块印刷电路板。机器底部那块板上有 PCI 和 ISA 插槽以及声音芯片之类的东西。顶部那块板上有 CPU、Pyxis 芯片、内存等。请注意，MX5 和 MiataGL 使用不同的 PCI 竖板。这意味着你不能只升级到 MiataGL 的 CPU 板（带有更新的 Pyxis 芯片），还需要不同的竖板。显然，MX5 竖板配上 MiataGL CPU 板可以工作，但这绝对不是受支持或经过测试的配置。其他一切（机箱、布线等）在 MX5 和 MiataGL 上都是相同的。
@@ -390,9 +390,9 @@ cpu EV5
 DEC 为了推广 Alpha CPU，生产了许多所谓的评估板。该家族的成员包括 EB64、EB64+、AlphaPC64（代号“Cabriolet”）。该家族中非 DEC 的成员是 Aspen Alpine。EB64 系列评估板具有以下特性集：
 
 - 21064 or 21064A CPU, 150 to 275 MHz
-- memory:
+- 内存：
 - memory buswidth: 128 bit
-- PS/2 style 72 pin 33 bit Fast Page Mode SIMMs
+- PS/2 式 72 针 33 位快速页面模式 SIMM
 - 70ns or better
 - installed in sets of 4
 - 8 SIMM sockets
@@ -404,7 +404,7 @@ DEC 为了推广 Alpha CPU，生产了许多所谓的评估板。该家族的成
 - parallel printer port
 - Symbios 53C810 Fast-SCSI (not on AlphaPC64)
 - IDE interface (only on AlphaPC64)
-- embedded 10 Mbit Ethernet (not on AlphaPC64)
+- 嵌入式 10 Mbit 以太网（不在 AlphaPC64 上）
 - 2 PCI slots (4 slots on AlphaPC64)
 - 3 ISA slots
 
@@ -447,12 +447,12 @@ EB164 是较新的评估板设计，基于 21164A CPU。此设计衍生出了多
 
 - Bcache / L3 cache: EB164 uses special cache-SIMMs
 - memory bus: 128 bit / 256 bit
-- memory:
-- PS/2 style SIMMs in sets of 4 or 8
+- 内存：
+- PS/2 式 SIMM，以 4 条或 8 条为一组
 - 36 bit, Fast Page Mode, uses ECC, [EB164 / PC164]
 - SDRAM DIMMs in sets of 2, uses ECC [PC164SX / PC164LX]
 - 2 16550A serial ports
-- PS/2 style keyboard & mouse
+- PS/2 式键盘和鼠标
 - floppy controller
 - parallel port
 - 32 bits PCI
@@ -517,21 +517,21 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端 PCI 工作站。
 - 21064 或 21064A CPU，速度 166 至 333 MHz
 - DECchip 21071-AA core logic chip set
 - Bcache / L2 cache: 512 Kbytes (200 and 400 series) or 2048KBytes (250 series)
-- memory:
+- 内存：
 - 64 bit bus width
 - 8 to 384 MBytes of RAM
 - 70 ns or better Fast Page DRAM
 - in three pairs (200 and 400 series)
 - in two quads, so banks of four. (250 series)
 - the memory subsystem uses parity
-- PS/2 keyboard and mouse port
+- PS/2 键盘和鼠标端口
 - two 16550 serial ports
 - parallel port
 - floppy disk interface
 - 32 位 PCI 扩展插槽（AS400 系列 3 个，AS200 与 250 系列 2 个）
 - ISA 扩展插槽（AS400 系列 4 个，AS200 与 250 系列 2 个）（部分 ISA/PCI 插槽物理共用）
-- embedded 21040-based Ethernet (200 & 250 series)
-- embedded Symbios 53c810 Fast SCSI-2 chip
+- 嵌入式基于 21040 的以太网（200 与 250 系列）
+- 嵌入式 Symbios 53c810 Fast SCSI-2 芯片
 - Intel 82378IB (“Saturn”) PCI-ISA bridge chip
 - graphics is embedded TGA or PCI VGA (model dependent)
 - 16 bit sound (on 200 & 250 series)
@@ -586,16 +586,16 @@ AS500 和 AS600 是基于 EV5/PCI 的高端工作站。与此同时，基于 EV6
 - 8 DIMM slots
 - installed in sets of 4
 - maximum memory is 1 GB (512 Mb max on 333 MHz CPUs)
-- uses ECC
+- 使用 ECC
 - AS600 memory:
 - industry standard 36 bit Fast Page Mode SIMMs
 - 32 SIMM slots
 - installed in sets of 8
 - maximum memory is 1 GB
-- uses ECC
+- 使用 ECC
 - 基于 Qlogic 1020 的宽 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
 - 基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 与 UTP 两种接头
-- expansion:
+- 扩展：
 - AS500:
 - 3 32-bit PCI slots
 - 1 64-bit PCI slot
@@ -610,7 +610,7 @@ AS500 和 AS600 是基于 EV5/PCI 的高端工作站。与此同时，基于 EV6
 - 2 16550A serial ports
 - 1 parallel port
 - 16 位音频 Windows Sound System，位于专用插槽（AS500）或 EISA 插槽（AS600，此为 ISA 卡）
-- PS/2 keyboard and mouse port
+- PS/2 键盘和鼠标端口
 
 早期机器使用 Fast SCSI 接口，后来的机器支持 Ultra SCSI。AS500 的内部和外部设备共用同一条 SCSI 总线。对于 Fast SCSI 总线，机箱外部总线长度限于 1.8 米。AS500 的 Qlogic ISP1020A 芯片可通过设置 SRM 变量运行在 Ultra 模式。但 FreeBSD 遵循 Qlogic 芯片的勘误，将总线速度限制为 Fast。
 
@@ -668,19 +668,19 @@ AlphaServer 800 的小型塔式机箱小得多，没有 StorageWorks SCSI 热插
 特性：
 
 - 21064 EV4[5] CPU at 200, 233 or 266 MHz 21164 EV5[6] CPU at 300, 333 or 400 MHz (or 500 MHz for AS800 only)
-- memory:
+- 内存：
 - buswidth: 128 bit with ECC
 - AS1000[A]:
 - 72pin 36 bit Fast Page Mode SIMMs, 70ns or better
 - 16 (EV5 machines) or 20 (EV4 machines) SIMM slots
 - max memory is 1 GB
-- uses ECC
+- 使用 ECC
 - AS800: Uses 60ns 3.3 Volts EDO DIMMs
-- embedded VGA (on some mainboard models)
+- 嵌入式 VGA（部分主板型号）
 - 3 PCI, 2 EISA, 1 64-bit PCI/EISA combo (AS800)
 - 7 PCI, 2 EISA (AS1000A)
 - 2 PCI, 1 EISA/PCI, 7 EISA (AS1000)
-- embedded SCSI based on Symbios 810 [AS1000] or Qlogic 1020 [AS1000A]
+- 嵌入式 SCSI，基于 Symbios 810［AS1000］或 Qlogic 1020［AS1000A］
 
 基于 AS1000 的机器有多种机箱类型。落地式、机架式、带或不带 StorageWorks SCSI 机箱等。电子部件是相同的。
 
@@ -721,7 +721,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - 21264 EV6 CPU at 466 MHz
 - L2 / Bcache: 2MB, ECC protected
 - memory bus: 128 bit via crossbar, 1.3GB/sec memory bandwidth
-- memory:
+- 内存：
 - industry standard 200 pin 83 MHz buffered ECC SDRAM DIMMs
 - 4 DIMM slots for DS10; 2GB max memory
 - 2 DIMM slots for DS10L; 1GB max memory
@@ -731,12 +731,12 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - AcerLabs M5237 (Aladdin-V) USB controller (disabled)
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
-- embedded dual EIDE
+- 嵌入式双 EIDE
 - 扩展：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有单个 64 位 PCI 插槽
 - 2 16550A serial ports
 - 1 parallel port
 - 2 USB
-- PS/2 keyboard & mouse port
+- PS/2 键盘和鼠标端口
 
 系统有一个智能电源控制器。这意味着系统关闭时部分部件仍然带电（类似 ATX 风格的 PC 电源）。维修机器前请拔掉电源线。
 
@@ -770,24 +770,24 @@ cpu EV5
 - 21264 EV6，500 MHz；21264 EV67，500 或 667 MHz（XP1000G，代号 Brisbane）。CPU 安装在可现场升级的子卡上
 - L2 / Bcache: 4MB, ECC protected
 - memory bus: 256 bit
-- memory: 128 or 256 Mbytes 100 MHz (PC100) 168 pin JEDEC standard, registered ECC SDRAM DIMMs
+- 内存：128 或 256 MB、100 MHz（PC100）、168 针 JEDEC 标准、寄存式 ECC SDRAM DIMM
 - 21271 core logic chip set (“Tsunami”)
 - 1 on-board 21143 Ethernet controller
 - Cypress 82C693 USB controller
 - Cypress 82C693 PCI-ISA bridge
 - Cypress 82C693 controller
-- expansion: 2 independent PCI buses, driven by high-speed I/O channels called “hoses”:
+- 扩展：2 条独立 PCI 总线，由称为“hoses”的高速 I/O 通道驱动：
 - hose 0: (the upper 3 slots) 2 64-bit PCI slots 1 32-bit PCI slot
 - hose 1: (the bottom 2 slots) 2 32-bit PCI slots (behind a 21154 PCI-PCI bridge)
 - 其中 2 个 64 位 PCI 插槽用于全长卡
 - 所有 32 位 PCI 插槽均用于短卡
 - 其中 1 个 32 位 PCI 插槽与一个 ISA 插槽物理共用
-- all PCI slots run at 33MHz
+- 所有 PCI 插槽以 33 MHz 运行
 - 1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
 - 2 16550A serial port
 - 1 parallel port
-- PS/2 keyboard & mouse port
-- embedded 16-bit ESS ES1888 sound chip
+- PS/2 键盘和鼠标端口
+- 嵌入式 16 位 ESS ES1888 声卡芯片
 - 2 USB ports
 - graphics options: ELSA Gloria Synergy or DEC/Compaq PowerStorm 3D accelerator cards
 
@@ -828,14 +828,14 @@ cpu EV5
 - dual CPU capable machine
 - L2 / Bcache: 4 Mbytes per CPU
 - memory bus: dual 256 bit wide with crossbar switch
-- memory:
+- 内存：
 - SDRAM DIMMs
 - installed in sets of 4
 - 16 DIMM slots, max. 4GB
-- uses ECC
+- 使用 ECC
 - 21271 core logic chip set (“Tsunami”)
-- embedded Adaptec ? Wide Ultra SCSI
-- expansion:
+- 嵌入式 Adaptec ? Wide Ultra SCSI
+- 扩展：
 - 2 independent PCI buses, driven by high-speed I/O channels called “hoses”
 - 6 64-bit PCI slots, 3 per hose
 - 1 ISA slot
@@ -887,12 +887,12 @@ UP2000 由 Alpha Processor Inc. 制造。
 - dual CPU capable
 - L2 / Bcache: 4 Mbytes per CPU
 - memory bus: 256 bit
-- memory: SDRAM DIMMs installed in sets of 4, uses ECC, 16 DIMM slots, max. 4GB
+- 内存：SDRAM DIMM 以 4 条为一组安装，使用 ECC，16 个 DIMM 插槽，最大 4 GB
 - 21272 core logic chip set (“Tsunami”)
-- embedded Adaptec AIC7890/91 Wide Ultra SCSI
+- 嵌入式 Adaptec AIC7890/91 Wide Ultra SCSI
 - 2 个基于 Cypress 82C693 芯片的嵌入式 IDE
-- embedded USB via Cypress 82C693
-- expansion:
+- 通过 Cypress 82C693 的嵌入式 USB
+- 扩展：
 - 2 independent PCI buses, driven by high-speed I/O channels called “hoses”
 - 6 64-bit PCI slots, 3 per hose
 - 1 ISA slot
@@ -918,11 +918,11 @@ AlphaServer 2[01]00 机器旨在作为部门级服务器。这是中档机器。
 
 - 21064 EV4[5] CPU[s] at 200, 233, 275 MHz or 21164 EV5[6] CPU[s]s at 250, 300, 375, 400 MHz
 - 缓存：大小随 CPU 型号而异；每个 CPU 1、4 或 8 MB
-- embedded floppy controller driving a 2.88 Mbytes drive
-- embedded 10Mbit 21040 Ethernet [AS2100 only]
+- 驱动 2.88 MB 驱动器的嵌入式软驱控制器
+- 嵌入式 10 Mbit 21040 以太网［仅 AS2100］
 - 2 serial ports
 - 1 parallel port
-- PS/2 style keyboard & mouse port
+- PS/2 式键盘和鼠标端口
 
 标称 200MHz 的 CPU 实际运行在 190MHz。最大 CPU 数为 4。所有 CPU 必须类型/速度相同。
 
@@ -1018,10 +1018,10 @@ AlphaServer 4x00 机器旨在作为小型企业服务器。预期是 30 英寸�
 - 21164 EV5 CPUs at 266, 300, 333 MHz or 21164A EV56 CPUs at 400, 466, 533, 600 Mhz
 - cache: 4 Mbytes per CPU. EV5 300 MHz was also available cache-less. 8 Mbytes for EV56 600Mhz
 - memory bus: 128 bit with ECC
-- embedded floppy controller
+- 嵌入式软驱控制器
 - 2 serial ports
 - 1 parallel port
-- PS/2 style keyboard & mouse port
+- PS/2 式键盘和鼠标端口
 
 Rawhide 可配备多种 CPU 模块。CPU 模块有带和不带外部缓存的版本。无论如何，安装的 CPU 模块必须速度相同。混用仅 NT 版和完整的 Tru64/VMS CPU 可以正常工作，但这会导致系统向操作系统报告自己为 Digital Server 730x（即仅 NT 变体）。FreeBSD 不在乎，但这样的系统将不允许运行 Tru64 或 VMS。
 
@@ -1055,10 +1055,10 @@ AlphaServer 1200 机器是 AlphaServer 1000A 的后继者。它使用与 1000A �
 - 21164A EV56 CPUs at 400 or 533 Mhz
 - cache: 4 Mbytes per CPU
 - 内存总线：128 位带 ECC，DIMM 内存分布在两块内存子板上
-- embedded floppy controller
+- 嵌入式软驱控制器
 - 2 serial ports
 - 1 parallel port
-- PS/2 style keyboard & mouse port
+- PS/2 式键盘和鼠标端口
 
 AS1200 使用 2 块内存子卡。每块卡上有 8 个 DIMM 槽。DIMM 必须成对安装。最大内存容量为 4GB。插槽必须按顺序填充，如果使用不同大小的 DIMM，槽 0 必须装最大尺寸的 DIMM。AS1200 对 DIMM 使用固定起始地址，每对 DIMM 从 512MB 边界开始。这意味着如果使用小于 256MB 的 DIMM，系统的物理内存映射将包含“空洞”。支持的 DIMM 大小为 64MB 和 256MB。由于系统采用 ECC，DIMM 是 72 位 SDRAM 的。
 
@@ -1137,17 +1137,17 @@ UP1000 是一块基于 21264a CPU 的 ATX 主板，CPU 本身位于 Slot B 模�
 
 - 21264a Alpha CPU at 600 or 700 MHz in a Slot B module (includes cooling fans)
 - 内存总线：到 L2 缓存 128 位，从 Slot B 到 AMD-751 为 64 位
-- on-board Bcache / L2 cache: 2MB (600Mhz) or 4MB (700Mhz)
+- 板载 Bcache / L2 缓存：2MB（600MHz）或 4MB（700MHz）
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1543C PCI-ISA bridge controller / super-IO chip
-- PS/2 mouse & keyboard port
+- PS/2 鼠标和键盘端口
 - 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
 - 2 embedded Ultra DMA33 IDE interface
 - 2 USB ports
-- expansion:
+- 扩展：
 - 4 32 bit PCI slots
 - 2 ISA slots
 - 1 AGP slot
@@ -1181,17 +1181,17 @@ UP1100 是一块基于运行在 600MHz 的 21264a CPU 的 ATX 主板。它通常
 
 - 21264a Alpha EV6 CPU at 600 or 700 MHz
 - memory bus: 100MHz 64-bit (PC-100 SDRAM), 800 MB/s memory bandwidth
-- on-board Bcache / L2 cache: 2Mb
+- 板载 Bcache / L2 缓存：2Mb
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1535D PCI-ISA bridge controller / super-IO chip
-- PS/2 mouse & keyboard port
+- PS/2 鼠标和键盘端口
 - 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
 - 2 embedded Ultra DMA66 IDE interface
 - 2 USB port
-- expansion: 3 32 bit PCI slots and 1 AGP2x slot
+- 扩展：3 个 32 位 PCI 插槽和 1 个 AGP2x 插槽
 
 UP1100 标配 SRM 控制台代码。SRM 位于 2MB 的 Flash ROM 中。
 
@@ -1226,14 +1226,14 @@ CS20 是一台基于 21264[ab] CPU 的 19 英寸、1U 高机架式服务器。�
 - memory bus: 100MHz 256-bit wide
 - 21271 Core Logic chipset (“Tsunami”)
 - Acer Labs M1533 PCI-ISA bridge controller / super-IO chip
-- PS/2 mouse & keyboard port
-- memory: 168-pin PC100 PLL buffered/registered SDRAM DIMMS, 8 DIMM slots, uses ECC memory, min 256 Mbytes / max 2 GBytes of memory
+- PS/2 鼠标和键盘端口
+- 内存：168 针 PC100 PLL 缓冲/寄存式 SDRAM DIMM，8 个 DIMM 插槽，使用 ECC 内存，最小 256 MB / 最大 2 GB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - ALI M1543C Ultra DMA66 IDE interface
-- embedded dual Intel 82559 10/100Mbit Ethernet
-- embedded Symbios 53C1000 Ultra160 SCSI controller
-- expansion: 2 64 bit PCI slots (2/3 length)
+- 嵌入式双 Intel 82559 10/100 Mbit 以太网
+- 嵌入式 Symbios 53C1000 Ultra160 SCSI 控制器
+- 扩展：2 个 64 位 PCI 插槽（2/3 长度）
 
 CS20 标配 SRM 控制台代码。SRM 位于 2MB 的 Flash ROM 中。
 
@@ -1267,12 +1267,12 @@ ES40 是一个 SMP 系统，可有 1 - 4 个 21264 Alpha CPU。在最大 32GB �
 - 21264 Alpha CPU at 500 (EV6), 667 (EV67) or 833 MHz (EV68) (max. 4 CPUs)
 - memory bus: 256-bit wide
 - 21272 Core Logic chipset
-- PS/2 mouse & keyboard port
-- memory: 200-pin JEDEC standard SDRAM DIMMS, max 32 GBytes of memory
+- PS/2 鼠标和键盘端口
+- 内存：200 针 JEDEC 标准 SDRAM DIMM，最大 32 GB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - ALI M1543C Ultra DMA66 IDE interface
-- expansion: 2 64 bit PCI buses
+- 扩展：2 条 64 位 PCI 总线
 
 ES40 标配 SRM 控制台代码。
 
@@ -1381,7 +1381,7 @@ Adaptec SCSI 控制器
 - Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x series PCI SCSI controllers, including Narrow/Wide/Twin/Ultra/Ultra2 variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
 - Adaptec AIC7770, AIC7850, AIC7860, AIC7870, AIC7880, and AIC789x on-board SCSI controllers ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
 
-AMI MegaRAID Express and Enterprise family RAID controllers ([amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) driver)
+AMI MegaRAID Express 与 Enterprise 系列 RAID 控制器（[amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动）
 
 - MegaRAID Series 418
 - MegaRAID Enterprise 1200 (Series 428)
@@ -1405,7 +1405,7 @@ AMI MegaRAID Express and Enterprise family RAID controllers ([amr(4)](https://ma
 
 > **注意：** 由于 SRM 限制，不支持从这些控制器引导。
 
-Mylex DAC960 and DAC1100 RAID controllers with 2.x, 3.x, 4.x and 5.x firmware ([mlx(4)](https://man.freebsd.org/cgi/man.cgi?query=mlx&sektion=4&format=html) driver)
+带 2.x、3.x、4.x 和 5.x 固件的 Mylex DAC960 和 DAC1100 RAID 控制器（[mlx(4)](https://man.freebsd.org/cgi/man.cgi?query=mlx&sektion=4&format=html) 驱动）
 
 - DAC960P
 - DAC960PD
@@ -1419,7 +1419,7 @@ Mylex DAC960 and DAC1100 RAID controllers with 2.x, 3.x, 4.x and 5.x firmware ([
 
 > **注意：** 由于 SRM 限制，不支持从这些控制器引导。此列表包括 Digital/Compaq 在 Alpha 系统的 StorageWorks 家族中销售的控制器，例如 KZPSC 或 KZPAC。
 
-LSI/SymBios (formerly NCR) 53C810, 53C810a, 53C815, 53C825, 53C825a, 53C860, 53C875, 53C875a, 53C876, 53C885, 53C895, 53C895a, 53C896, 53C1010-33, 53C1010-66, 53C1000, 53C1000R PCI SCSI controllers, either embedded on motherboard or on add-on boards ([ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) and [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) drivers)
+LSI/SymBios（原 NCR）的 53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，或板载于主板，或位于附加卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - ASUS SC-200, SC-896
 - Data Technology DTC3130 (all variants)
@@ -1430,7 +1430,7 @@ LSI/SymBios (formerly NCR) 53C810, 53C810a, 53C815, 53C825, 53C825a, 53C860, 53C
 - Tekram DC390W, 390U, 390F, 390U2B, 390U2W, 390U3D, and 390U3W
 - Tyan S1365
 
-Qlogic controllers and variants ([isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) driver)
+Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 驱动）
 
 - Qlogic 1020, 1040 SCSI and Ultra SCSI host adapters
 - Qlogic 1240 dual Ultra SCSI controllers
@@ -1443,7 +1443,7 @@ Qlogic controllers and variants ([isp(4)](https://man.freebsd.org/cgi/man.cgi?qu
 - Performance Technology SBS470 ISP2100 variants
 - Antares Microsystems P-0033 ISP2100 variants
 
-LSI Logic Fusion/MP architecture Fiber Channel controllers (mpt driver)
+LSI Logic Fusion/MP 架构的光纤通道控制器（mpt 驱动）
 
 - LSI FC909, FC929
 - LSI 53c1020, 53c1030
@@ -1457,7 +1457,7 @@ LSI Logic Fusion/MP architecture Fiber Channel controllers (mpt driver)
 
 ### 3.2 以太网接口
 
-Adaptec Duralink PCI Fast Ethernet adapters based on the Adaptec AIC-6915 Fast Ethernet controller chip ([sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html) driver)
+基于 Adaptec AIC-6915 快速以太网控制器芯片的 Adaptec Duralink PCI 快速以太网适配器（[sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html) 驱动）
 
 - ANA-62011 64-bit single port 10/100baseTX adapter
 - ANA-62022 64-bit dual port 10/100baseTX adapter
@@ -1465,7 +1465,7 @@ Adaptec Duralink PCI Fast Ethernet adapters based on the Adaptec AIC-6915 Fast E
 - ANA-69011 32-bit single port 10/100baseTX adapter
 - ANA-62020 64-bit single port 100baseFX adapter
 
-AMD PCnet NICs ([lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4&format=html) and [pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) drivers)
+AMD PCnet 网卡（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4&format=html) 和 [pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) 驱动）
 
 - AMD PCnet/PCI (79c970 & 53c974 or 79c974)
 - AMD PCnet/FAST
@@ -1477,7 +1477,7 @@ AMD PCnet NICs ([lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - PCnet/Home
 - HomePNA
 
-RealTek 8129/8139 Fast Ethernet NICs ([rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) driver)
+RealTek 8129/8139 快速以太网网卡（[rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) 驱动）
 
 - Accton “Cheetah” EN1207D (MPX 5030/5038; RealTek 8139 clone)
 - Allied Telesyn AT2550
@@ -1492,14 +1492,14 @@ RealTek 8129/8139 Fast Ethernet NICs ([rl(4)](https://man.freebsd.org/cgi/man.cg
 - OvisLink LEF-8139TX
 - SMC EZ Card 10/100 PCI 1211-TX
 
-Lite-On 82c168/82c169 PNIC Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Lite-On 82c168/82c169 PNIC 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - Kingston KNE110TX
 - LinkSys EtherFast LNE100TX
 - Matrox FastNIC 10/100
 - NetGear FA310-TX Rev. D1
 
-Macronix 98713, 98713A, 98715, 98715A and 98725 Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Macronix 98713、98713A、98715、98715A 和 98725 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - Accton EN1217 (98715A)
 - Adico AE310TX (98715A)
@@ -1509,34 +1509,34 @@ Macronix 98713, 98713A, 98715, 98715A and 98725 Fast Ethernet NICs ([dc(4)](http
 - NDC Communications SFA100A (98713A)
 - SVEC PN102TX (98713)
 
-Macronix/Lite-On PNIC II LC82C115 Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Macronix/Lite-On PNIC II LC82C115 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - LinkSys EtherFast LNE100TX Version 2
 
-Winbond W89C840F Fast Ethernet NICs ([wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html) driver)
+Winbond W89C840F 快速以太网网卡（[wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html) 驱动）
 
 - Trendware TE100-PCIE
 
-VIA Technologies VT3043 “Rhine I”, VT86C100A “Rhine II”, and VT86C105/VT86C105M “Rhine III” Fast Ethernet NICs ([vr(4)](https://man.freebsd.org/cgi/man.cgi?query=vr&sektion=4&format=html) driver)
+VIA Technologies VT3043“Rhine I”、VT86C100A“Rhine II”以及 VT86C105/VT86C105M“Rhine III”快速以太网网卡（[vr(4)](https://man.freebsd.org/cgi/man.cgi?query=vr&sektion=4&format=html) 驱动）
 
 - AOpen/Acer ALN-320
 - D-Link DFE-530TX
 - Hawking Technologies PN102TX
 
-Silicon Integrated Systems SiS 900 and SiS 7016 PCI Fast Ethernet NICs ([sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) driver)
+Silicon Integrated Systems SiS 900 和 SiS 7016 PCI 快速以太网网卡（[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动）
 
 - SiS 630, 635 and 735 motherboard chipsets
 
-National Semiconductor DP83815 Fast Ethernet NICs ([sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) driver)
+National Semiconductor DP83815 快速以太网网卡（[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动）
 
 - NetGear FA311-TX
 - NetGear FA312-TX
 
-Sundance Technologies ST201 PCI Fast Ethernet NICs ([ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) driver)
+Sundance Technologies ST201 PCI 快速以太网网卡（[ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动）
 
 - D-Link DFE-550TX
 
-SysKonnect SK-984x PCI Gigabit Ethernet cards ([sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) drivers)
+SysKonnect SK-984x PCI 千兆以太网卡（[sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) 驱动）
 
 - SK-9821 1000baseT copper, single port
 - SK-9822 1000baseT copper, dual port
@@ -1545,7 +1545,7 @@ SysKonnect SK-984x PCI Gigabit Ethernet cards ([sk(4)](https://man.freebsd.org/c
 - SK-9843 1000baseSX multimode fiber, single port
 - SK-9844 1000baseSX multimode fiber, dual port
 
-Texas Instruments ThunderLAN PCI NICs ([tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) driver)
+Texas Instruments ThunderLAN PCI 网卡（[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) 驱动）
 
 - Compaq Netelligent 10, 10/100, 10/100 Dual-Port
 - Compaq Netelligent 10/100 TX Embedded UTP, 10 T PCI UTP/Coax, 10/100 TX UTP
@@ -1554,18 +1554,18 @@ Texas Instruments ThunderLAN PCI NICs ([tl(4)](https://man.freebsd.org/cgi/man.c
 - Racore 8165 10/100baseTX
 - Racore 8148 10baseT/100baseTX/100baseFX multi-personality
 
-ADMtek Inc. AL981-based PCI Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+基于 ADMtek Inc. AL981 的 PCI 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
-ADMtek Inc. AN985-based PCI Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+基于 ADMtek Inc. AN985 的 PCI 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - LinkSys EtherFast LNE100TX v4.0/4.1
 
-ASIX Electronics AX88140A PCI NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+ASIX Electronics AX88140A PCI 网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - Alfa Inc. GFC2204
 - CNet Pro110B
 
-DEC DC21040, DC21041, DC21140, DC21141, DC21142, and DC21143 based NICs ([de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html) driver)
+基于 DEC DC21040、DC21041、DC21140、DC21141、DC21142 和 DC21143 的网卡（[de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html) 驱动）
 
 - Asante
 - Cogent EM100FX and EM440TX
@@ -1573,7 +1573,7 @@ DEC DC21040, DC21041, DC21140, DC21141, DC21142, and DC21143 based NICs ([de(4)]
 - SMC Etherpower 8432T, 9332, and 9334
 - ZYNX ZX 3xx
 
-DEC/Intel 21143 based Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+基于 DEC/Intel 21143 的快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - DEC DE500
 - Compaq Presario 7900 series built-in Ethernet
@@ -1581,11 +1581,11 @@ DEC/Intel 21143 based Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/ma
 - Kingston KNE100TX
 - LinkSys EtherFast 10/100 Instant GigaDrive built-in Ethernet
 
-Davicom DM9009, DM9100 and DM9102 PCI Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Davicom DM9009、DM9100 和 DM9102 PCI 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - Jaton Corporation XpressNet
 
-Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) driver)
+基于 Intel 82557、82258、82559、82550 或 82562 的快速以太网网卡（[fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动）
 
 - Intel EtherExpress Pro/100B PCI Fast Ethernet
 - Intel InBusiness 10/100 PCI Network Adapter
@@ -1594,7 +1594,7 @@ Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)]
 - Intel Pro/100 M Desktop Adapter
 - Intel Pro/100 S Desktop, Server and Dual-Port Server Adapters
 
-3Com Etherlink XL-based NICs ([xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) driver)
+基于 3Com Etherlink XL 的网卡（[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动）
 
 - 3C900/905/905B/905C PCI
 - 3C555/556/556B MiniPCI
@@ -1603,7 +1603,7 @@ Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)]
 - 3cSOHO100-TX OfficeConnect adapter
 - 3C575TX/575B/XFE575BT/575C/656/656B/656C (Cardbus)
 
-Ethernet and Fast Ethernet NICs based on the 3Com 3XP Typhoon/Sidewinder (3CR990) chipset ([txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) driver)
+基于 3Com 3XP Typhoon/Sidewinder（3CR990）芯片组的以太网和快速以太网网卡（[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) 驱动）
 
 - 3Com 3CR990-TX-95
 - 3Com 3CR990-TX-97
@@ -1612,7 +1612,7 @@ Ethernet and Fast Ethernet NICs based on the 3Com 3XP Typhoon/Sidewinder (3CR990
 - 3Com 3CR990SVR95
 - 3Com 3CR990SVR97
 
-Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4)](https://man.freebsd.org/cgi/man.cgi?query=gx&sektion=4&format=html) and [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) drivers), plus NICs supported by the Intel 82540EM, 82544, 82545EM, and 82546EB controller chips ([em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) driver only)
+基于 Intel 82542 和 82543 控制器芯片的千兆以太网网卡（[gx(4)](https://man.freebsd.org/cgi/man.cgi?query=gx&sektion=4&format=html) 和 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动），以及仅由 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动支持的、采用 Intel 82540EM、82544、82545EM 和 82546EB 控制器芯片的网卡
 
 - Intel PRO/1000 Gigabit Ethernet
 
@@ -1620,7 +1620,7 @@ Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4
 
 ### 3.3 FDDI 接口
 
-DEC DEFPA PCI ([fpa(4)](https://man.freebsd.org/cgi/man.cgi?query=fpa&sektion=4&format=html) driver)
+DEC DEFPA PCI（[fpa(4)](https://man.freebsd.org/cgi/man.cgi?query=fpa&sektion=4&format=html) 驱动）
 
 ### 3.4 ATM 接口
 
@@ -1632,11 +1632,11 @@ DEC DEFPA PCI ([fpa(4)](https://man.freebsd.org/cgi/man.cgi?query=fpa&sektion=4&
 
 ### 3.8 串行接口
 
-“PC standard” 8250, 16450, and 16550-based serial ports ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+“PC 标准”的 8250、16450 和 16550 串行端口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 AST 4 端口串行卡，使用共享 IRQ
 
-Comtrol Rocketport card ([rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&sektion=4&format=html) driver)
+Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&sektion=4&format=html) 驱动）
 
 ### 3.9 音频设备
 
@@ -1652,9 +1652,9 @@ ESS
 `**snd_maestro3_load="YES"**`
 ```
 
-MSS/WSS Compatible DSPs ([pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&sektion=4&format=html) driver)
+兼容 MSS/WSS 的 DSP（[pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&sektion=4&format=html) 驱动）
 
-Creative Technologies SoundBlaster series ([sbc(4)](https://man.freebsd.org/cgi/man.cgi?query=sbc&sektion=4&format=html) driver)
+Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi/man.cgi?query=sbc&sektion=4&format=html) 驱动）
 
 - SoundBlaster
 - SoundBlaster Pro
@@ -1777,14 +1777,14 @@ Creative Technologies SoundBlaster series ([sbc(4)](https://man.freebsd.org/cgi/
 键盘包括：
 
 - AT-style keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
-- PS/2 keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
-- USB keyboards (specific instances are listed in the section describing [USB devices](https://www.freebsd.org/releases/5.1R/hardware-alpha.html#USB))
+- PS/2 键盘（[atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) 驱动）
+- USB 键盘（具体型号见描述 [USB 设备](https://www.freebsd.org/releases/5.1R/hardware-alpha.html#USB) 的一节）
 
 指针设备包括：
 
-- PS/2 mice and compatible devices, including many laptop pointing devices ([psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) driver)
-- Serial mice and compatible devices
-- USB mice (specific instances are listed in the section describing [USB devices](https://www.freebsd.org/releases/5.1R/hardware-alpha.html#USB))
+- PS/2 鼠标及兼容设备，包括许多笔记本电脑的指针设备（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
+- 串行鼠标及兼容设备
+- USB 鼠标（具体型号见描述 [USB 设备](https://www.freebsd.org/releases/5.1R/hardware-alpha.html#USB) 的一节）
 
 > **注意：** [moused(8)](https://man.freebsd.org/cgi/man.cgi?query=moused&sektion=8&format=html) 提供了有关在 FreeBSD 中使用指针设备的更多信息。有关在 **XFree86** 中使用指针设备的信息，可在 [http://www.xfree86.org/](http://www.xfree86.org/) 找到。
 

@@ -61,7 +61,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 
 IDE/ATA 控制器（wdc 驱动）
 
-- On-board IDE controller
+- 板载 IDE 控制器
 
 Adaptec SCSI 控制器
 
@@ -90,7 +90,7 @@ Midori-Denshi MDC-926Rs
 
 > **注意：** 在内核配置中，Bus-master 传输模式需要使用 `flags 0x30000`。
 
-- All SMIT transfer type SCSI interfaces
+- 所有 SMIT 传输类型的 SCSI 接口
 
 > **注意：** 在内核配置中，SMIT 传输模式需要使用 `flags 0x40000`。
 
@@ -121,7 +121,7 @@ Midori-Denshi MDC-926Rs
 
 > **注意：** 在内核配置中，Bus-master 传输模式需要使用“flags 0x30000”。
 
-- All SMIT transfer type SCSI interfaces
+- 所有 SMIT 传输类型的 SCSI 接口
 
 > **注意：** 在内核配置中，SMIT 传输模式需要使用“flags 0x40000”。
 
@@ -130,11 +130,11 @@ ICM IF-2766, IF-2766ET, IF-2767 and IF-2769
 
 > **注意：** 在内核配置中，Bus-master 传输模式需要使用“flags 0x50000”。
 
-AdvanSys SCSI controllers (all models, [adv(4)](https://man.freebsd.org/cgi/man.cgi?query=adv&sektion=4&format=html) and [adw(4)](https://man.freebsd.org/cgi/man.cgi?query=adw&sektion=4&format=html) drivers)
+AdvanSys SCSI 控制器（所有型号，[adv(4)](https://man.freebsd.org/cgi/man.cgi?query=adv&sektion=4&format=html) 和 [adw(4)](https://man.freebsd.org/cgi/man.cgi?query=adw&sektion=4&format=html) 驱动）
 
 - MELCO IFC-USP, RATOC REX-PCI30 and @Nifty FNECHARD IFC-USUP-TX ([adv(4)](https://man.freebsd.org/cgi/man.cgi?query=adv&sektion=4&format=html) driver)
 
-LSI/SymBios (formerly NCR) 53C810, 53C810a, 53C815, 53C825, 53C825a, 53C860, 53C875, 53C875a, 53C876, 53C885, 53C895, 53C895a, 53C896, 53C1010-33, 53C1010-66, 53C1000, 53C1000R PCI SCSI controllers, either embedded on motherboard or on add-on boards ([ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) and [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) drivers)
+LSI/SymBios（原 NCR）的 53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，或板载于主板，或位于附加卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - I-O DATA SC-98/PCI and SC-PCI ([ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) driver)
 - I-O DATA SC-UPCI and Logitec LHA-521UA ([sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) driver)
@@ -158,11 +158,11 @@ LSI/SymBios (formerly NCR) 53C810, 53C810a, 53C815, 53C825, 53C825a, 53C860, 53C
 - MELCO IFC-SC
 - RATOC REX-5536, REX-5536AM, REX-5536M, REX-9836A
 
-Qlogic controllers and variants ([isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) driver)
+Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 驱动）
 
 - Qlogic SCSI interface
 
-Tekram DC390 and DC390T controllers, maybe other cards based on the AMD 53c974 as well ([amd(4)](https://man.freebsd.org/cgi/man.cgi?query=amd&sektion=4&format=html) driver)
+Tekram DC390 和 DC390T 控制器，可能还包括其他基于 AMD 53c974 的卡（[amd(4)](https://man.freebsd.org/cgi/man.cgi?query=amd&sektion=4&format=html) 驱动）
 
 - MELCO IFC-DP
 
@@ -171,7 +171,7 @@ Tekram DC390 and DC390T controllers, maybe other cards based on the AMD 53c974 a
 - Alpha-Data AD-PCS201
 - IO DATA CBSC16
 
-LSI Logic Fusion/MP architecture Fiber Channel controllers (mpt driver)
+LSI Logic Fusion/MP 架构的光纤通道控制器（mpt 驱动）
 
 - LSI FC909, FC929
 - LSI 53c1020, 53c1030
@@ -185,7 +185,7 @@ LSI Logic Fusion/MP architecture Fiber Channel controllers (mpt driver)
 
 ### 3.2 以太网接口
 
-Adaptec Duralink PCI Fast Ethernet adapters based on the Adaptec AIC-6915 Fast Ethernet controller chip ([sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html) driver)
+基于 Adaptec AIC-6915 快速以太网控制器芯片的 Adaptec Duralink PCI 快速以太网适配器（[sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html) 驱动）
 
 - ANA-62011 64-bit single port 10/100baseTX adapter
 - ANA-62022 64-bit dual port 10/100baseTX adapter
@@ -193,7 +193,7 @@ Adaptec Duralink PCI Fast Ethernet adapters based on the Adaptec AIC-6915 Fast E
 - ANA-69011 32-bit single port 10/100baseTX adapter
 - ANA-62020 64-bit single port 100baseFX adapter
 
-Allied-Telesis AT1700 and RE2000 cards ([fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html) driver)
+Allied-Telesis AT1700 和 RE2000 卡（[fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html) 驱动）
 
 - CONTEC C-NET(PC)C PCMCIA Ethernet
 - Fujitsu MBH10303, MBH10302 Ethernet PCMCIA
@@ -205,7 +205,7 @@ Allied-Telesis AT1700 and RE2000 cards ([fe(4)](https://man.freebsd.org/cgi/man.
 - NextCom J Link NC5310
 - TDK LAK-CD021, LAK-CD021A, LAK-CD021BX
 
-Alteon Networks PCI Gigabit Ethernet NICs based on the Tigon 1 and Tigon 2 chipsets ([ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) driver)
+基于 Tigon 1 和 Tigon 2 芯片组的 Alteon Networks PCI 千兆以太网网卡（[ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) 驱动）
 
 - 3Com 3c985-SX (Tigon 1 and 2)
 - Alteon AceNIC (Tigon 1 and 2)
@@ -219,18 +219,18 @@ Alteon Networks PCI Gigabit Ethernet NICs based on the Tigon 1 and Tigon 2 chips
 - Netgear GA620T (Tigon 2, 1000baseT)
 - Silicon Graphics Gigabit Ethernet
 
-AMD PCnet NICs ([lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4&format=html) and [pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) drivers)
+AMD PCnet 网卡（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4&format=html) 和 [pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) 驱动）
 
 - Contec C-NET(98)S
 - PCI NIC using AMD AM79C97x (PCnet-PCI/Fast)
 - NEC SV-98/2-B05, B06 (PCI)
 - Allied-Telesis LA-PCI (PCI)
 
-SMC 83c17x (EPIC)-based Ethernet NICs ([tx(4)](https://man.freebsd.org/cgi/man.cgi?query=tx&sektion=4&format=html) driver)
+基于 SMC 83c17x（EPIC）的以太网网卡（[tx(4)](https://man.freebsd.org/cgi/man.cgi?query=tx&sektion=4&format=html) 驱动）
 
 - SMC EtherPower II 9432 series
 
-National Semiconductor DS8390-based Ethernet NICs, including Novell NE2000 and clones ([ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html) driver)
+基于 National Semiconductor DS8390 的以太网网卡，包括 Novell NE2000 及其兼容产品（[ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html) 驱动）
 
 > **注意：** 在内核配置中，你需要为非 PCI 设备设置标志。
 
@@ -266,7 +266,7 @@ National Semiconductor DS8390-based Ethernet NICs, including Novell NE2000 and c
 - Accton EN1644(old model), EN1646(old model), EN2203(old model) (110pin) (flags 0xd00000)
 - Networld EC-98X, EP-98X (flags 0xd10000)
 
-NE2000 compatible PC-Card (PCMCIA) Ethernet and FastEthernet cards ([ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html) driver)
+兼容 NE2000 的 PC 卡（PCMCIA）以太网和快速以太网卡（[ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html) 驱动）
 
 - AR-P500 Ethernet
 - Accton EN2212/EN2216/UE2216
@@ -296,12 +296,12 @@ NE2000 compatible PC-Card (PCMCIA) Ethernet and FastEthernet cards ([ed(4)](http
 - TDK LAK-CD031,Grey Cell GCS2000 Ethernet Card
 - Telecom Device SuperSocket RE450T
 
-RealTek 8129/8139 Fast Ethernet NICs ([rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) driver)
+RealTek 8129/8139 快速以太网网卡（[rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) 驱动）
 
 - Accton “Cheetah” EN1207D (MPX 5030/5038; RealTek 8139 clone)
 - SOHO(PRAGMATIC) UE-1211C (PCI)
 
-Macronix 98713, 98713A, 98715, 98715A and 98725 Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Macronix 98713、98713A、98715、98715A 和 98725 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - Accton EN1217 (98715A)
 - Adico AE310TX (98715A)
@@ -311,31 +311,31 @@ Macronix 98713, 98713A, 98715, 98715A and 98725 Fast Ethernet NICs ([dc(4)](http
 - NDC Communications SFA100A (98713A)
 - SVEC PN102TX (98713)
 
-Macronix/Lite-On PNIC II LC82C115 Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Macronix/Lite-On PNIC II LC82C115 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - LinkSys EtherFast LNE100TX Version 2
 
-Winbond W89C840F Fast Ethernet NICs ([wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html) driver)
+Winbond W89C840F 快速以太网网卡（[wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html) 驱动）
 
 - Trendware TE100-PCIE
 
-VIA Technologies VT3043 “Rhine I”, VT86C100A “Rhine II”, and VT86C105/VT86C105M “Rhine III” Fast Ethernet NICs ([vr(4)](https://man.freebsd.org/cgi/man.cgi?query=vr&sektion=4&format=html) driver)
+VIA Technologies VT3043“Rhine I”、VT86C100A“Rhine II”以及 VT86C105/VT86C105M“Rhine III”快速以太网网卡（[vr(4)](https://man.freebsd.org/cgi/man.cgi?query=vr&sektion=4&format=html) 驱动）
 
 - MELCO LGY-PCI-TXR (PCI)
 - CO-100MV (PCI)
 - Corega FastEtherII PCI-TX (PCI)
 
-Silicon Integrated Systems SiS 900 and SiS 7016 PCI Fast Ethernet NICs ([sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) driver)
+Silicon Integrated Systems SiS 900 和 SiS 7016 PCI 快速以太网网卡（[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动）
 
 - @Nifty FNECHARD IFC-USUP-TX (PCI)
 - MELCO LGY-PCI-TXC (PCI)
 
-National Semiconductor DP83815 Fast Ethernet NICs ([sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) driver)
+National Semiconductor DP83815 快速以太网网卡（[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动）
 
 - NetGear FA311-TX
 - NetGear FA312-TX
 
-National Semiconductor DP83820 and DP83821 Gigabit Ethernet NICs ([nge(4)](https://man.freebsd.org/cgi/man.cgi?query=nge&sektion=4&format=html) driver)
+National Semiconductor DP83820 和 DP83821 千兆以太网网卡（[nge(4)](https://man.freebsd.org/cgi/man.cgi?query=nge&sektion=4&format=html) 驱动）
 
 - Addtron AEG320T
 - Ark PC SOHO-GA2500T (32-bit PCI) and SOHO-GA2000T (64-bit PCI)
@@ -347,11 +347,11 @@ National Semiconductor DP83820 and DP83821 Gigabit Ethernet NICs ([nge(4)](https
 - Surecom Technology EP-320G-TX
 - Trendware TEG-PCITX (32-bit PCI) and TEG-PCITX2 (64-bit PCI)
 
-Sundance Technologies ST201 PCI Fast Ethernet NICs ([ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) driver)
+Sundance Technologies ST201 PCI 快速以太网网卡（[ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动）
 
 - D-Link DFE-550TX
 
-SysKonnect SK-984x PCI Gigabit Ethernet cards ([sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) drivers)
+SysKonnect SK-984x PCI 千兆以太网卡（[sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) 驱动）
 
 - SK-9821 1000baseT copper, single port
 - SK-9822 1000baseT copper, dual port
@@ -360,7 +360,7 @@ SysKonnect SK-984x PCI Gigabit Ethernet cards ([sk(4)](https://man.freebsd.org/c
 - SK-9843 1000baseSX multimode fiber, single port
 - SK-9844 1000baseSX multimode fiber, dual port
 
-Texas Instruments ThunderLAN PCI NICs ([tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) driver)
+Texas Instruments ThunderLAN PCI 网卡（[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) 驱动）
 
 - Compaq Netelligent 10, 10/100, 10/100 Dual-Port
 - Compaq Netelligent 10/100 TX Embedded UTP, 10 T PCI UTP/Coax, 10/100 TX UTP
@@ -369,13 +369,13 @@ Texas Instruments ThunderLAN PCI NICs ([tl(4)](https://man.freebsd.org/cgi/man.c
 - Racore 8165 10/100baseTX
 - Racore 8148 10baseT/100baseTX/100baseFX multi-personality
 
-ADMtek Inc. AL981-based PCI Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+基于 ADMtek Inc. AL981 的 PCI 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
-ADMtek Inc. AN985-based PCI Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+基于 ADMtek Inc. AN985 的 PCI 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - LinkSys EtherFast LNE100TX v4.0/4.1
 
-ADMtek Inc. AN986-based USB Ethernet NICs ([aue(4)](https://man.freebsd.org/cgi/man.cgi?query=aue&sektion=4&format=html) driver)
+基于 ADMtek Inc. AN986 的 USB 以太网网卡（[aue(4)](https://man.freebsd.org/cgi/man.cgi?query=aue&sektion=4&format=html) 驱动）
 
 - Abocom UFE1000, DSB650TX_NA
 - Accton USB320-EC, SpeedStream
@@ -395,13 +395,13 @@ ADMtek Inc. AN986-based USB Ethernet NICs ([aue(4)](https://man.freebsd.org/cgi/
 - SMC 2202USB
 - SOHOware NUB100
 
-CATC USB-EL1210A-based USB Ethernet NICs ([cue(4)](https://man.freebsd.org/cgi/man.cgi?query=cue&sektion=4&format=html) driver)
+基于 CATC USB-EL1210A 的 USB 以太网网卡（[cue(4)](https://man.freebsd.org/cgi/man.cgi?query=cue&sektion=4&format=html) 驱动）
 
 - Belkin F5U011, F5U111
 - CATC Netmate, Netmate II
 - SmartBridges SmartLink
 
-Kawasaki LSI KU5KUSB101B-based USB Ethernet NICs ([kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) driver)
+基于 Kawasaki LSI KU5KUSB101B 的 USB 以太网网卡（[kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) 驱动）
 
 - 3Com 3c19250
 - AOX USB101
@@ -418,23 +418,23 @@ Kawasaki LSI KU5KUSB101B-based USB Ethernet NICs ([kue(4)](https://man.freebsd.o
 - Peracom USB Ethernet Adapter
 - SMC 2102USB, 2104USB
 
-ASIX Electronics AX88172-based USB Ethernet NICs ([axe(4)](https://man.freebsd.org/cgi/man.cgi?query=axe&sektion=4&format=html) driver)
+基于 ASIX Electronics AX88172 的 USB 以太网网卡（[axe(4)](https://man.freebsd.org/cgi/man.cgi?query=axe&sektion=4&format=html) 驱动）
 
 - D-Link DUBE100
 - Linksys USB200M
 - Netgear FA120
 
-RealTek RTL8150-based USB Ethernet NICs ([rue(4)](https://man.freebsd.org/cgi/man.cgi?query=rue&sektion=4&format=html) driver)
+基于 RealTek RTL8150 的 USB 以太网网卡（[rue(4)](https://man.freebsd.org/cgi/man.cgi?query=rue&sektion=4&format=html) 驱动）
 
 - GREEN HOUSE GH-USB100B
 - MELCO LUA-KTX
 
-ASIX Electronics AX88140A PCI NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+ASIX Electronics AX88140A PCI 网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - Alfa Inc. GFC2204
 - CNet Pro110B
 
-DEC DC21040, DC21041, DC21140, DC21141, DC21142, and DC21143 based NICs ([de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html) driver)
+基于 DEC DC21040、DC21041、DC21140、DC21141、DC21142 和 DC21143 的网卡（[de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html) 驱动）
 
 - Asante
 - Cogent EM100FX and EM440TX
@@ -445,7 +445,7 @@ DEC DC21040, DC21041, DC21140, DC21141, DC21142, and DC21143 based NICs ([de(4)]
 - ELECOM LD-PCI2T, LD-PCITS (PCI)
 - Corega FastEther PCI-TX (PCI)
 
-DEC/Intel 21143 based Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+基于 DEC/Intel 21143 的快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - DEC DE500
 - Compaq Presario 7900 series built-in Ethernet
@@ -453,15 +453,15 @@ DEC/Intel 21143 based Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/ma
 - Kingston KNE100TX
 - LinkSys EtherFast 10/100 Instant GigaDrive built-in Ethernet
 
-Davicom DM9009, DM9100 and DM9102 PCI Fast Ethernet NICs ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Davicom DM9009、DM9100 和 DM9102 PCI 快速以太网网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 - Jaton Corporation XpressNet
 
-Cnet Pro120A (PCI) ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+Cnet Pro120A（PCI）网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
-MELCO LGY-PCI-TXL (PCI) ([dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) driver)
+MELCO LGY-PCI-TXL（PCI）网卡（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
-Fujitsu MB86960A/MB86965A based Fast Ethernet NICs ([fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html) driver)
+基于 Fujitsu MB86960A/MB86965A 的快速以太网网卡（[fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html) 驱动）
 
 - Allied Telesis RE1000, RE1000Plus, ME1500 (110pin)
 - Contec C-NET(98)P2, C-NET(9N)E (110pin), C-NET(9N)C(ExtCard)
@@ -469,7 +469,7 @@ Fujitsu MB86960A/MB86965A based Fast Ethernet NICs ([fe(4)](https://man.freebsd.
 - TDK LAC-98012, LAC-98013, LAC-98025, LAC-9N011 (110pin)
 - Ratoc REX-9880/9881/9882/9883
 
-Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) driver)
+基于 Intel 82557、82258、82559、82550 或 82562 的快速以太网网卡（[fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动）
 
 - Intel EtherExpress Pro/100B PCI Fast Ethernet
 - Intel PRO/100+ Management Adapter
@@ -480,15 +480,15 @@ Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)]
 - NEC PC-9821X-B06 (PCI)
 - Contec C-NET(PI)-100TX (PCI)
 
-3Com 3C5x9 Etherlink III NICs ([ep(4)](https://man.freebsd.org/cgi/man.cgi?query=ep&sektion=4&format=html) driver)
+3Com 3C5x9 Etherlink III 网卡（[ep(4)](https://man.freebsd.org/cgi/man.cgi?query=ep&sektion=4&format=html) 驱动）
 
 - 3Com 3C569, 3C569-TPO, 3C569B, 3C569B-COMBO
 
-3Com Etherlink XL-based NICs ([xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) driver)
+基于 3Com Etherlink XL 的网卡（[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动）
 
 - 3C900/905/905B/905C PCI
 
-3Com 3C59X series NICs ([vx(4)](https://man.freebsd.org/cgi/man.cgi?query=vx&sektion=4&format=html) driver)
+3Com 3C59X 系列网卡（[vx(4)](https://man.freebsd.org/cgi/man.cgi?query=vx&sektion=4&format=html) 驱动）
 
 - 3C590 Etherlink III (PCI)
 - 3C595 Fast Etherlink III (PCI)
@@ -498,12 +498,12 @@ National Semiconductor DP8393X（SONIC）以太网卡（snc 驱动）
 - NEC PC-9801-83, -84, -103, and -104
 - NEC PC-9801N-25 and -J02R
 
-Gigabit Ethernet cards based on the Level 1 LXT1001 NetCellerator controller ([lge(4)](https://man.freebsd.org/cgi/man.cgi?query=lge&sektion=4&format=html) driver)
+基于 Level 1 LXT1001 NetCellerator 控制器的千兆以太网卡（[lge(4)](https://man.freebsd.org/cgi/man.cgi?query=lge&sektion=4&format=html) 驱动）
 
 - D-Link DGE-500SX
 - SMC TigerCard 1000 (SMC9462SX)
 
-Ethernet and Fast Ethernet NICs based on the 3Com 3XP Typhoon/Sidewinder (3CR990) chipset ([txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) driver)
+基于 3Com 3XP Typhoon/Sidewinder（3CR990）芯片组的以太网和快速以太网网卡（[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) 驱动）
 
 - 3Com 3CR990-TX-95
 - 3Com 3CR990-TX-97
@@ -512,36 +512,36 @@ Ethernet and Fast Ethernet NICs based on the 3Com 3XP Typhoon/Sidewinder (3CR990
 - 3Com 3CR990SVR95
 - 3Com 3CR990SVR97
 
-Gigabit Ethernet NICs based on the Broadcom BCM570x ([bge(4)](https://man.freebsd.org/cgi/man.cgi?query=bge&sektion=4&format=html) driver)
+基于 Broadcom BCM570x 的千兆以太网网卡（[bge(4)](https://man.freebsd.org/cgi/man.cgi?query=bge&sektion=4&format=html) 驱动）
 
 - 3Com 3c996-SX, 3c996-T
 - Netgear GA302T
 - SysKonnect SK-9D21 and 9D41
 
-Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4)](https://man.freebsd.org/cgi/man.cgi?query=gx&sektion=4&format=html) and [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) drivers), plus NICs supported by the Intel 82540EM, 82544, 82545EM, and 82546EB controller chips ([em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) driver only)
+基于 Intel 82542 和 82543 控制器芯片的千兆以太网网卡（[gx(4)](https://man.freebsd.org/cgi/man.cgi?query=gx&sektion=4&format=html) 和 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动），以及仅由 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动支持的、采用 Intel 82540EM、82544、82545EM 和 82546EB 控制器芯片的网卡
 
 - Intel PRO/1000 Gigabit Ethernet
 
 > **注意：** [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动由 Intel 正式支持，但仅在 i386 上受支持。
 
-Myson Ethernet NICs (my driver)
+Myson 以太网网卡（my 驱动）
 
 - 基于 Myson MTD80X 的快速以太网卡
 - 基于 Myson MTD89X 的千兆以太网卡
 
 ### 3.3 FDDI 接口
 
-DEC DEFPA PCI ([fpa(4)](https://man.freebsd.org/cgi/man.cgi?query=fpa&sektion=4&format=html) driver)
+DEC DEFPA PCI（[fpa(4)](https://man.freebsd.org/cgi/man.cgi?query=fpa&sektion=4&format=html) 驱动）
 
 ### 3.4 ATM 接口
 
-Efficient Networks, Inc. ENI-155p ATM PCI Adapters (hea driver)
+Efficient Networks, Inc. ENI-155p ATM PCI 适配器（hea 驱动）
 
-FORE Systems, Inc. PCA-200E ATM PCI Adapters (hfa driver)
+FORE Systems, Inc. PCA-200E ATM PCI 适配器（hfa 驱动）
 
-IDT 77201/211 NICStAR ATM Adapters (idt driver)
+IDT 77201/211 NICStAR ATM 适配器（idt 驱动）
 
-FORE Systems, Inc. LE155 ATM Adapter (idt driver)
+FORE Systems, Inc. LE155 ATM 适配器（idt 驱动）
 
 FreeBSD 中的 ATM 支持以下信令协议：
 
@@ -565,7 +565,7 @@ FreeBSD 中的 ATM 支持以下信令协议：
 
 ### 3.5 无线网络接口
 
-Lucent Technologies WaveLAN/IEEE 802.11 PCMCIA and ISA standard speed (2Mbps) and turbo speed (6Mbps) wireless network adapters and workalikes ([wi(4)](https://man.freebsd.org/cgi/man.cgi?query=wi&sektion=4&format=html) driver)
+Lucent Technologies WaveLAN/IEEE 802.11 PCMCIA 和 ISA 标准速率（2Mbps）及 Turbo 速率（6Mbps）无线网络适配器及同类产品（[wi(4)](https://man.freebsd.org/cgi/man.cgi?query=wi&sektion=4&format=html) 驱动）
 
 > **注意：** 这些适配器的 ISA 版本实际上是 PCMCIA 卡与 ISA 转 PCMCIA 桥接卡的组合，因此两种设备使用同一驱动。
 
@@ -607,19 +607,19 @@ Lucent Technologies WaveLAN/IEEE 802.11 PCMCIA and ISA standard speed (2Mbps) an
 - Toshiba Wireless LAN Card
 - US Robotics Wireless Card 2410
 
-Aironet 802.11 wireless adapters ([an(4)](https://man.freebsd.org/cgi/man.cgi?query=an&sektion=4&format=html) driver)
+Aironet 802.11 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.cgi?query=an&sektion=4&format=html) 驱动）
 
 - Aironet 4500/4800 系列（PCMCIA、PCI 和 ISA 适配器均受支持）
 - Cisco Systems Aironet 340 与 350 系列（PCMCIA、PCI、Mini-PCI 和 ISA 适配器均受支持）
 - Xircom Wireless Ethernet adapter (rebadged Aironet)
 
-Raytheon Raylink 2.4GHz wireless adapters ([ray(4)](https://man.freebsd.org/cgi/man.cgi?query=ray&sektion=4&format=html) driver)
+Raytheon Raylink 2.4GHz 无线适配器（[ray(4)](https://man.freebsd.org/cgi/man.cgi?query=ray&sektion=4&format=html) 驱动）
 
 - Webgear Aviator
 - Webgear Aviator Pro
 - Raytheon Raylink PC Card
 
-AMD Am79C930 and Harris (Intersil) based 802.11 cards ([awi(4)](https://man.freebsd.org/cgi/man.cgi?query=awi&sektion=4&format=html) driver)
+基于 AMD Am79C930 和 Harris（Intersil）的 802.11 卡（[awi(4)](https://man.freebsd.org/cgi/man.cgi?query=awi&sektion=4&format=html) 驱动）
 
 - BayStack 650 and 660
 - Farallon SkyLINE Wireless
@@ -635,37 +635,37 @@ AMD Am79C930 and Harris (Intersil) based 802.11 cards ([awi(4)](https://man.free
 
 ### 3.8 串行接口
 
-Internel serial interfaces ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+Internel 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 - PC-9801 on-board
 - PC-9821 2'nd CCU (flags 0x12000000)
 
-NEC PC-9861K, PC-9801-101 and Midori-Denshi MDC-926Rs ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+NEC PC-9861K、PC-9801-101 和 Midori-Denshi MDC-926Rs 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 - COM2 (flags 0x01000000)
 - COM3 (flags 0x02000000)
 
-NEC PC-9801-120 ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+NEC PC-9801-120 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意：** 内核配置中需要使用“flags 0x11000000”。
 
-Microcore MC-16550, MC-16550II, MC-RS98 ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+Microcore MC-16550、MC-16550II、MC-RS98 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意：** 内核配置中需要使用“flags 0x14000?01”。
 
-Media Intelligent RSB-2000, RSB-3000 and AIWA B98-02 ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+Media Intelligent RSB-2000、RSB-3000 和 AIWA B98-02 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意：** 内核配置中需要使用“flags 0x15000?01”。
 
-Media Intelligent RSB-384 ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+Media Intelligent RSB-384 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意：** 内核配置中需要使用“flags 0x16000001”。
 
-I-O DATA RSA-98III ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+I-O DATA RSA-98III 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意：** 内核配置中需要使用“flags 0x18000?01”。
 
-Hayes ESP98 ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
+Hayes ESP98 串行接口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意：** 内核配置中需要“options COM_ESP”和“flags 0x19000000”。
 
@@ -676,11 +676,11 @@ NEC PC-9801-73、86 及其兼容产品（nss 驱动）
 - NEC A-MATE internal sound
 - Q-Vision WaveStar, WaveMaster
 
-NEC X-MATE, CanBe, ValueStar internal (mss driver)
+NEC X-MATE、CanBe、ValueStar 内置（mss 驱动）
 
-Creative Technologies SoundBlaster(98) ([sb(4)](https://man.freebsd.org/cgi/man.cgi?query=sb&sektion=4&format=html) driver)
+Creative Technologies SoundBlaster(98)（[sb(4)](https://man.freebsd.org/cgi/man.cgi?query=sb&sektion=4&format=html) 驱动）
 
-I-O DATA CD-BOX ([sb(4)](https://man.freebsd.org/cgi/man.cgi?query=sb&sektion=4&format=html) driver)
+I-O DATA CD-BOX（[sb(4)](https://man.freebsd.org/cgi/man.cgi?query=sb&sektion=4&format=html) 驱动）
 
 使用 beep 的软件 PCM（pca 驱动）
 
@@ -690,7 +690,7 @@ MPU-401 及兼容接口（mpu 驱动）
 
 ### 3.10 摄像和视频采集设备
 
-Brooktree Bt848/849/878/879-based frame grabbers ([bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) driver)
+基于 Brooktree Bt848/849/878/879 的图像采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
 - AverMedia cards
 - Hauppauge Wincast TV 与 WinTV 卡（PCI）
@@ -854,7 +854,7 @@ USB 主机控制器（[ng_ubt(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_u
 
 ### 3.14 加密加速器
 
-Accelerators based on the Hifn 7751, 7811, or 7951 chipsets ([hifn(4)](https://man.freebsd.org/cgi/man.cgi?query=hifn&sektion=4&format=html) driver)
+基于 Hifn 7751、7811 或 7951 芯片组的加速卡（[hifn(4)](https://man.freebsd.org/cgi/man.cgi?query=hifn&sektion=4&format=html) 驱动）
 
 - Invertex AEON
 - Hifn 7751 reference board
@@ -862,37 +862,37 @@ Accelerators based on the Hifn 7751, 7811, or 7951 chipsets ([hifn(4)](https://m
 - NetSec 7751
 - Soekris Engineering vpn1201 and vpn1211
 
-Accelerators based on the Bluesteel 5501 or 5601 chipsets ([ubsec(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsec&sektion=4&format=html) driver)
+基于 Bluesteel 5501 或 5601 芯片组的加速卡（[ubsec(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsec&sektion=4&format=html) 驱动）
 
-Accelerators based on the Broadcom BCM5801, BCM5802, BCM5805, BCM5820, BCM 5821, BCM5822 chipsets ([ubsec(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsec&sektion=4&format=html) driver)
+基于 Broadcom BCM5801、BCM5802、BCM5805、BCM5820、BCM 5821、BCM5822 芯片组的加速卡（[ubsec(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsec&sektion=4&format=html) 驱动）
 
 ### 3.15 杂项
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0 (gsm900/dcs1800 HSCSD terminal)
 
-Floppy drives ([fdc(4)](https://man.freebsd.org/cgi/man.cgi?query=fdc&sektion=4&format=html) driver)
+软盘驱动器（[fdc(4)](https://man.freebsd.org/cgi/man.cgi?query=fdc&sektion=4&format=html) 驱动）
 
 键盘包括：
 
-- Standard keyboards
-- USB keyboards (specific instances are listed in the section describing [USB devices](https://www.freebsd.org/releases/5.1R/hardware-pc98.html#USB))
+- 标准键盘
+- USB 键盘（具体型号见描述 [USB 设备](https://www.freebsd.org/releases/5.1R/hardware-pc98.html#USB) 的一节）
 
 指针设备包括：
 
-- Bus mice and compatible devices ([mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) driver)
-- Serial mice and compatible devices
-- USB mice (specific instances are listed in the section describing [USB devices](https://www.freebsd.org/releases/5.1R/hardware-pc98.html#USB))
+- 总线鼠标及兼容设备（[mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) 驱动）
+- 串行鼠标及兼容设备
+- USB 鼠标（具体型号见描述 [USB 设备](https://www.freebsd.org/releases/5.1R/hardware-pc98.html#USB) 的一节）
 
 > **注意：** [moused(8)](https://man.freebsd.org/cgi/man.cgi?query=moused&sektion=8&format=html) 提供了有关在 FreeBSD 中使用指针设备的更多信息。有关在 **XFree86** 中使用指针设备的信息，可在 [http://www.xfree86.org/](http://www.xfree86.org/) 找到。
 
-“PC-9821 standard” parallel ports ([ppc(4)](https://man.freebsd.org/cgi/man.cgi?query=ppc&sektion=4&format=html) driver)
+“PC-9821 标准”并行端口（[ppc(4)](https://man.freebsd.org/cgi/man.cgi?query=ppc&sektion=4&format=html) 驱动）
 
-Joystick port of SoundBlaster(98) ([joy(4)](https://man.freebsd.org/cgi/man.cgi?query=joy&sektion=4&format=html) driver)
+SoundBlaster(98) 的游戏杆端口（[joy(4)](https://man.freebsd.org/cgi/man.cgi?query=joy&sektion=4&format=html) 驱动）
 
-PHS Data Communication Card/PCCARD
+PHS 数据通信卡/PCCARD
 
 - NTT DoCoMo P-in Comp@ct
 - Panasonic KX-PH405

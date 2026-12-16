@@ -773,7 +773,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 **ex(4)** 驱动程序支持以下以太网适配器：
 
@@ -1070,7 +1070,7 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 相机和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
@@ -1411,7 +1411,7 @@ PCCARD 主机控制器（**ng_bt3c(4)** 驱动程序）
 
 ### 3.15 其他设备
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0 (gsm900/dcs1800 HSCSD terminal)

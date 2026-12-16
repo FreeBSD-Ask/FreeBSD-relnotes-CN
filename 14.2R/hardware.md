@@ -1322,7 +1322,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - Intel PRO/100 VM Network Connection
 - Intel PRO/100 M Desktop Adapter
 - Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 **gem** 驱动支持的芯片包括：
 
@@ -3201,7 +3201,7 @@ SafeNet 1741
 - Chromebook Cypress APA I2C touchpads（[cyapa(4)](https://man.freebsd.org/cgi/man.cgi?query=cyapa&sektion=4&format=html) 驱动）
 - PS/2 mice and compatible devices, including many laptop pointing devices（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
 - ADB mice and touch devices（[ams(4)](https://man.freebsd.org/cgi/man.cgi?query=ams&sektion=4&format=html) 驱动）
-- Serial mice and compatible devices
+- 串行鼠标及兼容设备
 
 > **注意**：
 >

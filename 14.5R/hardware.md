@@ -1359,7 +1359,7 @@ AX88760:
 - Intel PRO/100 VM Network Connection
 - Intel PRO/100 M Desktop Adapter
 - Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 受 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 
@@ -3380,9 +3380,9 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 [umass(4)](https://man.freebsd.org/cgi/man.cgi?query=umass&sektion=4&format=html) 驱动支持以下 USB 大容量存储设备：
 
-- USB thumb drives
-- USB hard disk drives
-- USB floppy drives
+- USB 闪存盘
+- USB 硬盘
+- USB 软驱
 
 **umass** 驱动会尽力避免硬盘出现问题，但并非所有问题都能自动处理，因此可能需要 quirk。有关这些硬盘的 quirk，请参阅 [usb_quirk(4)](https://man.freebsd.org/cgi/man.cgi?query=usb_quirk&sektion=4&format=html) 的 *USB Mass Sotrage quirks* 一节。[usbconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=usbconfig&sektion=8&format=html) 的 **add_dev_quirk_vplh** 和 **add_quirk** 命令可动态管理这些 quirk。也可按 [usb_quirk(4)](https://man.freebsd.org/cgi/man.cgi?query=usb_quirk&sektion=4&format=html) 中的说明，通过可调参数指定 quirk。
 

@@ -1721,7 +1721,7 @@ DigiBoard 智能串行卡（digi 驱动程序）
 
 - S3 SonicVibes
 
-### 3.11 相机和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动程序支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 

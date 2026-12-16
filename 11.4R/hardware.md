@@ -183,7 +183,7 @@ EPSON PC-386/486/586 系列（与 NEC PC-9801 系列兼容）受支持。
 
 [pc98] IDE/ATA 控制器（wdc 驱动）
 
-* On-board IDE controller
+* 板载 IDE 控制器
 
 [i386, amd64] [aac(4)](https://man.freebsd.org/cgi/man.cgi?query=aac&sektion=4&format=html) 驱动支持以下控制器：
 

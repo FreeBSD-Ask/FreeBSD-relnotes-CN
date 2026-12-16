@@ -1421,7 +1421,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - Intel PRO/100 VM Network Connection
 - Intel PRO/100 M Desktop Adapter
 - Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 **gem** 驱动支持以下芯片：
 
@@ -3009,7 +3009,7 @@ HTC Winmobile
 
 Sharp W-ZERO3 ES Spart Phone
 
-Most Windows CE based phones
+大多数基于 Windows CE 的手机
 
 [amd64、i386] 使用 EHCI 接口的 USB 2.0 控制器（[ehci(4)](https://man.freebsd.org/cgi/man.cgi?query=ehci&sektion=4&format=html) 驱动）
 
@@ -3395,7 +3395,7 @@ SafeNet 1741
 [amd64、i386] 指点设备，包括：
 
 - [amd64、i386] PS/2 鼠标及兼容设备，包括许多笔记本电脑指点设备（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
-- Serial mice and compatible devices
+- 串行鼠标及兼容设备
 - [amd64、i386] USB 鼠标（[ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) 驱动）
 
 > **注意**：

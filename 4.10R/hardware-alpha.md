@@ -109,7 +109,7 @@ NoName 是基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板。NoNa
 - 166 MHz 的 21066 Alpha CPU 或 233MHz 的 21066A CPU。也可以使用 21068 CPU，但速度更慢。
 - 板载 Bcache / L2 缓存：0、256k 或 1 Mbyte（使用 DIL 芯片）
 - PS/2 鼠标和键盘端口，或 5 针 DIN 键盘（两种主板型号）
-- memory:
+- 内存：
 
   - 总线宽度：64 位
   - PS/2 风格 72 针 36 位快速页模式 SIMM
@@ -122,7 +122,7 @@ NoName 是基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板。NoNa
 - 1 parallel port
 - 软盘接口
 - 1 个嵌入式 IDE 接口
-- expansion:
+- 扩展：
 
   - 3 个 32 位 PCI 插槽（1 个与 ISA 共享）
   - 5 个 ISA 插槽（1 个与 PCI 共享）
@@ -181,8 +181,8 @@ Multia 是一种小型桌面机箱，算是一种个人工作站。它有相当�
 
 - 166 MHz 的 21066 Alpha CPU 或 233MHz 的 21066A CPU
 - 板载 Bcache / L2 缓存：类似 COAST 的 256 kByte 缓存模块；233MHz 型号有 512kByte 缓存；166MHz 型号焊有 256kB 缓存
-- PS/2 mouse & keyboard port
-- memory:
+- PS/2 鼠标和键盘端口
+- 内存：
 
   - 总线宽度：64 位
   - PS/2 风格 72 针 36 位快速页模式 SIMM
@@ -195,7 +195,7 @@ Multia 是一种小型桌面机箱，算是一种个人工作站。它有相当�
 - 软盘接口
 - Intel 82378ZB PCI to ISA bridge
 - 1 个嵌入式基于 21040 的 10Mbit 以太网，AUI 和 10base2 连接器
-- expansion:
+- 扩展：
 
   - 1 个 32 位 PCI 插槽
   - 2 个 PCMCIA 插槽
@@ -270,7 +270,7 @@ Miata 是一种小型塔式机器，设计用来放在桌子下面。Miata 有�
 - 21164A EV56 Alpha CPU at 433, 500 or 600MHz
 - 21174 核心逻辑（“Pyxis”）芯片
 - 板载 Bcache / L3 缓存：0、2 或 4 Mbytes（使用缓存模块）
-- memory:
+- 内存：
 
   - 总线宽度：128 位宽，带 ECC 保护
   - 无缓冲 72 位宽 SDRAM DIMM，成对（2 条一组）安装
@@ -288,7 +288,7 @@ Miata 是一种小型塔式机器，设计用来放在桌子下面。Miata 有�
 - 3 个 ISA 插槽（与 32 位 PCI 插槽物理共享，经由 Intel 82378IB PCI 转 ISA 桥接芯片）
 - 2 16550A serial port
 - 1 parallel port
-- PS/2 keyboard & mouse port
+- PS/2 键盘和鼠标端口
 - USB 接口 [仅 MiataGL]
 - 基于 ESS1888 芯片的嵌入式声音
 
@@ -494,7 +494,7 @@ cpu EV4
 为推广 Alpha CPU，DEC 生产了若干所谓的 Evaluation Board。该家族的成员有 EB64、EB64+、AlphaPC64（代号“Cabriolet”）。非 DEC 的成员是 Aspen Alpine。EB64 系列评估板具有以下特性：
 
 - 21064 or 21064A CPU, 150 to 275 MHz
-- memory:
+- 内存：
 
   - 内存总线宽度：128 位
   - PS/2 风格 72 针 33 位快速页模式 SIMM
@@ -509,7 +509,7 @@ cpu EV4
 - parallel printer port
 - Symbios 53C810 Fast-SCSI (not on AlphaPC64)
 - IDE 接口（仅 AlphaPC64）
-- embedded 10 Mbit Ethernet (not on AlphaPC64)
+- 嵌入式 10 Mbit 以太网（不在 AlphaPC64 上）
 - 2 PCI slots (4 slots on AlphaPC64)
 - 3 ISA slots
 
@@ -549,13 +549,13 @@ EB164 是较新设计的评估板，基于 21164A CPU。此设计被用来“衍
   21174（Pyxis）芯片 [164LX, 164SX]
 - Bcache / L3 cache: EB164 uses special cache-SIMMs
 - memory bus: 128 bit / 256 bit
-- memory:
+- 内存：
 
   - PS/2 风格 SIMM，4 或 8 条一组
   - 36 位，快速页模式，使用 ECC，[EB164 / PC164]
   - SDRAM DIMM，2 条一组，使用 ECC [PC164SX / PC164LX]
 - 2 16550A serial ports
-- PS/2 style keyboard & mouse
+- PS/2 式键盘和鼠标
 - 软盘控制器
 - parallel port
 - 32 bits PCI
@@ -620,7 +620,7 @@ Digital AlphaStation 200 和 400 系列系统是早期低端基于 PCI 的工作
 - 166 至 333 MHz 的 21064 或 21064A CPU
 - DECchip 21071-AA 核心逻辑芯片组
 - Bcache / L2 缓存：512 Kbytes（200 和 400 系列）或 2048KBytes（250 系列）
-- memory:
+- 内存：
 
   - 64 位总线宽度
   - 8 到 384 MBytes RAM
@@ -628,7 +628,7 @@ Digital AlphaStation 200 和 400 系列系统是早期低端基于 PCI 的工作
   - 三对（200 和 400 系列）
   - 两个四元组，即每 bank 四条（250 系列）
   - 内存子系统使用奇偶校验
-- PS/2 keyboard and mouse port
+- PS/2 键盘和鼠标端口
 - two 16550 serial ports
 - parallel port
 - 软盘接口
@@ -700,7 +700,7 @@ AS500 和 600 是高端基于 EV5/PCI 的工作站。在此期间，基于 EV6 �
   - 使用 ECC
 - 基于 Qlogic 1020 的宽式 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
 - 基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 和 UTP 连接器
-- expansion:
+- 扩展：
 
   - AS500：
 
@@ -718,7 +718,7 @@ AS500 和 600 是高端基于 EV5/PCI 的工作站。在此期间，基于 EV6 �
 - 2 16550A serial ports
 - 1 parallel port
 - 16 位音频 Windows Sound System，位于专用插槽（AS500）或 EISA 插槽（AS600，这是 ISA 卡）
-- PS/2 keyboard and mouse port
+- PS/2 键盘和鼠标端口
 
 早期机器有 Fast SCSI 接口，后期的支持 Ultra SCSI。AS500 的单条 SCSI 总线供内部和外部设备共用。对于 Fast SCSI 总线，机箱外部的总线长度限于 1.8 米。AS500 的 Qlogic ISP1020A 芯片可以通过设置 SRM 变量以 Ultra 模式运行。不过 FreeBSD 遵循 Qlogic 芯片的勘误，将总线速度限制为 Fast。
 
@@ -776,7 +776,7 @@ AlphaServer 800 的迷你塔式机箱小得多，没有 StorageWorks SCSI 热插
 特性：
 
 - 200、233 或 266 MHz 的 21064 EV4[5] CPU，或 300、333 或 400 MHz（仅 AS800 另有 500 MHz）的 21164 EV5[6] CPU
-- memory:
+- 内存：
 
   - 总线宽度：128 位，带 ECC
   - AS1000[A]：
@@ -786,7 +786,7 @@ AlphaServer 800 的迷你塔式机箱小得多，没有 StorageWorks SCSI 热插
     - 最大内存 1 GB
     - 使用 ECC
   - AS800：使用 60ns 3.3 伏 EDO DIMM
-- embedded VGA (on some mainboard models)
+- 嵌入式 VGA（部分主板型号）
 - 3 PCI, 2 EISA, 1 64-bit PCI/EISA combo (AS800)
 - 7 PCI, 2 EISA (AS1000A)
 - 2 PCI, 1 EISA/PCI, 7 EISA (AS1000)
@@ -831,7 +831,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - 21264 EV6 CPU at 466 MHz
 - L2 / Bcache: 2MB, ECC protected
 - 内存总线：128 位，经交叉开关，内存带宽 1.3GB/秒
-- memory:
+- 内存：
 
   - 工业标准 200 针 83 MHz 带缓冲 ECC SDRAM DIMM
   - DS10 有 4 个 DIMM 插槽；最大内存 2GB
@@ -842,12 +842,12 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - AcerLabs M5237（Aladdin-V）USB 控制器（已禁用）
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 控制器
-- embedded dual EIDE
+- 嵌入式双 EIDE
 - 扩展插槽：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有一个 64 位 PCI 插槽
 - 2 16550A serial ports
 - 1 parallel port
 - 2 USB
-- PS/2 keyboard & mouse port
+- PS/2 键盘和鼠标端口
 
 系统有智能电源控制器。这意味着关机后系统的一部分仍保持通电（就像 ATX 风格的 PC 电源）。维修机器前请拔掉电源线。
 
@@ -898,7 +898,7 @@ cpu EV5
 - 1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
 - 2 16550A serial port
 - 1 parallel port
-- PS/2 keyboard & mouse port
+- PS/2 键盘和鼠标端口
 - 嵌入式 16 位 ESS ES1888 声音芯片
 - 2 USB ports
 - 图形选件：ELSA Gloria Synergy 或 DEC/Compaq PowerStorm 3D 加速卡
@@ -940,15 +940,15 @@ cpu EV5
 - dual CPU capable machine
 - L2 / Bcache: 4 Mbytes per CPU
 - 内存总线：双 256 位宽，带交叉开关
-- memory:
+- 内存：
 
   - SDRAM DIMM
   - 4 条一组安装
   - 16 个 DIMM 插槽，最大 4GB
   - 使用 ECC
 - 21271 核心逻辑芯片组（“Tsunami”）
-- embedded Adaptec ? Wide Ultra SCSI
-- expansion:
+- 嵌入式 Adaptec ? Wide Ultra SCSI
+- 扩展：
 
   - 2 条独立的 PCI 总线，由称为“hose”的高速 I/O 通道驱动
   - 6 个 64 位 PCI 插槽，每条 hose 3 个
@@ -1005,8 +1005,8 @@ UP2000 由 Alpha Processor Inc. 制造。
 - 21272 核心逻辑芯片组（“Tsunami”）
 - 2 个嵌入式 Adaptec AIC7890/91 Wide Ultra2 SCSI 芯片
 - 2 个嵌入式基于 Cypress 82C693 芯片的 IDE
-- embedded USB via Cypress 82C693
-- expansion:
+- 通过 Cypress 82C693 的嵌入式 USB
+- 扩展：
 
   - 2 条独立的 PCI 总线，由称为“hose”的高速 I/O 通道驱动
   - 6 个 64 位 PCI 插槽，每条 hose 3 个
@@ -1034,10 +1034,10 @@ AlphaServer 2[01]00 机器是作为部门级服务器设计的。这是中等规
 - 200、233、275 MHz 的 21064 EV4[5] CPU，或 250、300、375、400 MHz 的 21164 EV5[6] CPU
 - 缓存：大小随 CPU 型号而异；每个 CPU 1、4 或 8Mbyte
 - 嵌入式软盘控制器，驱动一台 2.88 Mbytes 驱动器
-- embedded 10Mbit 21040 Ethernet [AS2100 only]
+- 嵌入式 10 Mbit 21040 以太网［仅 AS2100］
 - 2 serial ports
 - 1 parallel port
-- PS/2 style keyboard & mouse port
+- PS/2 式键盘和鼠标端口
 
 标称 200 MHz 的 CPU 实际运行在 190 MHz。最大 CPU 数为 4。所有 CPU 必须是同一类型/速度。
 
@@ -1136,7 +1136,7 @@ AlphaServer 4x00 机器是作为小型企业服务器设计的。预期是 30 �
 - 嵌入式软盘控制器
 - 2 serial ports
 - 1 parallel port
-- PS/2 style keyboard & mouse port
+- PS/2 式键盘和鼠标端口
 
 Rawhide 可配备多种 CPU 模块。CPU 模块有带和不带外部缓存的版本。无论如何，所安装的 CPU 模块必须速度相同。混合使用 NT 专用和完整的 Tru64/VMS CPU 也可以正常工作。但这会导致系统向操作系统报告自己为 Digital Server 730x（即 NT 专用变体）。FreeBSD 不在意，但这样的系统将无法运行 Tru64 或 VMS。
 
@@ -1173,7 +1173,7 @@ AlphaServer 1200 机器是 AlphaServer 1000A 的后继者。它使用与 1000A �
 - 嵌入式软盘控制器
 - 2 serial ports
 - 1 parallel port
-- PS/2 style keyboard & mouse port
+- PS/2 式键盘和鼠标端口
 
 AS1200 使用 2 块内存子卡。每块卡上有 8 个 DIMM 插槽。DIMM 必须成对安装。最大内存容量为 4 GBytes。插槽必须按顺序填充，如果使用不同容量的 DIMM，插槽 0 必须装最大的 DIMM。AS1200 为 DIMM 使用固定的起始地址，每对 DIMM 从 512 Mbyte 边界开始。这意味着如果使用小于 256 Mbyte 的 DIMM，系统的物理内存映射中会出现“空洞”。支持的 DIMM 容量为 64 Mbytes 和 256 Mbytes。由于系统使用 ECC，DIMM 是基于 72 位 SDRAM 的。
 
@@ -1255,14 +1255,14 @@ UP1000 是基于 21264a CPU 的 ATX 主板，CPU 本身装在 Slot B 模块中�
 - 板载 Bcache / L2 缓存：2MB（600Mhz）或 4MB（700Mhz）
 - AMD AMD-751（“Irongate”）系统控制器芯片
 - Acer Labs M1543C PCI-ISA 桥控制器 / super-IO 芯片
-- PS/2 mouse & keyboard port
+- PS/2 鼠标和键盘端口
 - 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽，支持的 DIMM 容量为 64、128 或 256 Mb
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - 软盘接口
 - 2 个嵌入式 Ultra DMA33 IDE 接口
 - 2 USB ports
-- expansion:
+- 扩展：
 
   - 4 个 32 位 PCI 插槽
   - 2 个 ISA 插槽
@@ -1300,14 +1300,14 @@ UP1100 是基于 21264a CPU、运行频率 600 MHz 的 ATX 主板。它通常装
 - 板载 Bcache / L2 缓存：2Mb
 - AMD AMD-751（“Irongate”）系统控制器芯片
 - Acer Labs M1535D PCI-ISA 桥控制器 / super-IO 芯片
-- PS/2 mouse & keyboard port
+- PS/2 鼠标和键盘端口
 - 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽，支持的 DIMM 容量为 64、128 或 256 Mb
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - 软盘接口
 - 2 个嵌入式 Ultra DMA66 IDE 接口
 - 2 USB port
-- expansion: 3 32 bit PCI slots and 1 AGP2x slot
+- 扩展：3 个 32 位 PCI 插槽和 1 个 AGP2x 插槽
 
 UP1100 标配 SRM 控制台代码。SRM 位于 2Mbytes 的 Flash ROM 中。
 
@@ -1342,14 +1342,14 @@ CS20 是基于 21264[ab] CPU 的 19 英寸、1U 高机架式服务器。它最�
 - memory bus: 100MHz 256-bit wide
 - 21271 Core Logic chipset (“Tsunami”)
 - Acer Labs M1533 PCI-ISA 桥控制器 / super-IO 芯片
-- PS/2 mouse & keyboard port
+- PS/2 鼠标和键盘端口
 - 内存：168 针 PC100 PLL 带缓冲/寄存器 SDRAM DIMM，8 个 DIMM 插槽，使用 ECC 内存，最小 256 Mbytes / 最大 2 GBytes
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - ALI M1543C Ultra DMA66 IDE 接口
-- embedded dual Intel 82559 10/100Mbit Ethernet
+- 嵌入式双 Intel 82559 10/100 Mbit 以太网
 - 嵌入式 Symbios 53C1000 Ultra160 SCSI 控制器
-- expansion: 2 64 bit PCI slots (2/3 length)
+- 扩展：2 个 64 位 PCI 插槽（2/3 长度）
 
 CS20 标配 SRM 控制台代码。SRM 位于 2Mbytes 的 Flash ROM 中。
 
@@ -1383,12 +1383,12 @@ ES40 是 SMP 系统，可有 1 - 4 个 21264 Alpha CPU。在最大配置 32GB �
 - 500（EV6）、667（EV67）或 833 MHz（EV68）的 21264 Alpha CPU（最多 4 个 CPU）
 - memory bus: 256-bit wide
 - 21272 Core Logic chipset
-- PS/2 mouse & keyboard port
+- PS/2 鼠标和键盘端口
 - 内存：200 针 JEDEC 标准 SDRAM DIMM，最大内存 32 GBytes
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - ALI M1543C Ultra DMA66 IDE 接口
-- expansion: 2 64 bit PCI buses
+- 扩展：2 条 64 位 PCI 总线
 
 ES40 标配 SRM 控制台代码。
 

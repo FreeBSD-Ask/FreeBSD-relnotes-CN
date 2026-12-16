@@ -62,7 +62,7 @@
 
 以下系统不受 FreeBSD 支持。原因可能是缺少处理器支持（UltraSPARC III）、系统设计中的某些怪癖使 FreeBSD 不稳定，或缺少对足够多板载设备的支持而使 FreeBSD 难以普遍使用。
 
-- All systems containing UltraSPARC III processor(s).
+- 所有含 UltraSPARC III 处理器的系统。
 
 ## 3 支持的设备
 
@@ -500,7 +500,7 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 - Ensoniq AudioPCI ES1373-B
 - Ensoniq AudioPCI ES1373-8
 
-### 3.11 相机和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 

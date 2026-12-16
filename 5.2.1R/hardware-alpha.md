@@ -24,7 +24,7 @@
 
 信息组织如下：
 
-- general hardware requirements to run FreeBSD on alpha;
+- 在 alpha 上运行 FreeBSD 的一般硬件要求；
 - 每个受 FreeBSD 支持的系统/主板的系统特定信息；
 - 有关 FreeBSD 扩展板的信息，包括与通用受支持硬件列表不同的地方。
 
@@ -1539,7 +1539,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - SoundBlaster AWE-64 GOLD
 - SoundBlaster ViBRA-16
 
-### 3.10 摄像机和视频捕获设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 

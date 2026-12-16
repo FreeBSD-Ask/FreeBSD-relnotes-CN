@@ -1336,7 +1336,7 @@ AX88760:
 *	Intel PRO/100 VM Network Connection
 *	Intel PRO/100 M Desktop Adapter
 *	Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-*	Many on-board network interfaces on Intel motherboards
+*	Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 
@@ -3346,7 +3346,7 @@ Marvell 88W8363 IEEE 802.11n wireless network adapters ([mwl(4)](https://man.fre
 *	HTC Smart Phone
 *	HTC Winmobile
 *	Sharp W-ZERO3 ES Spart Phone
-*	Most Windows CE based phones
+*	大多数基于 Windows CE 的手机
 
 [urio(4)](https://man.freebsd.org/cgi/man.cgi?query=urio&sektion=4&format=html) 驱动支持以下设备：
 

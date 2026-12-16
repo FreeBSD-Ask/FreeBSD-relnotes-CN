@@ -272,7 +272,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 
 [pc98] IDE/ATA 控制器（wdc 驱动）
 
-- On-board IDE controller
+- 板载 IDE 控制器
 
 [i386,ia64,amd64] [aac(4)](https://man.freebsd.org/cgi/man.cgi?query=aac&sektion=4&format=html) 驱动支持的控制器包括：
 
@@ -2394,7 +2394,7 @@ AX88760：
 
 - NEC PC-9821X-B06 (PC-98)
 
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 
@@ -3956,7 +3956,7 @@ Farallon EtherWave 和 EtherMac 卡有两种款式。[ep(4)](https://man.freebsd
 
 - 所有其他带 -DAT 芯片组的 Creative 声卡。
 
-- All Creative X-Fi series sound cards.
+- 所有 Creative X-Fi 系列声卡。
 
 [i386,amd64] [snd_envy24(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_envy24&sektion=4&format=html) 驱动支持以下音频设备：
 
@@ -4238,7 +4238,7 @@ Farallon EtherWave 和 EtherMac 卡有两种款式。[ep(4)](https://man.freebsd
 
 - Q-Vision WaveStar
 
-### 3.9 相机和视频采集设备
+### 3.9 摄像头与视频采集设备
 
 [i386,pc98] [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡以及 Pinnacle PCTV 卡，包括：
 
@@ -4860,7 +4860,7 @@ Farallon EtherWave 和 EtherMac 卡有两种款式。[ep(4)](https://man.freebsd
 
 - [amd64, i386] PS/2 mice and compatible devices, including many laptop pointing devices ([psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) driver)
 
-- Serial mice and compatible devices
+- 串行鼠标及兼容设备
 
 - [amd64, i386, ia64, pc98] USB mice ([ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) driver)
 

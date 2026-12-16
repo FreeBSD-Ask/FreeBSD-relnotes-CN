@@ -1303,7 +1303,7 @@ Cisco/Aironet 802.11b 无线网卡（[an(4)](https://man.freebsd.org/cgi/man.cgi
 
 - S3 SonicVibes
 
-### 3.11 相机和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 

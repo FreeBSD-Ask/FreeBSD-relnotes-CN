@@ -1190,7 +1190,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 -	Intel PRO/100 VM Network Connection
 -	Intel PRO/100 M Desktop Adapter
 -	Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
--	Many on-board network interfaces on Intel motherboards
+-	Intel 主板上的许多板载网络接口
 
 **gem** 驱动支持以下芯片：
 

@@ -1313,7 +1313,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 *	Intel PRO/100 VM Network Connection
 *	Intel PRO/100 M Desktop Adapter
 *	Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-*	Many on-board network interfaces on Intel motherboards
+*	Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持以下芯片：
 
