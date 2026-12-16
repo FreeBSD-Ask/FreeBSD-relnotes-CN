@@ -1,4 +1,4 @@
-# FreeBSD 2.0-RELEASE 发行说明（1994 年 11 月）
+# FreeBSD 2.0-RELEASE 发行说明
 
 **发行说明**
 

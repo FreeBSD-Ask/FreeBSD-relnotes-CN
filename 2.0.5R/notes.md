@@ -1,4 +1,4 @@
-# FreeBSD 2.0.5-ALPHA 发行说明（1995 年 6 月）
+# FreeBSD 2.0.5-ALPHA 发行说明
 
 **发行说明**
 

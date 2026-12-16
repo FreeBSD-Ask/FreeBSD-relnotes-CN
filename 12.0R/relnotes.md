@@ -1,4 +1,4 @@
-# FreeBSD 12.0-RELEASE 发行说明（2018 年 12 月 11 日）
+# FreeBSD 12.0-RELEASE 发行说明
 
 ## 摘要
 

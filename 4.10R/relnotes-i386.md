@@ -1,4 +1,4 @@
-# FreeBSD 4.10-RELEASE i386 发行说明（2004 年 5 月 27 日）
+# FreeBSD 4.10-RELEASE i386 发行说明
 
 **FreeBSD 项目**
 

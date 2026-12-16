@@ -1,4 +1,4 @@
-# FreeBSD 7.1-RELEASE 发行说明（2009 年 1 月 4 日）
+# FreeBSD 7.1-RELEASE 发行说明
 
 **FreeBSD 项目**
 

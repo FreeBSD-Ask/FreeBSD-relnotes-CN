@@ -1,4 +1,4 @@
-# FreeBSD 4.11-RELEASE i386 发行说明（2005 年 1 月 25 日）
+# FreeBSD 4.11-RELEASE i386 发行说明
 
 **FreeBSD 项目**
 

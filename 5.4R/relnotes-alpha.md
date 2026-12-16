@@ -1,4 +1,4 @@
-# FreeBSD 5.4-RELEASE alpha 发行说明（2005 年 5 月 9 日）
+# FreeBSD 5.4-RELEASE alpha 发行说明
 
 原文链接：[FreeBSD/alpha 5.4-RELEASE Release Notes](https://www.freebsd.org/releases/5.4R/relnotes-alpha/)
 

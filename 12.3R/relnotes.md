@@ -1,4 +1,4 @@
-# FreeBSD 12.3-RELEASE 发行说明（2021 年 12 月 7 日）
+# FreeBSD 12.3-RELEASE 发行说明
 
 ## 摘要
 

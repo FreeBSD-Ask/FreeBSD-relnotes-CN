@@ -1,4 +1,4 @@
-# FreeBSD 13.2-RELEASE 发行说明（2023 年 4 月 11 日）
+# FreeBSD 13.2-RELEASE 发行说明
 
 ## 摘要
 

@@ -1,4 +1,4 @@
-# FreeBSD 10.3-RELEASE 发行说明（2016 年 4 月 4 日）
+# FreeBSD 10.3-RELEASE 发行说明
 
 ## 摘要
 

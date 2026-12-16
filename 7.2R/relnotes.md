@@ -1,4 +1,4 @@
-# FreeBSD 7.2-RELEASE 发行说明（2009 年 5 月 4 日）
+# FreeBSD 7.2-RELEASE 发行说明
 
 ## 发行亮点
 

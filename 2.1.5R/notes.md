@@ -1,4 +1,4 @@
-# FreeBSD 2.1.5-RELEASE 发行说明（1996 年 7 月）
+# FreeBSD 2.1.5-RELEASE 发行说明
 
 **发行说明**
 

@@ -1,4 +1,4 @@
-# FreeBSD 9.0-RELEASE 详细发行说明（2012 年 1 月 12 日）
+# FreeBSD 9.0-RELEASE 详细发行说明
 
 **FreeBSD 项目**
 

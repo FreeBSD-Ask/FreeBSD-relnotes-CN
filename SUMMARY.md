@@ -9,7 +9,7 @@
 
 ***
 
-* FreeBSD 15.2-RELEASE
+* FreeBSD 15.2-RELEASE（2026 年 12 月 15 日）
   * [FreeBSD 15.2-RELEASE 发行说明](15.2R/relnotes.md)
   * [FreeBSD 15.2-RELEASE 发行公告](15.2R/announce.md)
   * [FreeBSD 15.2-RELEASE 升级说明](15.2R/upgrading.md)
@@ -20,8 +20,8 @@
   * [FreeBSD 15.2-RELEASE 发布计划](15.2R/schedule.md)
   * [FreeBSD 15.2-RELEASE EC2 修补版 AMI](15.2R/ec2-ami-ids/latest.md)
   * [FreeBSD 15.2-RELEASE EC2 AMI](15.2R/ec2-ami-ids/release.md)
-* FreeBSD 15.1-RELEASE
-  * [FreeBSD 15.1-RELEASE 发行说明（2026 年 6 月 16 日）](15.1R/relnotes.md)
+* FreeBSD 15.1-RELEASE（2026 年 6 月 16 日）
+  * [FreeBSD 15.1-RELEASE 发行说明](15.1R/relnotes.md)
   * [FreeBSD 15.1-RELEASE 发行公告](15.1R/announce.md)
   * [FreeBSD 15.1-RELEASE 升级说明](15.1R/upgrading.md)
   * [FreeBSD 15.1-RELEASE 硬件兼容列表](15.1R/hardware.md)
@@ -31,15 +31,8 @@
   * [FreeBSD 15.1-RELEASE 发布计划](15.1R/schedule.md)
   * [FreeBSD 15.1-RELEASE EC2 修补版 AMI](15.1R/ec2-ami-ids/latest.md)
   * [FreeBSD 15.1-RELEASE EC2 AMI](15.1R/ec2-ami-ids/release.md)
-* FreeBSD 14.6-RELEASE
-  * [FreeBSD 14.6-RELEASE 发行说明](14.6R/relnotes.md)
-  * [FreeBSD 14.6-RELEASE 安装说明](14.6R/installation.md)
-  * [FreeBSD 14.6-RELEASE 硬件兼容列表](14.6R/hardware.md)
-  * [FreeBSD 14.6-RELEASE 自述文件](14.6R/readme.md)
-  * [FreeBSD 14.6-RELEASE 勘误](14.6R/errata.md)
-  * [FreeBSD 14.6-RELEASE 发布计划](14.6R/schedule.md)
-* FreeBSD 14.5-RELEASE
-  * [FreeBSD 14.5-RELEASE 发行说明（2026 年 9 月 8 日）](14.5R/relnotes.md)
+* FreeBSD 14.5-RELEASE（2026 年 9 月 8 日）
+  * [FreeBSD 14.5-RELEASE 发行说明](14.5R/relnotes.md)
   * [FreeBSD 14.5-RELEASE 发行公告](14.5R/announce.md)
   * [FreeBSD 14.5-RELEASE 安装说明](14.5R/installation.md)
   * [FreeBSD 14.5-RELEASE 硬件兼容列表](14.5R/hardware.md)
@@ -47,8 +40,8 @@
   * [FreeBSD 14.5-RELEASE 勘误](14.5R/errata.md)
   * [FreeBSD 14.5-RELEASE 签名校验文件](14.5R/signatures.md)
   * [FreeBSD 14.5-RELEASE 发布计划](14.5R/schedule.md)
-* FreeBSD 14.4-RELEASE
-  * [FreeBSD 14.4-RELEASE 发行说明（2026 年 3 月 10 日）](14.4R/relnotes.md)
+* FreeBSD 14.4-RELEASE（2026 年 3 月 10 日）
+  * [FreeBSD 14.4-RELEASE 发行说明](14.4R/relnotes.md)
   * [FreeBSD 14.4-RELEASE 发行公告](14.4R/announce.md)
   * [FreeBSD 14.4-RELEASE 安装说明](14.4R/installation.md)
   * [FreeBSD 14.4-RELEASE 硬件兼容列表](14.4R/hardware.md)
@@ -56,8 +49,8 @@
   * [FreeBSD 14.4-RELEASE 勘误](14.4R/errata.md)
   * [FreeBSD 14.4-RELEASE 签名校验文件](14.4R/signatures.md)
   * [FreeBSD 14.4-RELEASE 发布计划](14.4R/schedule.md)
-* FreeBSD 15.0-RELEASE
-  * [FreeBSD 15.0-RELEASE 发行说明（2025 年 12 月 2 日）](15.0R/relnotes.md)
+* FreeBSD 15.0-RELEASE（2025 年 12 月 2 日）
+  * [FreeBSD 15.0-RELEASE 发行说明](15.0R/relnotes.md)
   * [FreeBSD 15.0-RELEASE 发行公告](15.0R/announce.md)
   * [FreeBSD 15.0-RELEASE 安装说明](15.0R/installation.md)
   * [FreeBSD 15.0-RELEASE 硬件兼容列表](15.0R/hardware.md)
@@ -67,8 +60,8 @@
   * [FreeBSD 15.0-RELEASE 发布计划](15.0R/schedule.md)
   * [FreeBSD 15.0-RELEASE EC2 修补版 AMI](15.0R/ec2-ami-ids/latest.md)
   * [FreeBSD 15.0-RELEASE EC2 AMI](15.0R/ec2-ami-ids/release.md)
-* FreeBSD 14.3-RELEASE
-  * [FreeBSD 14.3-RELEASE 发行说明（2025 年 6 月 10 日）](14.3R/relnotes.md)
+* FreeBSD 14.3-RELEASE（2025 年 6 月 10 日）
+  * [FreeBSD 14.3-RELEASE 发行说明](14.3R/relnotes.md)
   * [FreeBSD 14.3-RELEASE 发行公告](14.3R/announce.md)
   * [FreeBSD 14.3-RELEASE 安装说明](14.3R/installation.md)
   * [FreeBSD 14.3-RELEASE 硬件兼容列表](14.3R/hardware.md)
@@ -76,8 +69,8 @@
   * [FreeBSD 14.3-RELEASE 勘误](14.3R/errata.md)
   * [FreeBSD 14.3-RELEASE 签名校验文件](14.3R/signatures.md)
   * [FreeBSD 14.3-RELEASE 发布计划](14.3R/schedule.md)
-* FreeBSD 14.2-RELEASE
-  * [FreeBSD 14.2-RELEASE 发行说明（2024 年 12 月 3 日）](14.2R/relnotes.md)
+* FreeBSD 14.2-RELEASE（2024 年 12 月 3 日）
+  * [FreeBSD 14.2-RELEASE 发行说明](14.2R/relnotes.md)
   * [FreeBSD 14.2-RELEASE 发行公告](14.2R/announce.md)
   * [FreeBSD 14.2-RELEASE 安装说明](14.2R/installation.md)
   * [FreeBSD 14.2-RELEASE 硬件兼容列表](14.2R/hardware.md)
@@ -85,8 +78,8 @@
   * [FreeBSD 14.2-RELEASE 勘误](14.2R/errata.md)
   * [FreeBSD 14.2-RELEASE 签名校验文件](14.2R/signatures.md)
   * [FreeBSD 14.2-RELEASE 发布计划](14.2R/schedule.md)
-* FreeBSD 14.1-RELEASE
-  * [FreeBSD 14.1-RELEASE 发行说明（2024 年 6 月 4 日）](14.1R/relnotes.md)
+* FreeBSD 14.1-RELEASE（2024 年 6 月 4 日）
+  * [FreeBSD 14.1-RELEASE 发行说明](14.1R/relnotes.md)
   * [FreeBSD 14.1-RELEASE 发行公告](14.1R/announce.md)
   * [FreeBSD 14.1-RELEASE 安装说明](14.1R/installation.md)
   * [FreeBSD 14.1-RELEASE 硬件兼容列表](14.1R/hardware.md)
@@ -94,8 +87,8 @@
   * [FreeBSD 14.1-RELEASE 勘误](14.1R/errata.md)
   * [FreeBSD 14.1-RELEASE 签名校验文件](14.1R/signatures.md)
   * [FreeBSD 14.1-RELEASE 发布计划](14.1R/schedule.md)
-* FreeBSD 14.0-RELEASE
-  * [FreeBSD 14.0-RELEASE 发行说明（2023 年 11 月 20 日）](14.0R/relnotes.md)
+* FreeBSD 14.0-RELEASE（2023 年 11 月 20 日）
+  * [FreeBSD 14.0-RELEASE 发行说明](14.0R/relnotes.md)
   * [FreeBSD 14.0-RELEASE 发行公告](14.0R/announce.md)
   * [FreeBSD 14.0-RELEASE 安装说明](14.0R/installation.md)
   * [FreeBSD 14.0-RELEASE 硬件兼容列表](14.0R/hardware.md)
@@ -103,8 +96,8 @@
   * [FreeBSD 14.0-RELEASE 勘误](14.0R/errata.md)
   * [FreeBSD 14.0-RELEASE 签名校验文件](14.0R/signatures.md)
   * [FreeBSD 14.0-RELEASE 发布计划](14.0R/schedule.md)
-* FreeBSD 13.5-RELEASE
-  * [FreeBSD 13.5-RELEASE 发行说明（2025 年 3 月 11 日）](13.5R/relnotes.md)
+* FreeBSD 13.5-RELEASE（2025 年 3 月 11 日）
+  * [FreeBSD 13.5-RELEASE 发行说明](13.5R/relnotes.md)
   * [FreeBSD 13.5-RELEASE 发行公告](13.5R/announce.md)
   * [FreeBSD 13.5-RELEASE 安装说明](13.5R/installation.md)
   * [FreeBSD 13.5-RELEASE 硬件兼容列表](13.5R/hardware.md)
@@ -112,8 +105,8 @@
   * [FreeBSD 13.5-RELEASE 勘误](13.5R/errata.md)
   * [FreeBSD 13.5-RELEASE 签名校验文件](13.5R/signatures.md)
   * [FreeBSD 13.5-RELEASE 发布计划](13.5R/schedule.md)
-* FreeBSD 13.4-RELEASE
-  * [FreeBSD 13.4-RELEASE 发行说明（2024 年 9 月 17 日）](13.4R/relnotes.md)
+* FreeBSD 13.4-RELEASE（2024 年 9 月 17 日）
+  * [FreeBSD 13.4-RELEASE 发行说明](13.4R/relnotes.md)
   * [FreeBSD 13.4-RELEASE 发行公告](13.4R/announce.md)
   * [FreeBSD 13.4-RELEASE 安装说明](13.4R/installation.md)
   * [FreeBSD 13.4-RELEASE 硬件兼容列表](13.4R/hardware.md)
@@ -121,8 +114,8 @@
   * [FreeBSD 13.4-RELEASE 勘误](13.4R/errata.md)
   * [FreeBSD 13.4-RELEASE 签名校验文件](13.4R/signatures.md)
   * [FreeBSD 13.4-RELEASE 发布计划](13.4R/schedule.md)
-* FreeBSD 13.3-RELEASE
-  * [FreeBSD 13.3-RELEASE 发行说明（2024 年 5 月 5 日）](13.3R/relnotes.md)
+* FreeBSD 13.3-RELEASE（2024 年 3 月 5 日）
+  * [FreeBSD 13.3-RELEASE 发行说明](13.3R/relnotes.md)
   * [FreeBSD 13.3-RELEASE 发行公告](13.3R/announce.md)
   * [FreeBSD 13.3-RELEASE 安装说明](13.3R/installation.md)
   * [FreeBSD 13.3-RELEASE 硬件兼容列表](13.3R/hardware.md)
@@ -130,8 +123,8 @@
   * [FreeBSD 13.3-RELEASE 勘误](13.3R/errata.md)
   * [FreeBSD 13.3-RELEASE 签名校验文件](13.3R/signatures.md)
   * [FreeBSD 13.3-RELEASE 发布计划](13.3R/schedule.md)
-* FreeBSD 13.2-RELEASE
-  * [FreeBSD 13.2-RELEASE 发行说明（2023 年 4 月 11 日）](13.2R/relnotes.md)
+* FreeBSD 13.2-RELEASE（2023 年 4 月 11 日）
+  * [FreeBSD 13.2-RELEASE 发行说明](13.2R/relnotes.md)
   * [FreeBSD 13.2-RELEASE 发行公告](13.2R/announce.md)
   * [FreeBSD 13.2-RELEASE 安装说明](13.2R/installation.md)
   * [FreeBSD 13.2-RELEASE 硬件兼容列表](13.2R/hardware.md)
@@ -139,8 +132,8 @@
   * [FreeBSD 13.2-RELEASE 勘误](13.2R/errata.md)
   * [FreeBSD 13.2-RELEASE 签名校验文件](13.2R/signatures.md)
   * [FreeBSD 13.2-RELEASE 发布计划](13.2R/schedule.md)
-* FreeBSD 13.1-RELEASE
-  * [FreeBSD 13.1-RELEASE 发行说明（2022 年 5 月 16 日）](13.1R/relnotes.md)
+* FreeBSD 13.1-RELEASE（2022 年 5 月 16 日）
+  * [FreeBSD 13.1-RELEASE 发行说明](13.1R/relnotes.md)
   * [FreeBSD 13.1-RELEASE 发行公告](13.1R/announce.md)
   * [FreeBSD 13.1-RELEASE 安装说明](13.1R/installation.md)
   * [FreeBSD 13.1-RELEASE 硬件兼容列表](13.1R/hardware.md)
@@ -148,8 +141,8 @@
   * [FreeBSD 13.1-RELEASE 勘误](13.1R/errata.md)
   * [FreeBSD 13.1-RELEASE 签名校验文件](13.1R/signatures.md)
   * [FreeBSD 13.1-RELEASE 发布计划](13.1R/schedule.md)
-* FreeBSD 13.0-RELEASE
-  * [FreeBSD 13.0-RELEASE 发行说明（2021 年 4 月 13 日）](13.0R/relnotes.md)
+* FreeBSD 13.0-RELEASE（2021 年 4 月 13 日）
+  * [FreeBSD 13.0-RELEASE 发行说明](13.0R/relnotes.md)
   * [FreeBSD 13.0-RELEASE 发行公告](13.0R/announce.md)
   * [FreeBSD 13.0-RELEASE 安装说明](13.0R/installation.md)
   * [FreeBSD 13.0-RELEASE 硬件兼容列表](13.0R/hardware.md)
@@ -157,8 +150,8 @@
   * [FreeBSD 13.0-RELEASE 勘误](13.0R/errata.md)
   * [FreeBSD 13.0-RELEASE 签名校验文件](13.0R/signatures.md)
   * [FreeBSD 13.0-RELEASE 发布计划](13.0R/schedule.md)
-* FreeBSD 12.4-RELEASE
-  * [FreeBSD 12.4-RELEASE 发行说明（2022 年 12 月 5 日）](12.4R/relnotes.md)
+* FreeBSD 12.4-RELEASE（2022 年 12 月 5 日）
+  * [FreeBSD 12.4-RELEASE 发行说明](12.4R/relnotes.md)
   * [FreeBSD 12.4-RELEASE 发行公告](12.4R/announce.md)
   * [FreeBSD 12.4-RELEASE 安装说明](12.4R/installation.md)
   * [FreeBSD 12.4-RELEASE 硬件兼容列表](12.4R/hardware.md)
@@ -166,8 +159,8 @@
   * [FreeBSD 12.4-RELEASE 勘误](12.4R/errata.md)
   * [FreeBSD 12.4-RELEASE 签名校验文件](12.4R/signatures.md)
   * [FreeBSD 12.4-RELEASE 发布计划](12.4R/schedule.md)
-* FreeBSD 12.3-RELEASE
-  * [FreeBSD 12.3-RELEASE 发行说明（2021 年 12 月 7 日）](12.3R/relnotes.md)
+* FreeBSD 12.3-RELEASE（2021 年 12 月 7 日）
+  * [FreeBSD 12.3-RELEASE 发行说明](12.3R/relnotes.md)
   * [FreeBSD 12.3-RELEASE 发行公告](12.3R/announce.md)
   * [FreeBSD 12.3-RELEASE 安装说明](12.3R/installation.md)
   * [FreeBSD 12.3-RELEASE 硬件兼容列表](12.3R/hardware.md)
@@ -175,8 +168,8 @@
   * [FreeBSD 12.3-RELEASE 勘误](12.3R/errata.md)
   * [FreeBSD 12.3-RELEASE 签名校验文件](12.3R/signatures.md)
   * [FreeBSD 12.3-RELEASE 发布计划](12.3R/schedule.md)
-* FreeBSD 12.2-RELEASE
-  * [FreeBSD 12.2-RELEASE 发行说明（2020 年 10 月 27 日）](12.2R/relnotes.md)
+* FreeBSD 12.2-RELEASE（2020 年 10 月 27 日）
+  * [FreeBSD 12.2-RELEASE 发行说明](12.2R/relnotes.md)
   * [FreeBSD 12.2-RELEASE 发行公告](12.2R/announce.md)
   * [FreeBSD 12.2-RELEASE 安装说明](12.2R/installation.md)
   * [FreeBSD 12.2-RELEASE 硬件兼容列表](12.2R/hardware.md)
@@ -184,8 +177,8 @@
   * [FreeBSD 12.2-RELEASE 勘误](12.2R/errata.md)
   * [FreeBSD 12.2-RELEASE 签名校验文件](12.2R/signatures.md)
   * [FreeBSD 12.2-RELEASE 发布计划](12.2R/schedule.md)
-* FreeBSD 12.1-RELEASE
-  * [FreeBSD 12.1-RELEASE 发行说明（2019 年 11 月 4 日）](12.1R/relnotes.md)
+* FreeBSD 12.1-RELEASE（2019 年 11 月 4 日）
+  * [FreeBSD 12.1-RELEASE 发行说明](12.1R/relnotes.md)
   * [FreeBSD 12.1-RELEASE 发行公告](12.1R/announce.md)
   * [FreeBSD 12.1-RELEASE 安装说明](12.1R/installation.md)
   * [FreeBSD 12.1-RELEASE 硬件兼容列表](12.1R/hardware.md)
@@ -193,8 +186,8 @@
   * [FreeBSD 12.1-RELEASE 勘误](12.1R/errata.md)
   * [FreeBSD 12.1-RELEASE 签名校验文件](12.1R/signatures.md)
   * [FreeBSD 12.1-RELEASE 发布计划](12.1R/schedule.md)
-* FreeBSD 12.0-RELEASE
-  * [FreeBSD 12.0-RELEASE 发行说明（2018 年 12 月 11 日）](12.0R/relnotes.md)
+* FreeBSD 12.0-RELEASE（2018 年 12 月 11 日）
+  * [FreeBSD 12.0-RELEASE 发行说明](12.0R/relnotes.md)
   * [FreeBSD 12.0-RELEASE 发行公告](12.0R/announce.md)
   * [FreeBSD 12.0-RELEASE 安装说明](12.0R/installation.md)
   * [FreeBSD 12.0-RELEASE 硬件兼容列表](12.0R/hardware.md)
@@ -202,8 +195,8 @@
   * [FreeBSD 12.0-RELEASE 勘误](12.0R/errata.md)
   * [FreeBSD 12.0-RELEASE 签名校验文件](12.0R/signatures.md)
   * [FreeBSD 12.0-RELEASE 发布计划](12.0R/schedule.md)
-* FreeBSD 11.4-RELEASE
-  * [FreeBSD 11.4-RELEASE 发行说明（2020 年 6 月 23 日）](11.4R/relnotes.md)
+* FreeBSD 11.4-RELEASE（2020 年 6 月 23 日）
+  * [FreeBSD 11.4-RELEASE 发行说明](11.4R/relnotes.md)
   * [FreeBSD 11.4-RELEASE 发行公告](11.4R/announce.md)
   * [FreeBSD 11.4-RELEASE 安装说明](11.4R/installation.md)
   * [FreeBSD 11.4-RELEASE 硬件兼容列表](11.4R/hardware.md)
@@ -211,8 +204,8 @@
   * [FreeBSD 11.4-RELEASE 勘误](11.4R/errata.md)
   * [FreeBSD 11.4-RELEASE 签名校验文件](11.4R/signatures.md)
   * [FreeBSD 11.4-RELEASE 发布计划](11.4R/schedule.md)
-* FreeBSD 11.3-RELEASE
-  * [FreeBSD 11.3-RELEASE 发行说明（2019 年 7 月 9 日）](11.3R/relnotes.md)
+* FreeBSD 11.3-RELEASE（2019 年 7 月 9 日）
+  * [FreeBSD 11.3-RELEASE 发行说明](11.3R/relnotes.md)
   * [FreeBSD 11.3-RELEASE 发行公告](11.3R/announce.md)
   * [FreeBSD 11.3-RELEASE 安装说明](11.3R/installation.md)
   * [FreeBSD 11.3-RELEASE 硬件兼容列表](11.3R/hardware.md)
@@ -220,8 +213,8 @@
   * [FreeBSD 11.3-RELEASE 勘误](11.3R/errata.md)
   * [FreeBSD 11.3-RELEASE 签名校验文件](11.3R/signatures.md)
   * [FreeBSD 11.3-RELEASE 发布计划](11.3R/schedule.md)
-* FreeBSD 11.2-RELEASE
-  * [FreeBSD 11.2-RELEASE 发行说明（2018 年 6 月 28 日）](11.2R/relnotes.md)
+* FreeBSD 11.2-RELEASE（2018 年 6 月 28 日）
+  * [FreeBSD 11.2-RELEASE 发行说明](11.2R/relnotes.md)
   * [FreeBSD 11.2-RELEASE 发行公告](11.2R/announce.md)
   * [FreeBSD 11.2-RELEASE 安装说明](11.2R/installation.md)
   * [FreeBSD 11.2-RELEASE 硬件兼容列表](11.2R/hardware.md)
@@ -229,8 +222,8 @@
   * [FreeBSD 11.2-RELEASE 勘误](11.2R/errata.md)
   * [FreeBSD 11.2-RELEASE 签名校验文件](11.2R/signatures.md)
   * [FreeBSD 11.2-RELEASE 发布计划](11.2R/schedule.md)
-* FreeBSD 11.1-RELEASE
-  * [FreeBSD 11.1-RELEASE 发行说明（2017 年 7 月 26 日）](11.1R/relnotes.md)
+* FreeBSD 11.1-RELEASE（2017 年 7 月 26 日）
+  * [FreeBSD 11.1-RELEASE 发行说明](11.1R/relnotes.md)
   * [FreeBSD 11.1-RELEASE 发行公告](11.1R/announce.md)
   * [FreeBSD 11.1-RELEASE 安装说明](11.1R/installation.md)
   * [FreeBSD 11.1-RELEASE 硬件兼容列表](11.1R/hardware.md)
@@ -238,8 +231,8 @@
   * [FreeBSD 11.1-RELEASE 勘误](11.1R/errata.md)
   * [FreeBSD 11.1-RELEASE 签名校验文件](11.1R/signatures.md)
   * [FreeBSD 11.1-RELEASE 发布计划](11.1R/schedule.md)
-* FreeBSD 11.0-RELEASE
-  * [FreeBSD 11.0-RELEASE 发行说明（2016 年 10 月 10 日）](11.0R/relnotes.md)
+* FreeBSD 11.0-RELEASE（2016 年 10 月 10 日）
+  * [FreeBSD 11.0-RELEASE 发行说明](11.0R/relnotes.md)
   * [FreeBSD 11.0-RELEASE 发行公告](11.0R/announce.md)
   * [FreeBSD 11.0-RELEASE 安装说明](11.0R/installation.md)
   * [FreeBSD 11.0-RELEASE 硬件兼容列表](11.0R/hardware.md)
@@ -248,8 +241,8 @@
   * [FreeBSD 11.0-RELEASE 签名校验文件](11.0R/signatures.md)
   * [FreeBSD 11.0-RELEASE 发布计划](11.0R/schedule.md)
   * [FreeBSD 11.0-RELEASE 待办事项](11.0R/todo.md)
-* FreeBSD 10.4-RELEASE
-  * [FreeBSD 10.4-RELEASE 发行说明（2017 年 10 月 3 日）](10.4R/relnotes.md)
+* FreeBSD 10.4-RELEASE（2017 年 10 月 3 日）
+  * [FreeBSD 10.4-RELEASE 发行说明](10.4R/relnotes.md)
   * [FreeBSD 10.4-RELEASE 发行公告](10.4R/announce.md)
   * [FreeBSD 10.4-RELEASE 安装说明](10.4R/installation.md)
   * [FreeBSD 10.4-RELEASE 硬件兼容列表](10.4R/hardware.md)
@@ -257,8 +250,8 @@
   * [FreeBSD 10.4-RELEASE 勘误](10.4R/errata.md)
   * [FreeBSD 10.4-RELEASE 签名校验文件](10.4R/signatures.md)
   * [FreeBSD 10.4-RELEASE 发布计划](10.4R/schedule.md)
-* FreeBSD 10.3-RELEASE
-  * [FreeBSD 10.3-RELEASE 发行说明（2016 年 4 月 4 日）](10.3R/relnotes.md)
+* FreeBSD 10.3-RELEASE（2016 年 4 月 4 日）
+  * [FreeBSD 10.3-RELEASE 发行说明](10.3R/relnotes.md)
   * [FreeBSD 10.3-RELEASE 发行公告](10.3R/announce.md)
   * [FreeBSD 10.3-RELEASE 安装说明](10.3R/installation.md)
   * [FreeBSD 10.3-RELEASE 硬件兼容列表](10.3R/hardware.md)
@@ -267,8 +260,8 @@
   * [FreeBSD 10.3-RELEASE 签名校验文件](10.3R/signatures.md)
   * [FreeBSD 10.3-RELEASE 发布计划](10.3R/schedule.md)
   * [FreeBSD 10.3-RELEASE 待办事项](10.3R/todo.md)
-* FreeBSD 10.2-RELEASE
-  * [FreeBSD 10.2-RELEASE 发行说明（2015 年 8 月 13 日）](10.2R/relnotes.md)
+* FreeBSD 10.2-RELEASE（2015 年 8 月 13 日）
+  * [FreeBSD 10.2-RELEASE 发行说明](10.2R/relnotes.md)
   * [FreeBSD 10.2-RELEASE 发行公告](10.2R/announce.md)
   * [FreeBSD 10.2-RELEASE 安装说明](10.2R/installation.md)
   * [FreeBSD 10.2-RELEASE 硬件兼容列表](10.2R/hardware.md)
@@ -277,8 +270,8 @@
   * [FreeBSD 10.2-RELEASE 签名校验文件](10.2R/signatures.md)
   * [FreeBSD 10.2-RELEASE 发布计划](10.2R/schedule.md)
   * [FreeBSD 10.2-RELEASE 待办事项](10.2R/todo.md)
-* FreeBSD 10.1-RELEASE
-  * [FreeBSD 10.1-RELEASE 发行说明（2014 年 11 月 14 日）](10.1R/relnotes.md)
+* FreeBSD 10.1-RELEASE（2014 年 11 月 14 日）
+  * [FreeBSD 10.1-RELEASE 发行说明](10.1R/relnotes.md)
   * [FreeBSD 10.1-RELEASE 发行公告](10.1R/announce.md)
   * [FreeBSD 10.1-RELEASE 安装说明](10.1R/installation.md)
   * [FreeBSD 10.1-RELEASE 硬件兼容列表](10.1R/hardware.md)
@@ -286,16 +279,16 @@
   * [FreeBSD 10.1-RELEASE 勘误](10.1R/errata.md)
   * [FreeBSD 10.1-RELEASE 发布计划](10.1R/schedule.md)
   * [FreeBSD 10.1-RELEASE 待办事项](10.1R/todo.md)
-* FreeBSD 10.0-RELEASE
-  * [FreeBSD 10.0-RELEASE 发行说明（2014 年 1 月 20 日）](10.0R/relnotes.md)
+* FreeBSD 10.0-RELEASE（2014 年 1 月 20 日）
+  * [FreeBSD 10.0-RELEASE 发行说明](10.0R/relnotes.md)
   * [FreeBSD 10.0-RELEASE 发行公告](10.0R/announce.md)
   * [FreeBSD 10.0-RELEASE 安装说明](10.0R/installation.md)
   * [FreeBSD 10.0-RELEASE 硬件兼容列表](10.0R/hardware.md)
   * [FreeBSD 10.0-RELEASE 自述文件](10.0R/readme.md)
   * [FreeBSD 10.0-RELEASE 勘误](10.0R/errata.md)
   * [FreeBSD 10.0-RELEASE 发布计划](10.0R/schedule.md)
-* FreeBSD 9.3-RELEASE
-  * [FreeBSD 9.3-RELEASE 发行说明（2014 年 7 月 16 日）](9.3R/relnotes.md)
+* FreeBSD 9.3-RELEASE（2014 年 7 月 16 日）
+  * [FreeBSD 9.3-RELEASE 发行说明](9.3R/relnotes.md)
   * [FreeBSD 9.3-RELEASE 发行公告](9.3R/announce.md)
   * [FreeBSD 9.3-RELEASE 安装说明](9.3R/installation.md)
   * [FreeBSD 9.3-RELEASE 硬件兼容列表](9.3R/hardware.md)
@@ -303,107 +296,107 @@
   * [FreeBSD 9.3-RELEASE 勘误](9.3R/errata.md)
   * [FreeBSD 9.3-RELEASE 发布计划](9.3R/schedule.md)
   * [FreeBSD 9.3-RELEASE 待办事项](9.3R/todo.md)
-* FreeBSD 9.2-RELEASE
-  * [FreeBSD 9.2-RELEASE 发行说明（2013 年 9 月 30 日）](9.2R/relnotes.md)
+* FreeBSD 9.2-RELEASE（2013 年 9 月 30 日）
+  * [FreeBSD 9.2-RELEASE 发行说明](9.2R/relnotes.md)
   * [FreeBSD 9.2-RELEASE 发行公告](9.2R/announce.md)
   * [FreeBSD 9.2-RELEASE 安装说明](9.2R/installation.md)
   * [FreeBSD 9.2-RELEASE 硬件兼容列表](9.2R/hardware.md)
   * [FreeBSD 9.2-RELEASE 自述文件](9.2R/readme.md)
   * [FreeBSD 9.2-RELEASE 勘误](9.2R/errata.md)
   * [FreeBSD 9.2-RELEASE 发布计划](9.2R/schedule.md)
-* FreeBSD 9.1-RELEASE
-  * [FreeBSD 9.1-RELEASE 发行说明（2012 年 12 月 30 日）](9.1R/relnotes.md)
+* FreeBSD 9.1-RELEASE（2012 年 12 月 30 日）
+  * [FreeBSD 9.1-RELEASE 发行说明](9.1R/relnotes.md)
   * [FreeBSD 9.1-RELEASE 发行公告](9.1R/announce.md)
   * [FreeBSD 9.1-RELEASE 安装说明](9.1R/installation.md)
   * [FreeBSD 9.1-RELEASE 硬件兼容列表](9.1R/hardware.md)
   * [FreeBSD 9.1-RELEASE 自述文件](9.1R/readme.md)
   * [FreeBSD 9.1-RELEASE 勘误](9.1R/errata.md)
   * [FreeBSD 9.1-RELEASE 发布计划](9.1R/schedule.md)
-  * [FreeBSD 9.1-RELEASE 详细发行说明（2012 年 12 月 30 日）](9.1R/relnotes-detailed.md)
-* FreeBSD 9.0-RELEASE
-  * [FreeBSD 9.0-RELEASE 发行说明（2012 年 1 月 12 日）](9.0R/relnotes.md)
+  * [FreeBSD 9.1-RELEASE 详细发行说明](9.1R/relnotes-detailed.md)
+* FreeBSD 9.0-RELEASE（2012 年 1 月 12 日）
+  * [FreeBSD 9.0-RELEASE 发行说明](9.0R/relnotes.md)
   * [FreeBSD 9.0-RELEASE 发行公告](9.0R/announce.md)
   * [FreeBSD 9.0-RELEASE 安装说明](9.0R/installation.md)
   * [FreeBSD 9.0-RELEASE 硬件兼容列表](9.0R/hardware.md)
   * [FreeBSD 9.0-RELEASE 自述文件](9.0R/readme.md)
   * [FreeBSD 9.0-RELEASE 勘误](9.0R/errata.md)
   * [FreeBSD 9.0-RELEASE 发布计划](9.0R/schedule.md)
-  * [FreeBSD 9.0-RELEASE 详细发行说明（2012 年 1 月 12 日）](9.0R/relnotes-detailed.md)
-* FreeBSD 8.4-RELEASE
-  * [FreeBSD 8.4-RELEASE 发行说明（2013 年 6 月 7 日）](8.4R/relnotes.md)
+  * [FreeBSD 9.0-RELEASE 详细发行说明](9.0R/relnotes-detailed.md)
+* FreeBSD 8.4-RELEASE（2013 年 6 月 7 日）
+  * [FreeBSD 8.4-RELEASE 发行说明](8.4R/relnotes.md)
   * [FreeBSD 8.4-RELEASE 发行公告](8.4R/announce.md)
   * [FreeBSD 8.4-RELEASE 安装说明](8.4R/installation.md)
   * [FreeBSD 8.4-RELEASE 硬件兼容列表](8.4R/hardware.md)
   * [FreeBSD 8.4-RELEASE 自述文件](8.4R/readme.md)
   * [FreeBSD 8.4-RELEASE 勘误](8.4R/errata.md)
   * [FreeBSD 8.4-RELEASE 发布计划](8.4R/schedule.md)
-  * [FreeBSD 8.4-RELEASE 详细发行说明（2013 年 6 月 7 日）](8.4R/relnotes-detailed.md)
-* FreeBSD 8.3-RELEASE
-  * [FreeBSD 8.3-RELEASE 发行说明（2012 年 4 月 18 日）](8.3R/relnotes.md)
+  * [FreeBSD 8.4-RELEASE 详细发行说明](8.4R/relnotes-detailed.md)
+* FreeBSD 8.3-RELEASE（2012 年 4 月 18 日）
+  * [FreeBSD 8.3-RELEASE 发行说明](8.3R/relnotes.md)
   * [FreeBSD 8.3-RELEASE 发行公告](8.3R/announce.md)
   * [FreeBSD 8.3-RELEASE 安装说明](8.3R/installation.md)
   * [FreeBSD 8.3-RELEASE 硬件兼容列表](8.3R/hardware.md)
   * [FreeBSD 8.3-RELEASE 自述文件](8.3R/readme.md)
   * [FreeBSD 8.3-RELEASE 勘误](8.3R/errata.md)
   * [FreeBSD 8.3-RELEASE 发布计划](8.3R/schedule.md)
-  * [FreeBSD 8.3-RELEASE 详细发行说明（2012 年 4 月 18 日）](8.3R/relnotes-detailed.md)
-* FreeBSD 8.2-RELEASE
-  * [FreeBSD 8.2-RELEASE 发行说明（2011 年 2 月 24 日）](8.2R/relnotes.md)
+  * [FreeBSD 8.3-RELEASE 详细发行说明](8.3R/relnotes-detailed.md)
+* FreeBSD 8.2-RELEASE（2011 年 2 月 24 日）
+  * [FreeBSD 8.2-RELEASE 发行说明](8.2R/relnotes.md)
   * [FreeBSD 8.2-RELEASE 发行公告](8.2R/announce.md)
   * [FreeBSD 8.2-RELEASE 硬件兼容列表](8.2R/hardware.md)
   * [FreeBSD 8.2-RELEASE 自述文件](8.2R/readme.md)
   * [FreeBSD 8.2-RELEASE 勘误](8.2R/errata.md)
   * [FreeBSD 8.2-RELEASE 发布计划](8.2R/schedule.md)
-  * [FreeBSD 8.2-RELEASE 详细发行说明（2011 年 2 月 24 日）](8.2R/relnotes-detailed.md)
-* FreeBSD 8.1-RELEASE
-  * [FreeBSD 8.1-RELEASE 发行说明（2010 年 7 月 23 日）](8.1R/relnotes.md)
+  * [FreeBSD 8.2-RELEASE 详细发行说明](8.2R/relnotes-detailed.md)
+* FreeBSD 8.1-RELEASE（2010 年 7 月 23 日）
+  * [FreeBSD 8.1-RELEASE 发行说明](8.1R/relnotes.md)
   * [FreeBSD 8.1-RELEASE 发行公告](8.1R/announce.md)
   * [FreeBSD 8.1-RELEASE 硬件兼容列表](8.1R/hardware.md)
   * [FreeBSD 8.1-RELEASE 自述文件](8.1R/readme.md)
   * [FreeBSD 8.1-RELEASE 勘误](8.1R/errata.md)
   * [FreeBSD 8.1-RELEASE 发布计划](8.1R/schedule.md)
-  * [FreeBSD 8.1-RELEASE 详细发行说明（2010 年 7 月 23 日）](8.1R/relnotes-detailed.md)
-* FreeBSD 8.0-RELEASE
-  * [FreeBSD 8.0-RELEASE 发行说明（2009 年 11 月 25 日）](8.0R/relnotes.md)
+  * [FreeBSD 8.1-RELEASE 详细发行说明](8.1R/relnotes-detailed.md)
+* FreeBSD 8.0-RELEASE（2009 年 11 月 25 日）
+  * [FreeBSD 8.0-RELEASE 发行说明](8.0R/relnotes.md)
   * [FreeBSD 8.0-RELEASE 发行公告](8.0R/announce.md)
   * [FreeBSD 8.0-RELEASE 硬件兼容列表](8.0R/hardware.md)
   * [FreeBSD 8.0-RELEASE 自述文件](8.0R/readme.md)
   * [FreeBSD 8.0-RELEASE 勘误](8.0R/errata.md)
   * [FreeBSD 8.0-RELEASE 发布计划](8.0R/schedule.md)
-  * [FreeBSD 8.0-RELEASE 详细发行说明（2009 年 11 月 25 日）](8.0R/relnotes-detailed.md)
+  * [FreeBSD 8.0-RELEASE 详细发行说明](8.0R/relnotes-detailed.md)
   * [FreeBSD 8.0-RELEASE 新闻稿](8.0R/pressrelease.md)
-* FreeBSD 7.4-RELEASE
-  * [FreeBSD 7.4-RELEASE 发行说明（2011 年 2 月 24 日）](7.4R/relnotes.md)
+* FreeBSD 7.4-RELEASE（2011 年 2 月 24 日）
+  * [FreeBSD 7.4-RELEASE 发行说明](7.4R/relnotes.md)
   * [FreeBSD 7.4-RELEASE 发行公告](7.4R/announce.md)
   * [FreeBSD 7.4-RELEASE 硬件兼容列表](7.4R/hardware.md)
   * [FreeBSD 7.4-RELEASE 自述文件](7.4R/readme.md)
   * [FreeBSD 7.4-RELEASE 勘误](7.4R/errata.md)
   * [FreeBSD 7.4-RELEASE 发布计划](7.4R/schedule.md)
-* FreeBSD 7.3-RELEASE
-  * [FreeBSD 7.3-RELEASE 发行说明（2010 年 3 月 23 日）](7.3R/relnotes.md)
+* FreeBSD 7.3-RELEASE（2010 年 3 月 23 日）
+  * [FreeBSD 7.3-RELEASE 发行说明](7.3R/relnotes.md)
   * [FreeBSD 7.3-RELEASE 发行公告](7.3R/announce.md)
   * [FreeBSD 7.3-RELEASE 硬件兼容列表](7.3R/hardware.md)
   * [FreeBSD 7.3-RELEASE 自述文件](7.3R/readme.md)
   * [FreeBSD 7.3-RELEASE 勘误](7.3R/errata.md)
   * [FreeBSD 7.3-RELEASE 发布计划](7.3R/schedule.md)
   * [FreeBSD 7.3-RELEASE 详细发行说明](7.3R/relnotes-detailed.md)
-* FreeBSD 7.2-RELEASE
-  * [FreeBSD 7.2-RELEASE 发行说明（2009 年 5 月 4 日）](7.2R/relnotes.md)
+* FreeBSD 7.2-RELEASE（2009 年 5 月 4 日）
+  * [FreeBSD 7.2-RELEASE 发行说明](7.2R/relnotes.md)
   * [FreeBSD 7.2-RELEASE 发行公告](7.2R/announce.md)
   * [FreeBSD 7.2-RELEASE 硬件兼容列表](7.2R/hardware.md)
   * [FreeBSD 7.2-RELEASE 自述文件](7.2R/readme.md)
   * [FreeBSD 7.2-RELEASE 勘误](7.2R/errata.md)
   * [FreeBSD 7.2-RELEASE 发布计划](7.2R/schedule.md)
   * [FreeBSD 7.2-RELEASE 详细发行说明](7.2R/relnotes-detailed.md)
-* FreeBSD 7.1-RELEASE
-  * [FreeBSD 7.1-RELEASE 发行说明（2009 年 1 月 4 日）](7.1R/relnotes.md)
+* FreeBSD 7.1-RELEASE（2009 年 1 月 4 日）
+  * [FreeBSD 7.1-RELEASE 发行说明](7.1R/relnotes.md)
   * [FreeBSD 7.1-RELEASE 发行公告](7.1R/announce.md)
   * [FreeBSD 7.1-RELEASE 硬件兼容列表](7.1R/hardware.md)
   * [FreeBSD 7.1-RELEASE 自述文件](7.1R/readme.md)
   * [FreeBSD 7.1-RELEASE 勘误](7.1R/errata.md)
   * [FreeBSD 7.1-RELEASE 发布计划](7.1R/schedule.md)
-* FreeBSD 7.0-RELEASE
-  * [FreeBSD 7.0-RELEASE 发行说明（2008 年 2 月 27 日）](7.0R/relnotes.md)
+* FreeBSD 7.0-RELEASE（2008 年 2 月 27 日）
+  * [FreeBSD 7.0-RELEASE 发行说明](7.0R/relnotes.md)
   * [FreeBSD 7.0-RELEASE 发行公告](7.0R/announce.md)
   * [FreeBSD 7.0-RELEASE 硬件兼容列表](7.0R/hardware.md)
   * [FreeBSD 7.0-RELEASE 自述文件](7.0R/readme.md)
@@ -411,14 +404,14 @@
   * [FreeBSD 7.0-RELEASE 发布计划](7.0R/schedule.md)
   * [FreeBSD 7.0-RELEASE 待办事项](7.0R/todo.md)
   * [FreeBSD 7.0-RELEASE 批准清单](7.0R/approvals.md)
-* FreeBSD 6.4-RELEASE
+* FreeBSD 6.4-RELEASE（2008 年 11 月 28 日）
   * [FreeBSD 6.4-RELEASE 发行说明](6.4R/relnotes.md)
-  * [FreeBSD 6.4-RELEASE amd64 发行说明（2008 年 11 月 28 日）](6.4R/relnotes-amd64.md)
-  * [FreeBSD 6.4-RELEASE i386 发行说明（2008 年 11 月 28 日）](6.4R/relnotes-i386.md)
-  * [FreeBSD 6.4-RELEASE alpha 发行说明（2008 年 11 月 28 日）](6.4R/relnotes-alpha.md)
-  * [FreeBSD 6.4-RELEASE sparc64 发行说明（2008 年 11 月 28 日）](6.4R/relnotes-sparc64.md)
-  * [FreeBSD 6.4-RELEASE powerpc 发行说明（2008 年 11 月 28 日）](6.4R/relnotes-powerpc.md)
-  * [FreeBSD 6.4-RELEASE pc98 发行说明（2008 年 11 月 28 日）](6.4R/relnotes-pc98.md)
+  * [FreeBSD 6.4-RELEASE amd64 发行说明](6.4R/relnotes-amd64.md)
+  * [FreeBSD 6.4-RELEASE i386 发行说明](6.4R/relnotes-i386.md)
+  * [FreeBSD 6.4-RELEASE alpha 发行说明](6.4R/relnotes-alpha.md)
+  * [FreeBSD 6.4-RELEASE sparc64 发行说明](6.4R/relnotes-sparc64.md)
+  * [FreeBSD 6.4-RELEASE powerpc 发行说明](6.4R/relnotes-powerpc.md)
+  * [FreeBSD 6.4-RELEASE pc98 发行说明](6.4R/relnotes-pc98.md)
   * [FreeBSD 6.4-RELEASE 发行公告](6.4R/announce.md)
   * [FreeBSD 6.4-RELEASE 安装说明](6.4R/installation.md)
     * [FreeBSD 6.4-RELEASE amd64 安装说明](6.4R/installation-amd64.md)
@@ -437,13 +430,13 @@
   * [FreeBSD 6.4-RELEASE 自述文件](6.4R/readme.md)
   * [FreeBSD 6.4-RELEASE 勘误](6.4R/errata.md)
   * [FreeBSD 6.4-RELEASE 发布计划](6.4R/schedule.md)
-* FreeBSD 6.3-RELEASE
-  * [FreeBSD 6.3-RELEASE amd64 发行说明（2008 年 1 月 18 日）](6.3R/relnotes-amd64.md)
-  * [FreeBSD 6.3-RELEASE i386 发行说明（2008 年 1 月 18 日）](6.3R/relnotes-i386.md)
-  * [FreeBSD 6.3-RELEASE alpha 发行说明（2008 年 1 月 18 日）](6.3R/relnotes-alpha.md)
-  * [FreeBSD 6.3-RELEASE sparc64 发行说明（2008 年 1 月 18 日）](6.3R/relnotes-sparc64.md)
-  * [FreeBSD 6.3-RELEASE powerpc 发行说明（2008 年 1 月 18 日）](6.3R/relnotes-powerpc.md)
-  * [FreeBSD 6.3-RELEASE pc98 发行说明（2008 年 1 月 18 日）](6.3R/relnotes-pc98.md)
+* FreeBSD 6.3-RELEASE（2008 年 1 月 18 日）
+  * [FreeBSD 6.3-RELEASE amd64 发行说明](6.3R/relnotes-amd64.md)
+  * [FreeBSD 6.3-RELEASE i386 发行说明](6.3R/relnotes-i386.md)
+  * [FreeBSD 6.3-RELEASE alpha 发行说明](6.3R/relnotes-alpha.md)
+  * [FreeBSD 6.3-RELEASE sparc64 发行说明](6.3R/relnotes-sparc64.md)
+  * [FreeBSD 6.3-RELEASE powerpc 发行说明](6.3R/relnotes-powerpc.md)
+  * [FreeBSD 6.3-RELEASE pc98 发行说明](6.3R/relnotes-pc98.md)
   * [FreeBSD 6.3-RELEASE 发行公告](6.3R/announce.md)
   * [FreeBSD 6.3-RELEASE 安装说明](6.3R/installation.md)
     * [FreeBSD 6.3-RELEASE amd64 安装说明](6.3R/installation-amd64.md)
@@ -462,13 +455,13 @@
   * [FreeBSD 6.3-RELEASE 自述文件](6.3R/readme.md)
   * [FreeBSD 6.3-RELEASE 勘误](6.3R/errata.md)
   * [FreeBSD 6.3-RELEASE 发布计划](6.3R/schedule.md)
-* FreeBSD 6.2-RELEASE
-  * [FreeBSD 6.2-RELEASE amd64 发行说明（2007 年 1 月 15 日）](6.2R/relnotes-amd64.md)
-  * [FreeBSD 6.2-RELEASE i386 发行说明（2007 年 1 月 15 日）](6.2R/relnotes-i386.md)
-  * [FreeBSD 6.2-RELEASE alpha 发行说明（2007 年 1 月 15 日）](6.2R/relnotes-alpha.md)
-  * [FreeBSD 6.2-RELEASE sparc64 发行说明（2007 年 1 月 15 日）](6.2R/relnotes-sparc64.md)
-  * [FreeBSD 6.2-RELEASE pc98 发行说明（2007 年 1 月 15 日）](6.2R/relnotes-pc98.md)
-  * [FreeBSD 6.2-RELEASE ia64 发行说明（2007 年 1 月 15 日）](6.2R/relnotes-ia64.md)
+* FreeBSD 6.2-RELEASE（2007 年 1 月 15 日）
+  * [FreeBSD 6.2-RELEASE amd64 发行说明](6.2R/relnotes-amd64.md)
+  * [FreeBSD 6.2-RELEASE i386 发行说明](6.2R/relnotes-i386.md)
+  * [FreeBSD 6.2-RELEASE alpha 发行说明](6.2R/relnotes-alpha.md)
+  * [FreeBSD 6.2-RELEASE sparc64 发行说明](6.2R/relnotes-sparc64.md)
+  * [FreeBSD 6.2-RELEASE pc98 发行说明](6.2R/relnotes-pc98.md)
+  * [FreeBSD 6.2-RELEASE ia64 发行说明](6.2R/relnotes-ia64.md)
   * [FreeBSD 6.2-RELEASE 发行公告](6.2R/announce.md)
   * [FreeBSD 6.2-RELEASE 安装说明](6.2R/installation.md)
     * [FreeBSD 6.2-RELEASE amd64 安装说明](6.2R/installation-amd64.md)
@@ -489,14 +482,14 @@
   * [FreeBSD 6.2-RELEASE 发布计划](6.2R/schedule.md)
   * [FreeBSD 6.2-RELEASE 待办事项](6.2R/todo.md)
   * [FreeBSD 6.2-RELEASE 批准清单](6.2R/approvals.md)
-* FreeBSD 6.1-RELEASE
+* FreeBSD 6.1-RELEASE（2006 年 5 月 8 日）
   * [FreeBSD 6.1-RELEASE 发行说明](6.1R/relnotes.md)
-  * [FreeBSD 6.1-RELEASE amd64 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-amd64.md)
-  * [FreeBSD 6.1-RELEASE i386 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-i386.md)
-  * [FreeBSD 6.1-RELEASE alpha 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-alpha.md)
-  * [FreeBSD 6.1-RELEASE sparc64 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-sparc64.md)
-  * [FreeBSD 6.1-RELEASE pc98 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-pc98.md)
-  * [FreeBSD 6.1-RELEASE ia64 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-ia64.md)
+  * [FreeBSD 6.1-RELEASE amd64 发行说明](6.1R/relnotes-amd64.md)
+  * [FreeBSD 6.1-RELEASE i386 发行说明](6.1R/relnotes-i386.md)
+  * [FreeBSD 6.1-RELEASE alpha 发行说明](6.1R/relnotes-alpha.md)
+  * [FreeBSD 6.1-RELEASE sparc64 发行说明](6.1R/relnotes-sparc64.md)
+  * [FreeBSD 6.1-RELEASE pc98 发行说明](6.1R/relnotes-pc98.md)
+  * [FreeBSD 6.1-RELEASE ia64 发行说明](6.1R/relnotes-ia64.md)
   * [FreeBSD 6.1-RELEASE 发行公告](6.1R/announce.md)
   * [FreeBSD 6.1-RELEASE 安装说明](6.1R/installation.md)
     * [FreeBSD 6.1-RELEASE amd64 安装说明](6.1R/installation-amd64.md)
@@ -517,14 +510,14 @@
   * [FreeBSD 6.1-RELEASE 发布计划](6.1R/schedule.md)
   * [FreeBSD 6.1-RELEASE 待办事项](6.1R/todo.md)
   * [FreeBSD 6.1-RELEASE 批准清单](6.1R/approvals.md)
-* FreeBSD 6.0-RELEASE
+* FreeBSD 6.0-RELEASE（2005 年 11 月 4 日）
   * [FreeBSD 6.0-RELEASE 发行说明](6.0R/relnotes.md)
-  * [FreeBSD 6.0-RELEASE amd64 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-amd64.md)
-  * [FreeBSD 6.0-RELEASE i386 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-i386.md)
-  * [FreeBSD 6.0-RELEASE alpha 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-alpha.md)
-  * [FreeBSD 6.0-RELEASE sparc64 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-sparc64.md)
-  * [FreeBSD 6.0-RELEASE pc98 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-pc98.md)
-  * [FreeBSD 6.0-RELEASE ia64 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-ia64.md)
+  * [FreeBSD 6.0-RELEASE amd64 发行说明](6.0R/relnotes-amd64.md)
+  * [FreeBSD 6.0-RELEASE i386 发行说明](6.0R/relnotes-i386.md)
+  * [FreeBSD 6.0-RELEASE alpha 发行说明](6.0R/relnotes-alpha.md)
+  * [FreeBSD 6.0-RELEASE sparc64 发行说明](6.0R/relnotes-sparc64.md)
+  * [FreeBSD 6.0-RELEASE pc98 发行说明](6.0R/relnotes-pc98.md)
+  * [FreeBSD 6.0-RELEASE ia64 发行说明](6.0R/relnotes-ia64.md)
   * [FreeBSD 6.0-RELEASE 发行公告](6.0R/announce.md)
   * [FreeBSD 6.0-RELEASE 安装说明](6.0R/installation.md)
     * [FreeBSD 6.0-RELEASE amd64 安装说明](6.0R/installation-amd64.md)
@@ -545,14 +538,14 @@
   * [FreeBSD 6.0-RELEASE 发布计划](6.0R/schedule.md)
   * [FreeBSD 6.0-RELEASE 待办事项](6.0R/todo.md)
   * [FreeBSD 6.0-RELEASE 批准清单](6.0R/approvals.md)
-* FreeBSD 5.5-RELEASE
+* FreeBSD 5.5-RELEASE（2006 年 5 月 25 日）
   * [FreeBSD 5.5-RELEASE 发行说明](5.5R/relnotes.md)
-  * [FreeBSD 5.5-RELEASE amd64 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-amd64.md)
-  * [FreeBSD 5.5-RELEASE i386 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-i386.md)
-  * [FreeBSD 5.5-RELEASE alpha 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-alpha.md)
-  * [FreeBSD 5.5-RELEASE sparc64 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-sparc64.md)
-  * [FreeBSD 5.5-RELEASE pc98 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-pc98.md)
-  * [FreeBSD 5.5-RELEASE ia64 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-ia64.md)
+  * [FreeBSD 5.5-RELEASE amd64 发行说明](5.5R/relnotes-amd64.md)
+  * [FreeBSD 5.5-RELEASE i386 发行说明](5.5R/relnotes-i386.md)
+  * [FreeBSD 5.5-RELEASE alpha 发行说明](5.5R/relnotes-alpha.md)
+  * [FreeBSD 5.5-RELEASE sparc64 发行说明](5.5R/relnotes-sparc64.md)
+  * [FreeBSD 5.5-RELEASE pc98 发行说明](5.5R/relnotes-pc98.md)
+  * [FreeBSD 5.5-RELEASE ia64 发行说明](5.5R/relnotes-ia64.md)
   * [FreeBSD 5.5-RELEASE 发行公告](5.5R/announce.md)
   * [FreeBSD 5.5-RELEASE 安装说明](5.5R/installation.md)
     * [FreeBSD 5.5-RELEASE amd64 安装说明](5.5R/installation-amd64.md)
@@ -573,12 +566,12 @@
   * [FreeBSD 5.5-RELEASE 发布计划](5.5R/schedule.md)
   * [FreeBSD 5.5-RELEASE 待办事项](5.5R/todo.md)
   * [FreeBSD 5.5-RELEASE 批准清单](5.5R/approvals.md)
-* FreeBSD 5.4-RELEASE
-  * [FreeBSD 5.4-RELEASE amd64 发行说明（2005 年 5 月 9 日）](5.4R/relnotes-amd64.md)
+* FreeBSD 5.4-RELEASE（2005 年 5 月 9 日）
+  * [FreeBSD 5.4-RELEASE amd64 发行说明](5.4R/relnotes-amd64.md)
   * [FreeBSD 5.4-RELEASE i386 发行说明](5.4R/relnotes-i386.md)
-  * [FreeBSD 5.4-RELEASE alpha 发行说明（2005 年 5 月 9 日）](5.4R/relnotes-alpha.md)
+  * [FreeBSD 5.4-RELEASE alpha 发行说明](5.4R/relnotes-alpha.md)
   * [FreeBSD 5.4-RELEASE sparc64 发行说明](5.4R/relnotes-sparc64.md)
-  * [FreeBSD 5.4-RELEASE pc98 发行说明（2005 年 5 月 9 日）](5.4R/relnotes-pc98.md)
+  * [FreeBSD 5.4-RELEASE pc98 发行说明](5.4R/relnotes-pc98.md)
   * [FreeBSD 5.4-RELEASE ia64 发行说明](5.4R/relnotes-ia64.md)
   * [FreeBSD 5.4-RELEASE 发行公告](5.4R/announce.md)
   * [FreeBSD 5.4-RELEASE 安装说明](5.4R/installation.md)
@@ -601,8 +594,8 @@
   * [FreeBSD 5.4 勘误处理策略](5.4R/errata_policy.md)
   * [FreeBSD 5.4-RELEASE 迁移指南](5.4R/migration-guide.md)
   * [FreeBSD 5.4-RELEASE 待办事项](5.4R/todo.md)
-* FreeBSD 5.3-RELEASE
-  * [FreeBSD 5.3-RELEASE amd64 发行说明（2004 年 11 月 6 日）](5.3R/relnotes-amd64.md)
+* FreeBSD 5.3-RELEASE（2004 年 11 月 6 日）
+  * [FreeBSD 5.3-RELEASE amd64 发行说明](5.3R/relnotes-amd64.md)
   * [FreeBSD 5.3-RELEASE i386 发行说明](5.3R/relnotes-i386.md)
   * [FreeBSD 5.3-RELEASE alpha 发行说明](5.3R/relnotes-alpha.md)
   * [FreeBSD 5.3-RELEASE sparc64 发行说明](5.3R/relnotes-sparc64.md)
@@ -630,8 +623,8 @@
   * [FreeBSD 5.3-RELEASE 迁移指南](5.3R/migration-guide.md)
   * [FreeBSD 5.3-RELEASE 政策](5.3R/policy.md)
   * [FreeBSD 5.3-RELEASE 待办事项](5.3R/todo.md)
-* FreeBSD 5.2.1-RELEASE
-  * [FreeBSD 5.2.1-RELEASE amd64 发行说明（2004 年 2 月 25 日）](5.2.1R/relnotes-amd64.md)
+* FreeBSD 5.2.1-RELEASE（2004 年 2 月 25 日）
+  * [FreeBSD 5.2.1-RELEASE amd64 发行说明](5.2.1R/relnotes-amd64.md)
   * [FreeBSD 5.2.1-RELEASE i386 发行说明](5.2.1R/relnotes-i386.md)
   * [FreeBSD 5.2.1-RELEASE alpha 发行说明](5.2.1R/relnotes-alpha.md)
   * [FreeBSD 5.2.1-RELEASE sparc64 发行说明](5.2.1R/relnotes-sparc64.md)
@@ -655,8 +648,8 @@
   * [FreeBSD 5.2.1-RELEASE 自述文件](5.2.1R/readme.md)
   * [FreeBSD 5.2.1-RELEASE 勘误](5.2.1R/errata.md)
   * [FreeBSD 5.2.1-RELEASE 早期采用者说明](5.2.1R/early-adopter.md)
-* FreeBSD 5.2-RELEASE
-  * [FreeBSD 5.2-RELEASE amd64 发行说明（2004 年 1 月 9 日）](5.2R/relnotes-amd64.md)
+* FreeBSD 5.2-RELEASE（2004 年 1 月 9 日）
+  * [FreeBSD 5.2-RELEASE amd64 发行说明](5.2R/relnotes-amd64.md)
   * [FreeBSD 5.2-RELEASE i386 发行说明](5.2R/relnotes-i386.md)
   * [FreeBSD 5.2-RELEASE alpha 发行说明](5.2R/relnotes-alpha.md)
   * [FreeBSD 5.2-RELEASE sparc64 发行说明](5.2R/relnotes-sparc64.md)
@@ -682,8 +675,8 @@
   * [FreeBSD 5.2-RELEASE 发布计划](5.2R/schedule.md)
   * [FreeBSD 5.2-RELEASE 早期采用者说明](5.2R/early-adopter.md)
   * [FreeBSD 5.2-RELEASE 待办事项](5.2R/todo.md)
-* FreeBSD 5.1-RELEASE
-  * [FreeBSD 5.1-RELEASE i386 发行说明（2003 年 6 月 9 日）](5.1R/relnotes-i386.md)
+* FreeBSD 5.1-RELEASE（2003 年 6 月 9 日）
+  * [FreeBSD 5.1-RELEASE i386 发行说明](5.1R/relnotes-i386.md)
   * [FreeBSD 5.1-RELEASE alpha 发行说明](5.1R/relnotes-alpha.md)
   * [FreeBSD 5.1-RELEASE sparc64 发行说明](5.1R/relnotes-sparc64.md)
   * [FreeBSD 5.1-RELEASE pc98 发行说明](5.1R/relnotes-pc98.md)
@@ -706,8 +699,8 @@
   * [FreeBSD 5.1-RELEASE 发布计划](5.1R/schedule.md)
   * [FreeBSD 5.1-RELEASE 早期采用者说明](5.1R/early-adopter.md)
   * [FreeBSD 5.1-RELEASE 待办事项](5.1R/todo.md)
-* FreeBSD 5.0-RELEASE
-  * [FreeBSD 5.0-RELEASE i386 发行说明（2003 年 1 月 14 日）](5.0R/relnotes-i386.md)
+* FreeBSD 5.0-RELEASE（2003 年 1 月 14 日）
+  * [FreeBSD 5.0-RELEASE i386 发行说明](5.0R/relnotes-i386.md)
   * [FreeBSD 5.0-RELEASE alpha 发行说明](5.0R/relnotes-alpha.md)
   * [FreeBSD 5.0-RELEASE sparc64 发行说明](5.0R/relnotes-sparc64.md)
   * [FreeBSD 5.0-RELEASE pc98 发行说明](5.0R/relnotes-pc98.md)
@@ -730,8 +723,8 @@
   * [FreeBSD 5.0-RELEASE 发布计划](5.0R/schedule.md)
   * [FreeBSD 5.0-RELEASE 早期采用者说明](5.0R/early-adopter.md)
   * [FreeBSD 5.0-RELEASE 待办事项](5.0R/todo.md)
-* FreeBSD 4.11-RELEASE
-  * [FreeBSD 4.11-RELEASE i386 发行说明（2005 年 1 月 25 日）](4.11R/relnotes-i386.md)
+* FreeBSD 4.11-RELEASE（2005 年 1 月 25 日）
+  * [FreeBSD 4.11-RELEASE i386 发行说明](4.11R/relnotes-i386.md)
   * [FreeBSD 4.11-RELEASE alpha 发行说明](4.11R/relnotes-alpha.md)
   * [FreeBSD 4.11-RELEASE 发行公告](4.11R/announce.md)
   * [FreeBSD 4.11-RELEASE 安装说明](4.11R/installation.md)
@@ -745,8 +738,8 @@
   * [FreeBSD 4.11-RELEASE 发布计划](4.11R/schedule.md)
   * [FreeBSD 4.11-RELEASE 勘误政策](4.11R/errata_policy.md)
   * [FreeBSD 4.11-RELEASE 待办事项](4.11R/todo.md)
-* FreeBSD 4.10-RELEASE
-  * [FreeBSD 4.10-RELEASE i386 发行说明（2004 年 5 月 27 日）](4.10R/relnotes-i386.md)
+* FreeBSD 4.10-RELEASE（2004 年 5 月 27 日）
+  * [FreeBSD 4.10-RELEASE i386 发行说明](4.10R/relnotes-i386.md)
   * [FreeBSD 4.10-RELEASE alpha 发行说明](4.10R/relnotes-alpha.md)
   * [FreeBSD 4.10-RELEASE 发行公告](4.10R/announce.md)
   * [FreeBSD 4.10-RELEASE 安装说明](4.10R/installation.md)
@@ -760,8 +753,8 @@
   * [FreeBSD 4.10-RELEASE 发布计划](4.10R/schedule.md)
   * [FreeBSD 4.10-RELEASE 质量保证](4.10R/qa.md)
   * [FreeBSD 4.10-RELEASE 待办事项](4.10R/todo.md)
-* FreeBSD 4.9-RELEASE
-  * [FreeBSD 4.9-RELEASE i386 发行说明（2003 年 10 月 28 日）](4.9R/relnotes-i386.md)
+* FreeBSD 4.9-RELEASE（2003 年 10 月 28 日）
+  * [FreeBSD 4.9-RELEASE i386 发行说明](4.9R/relnotes-i386.md)
   * [FreeBSD 4.9-RELEASE alpha 发行说明](4.9R/relnotes-alpha.md)
   * [FreeBSD 4.9-RELEASE 发行公告](4.9R/announce.md)
   * [FreeBSD 4.9-RELEASE 安装说明](4.9R/installation.md)
@@ -775,8 +768,8 @@
   * [FreeBSD 4.9-RELEASE 发布计划](4.9R/schedule.md)
   * [FreeBSD 4.9-RELEASE 质量保证](4.9R/qa.md)
   * [FreeBSD 4.9-RELEASE 待办事项](4.9R/todo.md)
-* FreeBSD 4.8-RELEASE
-  * [FreeBSD 4.8-RELEASE i386 发行说明（2003 年 4 月 3 日）](4.8R/relnotes-i386.md)
+* FreeBSD 4.8-RELEASE（2003 年 4 月 3 日）
+  * [FreeBSD 4.8-RELEASE i386 发行说明](4.8R/relnotes-i386.md)
   * [FreeBSD 4.8-RELEASE alpha 发行说明](4.8R/relnotes-alpha.md)
   * [FreeBSD 4.8-RELEASE 发行公告](4.8R/announce.md)
   * [FreeBSD 4.8-RELEASE 安装说明](4.8R/installation.md)
@@ -789,8 +782,8 @@
   * [FreeBSD 4.8-RELEASE 勘误](4.8R/errata.md)
   * [FreeBSD 4.8-RELEASE 发布计划](4.8R/schedule.md)
   * [FreeBSD 4.8-RELEASE 质量保证](4.8R/qa.md)
-* FreeBSD 4.7-RELEASE
-  * [FreeBSD 4.7-RELEASE i386 发行说明（2002 年 10 月 10 日）](4.7R/relnotes-i386.md)
+* FreeBSD 4.7-RELEASE（2002 年 10 月 10 日）
+  * [FreeBSD 4.7-RELEASE i386 发行说明](4.7R/relnotes-i386.md)
   * [FreeBSD 4.7-RELEASE alpha 发行说明](4.7R/relnotes-alpha.md)
   * [FreeBSD 4.7-RELEASE 发行公告](4.7R/announce.md)
   * [FreeBSD 4.7-RELEASE 安装说明](4.7R/installation.md)
@@ -803,8 +796,8 @@
   * [FreeBSD 4.7-RELEASE 勘误](4.7R/errata.md)
   * [FreeBSD 4.7-RELEASE 发布计划](4.7R/schedule.md)
   * [FreeBSD 4.7-RELEASE 质量保证](4.7R/qa.md)
-* FreeBSD 4.6.2-RELEASE
-  * [FreeBSD 4.6.2-RELEASE i386 发行说明（2002 年 8 月 15 日）](4.6.2R/relnotes-i386.md)
+* FreeBSD 4.6.2-RELEASE（2002 年 8 月 15 日）
+  * [FreeBSD 4.6.2-RELEASE i386 发行说明](4.6.2R/relnotes-i386.md)
   * [FreeBSD 4.6.2-RELEASE alpha 发行说明](4.6.2R/relnotes-alpha.md)
   * [FreeBSD 4.6.2-RELEASE 发行公告](4.6.2R/announce.md)
   * [FreeBSD 4.6.2-RELEASE 硬件兼容列表](4.6.2R/hardware.md)
@@ -812,8 +805,8 @@
     * [FreeBSD 4.6.2-RELEASE alpha 硬件兼容列表](4.6.2R/hardware-alpha.md)
   * [FreeBSD 4.6.2-RELEASE 自述文件](4.6.2R/readme.md)
   * [FreeBSD 4.6.2-RELEASE 勘误](4.6.2R/errata.md)
-* FreeBSD 4.6-RELEASE
-  * [FreeBSD 4.6-RELEASE i386 发行说明（2002 年 6 月 15 日）](4.6R/relnotes-i386.md)
+* FreeBSD 4.6-RELEASE（2002 年 6 月 15 日）
+  * [FreeBSD 4.6-RELEASE i386 发行说明](4.6R/relnotes-i386.md)
   * [FreeBSD 4.6-RELEASE alpha 发行说明](4.6R/relnotes-alpha.md)
   * [FreeBSD 4.6-RELEASE 发行公告](4.6R/announce.md)
   * [FreeBSD 4.6-RELEASE 安装说明](4.6R/installation.md)
@@ -826,8 +819,8 @@
   * [FreeBSD 4.6-RELEASE 发布计划](4.6R/schedule.md)
   * [FreeBSD 4.6-RELEASE 内容清单](4.6R/contents.md)
   * [FreeBSD 4.6-RELEASE 质量保证](4.6R/qa.md)
-* FreeBSD 4.5-RELEASE
-  * [FreeBSD 4.5-RELEASE i386 发行说明（2002 年 1 月 29 日）](4.5R/relnotes-i386.md)
+* FreeBSD 4.5-RELEASE（2002 年 1 月 29 日）
+  * [FreeBSD 4.5-RELEASE i386 发行说明](4.5R/relnotes-i386.md)
   * [FreeBSD 4.5-RELEASE alpha 发行说明](4.5R/relnotes-alpha.md)
   * [FreeBSD 4.5-RELEASE 发行公告](4.5R/announce.md)
   * [FreeBSD 4.5-RELEASE 硬件兼容列表](4.5R/hardware.md)
@@ -837,109 +830,109 @@
   * [FreeBSD 4.5-RELEASE 发布计划](4.5R/schedule.md)
   * [FreeBSD 4.5-RELEASE 内容清单](4.5R/contents.md)
   * [FreeBSD 4.5-RELEASE 质量保证](4.5R/qa.md)
-* FreeBSD 4.4-RELEASE
-  * [FreeBSD 4.4-RELEASE i386 发行说明（2001 年 9 月 20 日）](4.4R/relnotes-i386.md)
+* FreeBSD 4.4-RELEASE（2001 年 9 月 20 日）
+  * [FreeBSD 4.4-RELEASE i386 发行说明](4.4R/relnotes-i386.md)
   * [FreeBSD 4.4-RELEASE alpha 发行说明](4.4R/relnotes-alpha.md)
   * [FreeBSD 4.4-RELEASE 发行公告](4.4R/announce.md)
   * [FreeBSD 4.4-RELEASE 硬件兼容列表](4.4R/hardware.md)
     * [FreeBSD 4.4-RELEASE i386 硬件兼容列表](4.4R/hardware-i386.md)
     * [FreeBSD 4.4-RELEASE alpha 硬件兼容列表](4.4R/hardware-alpha.md)
   * [FreeBSD 4.4-RELEASE 勘误](4.4R/errata.md)
-* FreeBSD 4.3-RELEASE
-  * [FreeBSD 4.3-RELEASE 发行说明（2001 年 4 月 20 日）](4.3R/notes.md)
+* FreeBSD 4.3-RELEASE（2001 年 4 月 20 日）
+  * [FreeBSD 4.3-RELEASE 发行说明](4.3R/notes.md)
   * [FreeBSD 4.3-RELEASE 发行公告](4.3R/announce.md)
   * [FreeBSD 4.3-RELEASE 勘误](4.3R/errata.md)
-* FreeBSD 4.2-RELEASE
-  * [FreeBSD 4.2-RELEASE 发行说明（2000 年 11 月 21 日）](4.2R/notes.md)
+* FreeBSD 4.2-RELEASE（2000 年 11 月 21 日）
+  * [FreeBSD 4.2-RELEASE 发行说明](4.2R/notes.md)
   * [FreeBSD 4.2-RELEASE 发行公告](4.2R/announce.md)
   * [FreeBSD 4.2-RELEASE 勘误](4.2R/errata.md)
-* FreeBSD 4.1.1-RELEASE
-  * [FreeBSD 4.1.1-RELEASE 发行说明（2000 年 9 月 27 日）](4.1.1R/notes.md)
+* FreeBSD 4.1.1-RELEASE（2000 年 9 月 27 日）
+  * [FreeBSD 4.1.1-RELEASE 发行说明](4.1.1R/notes.md)
   * [FreeBSD 4.1.1-RELEASE 发行公告](4.1.1R/announce.md)
   * [FreeBSD 4.1.1-RELEASE 勘误](4.1.1R/errata.md)
-* FreeBSD 4.1-RELEASE
-  * [FreeBSD 4.1-RELEASE 发行说明（2000 年 7 月 27 日）](4.1R/notes.md)
+* FreeBSD 4.1-RELEASE（2000 年 7 月 27 日）
+  * [FreeBSD 4.1-RELEASE 发行说明](4.1R/notes.md)
   * [FreeBSD 4.1-RELEASE 发行公告](4.1R/announce.md)
   * [FreeBSD 4.1-RELEASE 勘误](4.1R/errata.md)
-* FreeBSD 4.0-RELEASE
-  * [FreeBSD 4.0-RELEASE 发行说明（2000 年 3 月 14 日）](4.0R/notes.md)
+* FreeBSD 4.0-RELEASE（2000 年 3 月 14 日）
+  * [FreeBSD 4.0-RELEASE 发行说明](4.0R/notes.md)
   * [FreeBSD 4.0-RELEASE 发行公告](4.0R/announce.md)
   * [FreeBSD 4.0-RELEASE 勘误](4.0R/errata.md)
-* FreeBSD 3.5-RELEASE
-  * [FreeBSD 3.5-RELEASE 发行说明（2000 年 6 月）](3.5R/notes.md)
+* FreeBSD 3.5-RELEASE（2000 年 6 月）
+  * [FreeBSD 3.5-RELEASE 发行说明](3.5R/notes.md)
   * [FreeBSD 3.5-RELEASE 发行公告](3.5R/announce.md)
   * [FreeBSD 3.5-RELEASE 勘误](3.5R/errata.md)
-* FreeBSD 3.4-RELEASE
-  * [FreeBSD 3.4-RELEASE 发行说明（1999 年 12 月）](3.4R/notes.md)
+* FreeBSD 3.4-RELEASE（1999 年 12 月）
+  * [FreeBSD 3.4-RELEASE 发行说明](3.4R/notes.md)
   * [FreeBSD 3.4-RELEASE 发行公告](3.4R/announce.md)
   * [FreeBSD 3.4-RELEASE 勘误](3.4R/errata.md)
-* FreeBSD 3.3-RELEASE
-  * [FreeBSD 3.3-RELEASE 发行说明（1999 年 9 月）](3.3R/notes.md)
+* FreeBSD 3.3-RELEASE（1999 年 9 月）
+  * [FreeBSD 3.3-RELEASE 发行说明](3.3R/notes.md)
   * [FreeBSD 3.3-RELEASE 发行公告](3.3R/announce.md)
   * [FreeBSD 3.3-RELEASE 勘误](3.3R/errata.md)
-* FreeBSD 3.2-RELEASE
-  * [FreeBSD 3.2-RELEASE 发行说明（1999 年 5 月）](3.2R/notes.md)
+* FreeBSD 3.2-RELEASE（1999 年 5 月）
+  * [FreeBSD 3.2-RELEASE 发行说明](3.2R/notes.md)
   * [FreeBSD 3.2-RELEASE 发行公告](3.2R/announce.md)
   * [FreeBSD 3.2-RELEASE 勘误](3.2R/errata.md)
-* FreeBSD 3.1-RELEASE
-  * [FreeBSD 3.1-RELEASE 发行说明（1999 年 2 月）](3.1R/notes.md)
+* FreeBSD 3.1-RELEASE（1999 年 2 月）
+  * [FreeBSD 3.1-RELEASE 发行说明](3.1R/notes.md)
   * [FreeBSD 3.1-RELEASE 发行公告](3.1R/announce.md)
   * [FreeBSD 3.1-RELEASE 勘误](3.1R/errata.md)
-* FreeBSD 3.0-RELEASE
-  * [FreeBSD 3.0-RELEASE 发行说明（1998 年 10 月）](3.0R/notes.md)
+* FreeBSD 3.0-RELEASE（1998 年 10 月）
+  * [FreeBSD 3.0-RELEASE 发行说明](3.0R/notes.md)
   * [FreeBSD 3.0-RELEASE 发行公告](3.0R/announce.md)
   * [FreeBSD 3.0-RELEASE 勘误](3.0R/errata.md)
-* FreeBSD 2.2.8-RELEASE
-  * [FreeBSD 2.2.8-RELEASE 发行说明（1998 年 12 月）](2.2.8R/notes.md)
+* FreeBSD 2.2.8-RELEASE（1998 年 12 月）
+  * [FreeBSD 2.2.8-RELEASE 发行说明](2.2.8R/notes.md)
   * [FreeBSD 2.2.8-RELEASE 发行公告](2.2.8R/announce.md)
   * [FreeBSD 2.2.8-RELEASE 勘误](2.2.8R/errata.md)
-* FreeBSD 2.2.7-RELEASE
-  * [FreeBSD 2.2.7-RELEASE 发行说明（1998 年 7 月）](2.2.7R/notes.md)
+* FreeBSD 2.2.7-RELEASE（1998 年 7 月）
+  * [FreeBSD 2.2.7-RELEASE 发行说明](2.2.7R/notes.md)
   * [FreeBSD 2.2.7-RELEASE 发行公告](2.2.7R/announce.md)
   * [FreeBSD 2.2.7-RELEASE 勘误](2.2.7R/errata.md)
-* FreeBSD 2.2.6-RELEASE
-  * [FreeBSD 2.2.6-RELEASE 发行说明（1998 年 3 月）](2.2.6R/notes.md)
+* FreeBSD 2.2.6-RELEASE（1998 年 3 月）
+  * [FreeBSD 2.2.6-RELEASE 发行说明](2.2.6R/notes.md)
   * [FreeBSD 2.2.6-RELEASE 发行公告](2.2.6R/announce.md)
   * [FreeBSD 2.2.6-RELEASE 勘误](2.2.6R/errata.md)
-* FreeBSD 2.2.5-RELEASE
-  * [FreeBSD 2.2.5-RELEASE 发行说明（1997 年 10 月）](2.2.5R/notes.md)
+* FreeBSD 2.2.5-RELEASE（1997 年 10 月）
+  * [FreeBSD 2.2.5-RELEASE 发行说明](2.2.5R/notes.md)
   * [FreeBSD 2.2.5-RELEASE 发行公告](2.2.5R/announce.md)
   * [FreeBSD 2.2.5-RELEASE 勘误](2.2.5R/errata.md)
-* FreeBSD 2.2.2-RELEASE
-  * [FreeBSD 2.2.2-RELEASE 发行说明（1997 年 5 月）](2.2.2R/notes.md)
+* FreeBSD 2.2.2-RELEASE（1997 年 5 月）
+  * [FreeBSD 2.2.2-RELEASE 发行说明](2.2.2R/notes.md)
   * [FreeBSD 2.2.2-RELEASE 勘误](2.2.2R/errata.md)
-* FreeBSD 2.2.1-RELEASE
-  * [FreeBSD 2.2.1-RELEASE 发行说明（1997 年 4 月）](2.2.1R/notes.md)
-* FreeBSD 2.2-RELEASE
-  * [FreeBSD 2.2-RELEASE 发行说明（1997 年 3 月）](2.2R/notes.md)
+* FreeBSD 2.2.1-RELEASE（1997 年 4 月）
+  * [FreeBSD 2.2.1-RELEASE 发行说明](2.2.1R/notes.md)
+* FreeBSD 2.2-RELEASE（1997 年 3 月）
+  * [FreeBSD 2.2-RELEASE 发行说明](2.2R/notes.md)
   * [FreeBSD 2.2-RELEASE 发行公告](2.2R/announce.md)
   * [FreeBSD 2.2-RELEASE 介质变更公告](2.2R/install-media.md)
-* FreeBSD 2.1.7-RELEASE
-  * [FreeBSD 2.1.7-RELEASE 发行说明（1997 年 2 月）](2.1.7R/notes.md)
+* FreeBSD 2.1.7-RELEASE（1997 年 2 月）
+  * [FreeBSD 2.1.7-RELEASE 发行说明](2.1.7R/notes.md)
   * [FreeBSD 2.1.7-RELEASE 发行公告](2.1.7R/announce.md)
-* FreeBSD 2.1.6-RELEASE
-  * [FreeBSD 2.1.6-RELEASE 发行说明（1996 年 11 月）](2.1.6R/notes.md)
+* FreeBSD 2.1.6-RELEASE（1996 年 12 月）
+  * [FreeBSD 2.1.6-RELEASE 发行说明](2.1.6R/notes.md)
   * [FreeBSD 2.1.6-RELEASE 发行公告](2.1.6R/announce.md)
   * [FreeBSD 2.1.6-RELEASE 安全更新](2.1.6R/security.md)
-* FreeBSD 2.1.5-RELEASE
-  * [FreeBSD 2.1.5-RELEASE 发行说明（1996 年 7 月）](2.1.5R/notes.md)
+* FreeBSD 2.1.5-RELEASE（1996 年 7 月）
+  * [FreeBSD 2.1.5-RELEASE 发行说明](2.1.5R/notes.md)
   * [FreeBSD 2.1.5-RELEASE 发行公告](2.1.5R/announce.md)
-* FreeBSD 2.1-RELEASE
-  * [FreeBSD 2.1-RELEASE 发行说明（1995 年 11 月）](2.1R/notes.md)
+* FreeBSD 2.1-RELEASE（1995 年 11 月）
+  * [FreeBSD 2.1-RELEASE 发行说明](2.1R/notes.md)
   * [FreeBSD 2.1-RELEASE 发行公告](2.1R/announce.md)
-* FreeBSD 2.0.5-ALPHA
-  * [FreeBSD 2.0.5-ALPHA 发行说明（1995 年 6 月）](2.0.5R/notes.md)
+* FreeBSD 2.0.5-ALPHA（1995 年 6 月）
+  * [FreeBSD 2.0.5-ALPHA 发行说明](2.0.5R/notes.md)
   * [FreeBSD 2.0.5-ALPHA 发行公告](2.0.5R/announce.md)
-* FreeBSD 2.0-RELEASE
-  * [FreeBSD 2.0-RELEASE 发行说明（1994 年 11 月）](2.0/notes.md)
+* FreeBSD 2.0-RELEASE（1994 年 11 月）
+  * [FreeBSD 2.0-RELEASE 发行说明](2.0/notes.md)
   * [FreeBSD 2.0-RELEASE 发行公告](2.0/announce.md)
   * [FreeBSD 2.0-RELEASE 贡献者名单](2.0/credits.md)
   * [FreeBSD 2.0-RELEASE 安装指南](2.0/install.md)
-* FreeBSD 1.1.5.1-RELEASE
-  * [FreeBSD 1.1.5.1-RELEASE 发行说明（1994 年 7 月）](1.1.5.1/relnotes.md)
-* FreeBSD 1.1.5-RELEASE
+* FreeBSD 1.1.5.1-RELEASE（1994 年 7 月）
+  * [FreeBSD 1.1.5.1-RELEASE 发行说明](1.1.5.1/relnotes.md)
+* FreeBSD 1.1.5-RELEASE（1994 年 7 月）
   * [FreeBSD 1.1.5-RELEASE 发行说明](1.1.5/relnotes.md)
-* FreeBSD 1.1-RELEASE
-  * [FreeBSD 1.1-RELEASE 发行说明（1994 年 5 月）](1.1/relnotes.md)
-* FreeBSD 1.0-RELEASE
+* FreeBSD 1.1-RELEASE（1994 年 5 月）
+  * [FreeBSD 1.1-RELEASE 发行说明](1.1/relnotes.md)
+* FreeBSD 1.0-RELEASE（1993 年 11 月）
   * [FreeBSD 1.0-RELEASE 发行公告](1.0/announce.md)

@@ -1,4 +1,4 @@
-# FreeBSD 2.2.5-RELEASE 发行说明（1997 年 10 月）
+# FreeBSD 2.2.5-RELEASE 发行说明
 
 **发行说明**
 

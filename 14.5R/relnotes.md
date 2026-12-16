@@ -1,4 +1,4 @@
-# FreeBSD 14.5-RELEASE 发行说明（2026 年 9 月 8 日）
+# FreeBSD 14.5-RELEASE 发行说明
 
 - 原文地址：[FreeBSD 14.5-RELEASE Release Notes](https://www.freebsd.org/releases/14.5R/relnotes/)
 

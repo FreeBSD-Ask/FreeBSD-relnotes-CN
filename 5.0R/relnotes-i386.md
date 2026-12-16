@@ -1,4 +1,4 @@
-# FreeBSD 5.0-RELEASE i386 发行说明（2003 年 1 月 14 日）
+# FreeBSD 5.0-RELEASE i386 发行说明
 
 **FreeBSD 项目**
 

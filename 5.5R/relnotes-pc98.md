@@ -1,4 +1,4 @@
-# FreeBSD 5.5-RELEASE pc98 发行说明（2006 年 5 月 25 日）
+# FreeBSD 5.5-RELEASE pc98 发行说明
 
 原文链接：[FreeBSD/pc98 5.5-RELEASE Release Notes](https://www.freebsd.org/releases/5.5R/relnotes-pc98/)
 

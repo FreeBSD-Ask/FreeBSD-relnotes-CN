@@ -1,4 +1,4 @@
-# FreeBSD 14.3-RELEASE 发行说明（2025 年 6 月 10 日）
+# FreeBSD 14.3-RELEASE 发行说明
 
 - 原文地址：[FreeBSD 14.3-RELEASE Release Notes](https://www.freebsd.org/releases/14.3R/relnotes/)
 

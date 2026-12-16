@@ -1,4 +1,4 @@
-# FreeBSD 10.2-RELEASE 发行说明（2015 年 8 月 13 日）
+# FreeBSD 10.2-RELEASE 发行说明
 
 ## 摘要
 

@@ -1,4 +1,4 @@
-# FreeBSD 12.2-RELEASE 发行说明（2020 年 10 月 27 日）
+# FreeBSD 12.2-RELEASE 发行说明
 
 ## 摘要
 

@@ -1,4 +1,4 @@
-# FreeBSD 7.4-RELEASE 发行说明（2011 年 2 月 24 日）
+# FreeBSD 7.4-RELEASE 发行说明
 
 **FreeBSD 项目**
 

@@ -1,4 +1,4 @@
-# FreeBSD 13.3-RELEASE 发行说明（2024 年 5 月 5 日）
+# FreeBSD 13.3-RELEASE 发行说明
 
 ## 摘要
 

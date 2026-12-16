@@ -1,4 +1,4 @@
-# FreeBSD 5.2.1-RELEASE amd64 发行说明（2004 年 2 月 25 日）
+# FreeBSD 5.2.1-RELEASE amd64 发行说明
 
 - 原文链接：[FreeBSD/amd64 5.2.1-RELEASE Release Notes](https://www.freebsd.org/releases/5.2.1R/relnotes-amd64/)
 

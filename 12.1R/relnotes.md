@@ -1,4 +1,4 @@
-# FreeBSD 12.1-RELEASE 发行说明（2019 年 11 月 4 日）
+# FreeBSD 12.1-RELEASE 发行说明
 
 ## 摘要
 

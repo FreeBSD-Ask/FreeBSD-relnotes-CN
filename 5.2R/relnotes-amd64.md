@@ -1,4 +1,4 @@
-# FreeBSD 5.2-RELEASE amd64 发行说明（2004 年 1 月 9 日）
+# FreeBSD 5.2-RELEASE amd64 发行说明
 
 **FreeBSD 项目**
 

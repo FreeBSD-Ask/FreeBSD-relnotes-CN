@@ -1,4 +1,4 @@
-# FreeBSD 13.5-RELEASE 发行说明（2025 年 3 月 11 日）
+# FreeBSD 13.5-RELEASE 发行说明
 
 - 原文链接：[FreeBSD 13.5-RELEASE Release Notes](https://www.freebsd.org/releases/13.5R/relnotes/)
 

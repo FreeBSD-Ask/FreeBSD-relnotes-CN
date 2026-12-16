@@ -1,4 +1,4 @@
-# FreeBSD 6.1-RELEASE ia64 发行说明（2006 年 5 月 8 日）
+# FreeBSD 6.1-RELEASE ia64 发行说明
 
 **FreeBSD 项目**
 

@@ -1,4 +1,4 @@
-# FreeBSD 11.1-RELEASE 发行说明（2017 年 7 月 26 日）
+# FreeBSD 11.1-RELEASE 发行说明
 
 - 原文链接：[FreeBSD 11.1-RELEASE Release Notes](https://www.freebsd.org/releases/11.1R/relnotes/)
 

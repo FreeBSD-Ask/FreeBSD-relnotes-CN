@@ -1,4 +1,4 @@
-# FreeBSD 8.4-RELEASE 发行说明（2013 年 6 月 7 日）
+# FreeBSD 8.4-RELEASE 发行说明
 
 - [发行说明](https://www.freebsd.org/releases/8.4R/relnotes-detailed/)
 - [硬件兼容列表](https://www.freebsd.org/releases/8.4R/hardware/)
