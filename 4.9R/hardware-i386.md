@@ -67,7 +67,7 @@ Adaptec SCSI 控制器
 - Adaptec 174x 系列 EISA SCSI 控制器，支持标准和增强模式（[aha(4)](https://man.freebsd.org/cgi/man.cgi?query=aha&sektion=4&format=html) 和 [ahb(4)](https://man.freebsd.org/cgi/man.cgi?query=ahb&sektion=4&format=html) 驱动）
 - Adaptec 274x 系列 EISA SCSI 控制器，包括窄带和宽带变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
 - Adaptec 284x 系列 VLB SCSI 控制器，包括窄带和宽带变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
-- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x series PCI SCSI controllers, including Narrow/Wide/Twin/Ultra/Ultra2 variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
+- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x 系列 PCI SCSI 控制器，包括 Narrow/Wide/Twin/Ultra/Ultra2 变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
 - 板载 Adaptec AIC7770、AIC7850、AIC7860、AIC7870、AIC7880 和 AIC789x SCSI 控制器（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
 - Adaptec 1510 系列 ISA SCSI 控制器（不适用于可引导设备）
 - Adaptec 152x series ISA SCSI controllers ([aha(4)](https://man.freebsd.org/cgi/man.cgi?query=aha&sektion=4&format=html) driver)
@@ -209,7 +209,7 @@ AMI MegaRAID Express 和 Enterprise 系列 RAID 控制器（[amr(4)](https://man
 LSI/SymBios（原 NCR）53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，无论集成在主板上还是插卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -244,10 +244,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - Qlogic 12160 Ultra3 LVD controllers
 - Qlogic 2100 and Qlogic 2200 Fibre Channel SCSI controllers
 - Qlogic 2300 和 Qlogic 2312 2-Gigabit 光纤通道 SCSI 控制器
-- Performance Technology SBS440 ISP1000 variants
-- Performance Technology SBS450 ISP1040 variants
-- Performance Technology SBS470 ISP2100 variants
-- Antares Microsystems P-0033 ISP2100 variants
+- Performance Technology SBS440 ISP1000 变体
+- Performance Technology SBS450 ISP1040 变体
+- Performance Technology SBS470 ISP2100 变体
+- Antares Microsystems P-0033 ISP2100 变体
 
 处于 1542 仿真模式的 DTC 3290 EISA SCSI 控制器。
 
@@ -300,7 +300,7 @@ Promise SuperTrak ATA RAID 控制器（[pst(4)](https://man.freebsd.org/cgi/man.
 目前支持以下 CD-ROM 类型系统：
 
 - SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
-- Sony proprietary interface (all models) ([scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html))
+- Sony 专有接口（所有型号）（[scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html)）
 - ATAPI IDE interface ([acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html))
 
 以下驱动在旧 SCSI 子系统中受支持，但在 [cam(4)](https://man.freebsd.org/cgi/man.cgi?query=cam&sektion=4&format=html) SCSI 子系统中尚不受支持：
@@ -315,7 +315,7 @@ Promise SuperTrak ATA RAID 控制器（[pst(4)](https://man.freebsd.org/cgi/man.
 
 以下设备无人维护：
 
-- Mitsumi proprietary CD-ROM interface (all models) ([mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html))
+- Mitsumi 专有 CD-ROM 接口（所有型号）（[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)）
 
 ### 3.2 以太网接口
 
@@ -605,7 +605,7 @@ Conexant LANfinity RS7112（MiniPCI）（[dc(4)](https://man.freebsd.org/cgi/man
 - Intel Pro/100 VE Desktop Adapter
 - Intel Pro/100 M Desktop Adapter
 - Intel Pro/100 S Desktop, Server and Dual-Port Server Adapters
-- On-board Ethernet NICs on many Intel motherboards.
+- 许多 Intel 主板上的板载以太网网卡。
 
 基于 Intel 82595 的以太网 NIC（[ex(4)](https://man.freebsd.org/cgi/man.cgi?query=ex&sektion=4&format=html) 驱动）
 
@@ -640,10 +640,10 @@ Conexant LANfinity RS7112（MiniPCI）（[dc(4)](https://man.freebsd.org/cgi/man
 - 3C450-TX HomeConnect adapter
 - 3c980/3c980B Fast Etherlink XL server adapter
 - 3cSOHO100-TX OfficeConnect adapter
-- Dell Optiplex GX1 on-board 3C918
+- Dell Optiplex GX1 板载 3C918
 - Dell On-board 3C920
-- Dell Precision on-board 3C905B
-- Dell Latitude laptop docking station embedded 3C905-TX
+- Dell Precision 板载 3C905B
+- Dell Latitude 笔记本坞站内置的 3C905-TX
 
 3Com 3C59X 系列 NIC（[vx(4)](https://man.freebsd.org/cgi/man.cgi?query=vx&sektion=4&format=html) 驱动）
 
@@ -732,7 +732,7 @@ FreeBSD 中的 ATM 支持支持以下信令协议：
 - RFC 1483，“Multiprotocol Encapsulation over ATM Adaptation Layer 5”
 - RFC 1577，“Classical IP and ARP over ATM”
 - RFC 1626，“Default IP MTU for use over ATM AAL5”
-- RFC 1755，“ATM Signaling Support for IP over ATM”
+- RFC 1755《ATM Signaling Support for IP over ATM》
 - RFC 2225，“Classical IP and ARP over ATM”
 - RFC 2334，“Server Cache Synchronization Protocol (SCSP)”
 - Internet Draft `draft-ietf-ion-scsp-atmarp-00.txt`, “A Distributed ATMARP Service Using SCSP”
@@ -1134,7 +1134,7 @@ USB 主机控制器（PCI）
 
 存储（[umass(4)](https://man.freebsd.org/cgi/man.cgi?query=umass&sektion=4&format=html) 驱动）
 
-- Iomega USB Zip 100Mb (primitive support still)
+- Iomega USB Zip 100Mb（仍为初步支持）
 - Matshita CF-VFDU03 floppy drive
 - Microtech USB-SCSI-HD 50 USB to SCSI cable
 - Panasonic floppy drive
@@ -1195,14 +1195,14 @@ GPB 和 Transputer 驱动
 键盘包括：
 
 - AT-style keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
-- PS/2 keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
+- PS/2 键盘（[atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) 驱动）
 - USB keyboards （具体型号列在介绍 [USB 设备](https://www.freebsd.org/releases/4.9R/hardware-i386.html#USB)的一节中）
 
 Loran-C 接收器（Dave Mills 实验硬件，loran 驱动）。
 
 指针设备包括：
 
-- Bus mice and compatible devices ([mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) driver)
+- 总线鼠标及兼容设备（[mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) 驱动）
 - PS/2 mice and compatible devices ([psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) driver)
 - 串行鼠标及兼容设备
 - USB mice （具体型号列在介绍 [USB 设备](https://www.freebsd.org/releases/4.9R/hardware-i386.html#USB)的一节中）

@@ -347,7 +347,7 @@ DEC3000 可分为 DEC3000/500 级和 DEC3000/300 级。DEC3000/500 级是早期�
 - Bcache / L2 cache: varying sizes, 512 kB to 2 Mbyte
 - 内置的 10 Mbit 以太网，基于 Lance 7990 芯片，带 AUI 与 UTP
 - 基于 NCR53C94 或 NCR53CF94-2 芯片的 1 条或 2 条 SCSI 总线
-- 2 serial ports based on Zilog 8530 (one usable as a serial console)
+- 2 个基于 Zilog 8530 的串行端口（其中一个可用作串行控制台）
 - 嵌入式 ISDN 接口
 - 板载 8 位声音
 - 板载 8 位图形，或通过 TC 卡提供（视型号而定）
@@ -444,7 +444,7 @@ AlphaPC64 的 IDE 接口无法从 SRM 控制台启动。启用它需要在内核
 
 EB164 是较新的评估板设计，基于 21164A CPU。此设计已被用于“衍生”出多种变体，其中一些为 OEM 制造商/组装厂所用。Samsung 自己做了一款 PC164LX，只有 32 位 PCI，而 Digital 的版本有 64 位 PCI。
 
-- 21164A, multiple speed variants [EB164, PC164, PC164LX]
+- 21164A，多种速度变体 [EB164, PC164, PC164LX]
 - 21164PC [only on PC164SX]
 - 21171（Alcor）芯片组 [EB164]
   21172（Alcor2）芯片组 [PC164]
@@ -454,7 +454,7 @@ EB164 是较新的评估板设计，基于 21164A CPU。此设计已被用于“
 - 内存：
   - PS/2 式 SIMM，以 4 条或 8 条为一组
   - 36 bit, Fast Page Mode, uses ECC, [EB164 / PC164]
-  - SDRAM DIMMs in sets of 2, uses ECC [PC164SX / PC164LX]
+  - SDRAM DIMM，每 2 条一组，带 ECC [PC164SX / PC164LX]
 - 2 16550A serial ports
 - PS/2 式键盘和鼠标
 - floppy controller
@@ -523,7 +523,7 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端 PCI 工作站。
 - 嵌入式基于 21040 的以太网（200 与 250 系列）
 - 嵌入式 Symbios 53c810 Fast SCSI-2 芯片
 - Intel 82378IB (“Saturn”) PCI-ISA bridge chip
-- graphics is embedded TGA or PCI VGA (model dependent)
+- 显卡为嵌入式 TGA 或 PCI VGA（视型号而定）
 - 16 bit sound (on 200 & 250 series)
 系统使用带奇偶校验的内存 SIMM，但不需要 36 位宽的 SIMM。33 位宽的 SIMM 就足够，36 位 SIMM 也可以接受。EDO 或 32 位 SIMM 无法工作。支持 4、8、16、32 和 64 Mbyte 的 SIMM。
 据报告，只要你内核配置文件中有以下行，AS200 和 AS250 的声音硬件就能正常工作：
@@ -692,7 +692,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
   - 2 DIMM slots for DS10L; 1GB max memory
 - DIMM 成对安装（2 条一组）
 - 21271 Core Logic chipset (“Tsunami”)
-- 2 on-board 21143 Fast Ethernet controllers
+- 2 个板载 21143 快速以太网控制器
 - AcerLabs M5237 (Aladdin-V) USB controller (disabled)
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
@@ -1034,7 +1034,7 @@ UP1000 是基于 21264a CPU（本身位于 Slot B 模块中）的 ATX 主板。�
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
-- 2 embedded Ultra DMA33 IDE interface
+- 2 个嵌入式 Ultra DMA33 IDE 接口
 - 2 USB ports
 - 扩展：
   - 4 32 bit PCI slots
@@ -1069,7 +1069,7 @@ UP1100 是基于 600 MHz 21264a CPU 的 ATX 主板。它通常装在 ATX 塔式�
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
-- 2 embedded Ultra DMA66 IDE interface
+- 2 个嵌入式 Ultra DMA66 IDE 接口
 - 2 USB port
 - 扩展：3 个 32 位 PCI 插槽和 1 个 AGP2x 插槽
 SRM 控制台代码是 UP1100 的标准配置。SRM 位于 2Mbytes 的 Flash ROM 中。
@@ -1221,8 +1221,8 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - VIA 82C586 ATA33, 82C596 ATA66, 82C686a ATA66, 82C686b ATA100
 - VIA 8233, 8235 ATA133
 Adaptec SCSI 控制器
-- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x series PCI SCSI controllers, including Narrow/Wide/Twin/Ultra/Ultra2 variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
-- Adaptec AIC7770, AIC7850, AIC7860, AIC7870, AIC7880, and AIC789x on-board SCSI controllers ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
+- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x 系列 PCI SCSI 控制器，包括 Narrow/Wide/Twin/Ultra/Ultra2 变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
+- Adaptec AIC7770、AIC7850、AIC7860、AIC7870、AIC7880 和 AIC789x 板载 SCSI 控制器（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
 AMI MegaRAID Express 和 Enterprise 系列 RAID 控制器（[amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动程序）
 - MegaRAID Series 418
 - MegaRAID Enterprise 1200 (Series 428)
@@ -1261,7 +1261,7 @@ Mylex DAC960 和 DAC1100 RAID 控制器，配备 2.x、3.x、4.x 和 5.x 固件�
 LSI/SymBios（原 NCR）53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，可位于主板上或附加卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动程序）
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -1275,10 +1275,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - Qlogic 12160 Ultra3 LVD controllers
 - Qlogic 2100 and Qlogic 2200 Fibre Channel SCSI controllers
 - Qlogic 2300 and Qlogic 2312 2-Gigabit Fibre Channel SCSI controllers
-- Performance Technology SBS440 ISP1000 variants
-- Performance Technology SBS450 ISP1040 variants
-- Performance Technology SBS470 ISP2100 variants
-- Antares Microsystems P-0033 ISP2100 variants
+- Performance Technology SBS440 ISP1000 变体
+- Performance Technology SBS450 ISP1040 变体
+- Performance Technology SBS470 ISP2100 变体
+- Antares Microsystems P-0033 ISP2100 变体
 LSI Logic Fusion/MP 架构光纤通道控制器（mpt 驱动程序）
 - LSI FC909, FC929
 - LSI 53c1020, 53c1030
@@ -1406,10 +1406,10 @@ Davicom DM9009、DM9100 和 DM9102 PCI 快速以太网网卡（[dc(4)](https://m
 - 3C450-TX HomeConnect adapter
 - 3c980/3c980B Fast Etherlink XL server adapter
 - 3cSOHO100-TX OfficeConnect adapter
-- Dell Optiplex GX1 on-board 3C918
+- Dell Optiplex GX1 板载 3C918
 - Dell On-board 3C920
-- Dell Precision on-board 3C905B
-- Dell Latitude laptop docking station embedded 3C905-TX
+- Dell Precision 板载 3C905B
+- Dell Latitude 笔记本坞站内置的 3C905-TX
 基于 3Com 3XP Typhoon/Sidewinder（3CR990）芯片组的以太网和快速以太网网卡（[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) 驱动程序）
 - 3Com 3CR990-TX-95
 - 3Com 3CR990-TX-97

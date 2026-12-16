@@ -542,7 +542,7 @@ cpu EV4
 
 EB164 是较新设计的评估板，基于 21164A CPU。此设计被用来“衍生”出多个变体，其中一些被 OEM 厂商/组装厂采用。三星自己做了 PC164LX，它只有 32 位 PCI，而 Digital 的版本有 64 位 PCI。
 
-- 21164A, multiple speed variants [EB164, PC164, PC164LX]
+- 21164A，多种速度变体 [EB164, PC164, PC164LX]
 - 21164PC [only on PC164SX]
 - 21171（Alcor）芯片组 [EB164]
   21172（Alcor2）芯片组 [PC164]
@@ -1541,7 +1541,7 @@ Mylex DAC960 和 DAC1100 RAID 控制器，带 2.x、3.x、4.x 和 5.x 固件（[
 LSI/SymBios（原 NCR）53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，无论板载于主板还是附加板卡（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR 卡（全部）
@@ -1557,10 +1557,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - Qlogic 12160 Ultra3 LVD 控制器
 - Qlogic 2100 和 Qlogic 2200 光纤通道 SCSI 控制器
 - Qlogic 2300 和 Qlogic 2312 2-Gigabit 光纤通道 SCSI 控制器
-- Performance Technology SBS440 ISP1000 variants
-- Performance Technology SBS450 ISP1040 variants
-- Performance Technology SBS470 ISP2100 variants
-- Antares Microsystems P-0033 ISP2100 variants
+- Performance Technology SBS440 ISP1000 变体
+- Performance Technology SBS450 ISP1040 变体
+- Performance Technology SBS470 ISP2100 变体
+- Antares Microsystems P-0033 ISP2100 变体
 
 LSI Logic Fusion/MP 架构光纤通道控制器（mpt 驱动）
 
@@ -1737,7 +1737,7 @@ Davicom DM9009、DM9100 和 DM9102 PCI 快速以太网 NIC（[dc(4)](https://man
 - Dell Optiplex GX1 板载 3C918
 - Dell 板载 3C920
 - Dell Precision 板载 3C905B
-- Dell Latitude laptop docking station embedded 3C905-TX
+- Dell Latitude 笔记本坞站内置的 3C905-TX
 
 基于 3Com 3XP Typhoon/Sidewinder（3CR990）芯片组的以太网和快速以太网 NIC（[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) 驱动）
 

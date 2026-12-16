@@ -209,7 +209,7 @@ Mylex PCI 转 SCSI RAID 控制器，带 6.x 固件（[mly(4)](https://man.freebs
 LSI/SymBios（原 NCR）53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，无论板载于主板还是附加板卡（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR 卡（全部）
@@ -244,10 +244,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - Qlogic 12160 Ultra3 LVD 控制器
 - Qlogic 2100 和 Qlogic 2200 光纤通道 SCSI 控制器
 - Qlogic 2300 和 Qlogic 2312 2-Gigabit 光纤通道 SCSI 控制器
-- Performance Technology SBS440 ISP1000 variants
-- Performance Technology SBS450 ISP1040 variants
-- Performance Technology SBS470 ISP2100 variants
-- Antares Microsystems P-0033 ISP2100 variants
+- Performance Technology SBS440 ISP1000 变体
+- Performance Technology SBS450 ISP1040 变体
+- Performance Technology SBS470 ISP2100 变体
+- Antares Microsystems P-0033 ISP2100 变体
 
 DTC 3290 EISA SCSI 控制器，1542 仿真模式。
 
@@ -644,7 +644,7 @@ Conexant LANfinity RS7112（MiniPCI）（[dc(4)](https://man.freebsd.org/cgi/man
 - Dell Optiplex GX1 板载 3C918
 - Dell 板载 3C920
 - Dell Precision 板载 3C905B
-- Dell Latitude laptop docking station embedded 3C905-TX
+- Dell Latitude 笔记本坞站内置的 3C905-TX
 
 3Com 3C59X 系列 NIC（[vx(4)](https://man.freebsd.org/cgi/man.cgi?query=vx&sektion=4&format=html) 驱动）
 
@@ -733,7 +733,7 @@ FreeBSD 中的 ATM 支持支持以下信令协议：
 - RFC 1483，“Multiprotocol Encapsulation over ATM Adaptation Layer 5”
 - RFC 1577，“Classical IP and ARP over ATM”
 - RFC 1626，“Default IP MTU for use over ATM AAL5”
-- RFC 1755，“ATM Signaling Support for IP over ATM”
+- RFC 1755《ATM Signaling Support for IP over ATM》
 - RFC 2225，“Classical IP and ARP over ATM”
 - RFC 2334，“Server Cache Synchronization Protocol (SCSP)”
 - Internet Draft `draft-ietf-ion-scsp-atmarp-00.txt`, “A Distributed ATMARP Service Using SCSP”

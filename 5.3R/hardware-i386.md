@@ -309,7 +309,7 @@ IDE/ATA 控制器（**ata(4)** 驱动程序）
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要固件版本（2.x、3.x、4.x 和 5.x），但始终建议升级到控制器可用的最新固件。未列出的兼容 Mylex 控制器应该可以工作，但尚未经过验证。
 
@@ -401,7 +401,7 @@ IDE/ATA 控制器（**ata(4)** 驱动程序）
 **sym(4)** 支持的 SCSI 控制器可以内置于主板，或位于以下附加板之一：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - I-O DATA SC-UPCI (PC-98)
@@ -684,7 +684,7 @@ Promise SuperTrak ATA RAID 控制器（**pst(4)** 驱动程序）
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 - Socket LP-E
 - Surecom EtherPerfect EP-427
 - Surecom NE-34
@@ -1015,7 +1015,7 @@ Promise SuperTrak ATA RAID 控制器（**pst(4)** 驱动程序）
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, and 3c920B-EMB embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX 和 3c920B-EMB 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都有内置的专用调制解调器。**xl(4)** 驱动程序和其他任何驱动程序都不支持此调制解调器。
 
@@ -1069,9 +1069,9 @@ Promise SuperTrak ATA RAID 控制器（**pst(4)** 驱动程序）
 - Dell PowerEdge 2550 integrated BCM5700 NIC (10/100/1000baseTX)
 - Dell PowerEdge 2650 integrated BCM5703 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1674,7 +1674,7 @@ Connectix QuickCam
 - IBM ThinkPad USB Portable CD-ROM Drive (P/N 33L5151)
 - I-O DATA USB x6 CD-RW Drive CDRW-i64/USB (CDROM only)
 - I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM Drive DVR-iUH2 (CDROM, DVD-RAM only)
-- Iomega USB Zip 100Mb (primitive support still)
+- Iomega USB Zip 100Mb（仍为初步支持）
 - Iomega Zip750 USB2.0 Drive
 - Keian USB1.1/2.0 3.5-inch HDD Case KU350A
 - Kurouto Shikou USB 2.5-inch HDD Case GAWAP2.5PS-USB2.0

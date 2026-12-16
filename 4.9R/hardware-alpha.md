@@ -1510,7 +1510,7 @@ Mylex DAC960 和 DAC1100 RAID 控制器，带 2.x、3.x、4.x 和 5.x 固件（[
 LSI/SymBios（原 NCR）53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，无论集成在主板上还是插卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -1526,10 +1526,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - Qlogic 12160 Ultra3 LVD controllers
 - Qlogic 2100 and Qlogic 2200 Fibre Channel SCSI controllers
 - Qlogic 2300 和 Qlogic 2312 2-Gigabit 光纤通道 SCSI 控制器
-- Performance Technology SBS440 ISP1000 variants
-- Performance Technology SBS450 ISP1040 variants
-- Performance Technology SBS470 ISP2100 variants
-- Antares Microsystems P-0033 ISP2100 variants
+- Performance Technology SBS440 ISP1000 变体
+- Performance Technology SBS450 ISP1040 变体
+- Performance Technology SBS470 ISP2100 变体
+- Antares Microsystems P-0033 ISP2100 变体
 
 基于 LSI Logic Fusion/MP 架构的光纤通道控制器（mpt 驱动）
 
@@ -1694,7 +1694,7 @@ Davicom DM9009、DM9100 和 DM9102 PCI 快速以太网 NIC（[dc(4)](https://man
 - Intel Pro/100 VE Desktop Adapter
 - Intel Pro/100 M Desktop Adapter
 - Intel Pro/100 S Desktop, Server and Dual-Port Server Adapters
-- On-board Ethernet NICs on many Intel motherboards.
+- 许多 Intel 主板上的板载以太网网卡。
 
 基于 3Com Etherlink XL 的 NIC（[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动）
 
@@ -1703,10 +1703,10 @@ Davicom DM9009、DM9100 和 DM9102 PCI 快速以太网 NIC（[dc(4)](https://man
 - 3C450-TX HomeConnect adapter
 - 3c980/3c980B Fast Etherlink XL server adapter
 - 3cSOHO100-TX OfficeConnect adapter
-- Dell Optiplex GX1 on-board 3C918
+- Dell Optiplex GX1 板载 3C918
 - Dell On-board 3C920
-- Dell Precision on-board 3C905B
-- Dell Latitude laptop docking station embedded 3C905-TX
+- Dell Precision 板载 3C905B
+- Dell Latitude 笔记本坞站内置的 3C905-TX
 
 基于 3Com 3XP Typhoon/Sidewinder（3CR990）芯片组的以太网和快速以太网 NIC（[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) 驱动）
 

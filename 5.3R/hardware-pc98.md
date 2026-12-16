@@ -1353,7 +1353,7 @@ PCCARD 主控制器（[ng_bt3c(4)](http://www.freebsd.org/cgi/man.cgi?query=ng_b
 
 ### 3.15 其他
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0（gsm900/dcs1800 HSCSD 终端）
