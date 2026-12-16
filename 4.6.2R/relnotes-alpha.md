@@ -10,27 +10,6 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/relnotes/common/new.sgml,v 1.22.2.249.
 
 FreeBSD 4.6.2-RELEASE 的发行说明汇总了自 4.5-RELEASE 以来对 FreeBSD 基本系统所做的变更。文中列出了内核与用户空间的变更，以及自上次发行以来发布的基本系统相关安全公告。文中还给出了一些关于升级的简要说明。
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN13)
-- [2 新增内容](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN23)
-  - [2.1 内核变更](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#KERNEL)
-    - [2.1.1 处理器和主板支持](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN54)
-    - [2.1.2 引导加载程序](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN60)
-    - [2.1.3 网络接口支持](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN65)
-    - [2.1.4 网络协议](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN128)
-    - [2.1.5 磁盘与存储](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN145)
-    - [2.1.6 文件系统](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN171)
-    - [2.1.7 PCCARD 支持](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN174)
-    - [2.1.8 多媒体支持](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN177)
-    - [2.1.9 贡献的软件](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN186)
-  - [2.2 安全公告](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#SECURITY)
-  - [2.3 用户空间变更](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#USERLAND)
-    - [2.3.1 贡献的软件](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN537)
-    - [2.3.2 Ports/软件包集合](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN625)
-  - [2.4 发行工程与集成](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN632)
-- [3 从 FreeBSD 早期版本升级](https://www.freebsd.org/releases/4.6.2R/relnotes-alpha.html#AEN645)
-
 ## 1 引言
 
 本文档包含 Alpha/AXP 硬件平台上 FreeBSD 4.6.2-RELEASE 的发行说明。其中描述了自 4.5-RELEASE 以来新增（或变更）的 FreeBSD 功能，也给出了一些从早期 FreeBSD 版本升级的说明。

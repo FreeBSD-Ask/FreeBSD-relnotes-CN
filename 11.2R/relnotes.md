@@ -6,37 +6,6 @@
 
 FreeBSD 11.2-RELEASE 的发行说明概要介绍了 11.2-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重大变更。此外还简要说明了升级相关事宜。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/11.2R/relnotes.html#intro)
-- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.2R/relnotes.html#upgrade)
-- [安全与勘误](https://www.freebsd.org/releases/11.2R/relnotes.html#security-errata)
-  - [安全公告](https://www.freebsd.org/releases/11.2R/relnotes.html#security)
-  - [勘误通知](https://www.freebsd.org/releases/11.2R/relnotes.html#errata)
-- [用户空间](https://www.freebsd.org/releases/11.2R/relnotes.html#userland)
-  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.2R/relnotes.html#userland-programs)
-  - [第三方软件](https://www.freebsd.org/releases/11.2R/relnotes.html#userland-contrib)
-  - [安装和配置工具](https://www.freebsd.org/releases/11.2R/relnotes.html#userland-installer)
-- [内核](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel)
-  - [内核通用变更](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-general)
-  - [内核缺陷修复](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-bugfix)
-  - [内核配置](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-config)
-  - [系统调优与控制](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-sysctl)
-- [设备和驱动](https://www.freebsd.org/releases/11.2R/relnotes.html#drivers)
-  - [设备驱动](https://www.freebsd.org/releases/11.2R/relnotes.html#drivers-device)
-- [硬件支持](https://www.freebsd.org/releases/11.2R/relnotes.html#hardware)
-  - [虚拟化支持](https://www.freebsd.org/releases/11.2R/relnotes.html#hardware-virtualization)
-- [存储](https://www.freebsd.org/releases/11.2R/relnotes.html#storage)
-  - [geom(4)](https://www.freebsd.org/releases/11.2R/relnotes.html#storage-geom)
-- [引导相关变更](https://www.freebsd.org/releases/11.2R/relnotes.html#boot)
-  - [引导加载器变更](https://www.freebsd.org/releases/11.2R/relnotes.html#boot-loader)
-- [网络](https://www.freebsd.org/releases/11.2R/relnotes.html#network)
-  - [通用网络变更](https://www.freebsd.org/releases/11.2R/relnotes.html#network-general)
-- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/11.2R/relnotes.html#ports)
-  - [软件包管理变更](https://www.freebsd.org/releases/11.2R/relnotes.html#ports-packages)
-- [发布工程与集成](https://www.freebsd.org/releases/11.2R/relnotes.html#releng)
-  - [集成变更](https://www.freebsd.org/releases/11.2R/relnotes.html#releng-changes)
-
 ## 引言
 
 本文档包含 FreeBSD 11.2-RELEASE 的发行说明。它介绍了 FreeBSD 最近新增、变更或删除的功能，还提供了一些从旧版本 FreeBSD 升级的说明。

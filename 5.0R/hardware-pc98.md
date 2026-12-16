@@ -4,27 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#INTRO)
-- [2 支持的系统](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#SUPPORT-SYS)
-- [3 支持的设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN26)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#ETHERNET)
-  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1520)
-  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1530)
-  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1572)
-  - [3.6 其他网络设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1700)
-  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1721)
-  - [3.8 串行接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1785)
-  - [3.9 音频设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1945)
-  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN2071)
-  - [3.11 USB 设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#USB)
-  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#FIREWIRE)
-  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#BLUETOOTH)
-  - [3.14 加密加速器](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN2370)
-  - [3.15 其他](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN2395)
-
 ## 1 引言
 
 本文档包含 NEC PC-98x1 硬件平台上 FreeBSD 5.0-RELEASE 的硬件兼容说明（也称为 FreeBSD/pc98 5.0-RELEASE）。它列出了已知可在该平台上工作的设备，以及一些引导时内核定制的说明，这些说明在尝试为新设备配置支持时可能有用。

@@ -4,27 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#PROC)
-- [3 支持的设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN35)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#ETHERNET)
-  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN756)
-  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN766)
-  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN785)
-  - [3.6 其他网络](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN811)
-  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN834)
-  - [3.8 串行接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN898)
-  - [3.9 音频设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1071)
-  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1193)
-  - [3.11 USB 设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#USB)
-  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#FIREWIRE)
-  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#BLUETOOTH)
-  - [3.14 加密加速器](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1421)
-  - [3.15 其他](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1439)
-
 ## 1 引言
 
 本文档包含 FreeBSD 5.2-RELEASE 在 AMD64 硬件平台（也称为 FreeBSD/amd64 5.2-RELEASE）上的硬件兼容说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。

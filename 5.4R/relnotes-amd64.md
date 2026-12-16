@@ -24,42 +24,6 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc 在美
 
 FreeBSD 5.4-RELEASE 的发行说明包含自 5.3-RELEASE 以来对 FreeBSD 基本系统所作变更的摘要。本文档列出了自上次发行以来发布的适用安全公告，以及对 FreeBSD 内核和用户空间的重大变更。还提供了一些关于升级的简要说明。
 
-**目录**
-
-**1 [引言](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#INTRO)**
-
-**2 [新特性](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#NEW)**
-
-**2.1 [安全公告](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#SECURITY)**
-
-**2.2 [内核变更](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#KERNEL)**
-
-**2.2.1 [引导加载程序变更](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#BOOT)**
-
-**2.2.2 [硬件支持](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#PROC)**
-
-**2.2.3 [网络协议](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#NET-PROTO)**
-
-**2.2.4 [磁盘与存储](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#DISKS)**
-
-**2.2.5 [文件系统](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#FS)**
-
-**2.2.6 [第三方软件](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#AEN292)**
-
-**2.3 [用户空间变更](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#USERLAND)**
-
-**2.3.1 [/etc/rc.d 脚本](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#RC-SCRIPTS)**
-
-**2.4 [第三方软件](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#CONTRIB)**
-
-**2.5 [Ports/软件包集合基础设施](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#PORTS)**
-
-**2.6 [发行工程与集成](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#RELENG)**
-
-**2.7 [文档](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#DOC)**
-
-**3 [从先前版本的 FreeBSD 升级](https://www.freebsd.org/releases/5.4R/relnotes-amd64.html#UPGRADE)**
-
 ## 1 引言
 
 本文档包含 AMD64 硬件平台上 FreeBSD 5.4-RELEASE 的发行说明。它介绍了 FreeBSD 最近新增、变更或删除的功能，还提供了一些从先前版本 FreeBSD 升级的说明。

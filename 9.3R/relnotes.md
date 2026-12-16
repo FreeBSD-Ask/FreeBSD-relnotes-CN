@@ -6,12 +6,6 @@ FreeBSD 9.3-RELEASE 的发行说明概述了 9.3-STABLE 开发线上对 FreeBSD 
 
 ---
 
-目录
-
-- [引言](#引言)
-- [新增内容](#新增内容)
-- [从以前版本的 FreeBSD 升级](#从以前版本的-freebsd-升级)
-
 ## 引言
 
 本文档包含 FreeBSD 9.3-RELEASE 的发行说明。它描述 FreeBSD 近期新增、更改或删除的功能，还提供一些关于从旧版本 FreeBSD 升级的说明。

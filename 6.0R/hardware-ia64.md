@@ -4,29 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#PROC-IA64)
-  - [2.1 支持的设备概览](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#AEN40)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#SOUND)
-  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#MISC)
-
 本文档为初步文档，尚不完整，仍需补充内容。请将有关 IA-64 处理器、主板以及各种在 FreeBSD 上工作的设备的补充信息发送到 [FreeBSD IA64 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-ia64)。
 
 ## 1 引言
@@ -498,7 +475,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持的卡包括：
 

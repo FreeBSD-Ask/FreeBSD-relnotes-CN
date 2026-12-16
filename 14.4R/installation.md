@@ -4,11 +4,6 @@
 
 本文简要说明如何安装 FreeBSD 14.4-RELEASE，以及如何升级运行旧版本的系统。
 
-## 目录
-
-- [安装 FreeBSD](#安装-freebsd)
-- [升级 FreeBSD](#升级-freebsd)
-
 ## 安装 FreeBSD
 
 FreeBSD 手册的 [安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/bsdinstall/) 章节提供了关于安装程序本身的更详细信息，包括带截图的引导式演练。

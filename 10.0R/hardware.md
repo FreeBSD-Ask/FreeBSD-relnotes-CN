@@ -1,11 +1,5 @@
 # FreeBSD 10.0-RELEASE 硬件兼容列表
 
-## 目录
-
-- [引言](#引言)
-- [支持的处理器和系统板](#支持的处理器和系统板)
-- [支持的设备](#支持的设备)
-
 ## 引言
 
 本文档包含 FreeBSD 10.0-RELEASE 的硬件兼容性说明。其中列出 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等），并给出这些设备已知可正常工作的实例。
@@ -197,7 +191,7 @@ ia64 机器中可见或兼容的大多数设备都受完全支持。显著的例
 
 适用于 pc98：IDE/ATA 控制器（wdc 驱动）
 
-- On-board IDE controller
+- 板载 IDE 控制器
 
 适用于 i386、ia64、amd64：[aac(4)](https://man.freebsd.org/cgi/man.cgi?query=aac&sektion=4&format=html) 驱动支持以下控制器：
 
@@ -1486,7 +1480,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 
@@ -2557,7 +2551,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Creative Sound Blaster Live! 24-Bit, identified by FreeBSD as
 - Creative Sound Blaster Audigy LS / ES, identified by FreeBSD as
 - 所有其他带 -DAT 芯片组的 Creative 声卡。
-- All Creative X-Fi series sound cards.
+- 所有 Creative X-Fi 系列声卡。
 
 适用于 i386、amd64：[snd_envy24(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_envy24&sektion=4&format=html) 驱动支持以下音频设备：
 

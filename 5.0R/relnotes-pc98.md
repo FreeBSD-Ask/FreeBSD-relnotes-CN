@@ -10,36 +10,6 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/relnotes/common/new.sgml,v 1.467.2.8 2
 
 FreeBSD 5.0-RELEASE 的发行说明总结了 5-CURRENT 开发分支上 FreeBSD 基本系统的近期变更。文中列出了内核和用户空间的变更，以及自上次发行以来发布的适用安全公告。此外还简要说明了升级相关事项。
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#INTRO)
-- [2 新增内容](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#NEW)
-  - [2.1 内核变化](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#KERNEL)
-    - [2.1.1 处理器/主板支持](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN401)
-    - [2.1.2 引导加载程序变更](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN439)
-    - [2.1.3 网络接口支持](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN462)
-    - [2.1.4 网络协议](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN727)
-    - [2.1.5 磁盘与存储](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN908)
-    - [2.1.6 文件系统](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN1150)
-    - [2.1.7 PCCARD 支持](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN1247)
-    - [2.1.8 多媒体支持](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN1270)
-    - [2.1.9 第三方软件](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN1301)
-      - [2.1.9.1 IPFilter](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN1307)
-      - [2.1.9.3 KAME](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#KAME-KERNEL)
-  - [2.2 安全相关变更](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#SECURITY)
-  - [2.3 用户空间变化](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#USERLAND)
-    - [2.3.1 第三方软件](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN3866)
-      - [2.3.1.1 CVS](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4060)
-      - [2.3.1.2 CVSup](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4083)
-      - [2.3.1.3 KAME](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#KAME-USERLAND)
-      - [2.3.1.4 OpenSSH](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4126)
-      - [2.3.1.5 OpenSSL](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4213)
-      - [2.3.1.6 sendmail](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4222)
-    - [2.3.2 Ports/软件包集合基础设施](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4323)
-  - [2.4 发布工程与集成](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4441)
-  - [2.5 文档](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#AEN4466)
-- [3 从旧版本 FreeBSD 升级](https://www.freebsd.org/releases/5.0R/relnotes-pc98.html#UPGRADE)
-
 ## 1 引言
 
 本文档包含适用于 NEC PC-98x1 硬件平台的 FreeBSD 5.0-RELEASE 发行说明。它介绍 FreeBSD 最近新增、修改或删除的功能，并提供一些从旧版本 FreeBSD 升级的说明。

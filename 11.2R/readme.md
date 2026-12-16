@@ -4,24 +4,6 @@
 
 本文简要介绍 FreeBSD 11.2-RELEASE。包括如何获取 FreeBSD 的相关信息、联系 FreeBSD 项目的各种方式，以及其他信息来源的指引。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/11.2R/readme.html#intro)
-  - [关于 FreeBSD](https://www.freebsd.org/releases/11.2R/readme.html#about)
-  - [目标受众](https://www.freebsd.org/releases/11.2R/readme.html#audience)
-- [获取 FreeBSD](https://www.freebsd.org/releases/11.2R/readme.html#obtain)
-  - [CDROM 和 DVD](https://www.freebsd.org/releases/11.2R/readme.html#cdromdvd)
-  - [HTTPS](https://www.freebsd.org/releases/11.2R/readme.html#https)
-  - [FTP](https://www.freebsd.org/releases/11.2R/readme.html#ftp)
-- [联系 FreeBSD 项目](https://www.freebsd.org/releases/11.2R/readme.html#contacting)
-  - [电子邮件和邮件列表](https://www.freebsd.org/releases/11.2R/readme.html#emailmailinglists)
-  - [提交问题报告](https://www.freebsd.org/releases/11.2R/readme.html#pr)
-- [延伸阅读](https://www.freebsd.org/releases/11.2R/readme.html#seealso)
-  - [发行版文档](https://www.freebsd.org/releases/11.2R/readme.html#release-docs)
-  - [手册页](https://www.freebsd.org/releases/11.2R/readme.html#manpages)
-  - [书籍和文章](https://www.freebsd.org/releases/11.2R/readme.html#booksarticles)
-- [致谢](https://www.freebsd.org/releases/11.2R/readme.html#acknowledgements)
-
 ## 引言
 
 本发行版是 FreeBSD 11.2-RELEASE，位于 11.2-STABLE 分支的最新节点。

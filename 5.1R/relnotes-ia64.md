@@ -10,27 +10,6 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/relnotes/common/new.sgml,v 1.573 2003/
 
 FreeBSD 5.1-RELEASE 的发行说明汇总了 5-CURRENT 开发分支上对 FreeBSD 基本系统所做的最新变更。本文档列出了自上次发行以来发布的适用安全公告，以及对 FreeBSD 内核和用户空间的重大变更。此外还简要说明了升级相关事项。
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#INTRO)
-- [2 新特性](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#NEW)
-  - [2.1 安全公告](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#SECURITY)
-  - [2.2 内核变更](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#KERNEL)
-    - [2.2.1 处理器/主板支持](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#PROC)
-    - [2.2.2 引导加载程序变更](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#BOOT)
-    - [2.2.3 网络接口支持](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#NET-IF)
-    - [2.2.4 网络协议](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#NET-PROTO)
-    - [2.2.5 磁盘与存储](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#DISKS)
-    - [2.2.6 文件系统](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#FS)
-    - [2.2.7 PCCARD 支持](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#PCCARD)
-    - [2.2.8 多媒体支持](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#MM)
-  - [2.3 用户空间变更](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#USERLAND)
-  - [2.4 第三方软件](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#CONTRIB)
-  - [2.5 Ports/软件包集合基础设施](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#PORTS)
-  - [2.6 发布工程与集成](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#RELENG)
-  - [2.7 文档](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#DOC)
-- [3 从先前版本的 FreeBSD 升级](https://www.freebsd.org/releases/5.1R/relnotes-ia64.html#UPGRADE)
-
 ## 1 引言
 
 本文档包含 FreeBSD 5.1-RELEASE 在 IA-64 硬件平台上的发行说明。它介绍了 FreeBSD 最近新增、变更或删除的功能，还提供了一些从先前版本 FreeBSD 升级的说明。

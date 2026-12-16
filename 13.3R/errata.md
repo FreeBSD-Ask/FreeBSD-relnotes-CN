@@ -6,14 +6,6 @@
 
 本勘误文档将维护至 FreeBSD 13.4-RELEASE 发布为止。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/13.3R/errata.html#intro)
-- [安全公告](https://www.freebsd.org/releases/13.3R/errata.html#security)
-- [勘误通知](https://www.freebsd.org/releases/13.3R/errata.html#errata)
-- [未解决问题](https://www.freebsd.org/releases/13.3R/errata.html#open-issues)
-- [最新消息](https://www.freebsd.org/releases/13.3R/errata.html#late-news)
-
 ## 引言
 
 本勘误文档收录关于 FreeBSD 13.3-RELEASE 的“最新消息”。在安装本版本之前，务必查阅本文档，以了解发行之后发现的任何问题，或可能已被发现并修复的问题。

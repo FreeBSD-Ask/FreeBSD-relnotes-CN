@@ -4,26 +4,6 @@
 
 FreeBSD 9.1-RELEASE 的发行说明概述了 9.1-STABLE 开发线上对 FreeBSD 基本系统所做的更改。本文档列出上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户态的重要更改。文中还给出了一些关于升级的简要说明。
 
-**目录**
-
-- [引言](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#intro)
-- [新增内容](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#new)
-  - [安全公告](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#security)
-  - [内核更改](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#kernel)
-    - [引导加载器更改](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#boot)
-    - [硬件支持](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#proc)
-    - [网络协议](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#net-proto)
-    - [磁盘与存储](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#disks)
-    - [文件系统](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#fs)
-  - [用户态更改](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#userland)
-    - [periodic(8) 脚本](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#periodic-scripts)
-    - [rc(8) 脚本](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#rc-scripts)
-  - [第三方软件](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#contrib)
-  - [发布工程与集成](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#releng)
-- [从以前版本的 FreeBSD 升级](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#upgrade)
-  - [使用 freebsd-update(8) 或基于源码的流程升级](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#AEN1113)
-  - [用户可见的不兼容性](https://www.freebsd.org/releases/9.1R/relnotes-detailed.html#AEN1133)
-
 ## 引言
 
 本文档包含 FreeBSD 9.1-RELEASE 的发行说明。它描述 FreeBSD 近期新增、更改或删除的功能，还提供一些关于从旧版本 FreeBSD 升级的说明。

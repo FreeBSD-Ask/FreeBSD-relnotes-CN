@@ -6,14 +6,6 @@
 
 FreeBSD 14.1-RELEASE 的勘误文档将维护至 FreeBSD 14.2-RELEASE 发布为止。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/14.1R/errata.html#intro)
-- [安全公告](https://www.freebsd.org/releases/14.1R/errata.html#security)
-- [勘误通知](https://www.freebsd.org/releases/14.1R/errata.html#errata)
-- [未决问题](https://www.freebsd.org/releases/14.1R/errata.html#open-issues)
-- [最新消息](https://www.freebsd.org/releases/14.1R/errata.html#late-news)
-
 ## 引言
 
 本勘误文档包含有关 FreeBSD 14.1-RELEASE 的“最新消息”。安装此版本前，务必查阅本文档，了解发行后发现的任何问题，以及可能已经发现并修复的问题。

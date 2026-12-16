@@ -4,14 +4,6 @@
 
 本文档简要介绍 FreeBSD 13.1-RELEASE。内容包括如何获取 FreeBSD、联系 FreeBSD 项目的各种途径，以及指向其他信息来源的指引。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/13.1R/readme.html#intro)
-- [获取 FreeBSD](https://www.freebsd.org/releases/13.1R/readme.html#obtain)
-- [联系 FreeBSD 项目](https://www.freebsd.org/releases/13.1R/readme.html#contacting)
-- [延伸阅读](https://www.freebsd.org/releases/13.1R/readme.html#seealso)
-- [致谢](https://www.freebsd.org/releases/13.1R/readme.html#acknowledgements)
-
 ## 引言
 
 本发行版是 FreeBSD 13.1-RELEASE，即 13-STABLE 分支上的最新节点。

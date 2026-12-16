@@ -4,11 +4,6 @@
 
 本文简要说明如何安装 FreeBSD 12.4-RELEASE，以及如何升级运行早期版本的系统。
 
-## 目录
-
-- [安装 FreeBSD](https://www.freebsd.org/releases/12.4R/installation.html#install)
-- [升级 FreeBSD](https://www.freebsd.org/releases/12.4R/installation.html#upgrade)
-
 ## 安装 FreeBSD
 
 FreeBSD 手册中的[安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/bsdinstall/)一章提供了关于安装程序本身的更深入信息，包括带截图的引导式操作说明。

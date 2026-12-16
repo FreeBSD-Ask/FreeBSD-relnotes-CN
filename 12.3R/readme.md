@@ -4,14 +4,6 @@
 
 本文简要介绍 FreeBSD 12.3-RELEASE，包括获取 FreeBSD 的方法、联系 FreeBSD 项目的各种途径，以及一些其他信息来源的指引。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/12.3R/readme.html#intro)
-- [获取 FreeBSD](https://www.freebsd.org/releases/12.3R/readme.html#obtain)
-- [联系 FreeBSD 项目](https://www.freebsd.org/releases/12.3R/readme.html#contacting)
-- [延伸阅读](https://www.freebsd.org/releases/12.3R/readme.html#seealso)
-- [致谢](https://www.freebsd.org/releases/12.3R/readme.html#acknowledgements)
-
 ## 引言
 
 本发行版是 FreeBSD 12.3-RELEASE，即 12-STABLE 分支上的最新节点。

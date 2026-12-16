@@ -4,14 +4,6 @@
 
 本文简要介绍 FreeBSD 10.0-RELEASE，内容包括如何获取 FreeBSD、联系 FreeBSD 项目的各种方式，以及其他信息来源的指引。
 
-## 目录
-
-- [引言](#引言)
-- [获取 FreeBSD](#获取-freebsd)
-- [联系 FreeBSD 项目](#联系-freebsd-项目)
-- [进一步阅读](#进一步阅读)
-- [致谢](#致谢)
-
 ## 引言
 
 本发行版是 FreeBSD 10.0-RELEASE，即 10.0-STABLE 分支上的最新版本。

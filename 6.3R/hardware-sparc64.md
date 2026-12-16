@@ -4,31 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#INTRO)
-- [2 支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SUPPORT-SYS)
-  - [2.1 完全支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#AEN28)
-  - [2.2 部分支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#AEN84)
-  - [2.3 不支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#AEN92)
-- [3 支持的设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#WLAN)
-  - [3.7 其他网络接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SOUND)
-  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#CRYPTO-ACCEL)
-  - [3.16 杂项](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#MISC)
-
 ## 1 引言
 
 本文档包含 FreeBSD 6.3-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 6.3-RELEASE）上的硬件兼容性说明。文中列出了已知可在该平台上工作的设备，并附有一些引导时内核定制说明，这些说明在尝试为新设备配置支持时可能有用。

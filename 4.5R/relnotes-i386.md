@@ -10,42 +10,6 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/relnotes/common/new.sgml,v 1.22.2.191.
 
 FreeBSD 4.5-RELEASE 的发行说明总结了自 4.4-RELEASE 以来 FreeBSD 基本系统中所做的变更。其中列出了内核和用户空间的变更，以及自上次发行以来发布的适用于基本系统的安全公告，还附有一些关于升级的简要说明。
 
-**目录**
-
-**1** [引言](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN13)
-
-**2** [新特性](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN21)
-
-**2.1** [内核变更](https://www.freebsd.org/releases/4.5R/relnotes.html#KERNEL)
-
-**2.1.1** [处理器/主板支持](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN74)
-
-**2.1.2** [引导加载程序](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN77)
-
-**2.1.3** [网络接口支持](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN93)
-
-**2.1.4** [网络协议](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN189)
-
-**2.1.5** [磁盘和存储](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN222)
-
-**2.1.6** [文件系统](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN250)
-
-**2.1.7** [PCCARD 支持](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN262)
-
-**2.1.8** [多媒体支持](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN268)
-
-**2.1.9** [第三方软件](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN274)
-
-**2.2** [与安全相关的变更](https://www.freebsd.org/releases/4.5R/relnotes.html#SECURITY)
-
-**2.3** [用户空间变更](https://www.freebsd.org/releases/4.5R/relnotes.html#USERLAND)
-
-**2.3.1** [第三方软件](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN597)
-
-**2.3.2** [Ports/软件包集合](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN677)
-
-**3** [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/4.5R/relnotes.html#AEN698)
-
 ## 1 引言
 
 本文档包含 FreeBSD 4.5-RELEASE 在 IA-32 硬件平台上的发行说明。它介绍了自 4.4-RELEASE 以来新增（或变更）的 FreeBSD 特性，还提供了一些关于从先前版本升级的说明。

@@ -4,14 +4,6 @@
 
 本文档简要介绍 FreeBSD 13.3-RELEASE，包括如何获取 FreeBSD 的相关信息、联系 FreeBSD 项目的各种方式，以及其他信息来源的指引。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/13.3R/readme.html#intro)
-- [获取 FreeBSD](https://www.freebsd.org/releases/13.3R/readme.html#obtain)
-- [联系 FreeBSD 项目](https://www.freebsd.org/releases/13.3R/readme.html#contacting)
-- [延伸阅读](https://www.freebsd.org/releases/13.3R/readme.html#seealso)
-- [致谢](https://www.freebsd.org/releases/13.3R/readme.html#acknowledgements)
-
 ## 引言
 
 本发行版是 FreeBSD 13.3-RELEASE，即 13-STABLE 分支上的最新版本。

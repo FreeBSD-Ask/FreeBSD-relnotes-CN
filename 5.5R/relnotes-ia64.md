@@ -24,42 +24,6 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc 在美
 
 FreeBSD 5.5-RELEASE 的发行说明包含自 5.4-RELEASE 以来对 FreeBSD 基本系统所做变更的摘要。本文档列出了自上次发布以来发布的适用安全公告，以及对 FreeBSD 内核和用户空间的重大变更，还给出了关于升级的一些简要说明。
 
-**目录**
-
-**1 [引言](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#INTRO)**
-
-**2 [新特性](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#NEW)**
-
-**2.1 [安全公告](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#SECURITY)**
-
-**2.2 [内核变更](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#KERNEL)**
-
-**2.2.1 [引导加载程序变更](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#BOOT)**
-
-**2.2.2 [硬件支持](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#PROC)**
-
-**2.2.3 [网络协议](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#NET-PROTO)**
-
-**2.2.4 [磁盘和存储](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#DISKS)**
-
-**2.2.5 [文件系统](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#FS)**
-
-**2.2.6 [第三方软件](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#AEN229)**
-
-**2.3 [用户空间变更](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#USERLAND)**
-
-**2.3.1 [/etc/rc.d 脚本](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#RC-SCRIPTS)**
-
-**2.4 [第三方软件](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#CONTRIB)**
-
-**2.5 [Ports/软件包集合基础设施](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#PORTS)**
-
-**2.6 [发布工程与集成](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#RELENG)**
-
-**2.7 [文档](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#DOC)**
-
-**3 [从之前版本的 FreeBSD 升级](https://www.freebsd.org/releases/5.5R/relnotes-ia64.html#UPGRADE)**
-
 ## 1 引言
 
 本文档包含 FreeBSD 5.5-RELEASE 在 IA-64 硬件平台上的发行说明。它介绍了 FreeBSD 最近新增、修改或删除的功能，并提供了一些从早期版本 FreeBSD 升级的注意事项。

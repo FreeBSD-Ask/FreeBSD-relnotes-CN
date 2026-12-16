@@ -10,27 +10,6 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/relnotes/common/new.sgml,v 1.22.2.249 
 
 FreeBSD 4.6-RELEASE 的发行说明总结了自 4.5-RELEASE 以来 FreeBSD 基本系统中所做的变更，列出了内核与用户空间的变更以及自上次发行以来发布的适用于基本系统的安全公告，还提供了若干关于升级的简要说明。
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN13)
-- [2 新特性](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN21)
-  - [2.1 内核变更](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#KERNEL)
-    - [2.1.1 处理器／主板支持](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN51)
-    - [2.1.2 引导加载程序](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN57)
-    - [2.1.3 网络接口支持](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN62)
-    - [2.1.4 网络协议](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN125)
-    - [2.1.5 磁盘与存储](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN142)
-    - [2.1.6 文件系统](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN163)
-    - [2.1.7 PCCARD 支持](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN166)
-    - [2.1.8 多媒体支持](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN169)
-    - [2.1.9 贡献软件](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN178)
-  - [2.2 安全公告](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#SECURITY)
-  - [2.3 用户空间变更](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#USERLAND)
-    - [2.3.1 贡献软件](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN465)
-    - [2.3.2 Ports／软件包集合](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN513)
-  - [2.4 发布工程与集成](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN520)
-- [3 从先前版本升级 FreeBSD](https://www.freebsd.org/releases/4.6R/relnotes-alpha.html#AEN531)
-
 ## 1 引言
 
 本文档包含 FreeBSD 4.6-RELEASE 在 Alpha/AXP 硬件平台上的发行说明。它介绍了自 4.5-RELEASE 以来 FreeBSD 新增（或变更）的特性，还提供了一些关于从先前版本升级 FreeBSD 的说明。

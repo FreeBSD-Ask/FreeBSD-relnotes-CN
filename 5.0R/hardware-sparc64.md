@@ -4,27 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#INTRO)
-- [2 支持的系统](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#SUPPORT-SYS)
-  - [2.1 概述](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN19)
-  - [2.2 一般而言，在 sparc64 上运行 FreeBSD 需要什么？](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN30)
-  - [2.3 系统特定信息](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN57)
-    - [2.3.1 Ultra 1](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN61)
-    - [2.3.2 Ultra 2](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN65)
-    - [2.3.3 Ultra 5/10](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN82)
-    - [2.3.4 Ultra 60](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN110)
-    - [2.3.5 Blade 100](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN134)
-  - [2.4 支持的硬件概述](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN173)
-- [3 支持的设备](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#SUPPORT-DEV)
-  - [3.1 PCI 硬件](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN202)
-  - [3.2 SBus 硬件](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN240)
-  - [3.3 ISA 硬件](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN250)
-  - [3.4 EBus 硬件](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN260)
-  - [3.5 不支持的硬件](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#AEN273)
-- [4 致谢](https://www.freebsd.org/releases/5.0R/hardware-sparc64.html#ACKNOWLEDGEMENTS)
-
 ## 1 引言
 
 本文档包含 UltraSPARC 硬件平台上 FreeBSD 5.0-RELEASE 的硬件兼容说明（也称为 FreeBSD/sparc64 5.0-RELEASE）。它列出了已知可在该平台上工作的设备，以及一些引导时内核定制的说明，这些说明在尝试为新设备配置支持时可能有用。

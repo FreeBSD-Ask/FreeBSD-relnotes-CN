@@ -4,40 +4,6 @@
 
 FreeBSD 11.3-RELEASE 的发行说明概要介绍了 11.3-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重大变更。此外还简要说明了升级相关事宜。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/11.3R/relnotes.html#intro)
-- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.3R/relnotes.html#upgrade)
-- [安全与勘误](https://www.freebsd.org/releases/11.3R/relnotes.html#security-errata)
-  - [安全公告](https://www.freebsd.org/releases/11.3R/relnotes.html#security)
-  - [勘误通知](https://www.freebsd.org/releases/11.3R/relnotes.html#errata)
-- [用户空间](https://www.freebsd.org/releases/11.3R/relnotes.html#userland)
-  - [用户空间配置变更](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-config)
-  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-programs)
-  - [第三方软件](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-contrib)
-  - [`/etc/rc.d` 脚本](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-rc)
-  - [`/etc/periodic` 脚本](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-periodic)
-  - [运行时库和 API](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-libraries)
-- [内核](https://www.freebsd.org/releases/11.3R/relnotes.html#kernel)
-  - [通用内核变更](https://www.freebsd.org/releases/11.3R/relnotes.html#kernel-general)
-- [设备和驱动](https://www.freebsd.org/releases/11.3R/relnotes.html#drivers)
-  - [设备驱动](https://www.freebsd.org/releases/11.3R/relnotes.html#drivers-device)
-  - [网络驱动](https://www.freebsd.org/releases/11.3R/relnotes.html#drivers-network)
-- [硬件支持](https://www.freebsd.org/releases/11.3R/relnotes.html#hardware)
-  - [硬件支持](https://www.freebsd.org/releases/11.3R/relnotes.html#hardware-support)
-  - [虚拟化支持](https://www.freebsd.org/releases/11.3R/relnotes.html#hardware-virtualization)
-- [存储](https://www.freebsd.org/releases/11.3R/relnotes.html#storage)
-  - [通用存储](https://www.freebsd.org/releases/11.3R/relnotes.html#storage-general)
-  - [ZFS](https://www.freebsd.org/releases/11.3R/relnotes.html#storage-zfs)
-- [引导加载器变更](https://www.freebsd.org/releases/11.3R/relnotes.html#boot)
-  - [引导加载器变更](https://www.freebsd.org/releases/11.3R/relnotes.html#boot-loader)
-- [网络](https://www.freebsd.org/releases/11.3R/relnotes.html#network)
-  - [通用网络变更](https://www.freebsd.org/releases/11.3R/relnotes.html#network-general)
-- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/11.3R/relnotes.html#ports)
-  - [软件包变更](https://www.freebsd.org/releases/11.3R/relnotes.html#ports-packages)
-- [发布工程与集成](https://www.freebsd.org/releases/11.3R/relnotes.html#releng)
-  - [集成变更](https://www.freebsd.org/releases/11.3R/relnotes.html#releng-changes)
-
 ## 引言
 
 本文档包含 FreeBSD 11.3-RELEASE 的发行说明。它介绍了 FreeBSD 最近新增、变更或删除的功能，还提供了一些从旧版本 FreeBSD 升级的说明。

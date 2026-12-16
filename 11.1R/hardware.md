@@ -1,30 +1,5 @@
 # FreeBSD 11.1-RELEASE 硬件兼容列表
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/11.1R/hardware.html#intro)
-- [支持的处理器和系统板](https://www.freebsd.org/releases/11.1R/hardware.html#proc)
-  - [amd64](https://www.freebsd.org/releases/11.1R/hardware.html#proc-amd64)
-  - [i386](https://www.freebsd.org/releases/11.1R/hardware.html#proc-i386)
-  - [pc98](https://www.freebsd.org/releases/11.1R/hardware.html#proc-pc98)
-  - [powerpc](https://www.freebsd.org/releases/11.1R/hardware.html#proc-powerpc)
-  - [sparc64](https://www.freebsd.org/releases/11.1R/hardware.html#proc-sparc64)
-- [支持的设备](https://www.freebsd.org/releases/11.1R/hardware.html#support)
-  - [磁盘控制器](https://www.freebsd.org/releases/11.1R/hardware.html#disk)
-  - [以太网接口](https://www.freebsd.org/releases/11.1R/hardware.html#ethernet)
-  - [FDDI 接口](https://www.freebsd.org/releases/11.1R/hardware.html#fddi)
-  - [ATM 接口](https://www.freebsd.org/releases/11.1R/hardware.html#atm)
-  - [无线网络接口](https://www.freebsd.org/releases/11.1R/hardware.html#wlan)
-  - [杂项网络](https://www.freebsd.org/releases/11.1R/hardware.html#misc-network)
-  - [串行接口](https://www.freebsd.org/releases/11.1R/hardware.html#serial)
-  - [声音设备](https://www.freebsd.org/releases/11.1R/hardware.html#sound)
-  - [摄像头与视频采集设备](https://www.freebsd.org/releases/11.1R/hardware.html#camera)
-  - [USB 设备](https://www.freebsd.org/releases/11.1R/hardware.html#usb)
-  - [IEEE 1394 (Firewire) 设备](https://www.freebsd.org/releases/11.1R/hardware.html#firewire)
-  - [蓝牙设备](https://www.freebsd.org/releases/11.1R/hardware.html#bluetooth)
-  - [加密加速器](https://www.freebsd.org/releases/11.1R/hardware.html#crypto-accel)
-  - [杂项](https://www.freebsd.org/releases/11.1R/hardware.html#misc)
-
 ## 引言
 
 本文档包含 FreeBSD 11.1-RELEASE 的硬件兼容性说明。其中列出了 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等）和这些设备已知可正常工作的实例。
@@ -1598,7 +1573,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 

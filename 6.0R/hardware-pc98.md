@@ -4,28 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#INTRO)
-- [2 支持的系统](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#SUPPORT-SYS)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#SOUND)
-  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-pc98.html#MISC)
-
 ## 1 引言
 
 本文档包含 NEC PC-98x1 硬件平台上 FreeBSD 6.0-RELEASE 的硬件兼容性说明（也称为 FreeBSD/pc98 6.0-RELEASE）。它列出了已知在此平台上工作的设备，并包含一些关于启动时内核定制的说明，在尝试为新设备配置支持时可能有用。
@@ -633,7 +611,7 @@ IDE/ATA 控制器（wdc 驱动程序）
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持的卡包括：
 

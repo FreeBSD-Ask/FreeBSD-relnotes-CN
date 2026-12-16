@@ -4,30 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#INTRO)
-- [2 支持的系统](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#SUPPORT-SYS)
-  - [2.1 完全支持的系统](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN25)
-  - [2.2 部分支持的系统](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN75)
-  - [2.3 不支持的系统](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN87)
-- [3 支持的设备](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN101)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#ETHERNET)
-  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN1667)
-  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN1677)
-  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN1721)
-  - [3.6 其他网络](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN1849)
-  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN1880)
-  - [3.8 串行接口](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN1944)
-  - [3.9 音频设备](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN2139)
-  - [3.10 摄像和视频采集设备](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN2262)
-  - [3.11 USB 设备](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#USB)
-  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#FIREWIRE)
-  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#BLUETOOTH)
-  - [3.14 加密加速器](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN2642)
-  - [3.15 杂项](https://www.freebsd.org/releases/5.1R/hardware-sparc64.html#AEN2667)
-
 ## 1 引言
 
 本文档包含 FreeBSD 5.1-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 5.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。

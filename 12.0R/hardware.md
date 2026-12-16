@@ -1,11 +1,5 @@
 # FreeBSD 12.0-RELEASE 硬件兼容列表
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/12.0R/hardware.html#intro)
-- [支持的处理器和系统板](https://www.freebsd.org/releases/12.0R/hardware.html#proc)
-- [支持的设备](https://www.freebsd.org/releases/12.0R/hardware.html#support)
-
 ## 引言
 
 本文档包含 FreeBSD 12.0-RELEASE 的硬件兼容性说明。其中列出了 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等），并给出这些设备的已知可用实例。

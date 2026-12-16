@@ -1,31 +1,5 @@
 # FreeBSD 9.1-RELEASE 硬件兼容列表
 
-## 目录
-
-- 引言
-- 支持的处理器和系统板
-  - amd64
-  - i386
-  - ia64
-  - pc98
-  - powerpc
-  - sparc64
-- 支持的设备
-  - 磁盘控制器
-  - 以太网接口
-  - FDDI 接口
-  - ATM 接口
-  - 无线网络接口
-  - 杂项网络
-  - 串行接口
-  - 声音设备
-  - 摄像头与视频采集设备
-  - USB 设备
-  - IEEE 1394（Firewire）设备
-  - 蓝牙设备
-  - 加密加速器
-  - 杂项
-
 ## 引言
 
 本文档包含 FreeBSD 9.1-RELEASE 的硬件兼容性说明。其中列出了 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等），并给出已知可正常工作的设备实例。
@@ -2518,7 +2492,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Creative Sound Blaster Live! 24-Bit, identified by FreeBSD as
 - Creative Sound Blaster Audigy LS / ES, identified by FreeBSD as
 - 所有其他带 -DAT 芯片组的 Creative 声卡。
-- All Creative X-Fi series sound cards.
+- 所有 Creative X-Fi 系列声卡。
 
 [i386, amd64] [snd_envy24(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_envy24&sektion=4&format=html) 驱动支持以下音频设备：
 

@@ -4,28 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#PROC-IA64)
-  - [2.1 支持的设备概览](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN38)
-- [3 支持的设备](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN94)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#ETHERNET)
-  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN815)
-  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN825)
-  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN844)
-  - [3.6 其他网络](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN870)
-  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN893)
-  - [3.8 串行接口](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN957)
-  - [3.9 音频设备](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN1130)
-  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN1252)
-  - [3.11 USB 设备](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#USB)
-  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#FIREWIRE)
-  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#BLUETOOTH)
-  - [3.14 加密加速器](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN1480)
-  - [3.15 其他](https://www.freebsd.org/releases/5.2R/hardware-ia64.html#AEN1498)
-
 > 这是一份初步文档。它尚不完整，需要补充内容。请将有关 IA-64 处理器、主板以及可在 FreeBSD 上工作的各种设备的信息发送至 [FreeBSD IA64 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-ia64)。
 
 ## 1 引言

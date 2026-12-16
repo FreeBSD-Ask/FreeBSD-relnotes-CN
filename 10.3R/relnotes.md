@@ -4,36 +4,6 @@
 
 FreeBSD 10.3-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重要变更。文中还简要说明了升级相关事项。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/10.3R/relnotes.html#intro)
-- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/10.3R/relnotes.html#upgrade)
-- [安全与勘误](https://www.freebsd.org/releases/10.3R/relnotes.html#security-errata)
-  - [安全公告](https://www.freebsd.org/releases/10.3R/relnotes.html#security)
-  - [勘误通知](https://www.freebsd.org/releases/10.3R/relnotes.html#errata)
-- [用户空间](https://www.freebsd.org/releases/10.3R/relnotes.html#userland)
-  - [用户空间应用程序变更](https://www.freebsd.org/releases/10.3R/relnotes.html#userland-programs)
-  - [贡献软件](https://www.freebsd.org/releases/10.3R/relnotes.html#userland-contrib)
-  - [安装与配置工具](https://www.freebsd.org/releases/10.3R/relnotes.html#userland-installer)
-  - [/etc/rc.d 脚本](https://www.freebsd.org/releases/10.3R/relnotes.html#userland-rc)
-- [内核](https://www.freebsd.org/releases/10.3R/relnotes.html#kernel)
-  - [内核缺陷修复](https://www.freebsd.org/releases/10.3R/relnotes.html#kernel-bugfix)
-  - [内核配置](https://www.freebsd.org/releases/10.3R/relnotes.html#kernel-config)
-  - [系统调优与控制](https://www.freebsd.org/releases/10.3R/relnotes.html#kernel-sysctl)
-- [设备与驱动](https://www.freebsd.org/releases/10.3R/relnotes.html#drivers)
-  - [设备驱动](https://www.freebsd.org/releases/10.3R/relnotes.html#drivers-device)
-  - [存储驱动](https://www.freebsd.org/releases/10.3R/relnotes.html#drivers-storage)
-  - [网络驱动](https://www.freebsd.org/releases/10.3R/relnotes.html#drivers-network)
-- [硬件支持](https://www.freebsd.org/releases/10.3R/relnotes.html#hardware)
-  - [硬件支持](https://www.freebsd.org/releases/10.3R/relnotes.html#hardware-support)
-  - [虚拟化支持](https://www.freebsd.org/releases/10.3R/relnotes.html#hardware-virtualization)
-- [存储](https://www.freebsd.org/releases/10.3R/relnotes.html#storage)
-  - [ZFS](https://www.freebsd.org/releases/10.3R/relnotes.html#storage-zfs)
-- [引导加载器变更](https://www.freebsd.org/releases/10.3R/relnotes.html#boot)
-  - [引导加载器变更](https://www.freebsd.org/releases/10.3R/relnotes.html#boot-loader)
-  - [引导菜单变更](https://www.freebsd.org/releases/10.3R/relnotes.html#boot-menu)
-- [网络](https://www.freebsd.org/releases/10.3R/relnotes.html#network)
-
 ## 引言
 
 本文档包含 FreeBSD 10.3-RELEASE 的发行说明，介绍 FreeBSD 中最近新增、修改或删除的功能，并提供了一些关于从先前版本升级的说明。

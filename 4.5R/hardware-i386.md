@@ -4,38 +4,6 @@
 
 版权所有 © 2000、2001、2002，FreeBSD 文档项目
 
-**目录**
-
-**1** [引言](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN10)
-
-**2** [支持的处理器和主板](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN15)
-
-**3** [支持的设备](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN26)
-
-**3.1** [磁盘控制器](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN32)
-
-**3.2** [以太网接口](https://www.freebsd.org/releases/4.5R/hardware-i386.html#ETHERNET)
-
-**3.3** [FDDI 接口](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1190)
-
-**3.4** [ATM 接口](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1200)
-
-**3.5** [无线网络接口](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1242)
-
-**3.6** [其他网络](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1319)
-
-**3.7** [ISDN 接口](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1325)
-
-**3.8** [多端口串行接口](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1387)
-
-**3.9** [音频设备](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1467)
-
-**3.10** [摄像头与视频采集设备](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1569)
-
-**3.11** [USB 设备](https://www.freebsd.org/releases/4.5R/hardware-i386.html#USB)
-
-**3.12** [其他](https://www.freebsd.org/releases/4.5R/hardware-i386.html#AEN1746)
-
 ## 1 引言
 
 本文档包含 FreeBSD 4.5-RELEASE 在 IA-32 硬件平台（也称为 FreeBSD/i386 4.5-RELEASE）上的硬件兼容性说明。它列出了已知可在此平台上工作的设备，还包含一些关于引导时定制内核的说明，在尝试为新设备配置支持时可能有用。

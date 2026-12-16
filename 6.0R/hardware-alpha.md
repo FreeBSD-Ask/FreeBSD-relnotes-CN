@@ -4,50 +4,6 @@
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005 FreeBSD 文档项目
 
-**目录**
-
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SUPPORT-PROC)
-  - [2.1 概述](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN29)
-  - [2.2 一般来说，在 Alpha 上运行 FreeBSD 需要什么？](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN45)
-  - [2.3 系统特定信息](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN106)
-    - [2.3.1 AXPpci33（“NoName”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN111)
-    - [2.3.2 Personal Workstation（“Miata”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN186)
-    - [2.3.3 Evaluation Board 64 系列](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN296)
-    - [2.3.4 Evaluation Board 164（“EB164, PC164, PC164LX, PC164SX”）系列](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN351)
-    - [2.3.5 AlphaStation 200（“Mustang”）和 400（“Avanti”）系列](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN420)
-    - [2.3.6 AlphaStation 500 和 600（EV5 的“Alcor”与“Maverick”，EV56 的“Bret”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN487)
-    - [2.3.7 AlphaServer 1000（“Mikasa”）、1000A（“Noritake”）和 800（“Corelle”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN599)
-    - [2.3.8 DS10/VS10/XP900（“Webbrick”）/ XP1000（“Monet”）/ DS10L（“Slate”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN655)
-    - [2.3.9 DS20/DS20E（“Goldrush”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN806)
-    - [2.3.10 AlphaPC 264DP / UP2000](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN875)
-    - [2.3.11 AlphaServer 2000（“DemiSable”）、2100（“Sable”）、2100A（“Lynx”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN921)
-    - [2.3.12 AlphaServer 4x00（“Rawhide”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN992)
-    - [2.3.13 AlphaServer 1200（“Tincup”）和 AlphaStation 1200（“DaVinci”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1025)
-    - [2.3.14 Alpha Processor Inc. UP1000](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1055)
-    - [2.3.15 Alpha Processor Inc. UP1100](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1104)
-    - [2.3.16 Alpha Processor Inc. CS20, Compaq DS20L](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1152)
-    - [2.3.17 Compaq AlphaServer ES40（“Clipper”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1199)
-  - [2.4 支持的硬件概述](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1236)
-  - [2.5 致谢](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1267)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SOUND)
-  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#MISC)
-
 ## 1 引言
 
 本文档包含 Alpha/AXP 硬件平台上 FreeBSD 6.0-RELEASE 的硬件兼容性说明（也称为 FreeBSD/alpha 6.0-RELEASE）。其中列出了已知可在该平台上工作的设备，以及一些关于引导时内核定制的说明，这些说明在尝试为新设备配置支持时可能有用。

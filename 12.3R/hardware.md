@@ -1,11 +1,5 @@
 # FreeBSD 12.3-RELEASE 硬件兼容列表
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/12.3R/hardware.html#intro)
-- [支持的处理器和系统板](https://www.freebsd.org/releases/12.3R/hardware.html#proc)
-- [支持的设备](https://www.freebsd.org/releases/12.3R/hardware.html#support)
-
 ## 引言
 
 本文档包含 FreeBSD 12.3-RELEASE 的硬件兼容性说明。其中列出了 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等），并给出这些设备的已知可用实例。
@@ -1504,7 +1498,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - Intel PRO/100 VM Network Connection
 - Intel PRO/100 M Desktop Adapter
 - Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 

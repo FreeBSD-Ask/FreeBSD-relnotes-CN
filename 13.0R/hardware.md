@@ -1,11 +1,5 @@
 # FreeBSD 13.0-RELEASE 硬件兼容列表
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/13.0R/hardware.html#intro)
-- [支持的处理器和系统板](https://www.freebsd.org/releases/13.0R/hardware.html#proc)
-- [支持的设备](https://www.freebsd.org/releases/13.0R/hardware.html#support)
-
 ## 引言
 
 本文档包含 FreeBSD 13.0-RELEASE 的硬件兼容性说明。其中列出了 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等），并给出这些设备的已知可用型号。
@@ -1261,7 +1255,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - Intel PRO/100 VM Network Connection
 - Intel PRO/100 M Desktop Adapter
 - Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 
@@ -2195,7 +2189,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Creative Sound Blaster Live! 24-Bit, identified by FreeBSD as
 - Creative Sound Blaster Audigy LS / ES, identified by FreeBSD as
 - 所有其他带 -DAT 芯片组的 Creative 声卡。
-- All Creative X-Fi series sound cards.
+- 所有 Creative X-Fi 系列声卡。
 
 [snd_envy24(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_envy24&sektion=4&format=html) 驱动支持以下音频设备：
 

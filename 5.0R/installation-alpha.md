@@ -6,39 +6,6 @@
 
 本文简要介绍如何安装 FreeBSD/alpha 5.0-RELEASE，重点说明如何获取 FreeBSD 发行版，并给出一些故障排除说明和常见问题解答。
 
-**目录**
-
-- [1 安装 FreeBSD](https://www.freebsd.org/releases/5.0R/installation-alpha.html#INSTALL)
-  - [1.1 开始之前](https://www.freebsd.org/releases/5.0R/installation-alpha.html#GETTING-STARTED)
-  - [1.2 硬件要求](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN36)
-  - [1.3 软盘镜像说明](https://www.freebsd.org/releases/5.0R/installation-alpha.html#FLOPPIES)
-  - [1.4 从 CDROM 或互联网安装 FreeBSD](https://www.freebsd.org/releases/5.0R/installation-alpha.html#START-INSTALLATION)
-  - [1.5 各种安装类型的详细说明](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN209)
-    - [1.5.1 从网络 CDROM 安装](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN248)
-    - [1.5.2 从软盘安装](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN280)
-    - [1.5.4 从 QIC/SCSI 磁带安装](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN350)
-    - [1.5.5 通过 FTP 或 NFS 从网络安装](https://www.freebsd.org/releases/5.0R/installation-alpha.html#FTPNFS)
-      - [1.5.5.1 串行端口](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN375)
-      - [1.5.5.2 并行端口](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN381)
-      - [1.5.5.3 以太网](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN392)
-      - [1.5.5.4 NFS 安装提示](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN403)
-      - [1.5.5.5 FTP 安装提示](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN420)
-    - [1.5.6 串行控制台用户提示](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN441)
-  - [1.6 Alpha/AXP 架构用户问答](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN463)
-- [2 发行版格式](https://www.freebsd.org/releases/5.0R/installation-alpha.html#LAYOUT)
-- [3 升级 FreeBSD](https://www.freebsd.org/releases/5.0R/installation-alpha.html#UPGRADING)
-  - [3.1 引言](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN664)
-    - [3.1.1 升级概述](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN668)
-  - [3.2 步骤](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN743)
-    - [3.2.1 备份](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN746)
-    - [3.2.2 挂载文件系统](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN749)
-    - [3.2.3 选择发行版](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN754)
-    - [3.2.4 安装之后](https://www.freebsd.org/releases/5.0R/installation-alpha.html#FSTAB)
-  - [3.3 从源代码升级](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN764)
-- [4 故障排除](https://www.freebsd.org/releases/5.0R/installation-alpha.html#TROUBLE)
-  - [4.1 修复现有的 FreeBSD 安装](https://www.freebsd.org/releases/5.0R/installation-alpha.html#REPAIRING)
-  - [4.2 Alpha/AXP 架构用户的常见安装问题](https://www.freebsd.org/releases/5.0R/installation-alpha.html#AEN785)
-
 ## 1 安装 FreeBSD
 
 本节记录安装新 FreeBSD 发行版的过程。这些说明着重介绍获取 FreeBSD 5.0-RELEASE 发行版以及开始安装的过程。[FreeBSD 手册](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/)中的[“安装 FreeBSD”](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/install.html)一章更深入地介绍了安装程序本身，包括带截图的引导式演练。

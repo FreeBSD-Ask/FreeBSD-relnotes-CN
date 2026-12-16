@@ -4,45 +4,6 @@
 
 FreeBSD 11.0-RELEASE 的发行说明汇总了 11.0-STABLE 开发线上 FreeBSD 基本系统所做的变更。本文档列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重大变更。此外还简要介绍了升级的相关事项。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/11.0R/relnotes.html#intro)
-- [重要说明](https://www.freebsd.org/releases/11.0R/relnotes.html#important)
-  - [用户可见的变更](https://www.freebsd.org/releases/11.0R/relnotes.html#important-notes)
-- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.0R/relnotes.html#upgrade)
-- [用户空间](https://www.freebsd.org/releases/11.0R/relnotes.html#userland)
-  - [用户空间配置变更](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-config)
-  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-programs)
-  - [第三方软件](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-contrib)
-  - [安装和配置工具](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-installer)
-  - [**/etc/rc.d** 脚本](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-rc)
-  - [**/etc/periodic** 脚本](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-periodic)
-  - [运行时库和 API](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-libraries)
-  - [ABI 兼容性](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-abi)
-- [内核](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel)
-  - [内核错误修复](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel-bugfix)
-  - [内核配置](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel-config)
-  - [系统调优与控制](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel-sysctl)
-- [设备与驱动](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers)
-  - [设备驱动程序](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers-device)
-  - [存储驱动程序](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers-storage)
-  - [网络驱动程序](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers-network)
-- [硬件支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware)
-  - [硬件支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware-support)
-  - [虚拟化支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware-virtualization)
-  - [ARM 支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware-arm)
-- [存储](https://www.freebsd.org/releases/11.0R/relnotes.html#storage)
-  - [通用存储](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-general)
-  - [网络存储](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-net)
-  - [ZFS](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-zfs)
-  - [geom(4)](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-geom)
-- [引导加载程序变更](https://www.freebsd.org/releases/11.0R/relnotes.html#boot)
-  - [引导加载程序变更](https://www.freebsd.org/releases/11.0R/relnotes.html#boot-loader)
-- [网络](https://www.freebsd.org/releases/11.0R/relnotes.html#network)
-  - [网络协议](https://www.freebsd.org/releases/11.0R/relnotes.html#network-protocols)
-- [发布工程与集成](https://www.freebsd.org/releases/11.0R/relnotes.html#releng)
-  - [集成变更](https://www.freebsd.org/releases/11.0R/relnotes.html#releng-changes)
-
 ## 引言
 
 本文档包含 FreeBSD 11.0-RELEASE 的发行说明。它描述了 FreeBSD 最近新增、变更或删除的功能，还提供了有关从旧版本 FreeBSD 升级的一些说明。

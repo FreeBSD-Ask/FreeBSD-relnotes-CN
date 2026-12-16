@@ -4,49 +4,6 @@
 
 FreeBSD 12.0-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上一个发行版以来发布的适用安全公告，以及对 FreeBSD 内核和用户空间的重大变更。文中还附有若干关于升级的简要说明。
 
-## 目录
-
-- [引言](https://www.freebsd.org/releases/12.0R/relnotes.html#intro)
-- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/12.0R/relnotes.html#upgrade)
-- [安全与勘误](https://www.freebsd.org/releases/12.0R/relnotes.html#security-errata)
-  - [安全公告](https://www.freebsd.org/releases/12.0R/relnotes.html#security)
-  - [勘误通知](https://www.freebsd.org/releases/12.0R/relnotes.html#errata)
-- [用户空间](https://www.freebsd.org/releases/12.0R/relnotes.html#userland)
-  - [用户空间配置变更](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-config)
-  - [用户空间应用程序变更](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-programs)
-  - [贡献软件](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-contrib)
-  - [安装与配置工具](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-installer)
-  - [/etc/rc.d 脚本](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-rc)
-  - [运行时库与 API](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-libraries)
-  - [ABI 兼容性](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-abi)
-- [内核](https://www.freebsd.org/releases/12.0R/relnotes.html#kernel)
-  - [内核错误修复](https://www.freebsd.org/releases/12.0R/relnotes.html#kernel-bugfix)
-  - [内核配置](https://www.freebsd.org/releases/12.0R/relnotes.html#kernel-config)
-- [设备与驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers)
-  - [设备驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers-device)
-  - [网络驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers-network)
-  - [弃用的驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers-deprecated)
-- [硬件支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware)
-  - [硬件支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-support)
-  - [图形支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-graphics)
-  - [虚拟化支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-virtualization)
-  - [ARM 支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-arm)
-- [存储](https://www.freebsd.org/releases/12.0R/relnotes.html#storage)
-  - [常规存储](https://www.freebsd.org/releases/12.0R/relnotes.html#storage-general)
-  - [网络存储](https://www.freebsd.org/releases/12.0R/relnotes.html#storage-net)
-  - [ZFS](https://www.freebsd.org/releases/12.0R/relnotes.html#storage-zfs)
-- [引导加载器变更](https://www.freebsd.org/releases/12.0R/relnotes.html#boot)
-  - [引导加载器变更](https://www.freebsd.org/releases/12.0R/relnotes.html#boot-loader)
-- [网络](https://www.freebsd.org/releases/12.0R/relnotes.html#network)
-  - [常规网络](https://www.freebsd.org/releases/12.0R/relnotes.html#network-general)
-  - [网络协议](https://www.freebsd.org/releases/12.0R/relnotes.html#network-protocols)
-- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/12.0R/relnotes.html#ports)
-  - [打包变更](https://www.freebsd.org/releases/12.0R/relnotes.html#ports-packages)
-- [文档](https://www.freebsd.org/releases/12.0R/relnotes.html#doc)
-  - [文档源变更](https://www.freebsd.org/releases/12.0R/relnotes.html#doc-sources)
-- [发布工程与集成](https://www.freebsd.org/releases/12.0R/relnotes.html#releng)
-  - [集成变更](https://www.freebsd.org/releases/12.0R/relnotes.html#releng-changes)
-
 ## 引言
 
 本文档包含 FreeBSD 12.0-RELEASE 的发行说明，介绍 FreeBSD 近期新增、变更或删除的功能，并提供从旧版 FreeBSD 升级的若干注意事项。
