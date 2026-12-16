@@ -582,7 +582,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器既可以是主板上集成的，也可以位于以下附加卡之一：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - I-O DATA SC-UPCI (PC-98)
@@ -656,12 +656,12 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 目前支持以下 CD-ROM 类型系统：
 
 - SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
-- Sony proprietary interface (all models) ([scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html))
+- Sony 专有接口（所有型号）（[scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html)）
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
 
 以下设备无人维护：
 
-- Mitsumi proprietary CD-ROM interface (all models) ([mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html))
+- Mitsumi 专有 CD-ROM 接口（所有型号）（[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)）
 
 ### 3.2 以太网接口
 
@@ -866,7 +866,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 - SMC EZCard PC Card, 8040-TX, 8041-TX
 - Socket LP-E, ES-1000 Ethernet/Serial, LP-E CF, LP-FE CF
 - Surecom EtherPerfect EP-427

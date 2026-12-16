@@ -329,7 +329,7 @@ IDE/ATA 控制器（wdc 驱动）
 受 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器既可以集成在主板上，也可以位于以下附加卡上：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - I-O DATA SC-UPCI (PC-98)
@@ -389,9 +389,9 @@ IDE/ATA 控制器（wdc 驱动）
 - Dell PowerEdge 2650 integrated BCM5703 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -900,7 +900,7 @@ IDE/ATA 控制器（wdc 驱动）
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何驱动都不支持此调制解调器。
 
@@ -1153,7 +1153,7 @@ MPU-401 及兼容接口（mpu 驱动）
 - Option Globetrotter 3G（又称 Vodafone Mobile Connect Card 3G）
 - Option Globetrotter 3G Quad
 - Option Globetrotter 3G Fusion（不支持 WLAN，仅基本 3G 调制解调器端口）
-- Option Globetrotter 3G Fusion Quad (no WLAN support)
+- Option Globetrotter 3G Fusion Quad（不支持 WLAN）
 - Peracom single port serial adapter
 - Qualcomm, Inc. ZTE CDMA Technologies MSM
 
@@ -1360,7 +1360,7 @@ MPU-401 及兼容接口（mpu 驱动）
 指点设备包括：
 
 - 总线鼠标及兼容设备（[mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) 驱动）
-- Serial mice and compatible devices
+- 串行鼠标及兼容设备
 - USB 鼠标（[ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) 驱动）
 
 > **注意**

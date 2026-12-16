@@ -358,7 +358,7 @@ cpu EV4
 
 EB164 是较新设计的评估板，基于 21164A CPU。此设计被用来“衍生”出多个变体，其中一些被 OEM 制造商/组装商采用。Samsung 做了自己的 PC164LX，只有 32 位 PCI，而 Digital 的变体有 64 位 PCI。
 
-- 21164A, multiple speed variants [EB164, PC164, PC164LX]
+- 21164A，多种速度变体 [EB164, PC164, PC164LX]
 - 21164PC [仅 PC164SX]
 - 21171（Alcor）芯片组 [EB164]
 
@@ -1400,7 +1400,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要的固件修订版（2.x、3.x、4.x 和 5.x），不过始终建议升级到控制器可用的最新固件。未列出的兼容 Mylex 控制器应该也能工作，但尚未验证。
 
@@ -1470,7 +1470,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器可以集成在主板上，也可以在以下附加板之一上：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - I-O DATA SC-UPCI (PC-98)
@@ -1763,7 +1763,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何驱动都不支持此调制解调器。
 

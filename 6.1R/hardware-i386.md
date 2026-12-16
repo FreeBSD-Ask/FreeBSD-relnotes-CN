@@ -826,7 +826,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 - SMC EZCard PC Card, 8040-TX, 8041-TX
 - Socket LP-E, ES-1000 Ethernet/Serial, LP-E CF, LP-FE CF
 - Surecom EtherPerfect EP-427
@@ -2127,7 +2127,7 @@ Connectix QuickCam
 
 ### 3.16 其他
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0（gsm900/dcs1800 HSCSD 终端）

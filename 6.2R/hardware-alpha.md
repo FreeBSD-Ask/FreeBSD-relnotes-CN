@@ -363,7 +363,7 @@ cpu EV4
 
 EB164 是较新设计的评估板，基于 21164A CPU。此设计衍生出了多个变种，其中一些被 OEM 制造商/组装厂采用。三星做了自己的 PC164LX，它只有 32 位 PCI，而 Digital 的版本有 64 位 PCI。
 
-- 21164A, multiple speed variants [EB164, PC164, PC164LX]
+- 21164A，多种速度变体 [EB164, PC164, PC164LX]
 - 21164PC [only on PC164SX]
 - 21171 (Alcor) chip set [EB164]
 
@@ -462,7 +462,7 @@ Digital AlphaStation 200 和 400 系列系统是早期低端基于 PCI 的工作
 - 嵌入式基于 21040 的以太网（200 与 250 系列）
 - 嵌入式 Symbios 53c810 Fast SCSI-2 芯片
 - Intel 82378IB (“Saturn”) PCI-ISA bridge chip
-- graphics is embedded TGA or PCI VGA (model dependent)
+- 显卡为嵌入式 TGA 或 PCI VGA（视型号而定）
 - 16 bit sound (on 200 & 250 series)
 
 这些系统使用带奇偶校验的内存 SIMM，但不需要 36 位宽的 SIMM。33 位宽的 SIMM 就足够了，36 位 SIMM 也可以。EDO 或 32 位 SIMM 无法工作。支持 4、8、16、32 和 64 MB 的 SIMM。
@@ -669,7 +669,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
   - 2 DIMM slots for DS10L; 1GB max memory
 - DIMM 成对安装（2 条一组）
 - 21271 Core Logic chipset (“Tsunami”)
-- 2 on-board 21143 Fast Ethernet controllers
+- 2 个板载 21143 快速以太网控制器
 - AcerLabs M5237 (Aladdin-V) USB controller (disabled)
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
@@ -716,7 +716,7 @@ cpu EV5
 - memory bus: 256 bit
 - 内存：128 或 256 MB、100 MHz（PC100）、168 针 JEDEC 标准、寄存式 ECC SDRAM DIMM
 - 21271 core logic chip set (“Tsunami”)
-- 1 on-board 21143 Ethernet controller
+- 1 个板载 21143 以太网控制器
 - Cypress 82C693 USB controller
 - Cypress 82C693 PCI-ISA bridge
 - Cypress 82C693 controller
@@ -847,7 +847,7 @@ UP2000 由 Alpha Processor Inc. 制造。
 - memory bus: 256 bit
 - 内存：SDRAM DIMM 以 4 条为一组安装，使用 ECC，16 个 DIMM 插槽，最大 4 GB
 - 21272 core logic chip set (“Tsunami”)
-- 2 embedded Adaptec AIC7890/91 Wide Ultra2 SCSI chips
+- 2 个嵌入式 Adaptec AIC7890/91 Wide Ultra2 SCSI 芯片
 - 2 个基于 Cypress 82C693 芯片的嵌入式 IDE
 - 通过 Cypress 82C693 的嵌入式 USB
 - 扩展：
@@ -1060,7 +1060,7 @@ UP1000 是一块基于 21264a CPU 的 ATX 主板，CPU 本身位于 Slot B 模�
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
-- 2 embedded Ultra DMA33 IDE interface
+- 2 个嵌入式 Ultra DMA33 IDE 接口
 - 2 USB ports
 - 扩展：
 
@@ -1105,7 +1105,7 @@ UP1100 是一块基于 21264a CPU、运行频率 600 MHz 的 ATX 主板。它通
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
-- 2 embedded Ultra DMA66 IDE interface
+- 2 个嵌入式 Ultra DMA66 IDE 接口
 - 2 USB port
 - 扩展：3 个 32 位 PCI 插槽和 1 个 AGP2x 插槽
 
@@ -1481,7 +1481,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器既可以是主板上集成的，也可以位于以下附加卡之一：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - I-O DATA SC-UPCI (PC-98)

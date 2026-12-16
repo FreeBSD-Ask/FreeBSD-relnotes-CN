@@ -2271,7 +2271,7 @@ Connectix QuickCam
 
 ### 3.16 杂项
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0（gsm900/dcs1800 HSCSD 终端）

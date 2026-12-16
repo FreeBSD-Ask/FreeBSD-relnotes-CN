@@ -1620,7 +1620,7 @@ Cisco/Aironet 802.11b 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.
 
 ### 3.16 其他
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0（gsm900/dcs1800 HSCSD 终端）
