@@ -431,7 +431,7 @@ FreeBSD ZFS 子系统已更新至 SPA（Storage Pool Allocator，亦称 zpool）
 
 [amd64, i386] 自 FreeBSD 6.2-RELEASE 起，支持使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。二进制升级过程会更新未修改的用户态工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有互联网连接。
 
-支持按照 **/usr/src/UPDATING** 中的说明，从旧版本进行基于源码的升级（即基于从源代码重新编译 FreeBSD 基本系统）。
+支持按照 **/usr/src/UPDATING** 中的说明，从旧版本做基于源码的升级（即基于从源代码重新编译 FreeBSD 基本系统）。
 
 关于升级说明的更具体信息，请参阅 [http://www.FreeBSD.org/releases/9.0R/installation.html](http://www.FreeBSD.org/releases/9.0R/installation.html)。
 
@@ -499,7 +499,7 @@ kern.geom.part.check_integrity="0"
   geom_raid_load="YES"
   ```
 
-  然后重启系统。不会为 `/dev/raid/r0` 生成类似 `/dev/ar0` 的符号链接。因此，如果你的系统曾将 `/dev/ar0` 用作根分区，由于它被重命名为 `/dev/raid/r0`，挂载本地文件系统将会失败。此时需要手动更新 **/etc/fstab**。
+  然后重启系统。不会为 `/dev/raid/r0` 生成类似 `/dev/ar0` 的符号链接。因此，如果你的系统曾将 `/dev/ar0` 用作根分区，由于它被重命名为 `/dev/raid/r0`，挂载本地文件系统将失败。此时需要手动更新 **/etc/fstab**。
 - [burncd(8)](https://man.freebsd.org/cgi/man.cgi?query=burncd&sektion=8&format=html) 工具不能用于基于 [cam(4)](https://man.freebsd.org/cgi/man.cgi?query=cam&sektion=4&format=html) 的设备。请改用 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) 中的 **cdrecord(1)** 工具。
 
 #### **/etc/rc.conf** 中的网络配置更改

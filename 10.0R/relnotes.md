@@ -42,7 +42,7 @@ Capsicum 已默认在内核中启用，可对若干在“capabilities 模式”�
 
 [amd64] FreeBSD 内核可寻址的最大内存量已从 1 TB 提升至 4 TB。[(r254466)](http://svn.freebsd.org/viewvc/base?view=revision&revision=254466)
 
-[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内核调试器现在具备输出捕获功能。[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 的输入和输出现在可捕获到内存缓冲区，以便日后用 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 或文本转储进行检查。新增的 `capture` 命令控制此功能。
+[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内核调试器现在具备输出捕获功能。[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 的输入和输出现在可捕获到内存缓冲区，以便日后用 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 或文本转储检查。新增的 `capture` 命令控制此功能。
 
 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 调试器现在支持简单的脚本功能，可支持一组由若干 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 命令组成的命名脚本。这些命令可在 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内管理，也可使用新增的 [ddb(8)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=8&format=html) 工具管理。更多细节见 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 手册页。
 
@@ -295,7 +295,7 @@ pkg_add、pkg_create、pkg_delete、pkg_info、pkg_updating 和 pkg_version 工�
 
 [amd64,i386] 自 FreeBSD 6.2-RELEASE 起，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 或 SMP 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，支持从先前版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
+根据 **/usr/src/UPDATING** 中的说明，支持从先前版本做基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
 
 > **重要**
 >

@@ -149,7 +149,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 > **注意**
 >
-> 进行安装时，磁带必须**在**从引导软盘引导**之前**就放入驱动器。否则安装程序的“探测”可能找不到它。
+> 安装时，磁带必须**在**从引导软盘引导**之前**就放入驱动器。否则安装程序的“探测”可能找不到它。
 
 现在，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-sparc64.html#FLOPPIES)所述制作引导软盘，然后继续安装。
 
@@ -285,7 +285,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-本节说明从旧版 FreeBSD 进行二进制升级的步骤。
+本节说明从旧版 FreeBSD 二进制升级的步骤。
 
 > **警告**
 >

@@ -125,8 +125,8 @@
     # tar cvf /dev/rsa0 dist1 .. dist2
 ```
 
-进行安装时，还要确保在某个临时目录（会让你选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储。你应预计所需的临时存储与你写在磁带上的内容一样多。
-> **注意：** 进行安装时，磁带必须在从启动软盘启动之前就放入驱动器。否则安装程序的“探测”可能找不到它。
+安装时，还要确保在某个临时目录（会让你选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储。你应预计所需的临时存储与你写在磁带上的内容一样多。
+> **注意：** 安装时，磁带必须在从启动软盘启动之前就放入驱动器。否则安装程序的“探测”可能找不到它。
 现在按[第 1.3 节](https://www.freebsd.org/releases/4.8R/installation-i386.html#FLOPPIES)所述制作一张启动软盘，然后继续安装。
 
 #### 1.5.5 通过 FTP 或 NFS 从网络安装
@@ -249,7 +249,7 @@ FreeBSD Ports 集合中的 [emulators/pcemu](http://www.FreeBSD.org/cgi/url.cgi?
 1. `*.TXT` 和 `*.HTM` 文件包含文档（例如本文档同时包含在 `INSTALL.TXT` 和 `INSTALL.HTM` 中），应在开始安装前阅读。`*.TXT` 文件是纯文本，而 `*.HTM` 文件是几乎所有 Web 浏览器都能阅读的 HTML 文件。某些发行版还可能包含其他格式的文档，例如 PDF 或 PostScript。
 2. `docbook.css` 是级联样式表（CSS）文件，被某些 Web 浏览器用于格式化 HTML 文档。
 3. `bin`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被分割成较小的文件以便（必要时）打包到软盘上。
-4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含用于兼容旧发行版的发行套件，以单个 gzip 压缩的 tar 文件分发——可以在发行时或之后运行其 `install.sh` 脚本进行安装。
+4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含用于兼容旧发行版的发行套件，以单个 gzip 压缩的 tar 文件分发——可以在发行时或之后运行其 `install.sh` 脚本安装。
 5. `floppies/` 子目录包含软盘安装映像；有关使用它们的更多信息，请参见[第 1.3 节](https://www.freebsd.org/releases/4.8R/installation-i386.html#FLOPPIES)。
 6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可通过运行以下命令从 packages 目录安装软件包：
 
@@ -285,7 +285,7 @@ Ports 集合可以像其他任何发行套件一样安装，解包后约需 100M
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从旧版 FreeBSD 进行二进制升级的过程。
+这些说明描述了从旧版 FreeBSD 二进制升级的过程。
 > **警告：** 虽然 FreeBSD 升级过程尽力防止意外丢失数据，但这次安装仍很可能抹掉你整个磁盘！除非你已充分备份重要数据文件，否则请不要确认最后的确认请求。
 > **重要：** 这些说明假定你使用的是与要升级到的 FreeBSD 版本配套的 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 版本。使用版本不匹配的 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 几乎必然会导致问题，并且已知会让系统陷入不可用状态。这方面最常见的错误，是使用现有安装中的旧 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 副本去升级到更新的 FreeBSD 版本。不建议这样做。
 >
@@ -320,7 +320,7 @@ Ports 集合可以像其他任何发行套件一样安装，解包后约需 100M
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被提示检查新的配置文件。此时应进行检查，确保系统配置有效。特别要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，管理员会被提示检查新的配置文件。此时应检查，确保系统配置有效。特别要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

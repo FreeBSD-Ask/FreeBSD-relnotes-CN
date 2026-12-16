@@ -20,7 +20,7 @@ FreeBSD 10.4-RELEASE 的发行说明汇总了 10.4-STABLE 开发线上对 FreeBS
 
 [amd64,i386] RELEASE 版本之间（以及各安全分支快照之间）的二进制升级，可通过 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具进行。二进制升级过程会更新未修改的用户空间工具，以及官方 FreeBSD 发行版中随附的未修改 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，也支持从先前版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
+根据 **/usr/src/UPDATING** 中的说明，也支持从先前版本做基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
 
 > **重要**
 >

@@ -24,7 +24,7 @@ FreeBSD 12.4-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/
 
 使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具，可在各 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为 FreeBSD 官方发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机能够连接互联网。
 
-也支持从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统），请按照 **/usr/src/UPDATING** 中的说明操作。
+也支持从旧版本做基于源码的升级（即重新编译 FreeBSD 基本系统），请按照 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**：
 >
@@ -138,7 +138,7 @@ OpenSSL 已更新至 1.1.1q。[c83325e95a98](https://cgit.freebsd.org/src/commit
 
 OpenSSH 已更新至 9.1p1。[50cb877af1fb](https://cgit.freebsd.org/src/commit/?id=50cb877af1fb6de40baa305dca93afdbd4de6568)（由 FreeBSD 基金会赞助）
 
-[sendmail(8)](https://man.freebsd.org/cgi/man.cgi?query=sendmail&sektion=8&format=html) 邮件传输代理修复了使用 cyrus-sasl-2.1.28 进行认证时的缺陷。[1ccfac2381c3](https://cgit.freebsd.org/src/commit/?id=1ccfac2381c3a8a399be260377bb9181d4590a6c)（由 FreeBSD 基金会赞助）
+[sendmail(8)](https://man.freebsd.org/cgi/man.cgi?query=sendmail&sektion=8&format=html) 邮件传输代理修复了使用 cyrus-sasl-2.1.28 认证时的缺陷。[1ccfac2381c3](https://cgit.freebsd.org/src/commit/?id=1ccfac2381c3a8a399be260377bb9181d4590a6c)（由 FreeBSD 基金会赞助）
 
 [sqlite3(1)](https://man.freebsd.org/cgi/man.cgi?query=sqlite3&sektion=1&format=html) 工具已更新至 3.39.3 版。[25fd07c106d8](https://cgit.freebsd.org/src/commit/?id=25fd07c106d82b13f6c618d129cb850a6b366228)
 

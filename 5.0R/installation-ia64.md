@@ -112,11 +112,11 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
     # tar cvf /dev/rsa0 dist1 .. dist2
 ```
 
-进行安装时，还应确保在某个临时目录（你将被允许选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方法需要相当多的临时存储空间。你应预期需要与磁带上写入内容一样多的临时存储。
+安装时，还应确保在某个临时目录（你将被允许选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方法需要相当多的临时存储空间。你应预期需要与磁带上写入内容一样多的临时存储。
 
 > **注意**
 >
-> 进行安装时，磁带必须*在*从引导软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
+> 安装时，磁带必须*在*从引导软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
 
 现在按 [第 1.3 节](https://www.freebsd.org/releases/5.0R/installation-ia64.html#FLOPPIES) 所述创建引导软盘并继续安装。
 
@@ -200,7 +200,7 @@ FTP 安装可以从任何包含相当新版本 FreeBSD 的镜像站点进行。�
 
 1. `*.TXT` 和 `*.HTM` 文件包含文档（例如本文档同时包含在 `INSTALL.TXT` 和 `INSTALL.HTM` 中），应在开始安装前阅读。`*.TXT` 文件是纯文本，而 `*.HTM` 文件是几乎任何 Web 浏览器都可读取的 HTML 文件。某些发行版还可能包含其他格式的文档，例如 PDF 或 PostScript。
 2. `docbook.css` 是某些 Web 浏览器用于格式化 HTML 文档的层叠样式表（CSS）文件。
-3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被分割成较小的文件以便于（在必要时）打包到软盘上。
+3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被分割成较小的文件以便（在必要时）打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含用于兼容旧发行版的发行文件，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以稍后运行其 `install.sh` 脚本安装。
 5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/5.0R/installation-ia64.html#FLOPPIES)。
 6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包和 Ports Collection。可以通过在 `packages` 目录中运行以下命令安装软件包：`# /stand/sysinstall configPackages` 软件包也可以通过将 `packages/` 中的各个文件名传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装。Ports Collection 可以像任何其他发行版一样安装，解包后约需 100MB。关于 Ports Collection 的更多信息可以从 <http://www.FreeBSD.org/ports/> 获取，如果你已安装 `doc` 发行版，也可从本地 **/usr/share/doc/handbook** 获取。
@@ -234,7 +234,7 @@ FTP 安装可以从任何包含相当新版本 FreeBSD 的镜像站点进行。�
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从较旧版本的 FreeBSD 进行二进制升级的过程。
+这些说明描述了从较旧版本的 FreeBSD 二进制升级的过程。
 
 > **警告**
 >
@@ -254,7 +254,7 @@ FTP 安装可以从任何包含相当新版本 FreeBSD 的镜像站点进行。�
 
 升级过程会用对应于新 FreeBSD 发行版的文件替换用户选择的发行版。它会保留标准系统配置数据，以及用户数据、已安装的软件包和其他软件。
 
-考虑进行升级的管理员被鼓励在开始升级之前完整阅读本节。否则可能导致升级失败或数据丢失。
+建议打算升级的管理员在开始升级前完整阅读本节。否则可能导致升级失败或数据丢失。
 
 #### 3.1.1 升级概述
 
@@ -286,7 +286,7 @@ FTP 安装可以从任何包含相当新版本 FreeBSD 的镜像站点进行。�
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被提示检查新的配置文件。此时应进行检查，以确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，管理员会被提示检查新的配置文件。此时应检查，以确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

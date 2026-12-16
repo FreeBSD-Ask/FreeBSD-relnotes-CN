@@ -230,7 +230,7 @@ FreeBSD 控制台新增了对乌克兰语的支持。
 
 [inetd(8)](http://www.FreeBSD.org/cgi/man.cgi?query=inetd&sektion=8) 现在能够管理 UNIX 域套接字。
 
-FreeBSD 中的 [resolver(3)](http://www.FreeBSD.org/cgi/man.cgi?query=resolver&sektion=3) 现在实现了 EDNS0 支持，在与支持 IPv6 传输的解析器/DNS 服务器配合工作时将会需要。
+FreeBSD 中的 [resolver(3)](http://www.FreeBSD.org/cgi/man.cgi?query=resolver&sektion=3) 现在实现了 EDNS0 支持，在与支持 IPv6 传输的解析器/DNS 服务器配合工作时需要。
 
 [df(1)](http://www.FreeBSD.org/cgi/man.cgi?query=df&sektion=1) 现在接受 `-l` 选项，仅显示本地挂载文件系统的信息。
 

@@ -41,7 +41,7 @@ FreeBSD 8.2 可从可引导 ISO 镜像或通过网络安装。某些架构（目
 
 **livefs**
 
-包含对引导进入基于“livefs”的救援模式的支持，但不支持从 CD 本身进行安装。它旨在帮助救援现有系统，但如有必要也可用于进行基于网络的安装。
+包含对引导进入基于“livefs”的救援模式的支持，但不支持从 CD 本身安装。它旨在帮助救援现有系统，但如有必要也可用于进行基于网络的安装。
 
 **bootonly**
 
@@ -49,7 +49,7 @@ FreeBSD 8.2 可从可引导 ISO 镜像或通过网络安装。某些架构（目
 
 **memstick**
 
-可写入 USB 闪存盘（闪存盘）并用于在能够从 USB 驱动器引导的机器上进行安装。它还支持引导进入基于“livefs”的救援模式。提供文档软件包，但不提供其他软件包。
+可写入 USB 记忆棒（闪存盘）并用于在能够从 USB 驱动器引导的机器上安装。它还支持引导进入基于“livefs”的救援模式。提供文档软件包，但不提供其他软件包。
 
 作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似以下命令应该可行：
 
@@ -113,7 +113,7 @@ FreeBSD 8.2-RELEASE 也可以从多家供应商处购买 CD-ROM 或 DVD。其中
 
 ## FreeBSD Update
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持运行较早 FreeBSD 发行版的 i386 和 amd64 系统进行二进制升级。运行 7.[01234]-RELEASE、8.[01]-RELEASE、8.2-BETA1 或 8.2-RC[123] 的系统可按如下方式进行升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持运行较早 FreeBSD 发行版的 i386 和 amd64 系统做二进制升级。运行 7.[01234]-RELEASE、8.[01]-RELEASE、8.2-BETA1 或 8.2-RC[123] 的系统可按如下方式进行升级：
 
 ```sh
 # freebsd-update upgrade -r 8.2-RELEASE

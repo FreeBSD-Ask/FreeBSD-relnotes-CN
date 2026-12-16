@@ -18,7 +18,7 @@ FreeBSD 支持 AMD64（“Hammer”）和 Intel EM64T 架构。AMD64（又称 x8
 
 ### 64 位 ARM（aarch64）架构支持
 
-FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构予以支持。
+FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构支持。
 
 FreeBSD 目前支持以下设备：
 
@@ -506,7 +506,7 @@ VIA：
 
 上述部分芯片可配置为 AHCI 模式。此时它们改由 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持。
 
-未知的 ATA 芯片组以 PIO 模式支持；如果存在标准的 busmaster DMA 寄存器且其中包含有效的设置，DMA 也会启用，但最高模式限制为 UDMA33，因为无法得知芯片组的能力以及如何对其进行编程。
+未知的 ATA 芯片组以 PIO 模式支持；如果存在标准的 busmaster DMA 寄存器且其中包含有效的设置，DMA 也会启用，但最高模式限制为 UDMA33，因为无法得知芯片组的能力以及如何为其编程。
 
 [ciss(4)](https://man.freebsd.org/cgi/man.cgi?query=ciss&sektion=4&format=html) 驱动支持的控制器包括：
 
@@ -644,7 +644,7 @@ VIA：
 - Intel RAID Controller SRCU31（旧版本，不兼容）
 - Intel RAID Controller SRCU31L（旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持的控制器包括：
 

@@ -323,7 +323,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel RAID 控制器 SRCU31（较旧版本，不兼容）
 - Intel RAID 控制器 SRCU31L（较旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新升级。
 
 [mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动支持以下控制器：
 

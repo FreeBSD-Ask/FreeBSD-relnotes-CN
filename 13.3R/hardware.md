@@ -22,7 +22,7 @@ FreeBSD 具备完善的 ARM 架构支持，增强了与各类基于 ARM 设备�
 
 ### 64 位 ARM（aarch64）
 
-FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构予以支持。
+FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构支持。
 
 FreeBSD 目前支持以下设备：
 
@@ -642,7 +642,7 @@ VIA：
 - Intel RAID Controller SRCU31（旧版本，不兼容）
 - Intel RAID Controller SRCU31L（旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 **ips** 驱动支持以下控制器：
 

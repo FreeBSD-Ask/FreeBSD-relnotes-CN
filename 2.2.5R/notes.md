@@ -252,7 +252,7 @@ freebsd-hackers@FreeBSD.org
 freebsd-announce@FreeBSD.org
 ```
 
-除 freebsd-bugs 组外，任何有意加入的人都可以自由加入其他各组。请向 [MajorDomo@FreeBSD.org](mailto:MajorDomo@FreeBSD.org) 发送邮件，并在邮件正文中单独一行写入关键字 `help`。你将会收到有关加入各种列表、访问存档等更多信息。还有一些面向特殊兴趣小组的邮件列表未在此提及，你可以向 majordomo 发送邮件询问它们！
+除 freebsd-bugs 组外，任何有意加入的人都可以自由加入其他各组。请向 [MajorDomo@FreeBSD.org](mailto:MajorDomo@FreeBSD.org) 发送邮件，并在邮件正文中单独一行写入关键字 `help`。你将收到有关加入各种列表、访问存档等更多信息。还有一些面向特殊兴趣小组的邮件列表未在此提及，你可以向 majordomo 发送邮件询问它们！
 
 ## 5. 致谢
 

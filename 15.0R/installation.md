@@ -20,7 +20,7 @@ FreeBSD 手册的 [安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/bs
 
 ## 使用 FreeBSD Update 升级
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行旧版 FreeBSD 的 amd64 和 arm64 系统进行二进制升级。运行 14.3-RELEASE 的系统可按以下步骤升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行旧版 FreeBSD 的 amd64 和 arm64 系统做二进制升级。运行 14.3-RELEASE 的系统可按以下步骤升级：
 
 ```sh
 # freebsd-update fetch

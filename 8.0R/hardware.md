@@ -183,7 +183,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 
 本节描述目前已知受 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，会列出适用于各设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该都有），此处会予以引用。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
+在可能的情况下，会列出适用于各设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该都有），此处会引用。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
 
 > **注意**
 >
@@ -654,7 +654,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [i386,amd64] [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持的控制器包括：
 

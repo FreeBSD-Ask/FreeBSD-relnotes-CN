@@ -730,7 +730,7 @@ NEC FC-9801/9821 系列以及 NEC SV-98 系列（两者都与 PC-9801/9821 系�
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [i386, amd64] [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持的控制器包括：
 

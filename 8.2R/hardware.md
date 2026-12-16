@@ -79,7 +79,7 @@ FreeBSD 通常可在基于 i386 的笔记本电脑上运行，但对声音、图
 hint.acpi.0.disabled="1"
 ```
 
-调试 ACPI 相关问题的用户可能会发现禁用部分 ACPI 功能很有用。[acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页提供了通过 loader 可调参数进行此操作的更多信息。
+调试 ACPI 相关问题的用户可能会发现禁用部分 ACPI 功能很有用。[acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页提供了通过 loader 可调参数完成此操作的更多信息。
 
 ACPI 依赖于每台机器 BIOS 提供的差异化系统描述表（DSDT）。某些机器的 DSDT 有缺陷或不完整，导致 ACPI 无法正常工作。某些机器的替换 DSDT 可在 [ACPI4Linux](http://acpi.sourceforge.net/) 项目的 [DSDT](http://acpi.sourceforge.net/dsdt/index.php) 部分找到。FreeBSD 可使用这些 DSDT 覆盖 BIOS 提供的 DSDT；更多信息请参阅 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页。
 
@@ -674,7 +674,7 @@ EPSON PC-386/486/586 系列（与 NEC PC-9801 系列兼容）受支持。
 - Intel RAID Controller SRCU31（较旧修订版，不兼容）
 - Intel RAID Controller SRCU31L（较旧修订版，不兼容）
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [i386,amd64] [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持以下控制器：
 

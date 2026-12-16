@@ -68,7 +68,7 @@ FreeBSD 10.0-STABLE 的源码和二进制快照也包含本文档的最新副本
 
   此缺陷已在 FreeBSD 10.0-STABLE 上修复。
 
-- 由于与 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 版本 `1.2.x` 存在轻微不兼容，[bsdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdconfig&sektion=8&format=html) 会重复列出可安装的软件包。这是因为为了向后兼容旧版 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 而设置了 `PACKAGESITE` 环境变量。这仅影响可用软件包列表的生成，不影响处理软件包进行安装时的行为。
+- 由于与 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 版本 `1.2.x` 存在轻微不兼容，[bsdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdconfig&sektion=8&format=html) 会重复列出可安装的软件包。这是因为为了向后兼容旧版 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 而设置了 `PACKAGESITE` 环境变量。这仅影响可用软件包列表的生成，不影响处理软件包安装时的行为。
 
 - [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 中的一处回归导致使用 `-G` 标志时，用户无法从所提供组列表之外的组中移除。预计将在 FreeBSD-CURRENT 和 FreeBSD 10.0-STABLE 中修正。
 

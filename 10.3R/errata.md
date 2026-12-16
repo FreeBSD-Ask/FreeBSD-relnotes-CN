@@ -169,7 +169,7 @@ FreeBSD 10.3-STABLE 的源码和二进制快照也包含本文档的最新副本
 
   [2015-08-19] 已作为 FreeBSD-EN-15:12 解决。
 
-- 发现一个问题：从 FreeBSD 9.3 及更早版本进行基于源码的升级时，[make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 会产生大量杂乱输出。该问题在 PR 202277 中报告，经调查确定不会导致基于源码的升级失败后，计划在发行后发布勘误通知。
+- 发现一个问题：从 FreeBSD 9.3 及更早版本做基于源码的升级时，[make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 会产生大量杂乱输出。该问题在 PR 202277 中报告，经调查确定不会导致基于源码的升级失败后，计划在发行后发布勘误通知。
 
   [2015-08-19] 已作为 FreeBSD-EN-15:11 解决。
 

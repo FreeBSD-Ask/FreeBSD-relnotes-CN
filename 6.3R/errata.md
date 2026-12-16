@@ -54,7 +54,7 @@ FreeBSD 6-STABLE 的源代码和二进制快照也包含本文档的最新副本
 
 [20080229，20080420 更新] 执行 [fork(2)](https://man.freebsd.org/cgi/man.cgi?query=fork&sektion=2&format=html) 操作的多线程程序可能因线程库中的竞态条件而崩溃。此问题已在 HEAD、RELENG_6 和 RELENG_6_3 分支上修复，并由勘误通知 [FreeBSD-EN-08:01.libpthread](http://security.FreeBSD.org/advisories/FreeBSD-EN-08:01.libpthread.asc) 处理。
 
-[20080307] 使用 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 安装 X.org 软件包时，仅选择特定组件进行安装可能导致 **x11/xorg-drivers** 软件包未被安装，并相应地导致 X.org 服务器无法正确配置自身。获得可正常工作的 X.org 安装的推荐方法，是从 Distributions 菜单中选择 `All`。
+[20080307] 使用 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 安装 X.org 软件包时，仅选择特定组件安装可能导致 **x11/xorg-drivers** 软件包未被安装，并相应地导致 X.org 服务器无法正确配置自身。获得可正常工作的 X.org 安装的推荐方法，是从 Distributions 菜单中选择 `All`。
 
 [20080420] IP 多播代码中的引用计数错误可能在某些情况下导致内核 panic。该问题已通过 **sys/netinet/in.c** 的修订版 `1.85.2.10` 在 RELENG_6 分支上修复。
 

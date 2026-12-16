@@ -24,7 +24,7 @@ FreeBSD 12.0-RELEASE 的这一发行版本属于正式发布版本，可在 <htt
 
 [amd64, i386] RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-从旧版本进行基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）是受支持的，具体请遵循 **/usr/src/UPDATING** 中的说明。
+从旧版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）是受支持的，具体请遵循 **/usr/src/UPDATING** 中的说明。
 
 > **重要**
 >
@@ -132,7 +132,7 @@ WPA 工具已更新至 2.6 版本。[r336203](http://svn.freebsd.org/viewvc/base
 
 > **注意**
 >
-> 从 FreeBSD 11.x 及更早版本进行基于源码的升级时，需要在运行 `installworld` 目标之前存在 `ntpd` 的 UID（123）和 GID（123）。有关基于源码升级的详细步骤，请参阅 `UPDATING` 中“重新构建全部内容并安装”一节。
+> 从 FreeBSD 11.x 及更早版本做基于源码的升级时，需要在运行 `installworld` 目标之前存在 `ntpd` 的 UID（123）和 GID（123）。有关基于源码升级的详细步骤，请参阅 `UPDATING` 中“重新构建全部内容并安装”一节。
 
 [dtrace_udplite(4)](https://man.freebsd.org/cgi/man.cgi?query=dtrace_udplite&sektion=4&format=html) 新增了对 UDP-lite 的支持。[r337018](http://svn.freebsd.org/viewvc/base?view=revision&revision=337018)
 
@@ -407,7 +407,7 @@ lua [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&forma
 
 [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 数据包过滤器已更新，改用 [rmlock(9)](https://man.freebsd.org/cgi/man.cgi?query=rmlock&sektion=9&format=html) 而非 [rwlock(9)](https://man.freebsd.org/cgi/man.cgi?query=rwlock&sektion=9&format=html)，性能显著提升。[r334375](http://svn.freebsd.org/viewvc/base?view=revision&revision=334375)
 
-网络栈新增 `SO_REUSEPORT_LB` 选项，允许多个程序或线程绑定到同一端口，传入连接通过哈希函数进行负载均衡。[r334719](http://svn.freebsd.org/viewvc/base?view=revision&revision=334719)（由 Limelight Networks 赞助）
+网络栈新增 `SO_REUSEPORT_LB` 选项，允许多个程序或线程绑定到同一端口，传入连接通过哈希函数实现负载均衡。[r334719](http://svn.freebsd.org/viewvc/base?view=revision&revision=334719)（由 Limelight Networks 赞助）
 
 [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) ioctl 接口和 [pfctl(8)](https://man.freebsd.org/cgi/man.cgi?query=pfctl&sektion=8&format=html) 现支持 `2^32` bps 或更高的 [altq(4)](https://man.freebsd.org/cgi/man.cgi?query=altq&sektion=4&format=html) 带宽参数。HFSC 调度规则已升级，可在高达 100 Gbps 的带宽参数下正确运行；传给未升级规则的带宽参数现会被截断在先前的 32 位上限。[r338253](http://svn.freebsd.org/viewvc/base?view=revision&revision=338253)
 

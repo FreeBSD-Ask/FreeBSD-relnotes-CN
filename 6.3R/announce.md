@@ -73,7 +73,7 @@ FreeBSD 6.3-RELEASE 也可以从若干供应商处购买 CD-ROM。提供基于 F
 
 ## FreeBSD Update
 
-从 FreeBSD 6.3 开始，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行早期 FreeBSD 发行版、发行候选版和测试版的 i386 和 amd64 系统进行二进制升级。从较旧发行版（尤其是低于 6.3-RC1 的版本）升级到 FreeBSD 6.3 的用户，需要下载支持升级到新发行版的更新版 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html)。
+从 FreeBSD 6.3 开始，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行早期 FreeBSD 发行版、发行候选版和测试版的 i386 和 amd64 系统。从较旧发行版（尤其是低于 6.3-RC1 的版本）升级到 FreeBSD 6.3 的用户，需要下载支持升级到新发行版的更新版 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html)。
 
 ```sh
 # fetch http://people.freebsd.org/~cperciva/freebsd-update-upgrade.tgz

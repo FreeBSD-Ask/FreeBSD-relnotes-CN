@@ -335,7 +335,7 @@ Linux 兼容版本已更新为 `2.6.18`。`compat.linux.osrelease` [sysctl(8)](h
 
 修复了一个内核 bug：在启用 Turbo Boost(TM) 的 Intel 处理器上，该 bug 会妨碍 `dev.cpu.0.freq` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 的正常功能。[(r265876)](http://svn.freebsd.org/viewvc/base?view=revision&revision=265876)
 
-修复了 FreeBSD/powerpc 上对 [dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 栈跟踪的支持，改用 `trapexit()` 和 `asttrapexit()` 函数，而不是在被寻址的内核空间内进行检查。[(r271697)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271697)
+修复了 FreeBSD/powerpc 上对 [dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 栈跟踪的支持，改用 `trapexit()` 和 `asttrapexit()` 函数，而不是在被寻址的内核空间内检查。[(r271697)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271697)
 
 修复了销毁使用 [gif(4)](https://man.freebsd.org/cgi/man.cgi?query=gif&sektion=4&format=html) 配置的 [vnet(9)](https://man.freebsd.org/cgi/man.cgi?query=vnet&sektion=9&format=html) [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 时触发的内核 panic。[(r271917)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271917)
 

@@ -571,7 +571,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel RAID 控制器 SRCU31（较旧版本，不兼容）
 - Intel RAID 控制器 SRCU31L（较旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [pst(4)](https://man.freebsd.org/cgi/man.cgi?query=pst&sektion=4&format=html) 驱动程序支持 Promise Supertrak SX6000 ATA 硬件 RAID 控制器。
 

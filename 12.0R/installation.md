@@ -20,7 +20,7 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 
 ## 使用 FreeBSD Update 升级
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行旧版 FreeBSD 的 i386 和 amd64 系统进行二进制升级。运行 11.2-RELEASE 的系统可按以下步骤升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行旧版 FreeBSD 的 i386 和 amd64 系统。运行 11.2-RELEASE 的系统可按以下步骤升级：
 
 ```sh
 # freebsd-update fetch

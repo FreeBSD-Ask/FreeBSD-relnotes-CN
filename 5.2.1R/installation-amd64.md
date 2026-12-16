@@ -314,7 +314,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从较旧版本的 FreeBSD 进行二进制升级的过程。
+这些说明描述了从较旧版本的 FreeBSD 二进制升级的过程。
 
 > **警告**
 >
@@ -364,7 +364,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，系统会提示管理员检查新的配置文件。此时应进行检查，确保系统配置有效。尤其应检查 `/etc/rc.conf` 和 `/etc/fstab` 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应检查，确保系统配置有效。尤其应检查 `/etc/rc.conf` 和 `/etc/fstab` 文件。
 
 ### 3.3 从源代码升级
 

@@ -512,7 +512,7 @@ Adaptec AIC-7110 并口到 SCSI 接口（**vpo(4)** 驱动程序）
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 Promise SuperTrak ATA RAID 控制器（**pst(4)** 驱动程序）
 

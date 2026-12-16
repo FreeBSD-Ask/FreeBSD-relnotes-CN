@@ -62,7 +62,7 @@ FreeBSD 7.1-RELEASE 的发行说明概述了 7.1-STABLE 开发线上对 FreeBSD 
 
 从 OpenSolaris 引入了 DTrace（一个全面的动态跟踪框架）和 [dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 用户空间工具。DTrace 提供强大的基础设施，使管理员、开发者和服务人员能够简洁地回答关于操作系统和用户程序行为的各种问题。
 
-[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内核调试器现在具有输出捕获功能。[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 的输入和输出现在可以捕获到内存缓冲区中，以便之后使用 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 或文本转储进行检查。新增的 `capture` 命令控制此功能。
+[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内核调试器现在具有输出捕获功能。[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 的输入和输出现在可以捕获到内存缓冲区中，以便之后使用 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 或文本转储检查。新增的 `capture` 命令控制此功能。
 
 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 调试器现在支持简单的脚本功能，支持一组由 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 命令组成的命名脚本。这些脚本可以在 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 中管理，也可以使用新增的 [ddb(8)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=8&format=html) 工具管理。更多细节可在 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 手册页中找到。
 

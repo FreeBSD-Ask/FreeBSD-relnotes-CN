@@ -452,7 +452,7 @@ VIA：
 
 上述部分芯片可配置为 AHCI 模式。此时它们改由 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持。
 
-未知的 ATA 芯片组以 PIO 模式支持；如果存在标准总线主控 DMA 寄存器且其中包含有效设置，也会启用 DMA，但最大模式限于 UDMA33，因为无法得知芯片组的能力以及如何对其进行编程。
+未知的 ATA 芯片组以 PIO 模式支持；如果存在标准总线主控 DMA 寄存器且其中包含有效设置，也会启用 DMA，但最大模式限于 UDMA33，因为无法得知芯片组的能力以及如何为其编程。
 
 [ciss(4)](https://man.freebsd.org/cgi/man.cgi?query=ciss&sektion=4&format=html) 驱动支持以下控制器：
 

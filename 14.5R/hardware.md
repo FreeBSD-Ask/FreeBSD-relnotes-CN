@@ -864,7 +864,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 
 [pst(4)](https://man.freebsd.org/cgi/man.cgi?query=pst&sektion=4&format=html) 驱动支持 Promise Supertrak SX6000 ATA 硬件 RAID 控制器。
 
-[sdhci(4)](https://man.freebsd.org/cgi/man.cgi?query=sdhci&sektion=4&format=html) 驱动支持 SD 主机控制器规范。通过 PCI 总线挂接时，控制器会自动完成配置。许多 SoC 芯片提供直接映射到 I/O 内存的 SDHCI 控制器；对于这些控制器，可使用主板厂商提供的 [fdt(4)](https://man.freebsd.org/cgi/man.cgi?query=fdt&sektion=4&format=html) 或 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 方法进行配置。
+[sdhci(4)](https://man.freebsd.org/cgi/man.cgi?query=sdhci&sektion=4&format=html) 驱动支持 SD 主机控制器规范。通过 PCI 总线挂接时，控制器会自动配置。许多 SoC 芯片提供直接映射到 I/O 内存的 SDHCI 控制器；对于这些控制器，可使用主板厂商提供的 [fdt(4)](https://man.freebsd.org/cgi/man.cgi?query=fdt&sektion=4&format=html) 或 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 方法进行配置。
 
 与大多数支持通用标准的驱动不同，**sdhci** 需要大量 quirks 来应对硬件缺陷、专有寄存器和定义不明确的电源管理。虽然来自 Intel、Xilinx、Rockchip、Freescale、Ricoh 和 TI 的许多芯片组都有这些条目，但使用某些控制器时可能产生次优性能。当设备通过 [fdt(4)](https://man.freebsd.org/cgi/man.cgi?query=fdt&sektion=4&format=html) 或 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 配置时，最常需要 quirks 和自定义配置。
 

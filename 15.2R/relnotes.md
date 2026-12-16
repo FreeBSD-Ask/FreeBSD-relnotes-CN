@@ -245,7 +245,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 新增一项安全开关，可禁用非特权进程访问内核环境（kenv）。启用后，只有特权进程（包括 Jail 内的 root）才能读取内核环境变量，从而限制敏感信息的暴露。[da9d26a215a6](https://cgit.freebsd.org/src/commit/?id=da9d26a215a6)。
 
-[mac_do(4)](https://man.freebsd.org/cgi/man.cgi?query=mac_do&sektion=4&format=html) 安全模块现支持可配置的可执行文件路径，最多可授权八个路径用于凭据变更请求。这使 [mdo(1)](https://man.freebsd.org/cgi/man.cgi?query=mdo&sektion=1&format=html) 不在规范路径上的精简 Jail 场景成为可能，并允许其他用户空间程序使用 [setcred(2)](https://man.freebsd.org/cgi/man.cgi?query=setcred&sektion=2&format=html)。可通过 `security.mac.do.exec_paths` sysctl 和 `mac.do.exec_paths` Jail 参数进行配置。[8cbd56ec1c54](https://cgit.freebsd.org/src/commit/?id=8cbd56ec1c54)。（由 Google LLC（2025 年编程之夏）、FreeBSD 基金会（审阅、提交）赞助）
+[mac_do(4)](https://man.freebsd.org/cgi/man.cgi?query=mac_do&sektion=4&format=html) 安全模块现支持可配置的可执行文件路径，最多可授权八个路径用于凭据变更请求。这使 [mdo(1)](https://man.freebsd.org/cgi/man.cgi?query=mdo&sektion=1&format=html) 不在规范路径上的精简 Jail 场景成为可能，并允许其他用户空间程序使用 [setcred(2)](https://man.freebsd.org/cgi/man.cgi?query=setcred&sektion=2&format=html)。可通过 `security.mac.do.exec_paths` sysctl 和 `mac.do.exec_paths` Jail 参数配置。[8cbd56ec1c54](https://cgit.freebsd.org/src/commit/?id=8cbd56ec1c54)。（由 Google LLC（2025 年编程之夏）、FreeBSD 基金会（审阅、提交）赞助）
 
 内核现默认使用 `-fstack-protector-strong` 构建，受栈金丝雀（stack canary）保护的函数数量约增至原来的四倍。[7dc01dec4c3a](https://cgit.freebsd.org/src/commit/?id=7dc01dec4c3a)。
 
@@ -259,7 +259,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 [aq(4)](https://man.freebsd.org/cgi/man.cgi?query=aq&sektion=4&format=html) 驱动更新为支持 jumbo 帧、LRO、挂起/恢复以及 AQC113“Atlantic 2”设备。[8b08cf8d2032](https://cgit.freebsd.org/src/commit/?id=8b08cf8d2032)。
 
-[em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 和 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 驱动已针对局域网唤醒（Wake-on-LAN）进行重构，包括纠正唤醒能力通告与编程、按控制器处理 NVM、在挂起后恢复接收过滤器，以及更新 man 页文档。现在，82576 和 82574L 等其他控制器支持从 S3 唤醒，而不再通告不受支持的 82541ER 唤醒。[0cab2bc676d7](https://cgit.freebsd.org/src/commit/?id=0cab2bc676d7)。（由 BBOX.io 赞助）
+[em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 和 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 驱动已针对局域网唤醒（Wake-on-LAN）重构，包括纠正唤醒能力通告与编程、按控制器处理 NVM、在挂起后恢复接收过滤器，以及更新 man 页文档。现在，82576 和 82574L 等其他控制器支持从 S3 唤醒，而不再通告不受支持的 82541ER 唤醒。[0cab2bc676d7](https://cgit.freebsd.org/src/commit/?id=0cab2bc676d7)。（由 BBOX.io 赞助）
 
 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 驱动现支持 Intel 82576 和 I350 控制器上的 SR-IOV，每个物理功能（PF）最多可提供七个虚拟功能（VF）。启用 SR-IOV 需要 `options PCI_IOV`、MSI-X，以及一对 PF 发送/接收队列；所需的 loader 可调参数请参阅 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html)。
 

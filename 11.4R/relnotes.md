@@ -22,7 +22,7 @@ FreeBSD 11.4-RELEASE 的发行说明概要介绍了 11.4-STABLE 开发分支上�
 
 对于 amd64 和 i386 架构，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分提供的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，支持从旧版本进行基于源码的升级（即从源码重新编译 FreeBSD 基本系统）。
+根据 **/usr/src/UPDATING** 中的说明，支持从旧版本做基于源码的升级（即从源码重新编译 FreeBSD 基本系统）。
 
 > **重要**：
 >

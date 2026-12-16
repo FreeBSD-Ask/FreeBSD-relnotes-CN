@@ -30,7 +30,7 @@ FreeBSD 5.1-RELEASE 的发行说明汇总了 5-CURRENT 开发分支上对 FreeBS
 
 随着 1.11.5 版本的导入，**CVS** 中一个可远程利用的漏洞已得到修复。更多详情见安全公告 [FreeBSD-SA-03:01](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:01.cvs.asc)。[已合并]
 
-针对 **OpenSSL** 的时序攻击在某些情况下可能让非常强大的攻击者获取明文，现已通过升级到 **OpenSSL** 0.9.7 予以防范。更多详情见安全公告 [FreeBSD-SA-03:02](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:02.openssl.asc)。[已合并]
+针对 **OpenSSL** 的时序攻击在某些情况下可能让非常强大的攻击者获取明文，现已通过升级到 **OpenSSL** 0.9.7 防范。更多详情见安全公告 [FreeBSD-SA-03:02](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:02.openssl.asc)。[已合并]
 
 “syncookies”功能的安全性与性能已得到改进，降低了攻击者伪造连接的可能性。更多详情见安全公告 [FreeBSD-SA-03:03](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:03.syncookies.asc)。[已合并]
 

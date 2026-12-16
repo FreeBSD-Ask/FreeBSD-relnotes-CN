@@ -28,7 +28,7 @@ FreeBSD 14.4-RELEASE 属于正式发行版。可以在 [https://www.FreeBSD.org/
 
 RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。请参阅本发行版专用的升级流程，[FreeBSD 14.4-RELEASE 升级信息](https://www.freebsd.org/releases/14.4R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册中的 [二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。此操作将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具有互联网连接。
 
-从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源代码）也受支持，请参照 **/usr/src/UPDATING** 中的说明操作。
+从旧版本做基于源码的升级（即重新编译 FreeBSD 基本系统源代码）也受支持，请参照 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**
 >
@@ -175,7 +175,7 @@ RIP 路由协议已弃用，并将在后续版本中移除。更新了 [routed(8
 
 ### 内核通用变更
 
-[jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 系统将在 FreeBSD 15.0 及以后版本中默认限制父 Jail 中的非特权用户对从属 Jail 中的进程进行调度、调试或发送信号。此类跨 Jail 操作需要新的权限 `PRIV_SCHED_DIFFJAIL`、`PRIV_DEBUG_DIFFJAIL` 和 `PRIV_SIGNAL_DIFFJAIL`。**注意**：这引入了新的 Jail 参数 `allow.nounprivileged_parent_tampering`，用于提前启用此新行为，但在 FreeBSD 15.x 中将默认启用，影响依赖跨 Jail 进程管理的开发环境。[5c6949e12ee6](https://cgit.freebsd.org/src/commit/?id=5c6949e12ee6)
+[jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 系统将在 FreeBSD 15.0 及以后版本中默认限制父 Jail 中的非特权用户调度、调试从属 Jail 中的进程或向其发送信号。此类跨 Jail 操作需要新的权限 `PRIV_SCHED_DIFFJAIL`、`PRIV_DEBUG_DIFFJAIL` 和 `PRIV_SIGNAL_DIFFJAIL`。**注意**：这引入了新的 Jail 参数 `allow.nounprivileged_parent_tampering`，用于提前启用此新行为，但在 FreeBSD 15.x 中将默认启用，影响依赖跨 Jail 进程管理的开发环境。[5c6949e12ee6](https://cgit.freebsd.org/src/commit/?id=5c6949e12ee6)
 
 在 POWER9 上修复了上下文切换代码中的竞态条件，该问题可能导致启动所有 AP 后系统挂起。[666599639cf6](https://cgit.freebsd.org/src/commit/?id=666599639cf6)
 

@@ -401,7 +401,7 @@ RISC-V 系统上启用了对基于 LinuxKPI 的无线驱动（尤其是 [iwlwifi
 
 ### 虚拟化支持
 
-新增 Jail 配置开关 `allow.vmm_ppt`，用于控制 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) Jail 中的 PCI 直通访问。此项变更要求对 Jail 中的 PCI 直通功能进行显式配置，取代此前的全面限制。[94066f9a07ad](https://cgit.freebsd.org/src/commit/?id=94066f9a07ad)。（由 FreeBSD 基金会；Klara, Inc. 赞助）
+新增 Jail 配置开关 `allow.vmm_ppt`，用于控制 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) Jail 中的 PCI 直通访问。此项变更要求显式配置 Jail 中的 PCI 直通功能，取代此前的全面限制。[94066f9a07ad](https://cgit.freebsd.org/src/commit/?id=94066f9a07ad)。（由 FreeBSD 基金会；Klara, Inc. 赞助）
 
 virtio GPU 驱动现可配合 Parallels Desktop 工作，通过拆分资源挂接请求，在该虚拟化环境中启用图形支持。[91ce7a19120a](https://cgit.freebsd.org/src/commit/?id=91ce7a19120a)。（由 Arm Ltd 赞助）
 

@@ -20,7 +20,7 @@
 
 ## 使用“FreeBSD Update”升级
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行旧版本 FreeBSD 的 amd64、arm64 和 i386 系统进行二进制升级。
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行旧版本 FreeBSD 的 amd64、arm64 和 i386 系统做二进制升级。
 
 运行 12.4-RELEASE 或 13.2-RELEASE 的系统可按以下方式升级：
 

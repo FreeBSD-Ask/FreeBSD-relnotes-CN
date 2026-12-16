@@ -14,7 +14,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 13.0-RELEASE 现已发布�
 * [qat(4)](https://man.freebsd.org/cgi/man.cgi?query=qat&sektion=4&format=html) 驱动已添加，支持 Intel QuickAssist（QAT）设备的部分加密加速功能。[qat(4)](https://man.freebsd.org/cgi/man.cgi?query=qat&sektion=4&format=html) 驱动支持集成于 Atom C2000 和 C3000 以及 Xeon C620 和 D-1500 平台的 QAT 设备，以及 Intel QAT Adapter 8950。
 * 移除了若干已弃用的驱动。
 * 若干驱动已移植到 PowerPC64 架构。
-* 内核现在支持在 TCP 套接字上对 TLS 1.0 至 1.3 的传输层安全（TLS）数据进行内核内分帧和加密。通过内核内加密驱动进行发送卸载，支持使用 AES-CBC 的 MtE 密码套件以及使用 AES-GCM 的 AEAD 密码套件。通过内核内加密驱动进行接收卸载，支持 TLS 1.2 的 AES-GCM 密码套件。使用 KTLS 需要使用支持 KTLS 的用户空间 SSL 库。基本系统中包含的 OpenSSL 库默认不启用 KTLS 支持，但可以通过使用 `WITH_OPENSSL_KTLS` 选项构建来启用。
+* 内核现在支持在 TCP 套接字上对 TLS 1.0 至 1.3 的传输层安全（TLS）数据进行内核内分帧和加密。通过内核内加密驱动发送卸载，支持使用 AES-CBC 的 MtE 密码套件以及使用 AES-GCM 的 AEAD 密码套件。通过内核内加密驱动接收卸载，支持 TLS 1.2 的 AES-GCM 密码套件。使用 KTLS 需要使用支持 KTLS 的用户空间 SSL 库。基本系统中包含的 OpenSSL 库默认不启用 KTLS 支持，但可以通过使用 `WITH_OPENSSL_KTLS` 选项构建来启用。
 * 被称为 arm64 或 AArch64 的 64 位 ARM 架构在 FreeBSD 13 中提升为 Tier-1 状态。
 * 还有更多……
 
@@ -49,7 +49,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 包含安装 FreeBSD 基本操作系统、文档、调试发行版集以及少量旨在启动图形工作站的预构建软件包所需的全部内容。还支持启动到基于“livefs”的救援模式。若你能刻录并使用 DVD 尺寸的介质，这应是你所需的全部。
 
-此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。
+此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。
 
 作为使用该镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
@@ -64,7 +64,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 包含 FreeBSD 基本操作系统。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
-此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
+此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
 作为使用该镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
@@ -79,7 +79,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 支持使用 CDROM 驱动器启动机器，但不包含从 CD 本身安装 FreeBSD 所需的安装发行版集。从 CD 启动后，需要执行基于网络的安装（例如从 HTTP 或 FTP 服务器）。
 
-此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
+此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
 作为使用该镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
@@ -92,7 +92,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 **memstick**
 
-可写入 USB 闪存盘（U 盘），用于在可从 USB 驱动器启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
+可写入 USB 闪存盘（U 盘），用于在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
 作为使用 memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 

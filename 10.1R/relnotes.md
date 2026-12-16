@@ -262,7 +262,7 @@ iSCSI [ctld(8)](https://man.freebsd.org/cgi/man.cgi?query=ctld&sektion=8&format=
 
 [ctld(8)](https://man.freebsd.org/cgi/man.cgi?query=ctld&sektion=8&format=html) 守护进程已更新，允许覆盖“默认”的 `portal-group` 配置。[(r263725)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263725)（由 FreeBSD 基金会赞助）
 
-[ctld(8)](https://man.freebsd.org/cgi/man.cgi?query=ctld&sektion=8&format=html) 守护进程现在包含新的 `auth-group`“default”，默认值为 `deny`，可加以覆盖。[(r263726)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263726)（由 FreeBSD 基金会赞助）
+[ctld(8)](https://man.freebsd.org/cgi/man.cgi?query=ctld&sektion=8&format=html) 守护进程现在包含新的 `auth-group`“default”，默认值为 `deny`，可覆盖。[(r263726)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263726)（由 FreeBSD 基金会赞助）
 
 ## 磁盘与存储
 
@@ -579,7 +579,7 @@ FreeBSD 发布工程构建工具已更新，支持为 Microsoft Azure 云托管�
 
 [amd64,i386] RELEASE 版本之间（以及各安全分支快照之间）的二进制升级，可通过 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具进行。二进制升级过程会更新未修改的用户空间工具，以及官方 FreeBSD 发行版中随附的未修改 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，支持从先前版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
+根据 **/usr/src/UPDATING** 中的说明，支持从先前版本做基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
 
 > **重要**
 >

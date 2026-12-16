@@ -485,7 +485,7 @@ ZFS 现在支持将日志设备离线。相关的 OpenSolaris Bug ID 为 6599442
 
 另一种较旧的二进制升级方式是通过 CDROM 发行介质主 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 菜单中的 `Upgrade` 选项。这种二进制升级方式可能适用于非 i386、非 amd64 机器或没有互联网连接的系统。
 
-支持从先前版本进行基于源代码的升级（即通过重新编译 FreeBSD 基本系统源代码进行升级），方法请遵循 **/usr/src/UPDATING** 中的说明。
+支持从先前版本基于源码升级（即重新编译 FreeBSD 基本系统源代码），方法请遵循 **/usr/src/UPDATING** 中的说明。
 
 > **重要**
 >

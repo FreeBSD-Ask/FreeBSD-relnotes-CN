@@ -298,7 +298,7 @@ IDE/ATA 控制器（**ata(4)** 驱动程序）
 - Intel RAID Controller SRCU31（旧版本，不兼容）
 - Intel RAID Controller SRCU31L（旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新升级。
 
 以下控制器受 **mpt(4)** 驱动程序支持：
 

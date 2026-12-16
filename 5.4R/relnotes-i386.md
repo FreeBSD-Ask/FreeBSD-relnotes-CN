@@ -42,7 +42,7 @@ FreeBSD 5.4-RELEASE 的发行说明包含自 5.3-RELEASE 以来对 FreeBSD 基�
 
 [fetch(1)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=1&format=html) 工具中的一个 bug 已修复，该 bug 允许恶意的 HTTP 服务器覆盖客户端内存的任意部分。更多信息请参阅安全公告 [FreeBSD-SA-04:16.fetch](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:16.fetch.asc)。
 
-[procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html) 中的一个 bug 已修复，该 bug 可能允许恶意的本地用户读取部分内核内存，或通过导致系统panic来进行本地拒绝服务攻击。更多信息请参阅安全公告 [FreeBSD-SA-04:17.procfs](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:17.procfs.asc)。
+[procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html) 中的一个 bug 已修复，该 bug 可能允许恶意的本地用户读取部分内核内存，或通过导致系统panic来实现本地拒绝服务攻击。更多信息请参阅安全公告 [FreeBSD-SA-04:17.procfs](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:17.procfs.asc)。
 
 TELNET 客户端程序中的两处缓冲区溢出已修正。它们可能允许恶意的 TELNET 服务器或活跃的网络攻击者使 [telnet(1)](https://man.freebsd.org/cgi/man.cgi?query=telnet&sektion=1&format=html) 以运行它的用户权限执行任意代码。更多信息请参见安全公告 [FreeBSD-SA-05:01.telnet](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-05:01.telnet.asc)。
 

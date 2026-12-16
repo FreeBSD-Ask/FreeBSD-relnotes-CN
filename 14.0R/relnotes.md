@@ -28,9 +28,9 @@ FreeBSD 14.0-RELEASE 的这个发行版本是一个正式的 RELEASE 版本。�
 
 在 RELEASE 版本之间进行二进制升级（以及各种安全分支的快照）是受支持的，可以使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具。二进制升级过程将更新未修改的用户空间工具，以及作为官方 FreeBSD 发行的一部分的未修改的 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求正在升级的主机具有互联网连接。请注意，freebsd-update 不能用于在升级到新的主要版本后回滚到先前版本。
 
-从以前的版本基于源代码进行升级（即基于重新编译 FreeBSD 基本系统的源代码）也受支持，具体步骤详见 **/usr/src/UPDATING** 中的说明。
+从以前的版本基于源码升级（即重新编译 FreeBSD 基本系统的源代码）也受支持，具体步骤详见 **/usr/src/UPDATING** 中的说明。
 
-引导加载程序已有多项改进，建议在大多数情况下升级引导分区上的引导加载程序，特别是在系统通过 EFI 引导时。如果根文件系统位于 ZFS 文件系统上，则在升级存储池时必须更新引导加载程序，且必须先执行引导加载程序更新。请注意，在大多数情况下，不建议对根文件系统进行 ZFS 存储池升级，但更新引导加载程序可以避免将来升级存储池时导致系统无法引导。引导加载程序更新过程取决于引导方式（EFI 或 BIOS）以及磁盘分区方案。以下几节分别加以说明。
+引导加载程序已有多项改进，建议在大多数情况下升级引导分区上的引导加载程序，特别是在系统通过 EFI 引导时。如果根文件系统位于 ZFS 文件系统上，则在升级存储池时必须更新引导加载程序，且必须先更新引导加载程序。请注意，在大多数情况下，不建议升级根文件系统的 ZFS 存储池，但更新引导加载程序可以避免将来升级存储池时导致系统无法引导。引导加载程序更新过程取决于引导方式（EFI 或 BIOS）以及磁盘分区方案。以下几节分别加以说明。
 
 对于通过 EFI 引导的系统（无论使用二进制升级还是源代码升级）：MS-DOS EFI 系统分区（ESP）上有一个或多个引导加载程序的副本，固件使用这些副本引导内核。可以使用命令 `efibootmgr -v` 来确定正在使用的引导加载程序的位置。`BootCurrent` 显示的值应该是用于引导系统的当前引导配置的编号。输出的相应条目应该以 `+` 号开头，例如
 
@@ -43,7 +43,7 @@ ESP 可能已经挂载在 **/boot/efi** 上。否则，可以手动挂载分区�
 
 在 `efibootmgr -v` 输出的 `File` 字段中的值（本例中为 **\EFI\freebsd\loader.efi**），是 ESP 上正在使用的引导加载程序的 MS-DOS 名称。如果挂载点是 **/boot/efi**，则此文件将对应为 **/boot/efi/efi/freebsd/loader.efi**。（在 MS-DOSFS 文件系统上大小写不敏感；FreeBSD 使用小写。）`File` 的另一个常见值可能是 **\EFI\boot\bootXXX.efi**，其中 `XXX` 是 amd64 的 `x64`、aarch64 的 `aa64` 或 riscv64 的 `riscv64`；如果未配置其他引导加载程序，则此为默认引导加载程序。应该把 **/boot/loader.efi** 复制到 **/boot/efi** 中的正确路径来更新已配置和默认的引导加载程序。
 
-对于通过 BIOS 引导并使用 GPT 分区方案的系统，除非要升级 ZFS 根存储池（不建议这样做），否则引导加载程序升级是可选的。仅当 `freebsd-boot` 分区至少为 180K 时才能进行升级。（现在 512K 是标准大小。）可以使用命令 `gpart show` 来确定设备名称和分区索引，例如：
+对于通过 BIOS 引导并使用 GPT 分区方案的系统，除非要升级 ZFS 根存储池（不建议这样做），否则引导加载程序升级是可选的。仅当 `freebsd-boot` 分区至少为 180K 时才能升级。（现在 512K 是标准大小。）可以使用命令 `gpart show` 来确定设备名称和分区索引，例如：
 
 ```sh
  =>       34  246162605  ada0  GPT  (224G)
@@ -243,7 +243,7 @@ Telnet 守护进程，[telnetd(8)](https://man.freebsd.org/cgi/man.cgi?query=tel
 
 从 [ssh(1)](https://man.freebsd.org/cgi/man.cgi?query=ssh&sektion=1&format=html) 客户端中删除了参数 `VersionAddendum`。[bffe60ead024](https://cgit.freebsd.org/src/commit/?id=bffe60ead024)（由 FreeBSD 基金会赞助）
 
-**OpenSSL** 已升级到版本 3.0.12。这是从版本 1.1.1 的重大升级，而 1.1.1 已到达其生命周期的终点。基本系统的许多组件使用向后兼容的 API，但稍后将进行迁移。[aa7957345732](https://cgit.freebsd.org/src/commit/?id=aa7957345732) [930cec16d9ee](https://cgit.freebsd.org/src/commit/?id=930cec16d9ee) [b077aed33b7b](https://cgit.freebsd.org/src/commit/?id=b077aed33b7b)（由 FreeBSD 基金会赞助）
+**OpenSSL** 已升级到版本 3.0.12。这是从版本 1.1.1 的重大升级，而 1.1.1 已到达其生命周期的终点。基本系统的许多组件使用向后兼容的 API，但稍后将迁移。[aa7957345732](https://cgit.freebsd.org/src/commit/?id=aa7957345732) [930cec16d9ee](https://cgit.freebsd.org/src/commit/?id=930cec16d9ee) [b077aed33b7b](https://cgit.freebsd.org/src/commit/?id=b077aed33b7b)（由 FreeBSD 基金会赞助）
 
 **tcpdump** 已升级到版本 4.99.4。[ee67461e5682](https://cgit.freebsd.org/src/commit/?id=ee67461e5682) [171a7bbfc048](https://cgit.freebsd.org/src/commit/?id=171a7bbfc048) [1ad8d2ee1f7d](https://cgit.freebsd.org/src/commit/?id=1ad8d2ee1f7d)（由 FreeBSD 基金会赞助）
 
@@ -333,7 +333,7 @@ FreeBSD 现在重新启动更快。添加了 sysctl `kern.reboot_wait_time` 以�
 
 串行通信在引导加载程序、内核和用户空间中的默认速度现在为 115200 bps。请注意，早期的 x86 BIOS 引导加载程序（即 `boot0sio`）不支持 9600 bps 以上的速率，且未作变更。`boot0sio` 用户可以设置 `BOOT_COMCONSOLE_SPEED=9600`，以便在所有引导组件中使用 9600，或者使用标准的 `boot0`，并且 `boot2` 阶段的串行端口速率为 115200。[4722ceb7d53e](https://cgit.freebsd.org/src/commit/?id=4722ceb7d53e)（由 FreeBSD 基金会赞助）
 
-默认的响铃音频现在为 800Hz。可以使用 [kbdcontrol(1)](https://man.freebsd.org/cgi/man.cgi?query=kbdcontrol&sektion=1&format=html) 设置。对于希望使用声卡进行蜂鸣的用户，现已与 [devd(8)](https://man.freebsd.org/cgi/man.cgi?query=devd&sektion=8&format=html) 集成。[ba48d52ca6c8](https://cgit.freebsd.org/src/commit/?id=ba48d52ca6c8) [4ac3d08a9693](https://cgit.freebsd.org/src/commit/?id=4ac3d08a9693) [2533eca1c2b9](https://cgit.freebsd.org/src/commit/?id=2533eca1c2b9)（由 Netflix 赞助）
+默认的响铃音频现在为 800Hz。可以使用 [kbdcontrol(1)](https://man.freebsd.org/cgi/man.cgi?query=kbdcontrol&sektion=1&format=html) 设置。对于希望用声卡蜂鸣的用户，现已与 [devd(8)](https://man.freebsd.org/cgi/man.cgi?query=devd&sektion=8&format=html) 集成。[ba48d52ca6c8](https://cgit.freebsd.org/src/commit/?id=ba48d52ca6c8) [4ac3d08a9693](https://cgit.freebsd.org/src/commit/?id=4ac3d08a9693) [2533eca1c2b9](https://cgit.freebsd.org/src/commit/?id=2533eca1c2b9)（由 Netflix 赞助）
 
 在使用默认的 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台时，默认情况下不再启用可听的响铃。可以使用以下命令启用它：`sysctl kern.vt.enable_bell=1` 和 `kbdcontrol -b normal`。[225639e7db68](https://cgit.freebsd.org/src/commit/?id=225639e7db68)
 
@@ -387,7 +387,7 @@ x86 **GENERIC** 和 **MINIMAL** 内核配置中已删除了 VESA 参数。它仍
 
 [gconcat(8)](https://man.freebsd.org/cgi/man.cgi?query=gconcat&sektion=8&format=html) 及其内核支持现在能够在创建 gconcat 设备后，将当时不存在的设备追加到连接设备中。[d575e81fbcfa](https://cgit.freebsd.org/src/commit/?id=d575e81fbcfa)
 
-新的 [gunion(8)](https://man.freebsd.org/cgi/man.cgi?query=gunion&sektion=8&format=html) 工具在可写磁盘上跟踪对只读磁盘的变更。这对于对磁盘进行临时变更（如文件系统修复或软件升级）并随后提交或还原变更非常有用。[c7996ddf8000](https://cgit.freebsd.org/src/commit/?id=c7996ddf8000)（由 Netflix 赞助）
+新的 [gunion(8)](https://man.freebsd.org/cgi/man.cgi?query=gunion&sektion=8&format=html) 工具在可写磁盘上跟踪对只读磁盘的变更。这对于临时改动磁盘（如修复文件系统或升级软件）并随后提交或还原变更非常有用。[c7996ddf8000](https://cgit.freebsd.org/src/commit/?id=c7996ddf8000)（由 Netflix 赞助）
 
 在调试和解决通用文件系统代码中 vnode 回收问题的过程中，与 vnode 相关的统计信息的 sysctl 现在已经分组到 `vfs.vnode` 下，以提高可见性。[d3e647891243](https://cgit.freebsd.org/src/commit/?id=d3e647891243)
 
@@ -540,7 +540,7 @@ FreeBSD 15.0 预计将不包括对 armv7 以外的 32 位平台的支持。armv6
 
 Ports 将不包括对 FreeBSD 15.0 和以后版本的淘汰 32 位平台的支持。这些未来版本将不包括适用于淘汰的 32 位平台的二进制软件包或从 Ports 构建软件包的支持。
 
-FreeBSD **stable/14** 和更早版本的分支将保留现有的 32 位内核和系统支持。只要这些分支受 Ports 系统支持，Ports 将保留对在 **stable/14** 和更早版本分支上为 32 位系统构建 Ports 和软件包的支持。但是，所有 32 位平台都是 2 级 或 3 级，可以预期，随着上游淘汰 32 位平台，对个别 Port 的支持将会降级。
+FreeBSD **stable/14** 和更早版本的分支将保留现有的 32 位内核和系统支持。只要这些分支受 Ports 系统支持，Ports 将保留对在 **stable/14** 和更早版本分支上为 32 位系统构建 Ports 和软件包的支持。但是，所有 32 位平台都是 2 级 或 3 级，可以预期，随着上游淘汰 32 位平台，对个别 Port 的支持将降级。
 
 按照当前的支持计划，**stable/14** 将在 FreeBSD 14.0-RELEASE 发行后的 5 年后达到生命周期结束（EOL）。**stable/14** 的 EOL 将标志着对淘汰的 32 位平台的支持结束，包括源代码发行、预构建软件包和从 Ports 构建应用程序的支持。由于 FreeBSD 14.0-RELEASE 于 2023 年 11 月发行，对淘汰的 32 位平台的支持将于 2028 年 11 月结束。
 

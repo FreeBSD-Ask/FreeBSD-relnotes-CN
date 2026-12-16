@@ -253,7 +253,7 @@ LinuxKPI（尤其是 802.11 相关部分）已增强，以支持加密卸载以�
 
 Lua 版 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 模块的手册页重新措辞了说明，以优化 [apropos(1)](https://man.freebsd.org/cgi/man.cgi?query=apropos&sektion=1&format=html) 的搜索结果。
 
-手册页样式指南 [style.mdoc(5)](https://man.freebsd.org/cgi/man.cgi?query=style.mdoc&sektion=5&format=html) 新增了一节，用于列出受支持的硬件。通过这种方式列出的硬件将会被纳入 [受支持硬件说明](https://www.freebsd.org/releases/14.3R/hardware)。在本次发行中，许多手册页新增或重写了这一部分内容。
+手册页样式指南 [style.mdoc(5)](https://man.freebsd.org/cgi/man.cgi?query=style.mdoc&sektion=5&format=html) 新增了一节，用于列出受支持的硬件。通过这种方式列出的硬件将被纳入 [受支持硬件说明](https://www.freebsd.org/releases/14.3R/hardware)。在本次发行中，许多手册页新增或重写了这一部分内容。
 
 大量工作投入到将 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 和环境变量的信息添加到手册中。你可以使用 `apropos Va=here.is.the.sysctl` 或 `apropos Ev=here_is_the_environment_variable` 进行搜索。
 

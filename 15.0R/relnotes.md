@@ -65,7 +65,7 @@ c368ec8d05654bdaad34742c1d75b9b150bfc3892838cef32f6e5b036b0c0605 /usr/share/keys
 
 ### 从源码升级
 
-通过编译 releng/15.0 分支，支持从以前版本进行基于源码的升级。请参阅 **/usr/src/UPDATING** 中的说明。
+通过编译 releng/15.0 分支，支持从以前版本做基于源码的升级。请参阅 **/usr/src/UPDATING** 中的说明。
 
 ## 内置的安全修复与勘误补丁
 
@@ -495,7 +495,7 @@ amd64 上现在支持多个 PCI MCFG 区域，从而可访问域（段）号不�
 
 FIDO/U2F 安全令牌继续通过自动加载的 [u2f(4)](https://man.freebsd.org/cgi/man.cgi?query=u2f&sektion=4&format=html) 驱动得到支持。这些设备的设备名称和协议处理保持不变。[74072e9f16c1](https://cgit.freebsd.org/src/commit/?id=74072e9f16c1)（由 FreeBSD 基金会赞助）
 
-新增 [udbc(4)](https://man.freebsd.org/cgi/man.cgi?query=udbc&sektion=4&format=html) 驱动，可通过 xHC 调试对目标进行主机侧调试。[d566b6a70bcb](https://cgit.freebsd.org/src/commit/?id=d566b6a70bcb)（由 FreeBSD 基金会赞助）
+新增 [udbc(4)](https://man.freebsd.org/cgi/man.cgi?query=udbc&sektion=4&format=html) 驱动，可通过 xHC 调试在主机侧调试目标。[d566b6a70bcb](https://cgit.freebsd.org/src/commit/?id=d566b6a70bcb)（由 FreeBSD 基金会赞助）
 
 新增 [ufshci(4)](https://man.freebsd.org/cgi/man.cgi?query=ufshci&sektion=4&format=html) 驱动，支持通用闪存存储（UFS）主控制器。[1349a733cf28](https://cgit.freebsd.org/src/commit/?id=1349a733cf28)（由 Samsung Electronics 赞助）
 

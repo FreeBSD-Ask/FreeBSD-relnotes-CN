@@ -26,7 +26,7 @@ FreeBSD 14.5-RELEASE 此发行版属于正式发行版，可从 [https://www.Fre
 
 使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。升级流程随版本而异，请参见 [FreeBSD 14.5-RELEASE 升级信息](https://www.freebsd.org/releases/14.5R/installation.html#upgrade-binary)，更多细节参见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。这一操作会更新未做修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
 
-从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源代码）受支持，请按 **/usr/src/UPDATING** 中的说明操作。
+从旧版本做基于源码的升级（即重新编译 FreeBSD 基本系统源代码）受支持，请按 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**
 >

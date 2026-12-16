@@ -81,7 +81,7 @@ FreeBSD 6.4-RELEASE 现可用于 amd64、i386、pc98 和 sparc64 架构。alpha 
 
 ## FreeBSD Update
 
-**freebsd-update(8)** 工具支持对运行早期 FreeBSD 发行版的 i386 和 amd64 系统进行二进制升级。运行 6.3-RELEASE、6.4-BETA、6.4-RC1 或 6.4-RC2 的系统可按如下方式升级：
+**freebsd-update(8)** 工具支持二进制升级运行早期 FreeBSD 发行版的 i386 和 amd64 系统。运行 6.3-RELEASE、6.4-BETA、6.4-RC1 或 6.4-RC2 的系统可按如下方式升级：
 
 ```sh
 # freebsd-update upgrade -r 6.4-RELEASE

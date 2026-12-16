@@ -478,7 +478,7 @@ ACPI 依赖每台机器 BIOS 提供的差异化系统描述表（DSDT）。某�
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 **ips** 驱动支持的控制器包括：
 
