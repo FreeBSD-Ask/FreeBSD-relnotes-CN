@@ -6,7 +6,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 15.0-RELEASE 现已发布�
 
 部分亮点：
 
-- FreeBSD 的“基本”系统现在可以使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 软件包管理器安装和管理（见下文“打包的基本系统”）。
+- FreeBSD 的“基本”系统现在可以使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 软件包管理器安装和管理（见下文“pkgbase（基本系统软件包）”）。
 
 - FreeBSD 15.0 的发行产物（安装镜像、虚拟机镜像等）均在无需 root 权限的情况下生成。
 
@@ -28,7 +28,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 15.0-RELEASE 现已发布�
 
 - [https://www.FreeBSD.org/releng/](https://www.FreeBSD.org/releng/)
 
-## 打包的基本系统
+## pkgbase（基本系统软件包）
 
 FreeBSD 15.0 的一项重大变更是引入使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 软件包管理器安装和管理基本系统的新方法。在开发过程中，这种方法通常被称为“pkgbase”。
 

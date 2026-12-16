@@ -18,7 +18,7 @@ pkg which /usr/bin/uname
 
 如果显示 `/usr/bin/uname was not found in the database`，请参阅下文的[通过发行版套件升级](#通过发行版套件升级)。
 
-如果显示的是软件包名，例如 `FreeBSD-runtime-15.0`，请参阅下文的[通过基本系统软件包升级](#通过基本系统软件包升级)。
+如果显示的是软件包名，例如 `FreeBSD-runtime-15.0`，请参阅下文的[通过 pkgbase 升级](#通过-pkgbase-升级)。
 
 如果要通过源码升级，请参阅 [FreeBSD 手册中关于从源码更新 FreeBSD 的章节](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld)。
 
@@ -86,9 +86,9 @@ pkg which /usr/bin/uname
 
    然后继续参阅下文的[升级 UEFI 引导加载程序](#升级-uefi-引导加载程序)或[升级 BIOS 引导加载程序](#升级-bios-引导加载程序)。
 
-## 通过基本系统软件包升级
+## 通过 pkgbase 升级
 
-使用打包的基本系统部署的系统通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 升级。运行 15.1-RELEASE 的系统可按如下步骤升级：
+使用 pkgbase 部署的系统通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 升级。运行 15.1-RELEASE 的系统可按如下步骤升级：
 
 1. **为当前安装创建快照**
 

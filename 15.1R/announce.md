@@ -8,7 +8,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 15.1-RELEASE 现已发布�
 
 * **iwlwifi(4)** 及其他基于 LinuxKPI 的无线网络驱动现在基于 Linux v7.0。
 
-* 使用 pkgbase 的 FreeBSD 云镜像现包含 **pkg(8)**，并支持首次启动时自动进行基本系统软件包更新。
+* 使用 pkgbase（基本系统软件包）的 FreeBSD 云镜像现包含 **pkg(8)**，并支持首次启动时自动更新 pkgbase。
 
 * 新增可调参数 `kern.sched.name`，允许在启动时选择内核调度器。
 

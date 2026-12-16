@@ -257,7 +257,7 @@ net80211 子系统已更新，能正确支持现代接入点的 VHT160 和 VHT80
 
 本节涵盖了随基本系统发布的手册页 ([man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html)) 及其他文档的变动。
 
-在使用 pkgbase 安装的系统中，**/usr/share/examples** 将再次出现。[d149be3a0cbe](https://cgit.freebsd.org/src/commit/?id=d149be3a0cbe)
+在使用 pkgbase（基本系统软件包）安装的系统中，**/usr/share/examples** 将再次出现。[d149be3a0cbe](https://cgit.freebsd.org/src/commit/?id=d149be3a0cbe)
 
 ### 手册页
 
