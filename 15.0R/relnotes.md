@@ -34,7 +34,7 @@ FreeBSD 15.0-RELEASE 的发行说明汇总了 15-STABLE 开发线上对 FreeBSD 
 >
 > 对于使用 FreeBSD 15.0 PRERELEASE、ALPHA 和 BETA 构建的用户，由于 FreeBSD.org 基础设施中的后期变更，无法直接使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 实用程序升级。
 
-以软件包方式安装的基本系统，需要手动从 `15.0-RELEASE` 标签的源码树检出中复制所需文件，或者从官方发行版基本系统软件包中强制安装 `FreeBSD-pkg-bootstrap` 软件包。
+以 pkgbase（基本系统软件包）方式安装的系统，需要手动从 `15.0-RELEASE` 标签的源码树检出中复制所需文件，或者从官方发行版基本系统软件包中强制安装 `FreeBSD-pkg-bootstrap` 软件包。
 
 推荐且最稳妥的方式，是使用 2025-11-27 22:00 UTC 之后 head、stable/15 或 releng/15.0 任一分支的源码树检出。
 
@@ -705,7 +705,7 @@ Linux [inotify(2)](https://man.freebsd.org/cgi/man.cgi?query=inotify&sektion=2&f
 
 ### 手册页
 
-新增 [freebsd-base(7)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-base&sektion=7&format=html) 手册，详述基本系统软件包的布局以及如何使用它们更新系统。[e1632b827b1a](https://cgit.freebsd.org/src/commit/?id=e1632b827b1a)
+新增 [freebsd-base(7)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-base&sektion=7&format=html) 手册，详述 pkgbase 软件包的布局以及如何使用它们更新系统。[e1632b827b1a](https://cgit.freebsd.org/src/commit/?id=e1632b827b1a)
 
 有关文件系统的手册页已移至第 4 节，即内核接口手册。[1687d77197c0](https://cgit.freebsd.org/src/commit/?id=1687d77197c0)
 

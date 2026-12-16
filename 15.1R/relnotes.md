@@ -91,13 +91,13 @@ FreeBSD 15.1-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 ### 系统打包变更
 
-本节的变更仅影响使用基本系统软件包（有时称为 *pkgbase*）安装的系统，该功能在 FreeBSD 15.0 及更高版本中提供。
+本节的变更仅影响使用 pkgbase（基本系统软件包）安装的系统，该功能在 FreeBSD 15.0 及更高版本中提供。
 
 OpenPAM 迁移至新的 `FreeBSD-pam` 软件包。安装了 `FreeBSD-set-minimal` 或 `FreeBSD-set-minimal-jail` 软件包集的系统会自动安装此软件包，无需用户操作。未安装上述任一最小软件包集的系统，若需支持 PAM 认证（例如 [login(1)](https://man.freebsd.org/cgi/man.cgi?query=login&sektion=1&format=html) 或 [sshd(8)](https://man.freebsd.org/cgi/man.cgi?query=sshd&sektion=8&format=html)），则须手动安装此新软件包。[95cc7f59b7ce](https://cgit.freebsd.org/src/commit/?id=95cc7f59b7ce)。
 
 Zstandard（包括 [zstd(1)](https://man.freebsd.org/cgi/man.cgi?query=zstd&sektion=1&format=html) 工具）迁移至新的 `FreeBSD-zstd` 软件包。安装了 `FreeBSD-set-minimal` 或 `FreeBSD-set-minimal-jail` 软件包集的系统会自动安装此软件包，无需用户操作。其他系统若需要 Zstandard 支持，应手动安装此软件包。[8c61751d078e](https://cgit.freebsd.org/src/commit/?id=8c61751d078e)。
 
-`installworld` 和 `installkernel` 目标现已在从软件包安装的系统上禁止执行，以防软件包数据库不一致。如需基于源码升级，应先注销基本系统软件包，详见 [freebsd-base(7)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-base&sektion=7&format=html)。[ef82bdc864c5](https://cgit.freebsd.org/src/commit/?id=ef82bdc864c5)、[235cb4b4970f](https://cgit.freebsd.org/src/commit/?id=235cb4b4970f)。
+`installworld` 和 `installkernel` 目标现已在从软件包安装的系统上禁止执行，以防软件包数据库不一致。如需基于源码升级，应先注销 pkgbase，详见 [freebsd-base(7)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-base&sektion=7&format=html)。[ef82bdc864c5](https://cgit.freebsd.org/src/commit/?id=ef82bdc864c5)、[235cb4b4970f](https://cgit.freebsd.org/src/commit/?id=235cb4b4970f)。
 
 ### 用户空间配置变更
 
@@ -247,7 +247,7 @@ GCE 镜像系列的名称现包含 TARGET 和 FS，确保镜像系列按架构�
 
 在 Graviton（arm64）系统上，来自 [ena(4)](https://man.freebsd.org/cgi/man.cgi?query=ena&sektion=4&format=html) 设备的 I/O 中断现在分散到各 CPU，而不再全部落在 CPU 0；这显著提升了这些 EC2 实例类型的网络性能。[b2ba4131b9b0](https://cgit.freebsd.org/src/commit/?id=b2ba4131b9b0)。（由 Amazon 赞助）
 
-云镜像新增首次引导软件包自动更新程序。首次引导时，基本系统软件包会自动更新以修补系统。[10c4498f93d2](https://cgit.freebsd.org/src/commit/?id=10c4498f93d2)。（由 Google Cloud 赞助）
+云镜像新增首次引导软件包自动更新程序。首次引导时，pkgbase 会自动更新以修补系统。[10c4498f93d2](https://cgit.freebsd.org/src/commit/?id=10c4498f93d2)。（由 Google Cloud 赞助）
 
 EC2 “small” 类型的 AMI 不再默认运行 `firstboot_pkgs`；通过在 EC2 用户数据中设置 `firstboot_pkgs_list` 提供待安装软件包列表的用户，现还应设置 `firstboot_pkgs_enable="YES"`。[b9ee42d7712b](https://cgit.freebsd.org/src/commit/?id=b9ee42d7712b)。（由 Amazon 赞助）
 

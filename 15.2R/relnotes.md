@@ -135,15 +135,15 @@ FreeBSD 15.2-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 ### 系统打包变更
 
-本节的变更仅影响使用基本系统软件包（有时称为 *pkgbase*）安装的系统，该功能在 FreeBSD 15.0 及更高版本中提供。
+本节的变更仅影响使用 pkgbase（基本系统软件包）安装的系统，该功能在 FreeBSD 15.0 及更高版本中提供。
 
-在 bsdinstall 中，基本系统软件包不再属于“技术预览”。发行版集现标记为“旧式”（legacy），并计划在 FreeBSD 16.0 中将其默认禁用。建议用户改用软件包集安装 FreeBSD 15.2。[8e85e2ea8e44](https://cgit.freebsd.org/src/commit/?id=8e85e2ea8e44)。（由 FreeBSD 基金会赞助）
+在 bsdinstall 中，pkgbase 不再属于“技术预览”。发行版集现标记为“旧式”（legacy），并计划在 FreeBSD 16.0 中将其默认禁用。建议用户改用软件包集安装 FreeBSD 15.2。[8e85e2ea8e44](https://cgit.freebsd.org/src/commit/?id=8e85e2ea8e44)。（由 FreeBSD 基金会赞助）
 
 在 aarch64、armv7、powerpc64、powerpc64le 和 riscv64 平台上，移除了无功能的 `FreeBSD-apm` 软件包。若已安装该软件包，应在升级后将其删除。[b04fa0f8b8c5](https://cgit.freebsd.org/src/commit/?id=b04fa0f8b8c5)。
 
 在 armv7、powerpc64、powerpc64le 和 riscv64 平台上，移除了无功能的 `FreeBSD-acpi` 软件包。若已安装该软件包，应在升级后将其删除。[58c08517ce5d](https://cgit.freebsd.org/src/commit/?id=58c08517ce5d)。
 
-本发行版新增在 Linux 与 macOS 主机上交叉构建基本系统软件包的实验性支持。构建主机须手动安装 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具。[0851f28403e3](https://cgit.freebsd.org/src/commit/?id=0851f28403e3)、[d2ce6ed7f553](https://cgit.freebsd.org/src/commit/?id=d2ce6ed7f553)、[f8b81bfc76d8](https://cgit.freebsd.org/src/commit/?id=f8b81bfc76d8)。
+本发行版新增在 Linux 与 macOS 主机上交叉构建 pkgbase 的实验性支持。构建主机须手动安装 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具。[0851f28403e3](https://cgit.freebsd.org/src/commit/?id=0851f28403e3)、[d2ce6ed7f553](https://cgit.freebsd.org/src/commit/?id=d2ce6ed7f553)、[f8b81bfc76d8](https://cgit.freebsd.org/src/commit/?id=f8b81bfc76d8)。
 
 ### 用户空间配置变更
 

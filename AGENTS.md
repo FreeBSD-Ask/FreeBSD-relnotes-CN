@@ -89,7 +89,7 @@ This file provides guidance to AI coding agents (Claude Code, ZCode, Codex 等) 
 
 - “Port”/“Ports” 保持英文不翻译，**首字母大写**，单复数随原文（原文 `ports` 写 Ports，原文 `port` 写 Port），注意区分真正的“端口”（网络端口译“端口”）。禁止机械替换。
 - “Jail”保持英文（不翻译为“监狱”、“监牢”）禁止机械替换。
-- “pkgbase”保持英文不翻译（不翻译为“打包基系统”、“打包基本系统”、“基系统包”等）。禁止机械替换。
+- “pkgbase”保持英文不翻译（不翻译为“打包基系统”、“打包基本系统”、“基系统包”等）。英文用描述性说法 “base system packages” / “packaged base system” 指代该机制时，统一写作 `pkgbase（基本系统软件包）`：同一文件内首次出现加括注，其后只写 `pkgbase`；安全公告表格中描述软件包构建的 “Base packages” 仍译“基本系统软件包”。禁止机械替换。
 - “base system” → “基本系统”（不翻译为“基系统”等）。禁止机械替换。
 - “package” / “packages” → “软件包”（不保留英文“package”，不翻译为“包”）。代码块和命令输出中的“package”保留英文。禁止机械替换。
 - “Google Summer of Code” → “谷歌编程之夏”，“GSoC” → “编程之夏”（“Google”已单独翻译时不重复）。禁止机械替换。

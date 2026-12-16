@@ -8,7 +8,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 15.2-RELEASE 现已发布�
 
 * 后量子支持：OpenSSH 更新至 10.6p2，并自动生成 ML-DSA-44/Ed25519 混合主机密钥。
 
-* 打包的基本系统现为推荐的安装方式。基本系统软件包可从 Linux 和 macOS 交叉构建（实验性）。
+* pkgbase（基本系统软件包）现为推荐的安装方式。pkgbase 可从 Linux 和 macOS 交叉构建（实验性）。
 
 * 更多内核安全改进与漏洞利用缓解措施（`-fstack-protector-strong`、exec 缓冲区的保护页、**mac_do(4)** 基于路径的规则）。
 
