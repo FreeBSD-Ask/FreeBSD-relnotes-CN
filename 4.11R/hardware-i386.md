@@ -1219,7 +1219,7 @@ Handspring Visor 及其他 PalmOS 设备（[uvisor(4)](https://man.freebsd.org/c
 
 ### 3.14 杂项
 
-FAX-Modem/PCCARD
+传真调制解调器/PCCARD
 
 - Melco IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0（gsm900/dcs1800 HSCSD 终端）

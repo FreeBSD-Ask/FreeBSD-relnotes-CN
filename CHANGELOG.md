@@ -1,5 +1,6 @@
 # 编辑日志
 
+- 2026.12.16 分批补译全书 hardware 描述性条目（8 批）：5.x–6.x、7.x–9.x、10.x–15.x 的引导句、混合行括号说明与规格条目共 692 行；型号、厂商名、芯片型号与表格数据保留英文；AGENTS.md 同步增补“hardware 文档”细则；8 批均单独提交并推送，markdownlint 0 问题。
 - 2026.12.16 补全早期 hardware 描述性条目：5.1R alpha/pc98、5.3R–5.5R、6.2R–6.4R 与 4.8R–4.10R 的 SCSI、网卡、串口、音频与输入设备引导句及规格条目逐条译出（290 行），型号与厂商名保留英文，列表项与既有“串行鼠标及兼容设备”“USB 闪存盘”等译法统一。
 - 2026.12.16 8.x 与 13.x 补做复查：8.0R–8.4R 的 hardware 与 relnotes-detailed、13.0R–13.5R 全目录逐节抽读并与原文核对，结构、事实与技术细节均无误；统一“摄像机／相机和视频”为“摄像头与视频采集设备”（14 处），补译纯描述性英文列表项（“Many on-board network interfaces on Intel motherboards”“On-board IDE controller”“uses ECC”等）与“expansion:/memory:”标签共 270 处；8.4R 列表项间的松散空行属既有风格，保留。
 - 2026.12.16 删除全书页内目录：168 个正文文件的 168 个“目录”小节整块移除（`## 目录`、`### 目录`、`**目录**`、裸“目录”及 AsciiDoc 编号链接列表，共 2948 行），正文页内交叉引用保留，`mu-lu.md` 全书目录页不动。新增 `script/_work/strip_toc`（Rust，默认 dry-run、`--apply` 写盘）；AGENTS.md 增补“页内目录（TOC）”规则；全书 markdownlint 0 问题。

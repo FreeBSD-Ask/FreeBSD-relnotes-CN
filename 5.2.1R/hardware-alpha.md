@@ -454,7 +454,7 @@ cpu EV4
 
 EB164 是较新的评估板设计，基于 21164A CPU。这一设计衍生出了多种变体，其中一些被 OEM 厂商/组装商采用。Samsung 自己做了 PC164LX，它只有 32 位 PCI，而 Digital 的版本有 64 位 PCI。
 
-- 21164A, multiple speed variants [EB164, PC164, PC164LX]
+- 21164A，多种速度变体 [EB164, PC164, PC164LX]
 - 21164PC [仅 PC164SX]
 - 21171（Alcor）芯片组 [EB164]
   21172（Alcor2）芯片组 [PC164]
