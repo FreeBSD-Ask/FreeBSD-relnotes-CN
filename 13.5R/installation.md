@@ -10,7 +10,7 @@ FreeBSD 手册中的[安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/
 
 ## 升级 FreeBSD
 
-如果你要从之前的 FreeBSD 版本升级，请仔细阅读[发行说明](https://www.freebsd.org/releases/13.5R/relnotes/)中的升级章节，了解值得注意的不兼容性问题。
+如果你要从之前的 FreeBSD 版本升级，请仔细阅读[发行说明](relnotes.md)中的升级章节，了解值得注意的不兼容性问题。
 
 ## 从源码升级
 

@@ -51,7 +51,7 @@ FreeBSD 6-STABLE 的源码和二进制快照也包含本文档的最新副本（
 
 [20070116] 如发行说明所述，[arcmsr(4)](https://man.freebsd.org/cgi/man.cgi?query=arcmsr&sektion=4&format=html) 驱动为 FreeBSD 6.2-RELEASE 做了更新。此次更新后注意到一些零星的崩溃问题，尽管该驱动总体上对许多测试者而言工作良好，在功能和支持的硬件方面似乎整体上“更好”。遇到问题的用户不妨考虑回退该驱动更新，或[直接从 Areca 安装此驱动的某个版本](ftp://ftp.areca.com.tw/RaidCards/AP_Drivers/FreeBSD/DRIVER/SourceCode/)。针对这些问题的进一步调查仍在继续。
 
-[20070116] FreeBSD 6.2-RELEASE 被诊断出与 UNIX 域套接字相关的内核缺陷。针对此问题的[补丁](http://people.FreeBSD.org/~jhb/patches/unp_gc.patch)已提交到 HEAD 和 RELENG_6，在经过进一步测试后，它有可能成为 RELENG_6_2 的勘误补丁。
+[20070116] 发现 FreeBSD 6.2-RELEASE 存在与 UNIX 域套接字相关的内核缺陷。针对此问题的[补丁](http://people.FreeBSD.org/~jhb/patches/unp_gc.patch)已提交到 HEAD 和 RELENG_6，经过进一步测试后，它有可能成为 RELENG_6_2 的勘误补丁。
 
 [20070116，20070212 更新] 观察到网络活动非常繁重的系统在内核内存分配器方面存在一些问题。症状是进程卡在 zonelimit 状态，或系统活锁。此问题的一种部分变通方案是在 **/boot/loader.conf** 中添加以下行并重新启动：
 
@@ -85,8 +85,8 @@ kern.ipc.nmbclusters="0"
 
 此文件及其他与发行相关的文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-FreeBSD 6-STABLE 的所有用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+FreeBSD 6-STABLE 的所有用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

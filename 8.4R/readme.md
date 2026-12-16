@@ -94,13 +94,13 @@ FreeBSD 项目主要依靠志愿者，因此总是乐于有更多人伸出援手
 
 还有若干其他文件提供关于本发行版的更具体信息。这些文件以多种格式提供。大多数发行版会同时包含 ASCII 文本（`.TXT`）和 HTML（`.HTM`）版本。某些发行版还可能包含其他格式，例如可移植文档格式（`.PDF`）。
 
-- **README.TXT**：本文件，提供关于 FreeBSD 的一些一般信息以及获取发行版的一些简要说明。
+- `README.TXT`：本文件，提供关于 FreeBSD 的一些一般信息以及获取发行版的一些简要说明。
 
-- **RELNOTES.TXT**：发行说明，展示 FreeBSD 8.4-RELEASE 相比上一发行版（FreeBSD 8.3-RELEASE）的新增和不同之处。
+- `RELNOTES.TXT`：发行说明，展示 FreeBSD 8.4-RELEASE 相比上一发行版（FreeBSD 8.3-RELEASE）的新增和不同之处。
 
-- **HARDWARE.TXT**：硬件兼容列表，展示 FreeBSD 已测试并已知可正常工作的设备。
+- `HARDWARE.TXT`：硬件兼容列表，展示 FreeBSD 已测试并已知可正常工作的设备。
 
-- **ERRATA.TXT**：发行勘误。此文件包含发布后的最新信息，主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前务必查阅此文件，因为它包含自发行版创建以来发现并修复的问题的最新信息。
+- `ERRATA.TXT`：发行勘误。此文件包含发布后的最新信息，主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前务必查阅此文件，因为它包含自发行版创建以来发现并修复的问题的最新信息。
 
 在支持 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 的平台（目前为 amd64、i386、ia64、pc98 和 sparc64）上，安装过程中通常可通过“文档”菜单查阅这些文档。系统安装完成后，你可以重新运行 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 工具再次访问该菜单。
 

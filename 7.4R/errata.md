@@ -42,16 +42,16 @@ FreeBSD 7.4-STABLE 的源代码和二进制快照也包含本文档的最新副�
 
 ## 4 最新消息和修正
 
-在 7.4-RELEASE 发布过程的后期阶段，发现 **OpenSSL** 中的一个错误可能导致其解析越过消息末尾。7.4-RELEASE 通过从 OpenSSL CVS 导入相关部分修复了此问题。格式不正确的 ClientHello SSL/TLS 握手消息可能触发该问题。详细信息请参阅 <http://www.openssl.org/news/secadv_20110208.txt>。
+在 7.4-RELEASE 发布过程的后期阶段，发现 **OpenSSL** 中的一个错误，可能导致其解析越过消息末尾。7.4-RELEASE 通过从 OpenSSL CVS 导入相关部分，对此问题进行了修复。格式不正确的 ClientHello SSL/TLS 握手消息可能触发该问题。详细信息请参阅 <http://www.openssl.org/news/secadv_20110208.txt>。
 
-**libcrypto** 和 **libssl** 的共享对象版本号从 `6` 降至 `5`。2010 年 11 月 28 日（r215997）合并 OpenSSL 0.9.8p 时，这些版本号被意外提高。请注意，这影响的是在该日期之后（即 7.3-RELEASE 之后）运行 7-STABLE 的系统，而非 7.3-RELEASE 和安全分支。另请注意，在 FreeBSD 7.4-RELEASE 中，版本号为 `6` 的库文件仍以符号链接的形式提供，以免在该时间窗口内使用被意外提高的版本号构建的二进制文件在系统更新到 7.4-RELEASE 后失效。
+**libcrypto** 和 **libssl** 的共享对象版本号已从 `6` 降至 `5`。2010 年 11 月 28 日（r215997）合并 OpenSSL 0.9.8p 时，这些版本号被意外提高。请注意，这影响的是在该日期之后运行 7-STABLE 的系统（即 7.3-RELEASE 之后），而不是 7.3-RELEASE 和安全分支。另请注意，在 FreeBSD 7.4-RELEASE 中，版本号为 `6` 的库文件仍以符号链接的形式提供，以免在该时间窗口内使用被意外提高的版本号构建的二进制文件，在系统更新到 7.4-RELEASE 后失效。
 
 ---
 
-此文件及其他与发行版相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
+此文件及其他与发行版相关的文档可从 <ftp://ftp.FreeBSD.org/> 下载。
 
-关于 FreeBSD 的问题，请在联系 <questions@FreeBSD.org> 之前阅读[文档](http://www.freebsd.org/docs.html)。
+关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <questions@FreeBSD.org>。
 
-所有 FreeBSD 7.4-STABLE 的用户应订阅 <stable@FreeBSD.org> 邮件列表。
+所有 FreeBSD 7.4-STABLE 的用户都应订阅 <stable@FreeBSD.org> 邮件列表。
 
-关于此文档的问题，请发送电子邮件至 <doc@FreeBSD.org>。
+关于本文档的问题，请发送电子邮件至 <doc@FreeBSD.org>。

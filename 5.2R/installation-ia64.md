@@ -287,3 +287,5 @@ info.aa         info.ac         info.ae         info.mtree
 ## 4 故障排除
 
 ### 4.1 修复现有 FreeBSD 安装
+
+### 4.2 IA-64 架构用户的常见安装问题

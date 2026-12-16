@@ -120,7 +120,7 @@ mballoc 已被 mbuma 替代，mbuma 是基于 UMA 框架扩展构建的 Mbuf 和
 
 [pci(4)](http://www.freebsd.org/cgi/man.cgi?query=pci&sektion=4&manpath=FreeBSD+5.3-RELEASE) 总线资源和电源管理已更新。
 
->**注意**
+> **注意**
 >
 > 虽然 [pci(4)](http://www.freebsd.org/cgi/man.cgi?query=pci&sektion=4&manpath=FreeBSD+5.3-RELEASE) 总线电源状态管理默认启用，但它可能会在某些系统上引发问题。可以通过将可调参数 `hw.pci.do_powerstate` 设置为 `0` 来禁用它。
 
@@ -282,7 +282,7 @@ RFC 1948 的实现已得到改进。初始序列号（ISN）的时间偏移组�
 
 驱动 [ata(4)](http://www.freebsd.org/cgi/man.cgi?query=ata&sektion=4&manpath=FreeBSD+5.3-RELEASE) 现在支持所有现代 Promise 控制器（`PDC203** PDC206**`）上的 Promise 命令序列器。
 
->**注意**
+> **注意**
 >
 > 这也为 Promise SX4/SX4000 作为“普通”Promise ATA 控制器新增初步支持；支持 ATA RAID，但仅支持 RAID0、RAID1 和 RAID0+1。
 
@@ -418,11 +418,11 @@ SMBFS 客户端现在支持 SMB 请求签名，该功能可防止“中间人”
 
 **libkse** 库现已重命名为 **libpthread**，并且在 i386、amd64 和 ia64 平台上成为默认的线程库。**GCC** 的 `-pthread` 选项变更为使用 **libpthread**，而不是 **libc_r**。
 
->**注意**
+> **注意**
 >
 > 使用旧二进制文件的用户（例如，在做此变更之前编译的  Port）应使用 [libmap.conf(5)](http://www.freebsd.org/cgi/man.cgi?query=libmap.conf&sektion=5&manpath=FreeBSD+5.3-RELEASE) 来将 **libc_r** 和/或 **libkse** 映射到 **libpthread**。
 
->**注意**
+> **注意**
 >
 > 使用 NVIDIA 提供的驱动程序和库的用户可能需要使用一个 [libmap.conf(5)](http://www.freebsd.org/cgi/man.cgi?query=libmap.conf&sektion=5&manpath=FreeBSD+5.3-RELEASE)，将 **libpthread** 的引用映射到较旧的 **libc_r**，因为这些驱动程序和实用程序不与 **libpthread** 一起工作。
 
@@ -572,7 +572,7 @@ SMBFS 客户端现在支持 SMB 请求签名，该功能可防止“中间人”
 * **OpenPAM** 已从 Dogwood 版本更新至 Eelgrass 版本。
 * **OpenSSH** 已从版本 3.6.1p1 更新至 3.8.1p1。
 
->**注意**
+> **注意**
 >
 > [sshd(8)](http://www.freebsd.org/cgi/man.cgi?query=sshd&sektion=8&manpath=FreeBSD+5.3-RELEASE) 的配置默认值已变更。默认情况下不再启用 SSH 协议版本 1。此外，如果启用了 PAM，则默认禁用通过 SSH 的密码验证。
 
@@ -580,7 +580,7 @@ SMBFS 客户端现在支持 SMB 请求签名，该功能可防止“中间人”
 * 已从 **OpenSSL** 的预发布版本中导入对 VIA C3 Nehemiah PadLock ACE（高级加密引擎）的加密支持，该功能提供高级加密标准（AES）加密。
 * **pf**（OpenBSD 3.5-stable 的数据包过滤器）已导入 FreeBSD 源代码树，并默认安装。**pf** 需要的两个新用户（`proxy` 和 `_pflogd`）和三个新组（`authpf`、`proxy` 和 `_pflogd`）也一并新增。
 
->**注意**
+> **注意**
 >
 > 在从源代码升级时，必须提前新增这些用户账户。可以使用 `mergemaster -p` 协助在 [passwd(5)](http://www.freebsd.org/cgi/man.cgi?query=passwd&sektion=5&manpath=FreeBSD+5.3-RELEASE) 和 [group(5)](http://www.freebsd.org/cgi/man.cgi?query=group&sektion=5&manpath=FreeBSD+5.3-RELEASE) 文件中创建适当的条目。可以通过 **make.conf** 中的变量 `NO_PF` 阻止构建 **pf**。
 
@@ -604,7 +604,7 @@ SMBFS 客户端现在支持 SMB 请求签名，该功能可防止“中间人”
 
 ### 2.5 Ports/软件包
 
-* 现在大多数由各个 port 安装的启动/关闭脚本使用 FreeBSD 5.X 引入的新 [rc(8)](http://www.freebsd.org/cgi/man.cgi?query=rc&sektion=8&manpath=FreeBSD+5.3-RELEASE) 框架，而部分 port 仍然使用旧式脚本。在系统启动时，新 [rc(8)](http://www.freebsd.org/cgi/man.cgi?query=rc&sektion=8&manpath=FreeBSD+5.3-RELEASE) 风格的脚本会优先于旧式脚本运行；在关闭时，执行顺序则相反。
+* 现在大多数由各个 Port 安装的启动/关闭脚本使用 FreeBSD 5.X 引入的新 [rc(8)](http://www.freebsd.org/cgi/man.cgi?query=rc&sektion=8&manpath=FreeBSD+5.3-RELEASE) 框架，而部分 Port 仍然使用旧式脚本。在系统启动时，新 [rc(8)](http://www.freebsd.org/cgi/man.cgi?query=rc&sektion=8&manpath=FreeBSD+5.3-RELEASE) 风格的脚本会优先于旧式脚本运行；在关闭时，执行顺序则相反。
 
 * 为 distfiles 新增 SIZE 属性，该属性可用于在下载文件前检查文件大小，并默认启用。用户可以通过 `DISABLE_SIZE` 来禁用 `distfile` 的大小检查功能。这对于某些较旧版本的 FreeBSD（不支持 [fetch(1)](http://www.freebsd.org/cgi/man.cgi?query=fetch&sektion=1&manpath=FreeBSD+5.3-RELEASE) 的大小检查）以及一些始终返回错误或虚假大小的 FTP 代理特别有用。
 
@@ -652,7 +652,7 @@ SMBFS 客户端现在支持 SMB 请求签名，该功能可防止“中间人”
 
 强烈建议已有 FreeBSD 系统的用户阅读《FreeBSD 5.3-RELEASE 迁移指南》。此文档通常在发行介质中以 `MIGRATE5.TXT` 文件名提供，或者可以在任何包含发行说明的地方找到。文档中包含从 FreeBSD 4.X 迁移的相关说明，更重要的是，它讨论了升级到 FreeBSD 5.X 与继续运行 FreeBSD 4.X 的相对优点。
 
->**重要**
+> **重要**
 >
 > 仅在备份 **所有** 数据和配置文件后才尝试升级 FreeBSD。
 

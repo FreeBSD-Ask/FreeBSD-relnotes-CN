@@ -81,14 +81,14 @@ FreeBSD 13.1-RELEASE 的发行说明总结了 13-STABLE 开发分支上对 FreeB
 | [FreeBSD-EN-21:18.libc++](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:18.libc%2B%2B.asc) | 2021 年 6 月 29 日 | libc++ 中缺少 C++20 头文件 |
 | [FreeBSD-EN-21:19.libcasper](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:19.libcasper.asc) | 2021 年 6 月 29 日 | libcasper 断言失败 |
 | [FreeBSD-EN-21:20.vlan](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:20.vlan.asc) | 2021 年 6 月 29 日 | [vlan(4)](https://man.freebsd.org/cgi/man.cgi?query=vlan&sektion=4&format=html) 缺少向后兼容性 |
-| [FreeBSD-EN-21:21.ipfw](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:21.ipfw.asc) | 2021 年 6 月 29 日 | 启用 ipfw 链路层过滤时内核崩溃 |
+| [FreeBSD-EN-21:21.ipfw](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:21.ipfw.asc) | 2021 年 6 月 29 日 | 启用 ipfw 链路层过滤时内核 panic |
 | [FreeBSD-EN-21:22.linux_futex](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:22.linux_futex.asc) | 2021 年 6 月 29 日 | Linux 兼容层 [futex(2)](https://man.freebsd.org/cgi/man.cgi?query=futex&sektion=2&format=html) 系统调用漏洞 |
 | [FreeBSD-EN-21:23.virtio_blk](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:23.virtio_blk.asc) | 2021 年 8 月 24 日 | [virtio_blk(4)](https://man.freebsd.org/cgi/man.cgi?query=virtio_blk&sektion=4&format=html) 在某些虚拟机监控程序上无法挂接 |
 | [FreeBSD-EN-21:24.libcrypto](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:24.libcrypto.asc) | 2021 年 8 月 24 日 | OpenSSL 1.1.1e API 函数未导出 |
 | [FreeBSD-EN-21:25.bhyve](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:25.bhyve.asc) | 2021 年 8 月 24 日 | 修复大 I/O 的 NVMe iovec 构造 |
 | [FreeBSD-EN-21:26.libevent](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:26.libevent.asc) | 2021 年 11 月 3 日 | libevent1 ABI 破坏 |
 | [FreeBSD-EN-21:27.caroot](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:27.caroot.asc) | 2021 年 11 月 3 日 | 根证书包更新 |
-| [FreeBSD-EN-21:28.vmci](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:28.vmci.asc) | 2021 年 11 月 3 日 | 修复 vmci 驱动初始化中的内核崩溃 |
+| [FreeBSD-EN-21:28.vmci](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:28.vmci.asc) | 2021 年 11 月 3 日 | 修复 vmci 驱动初始化中的内核 panic |
 | [FreeBSD-EN-21:29.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:29.tzdata.asc) | 2021 年 11 月 3 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-22:01.fsck_ffs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:01.fsck_ffs.asc) | 2022 年 1 月 11 日 | fsck_ffs 无法纠正某些错误 |
 | [FreeBSD-EN-22:02.xsave](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:02.xsave.asc) | 2022 年 1 月 11 日 | XSAVE 状态大小不正确 |

@@ -18,7 +18,7 @@ SPARC、SPARC64、SPARCengine 和 UltraSPARC 是 SPARC 国际公司在美国及�
 
 ## 摘要
 
-本文列出 FreeBSD 7.3-RELEASE 的勘误项，包含发行后发现的、或在发行周期中过晚而无法以其他方式纳入发行版文档的重要信息。这些信息包括安全公告，以及与软件或文档可能影响其运行或可用性相关的消息。在安装本版本 FreeBSD 之前，应始终查阅本文档的最新版本。
+本文列出 FreeBSD 7.3-RELEASE 的勘误项，包含发行后发现的、或在发行周期中过晚而无法以其他方式纳入发行版文档的重要信息。这些信息包括安全公告，以及与软件或文档相关、可能影响其运行或可用性的消息。在安装本版本 FreeBSD 之前，应始终查阅本文档的最新版本。
 
 FreeBSD 7.3-RELEASE 的勘误文档将维护至 FreeBSD 7.4-RELEASE 发行。
 
@@ -46,7 +46,7 @@ FreeBSD 7.3-STABLE 的源代码和二进制快照也包含本文档的最新副�
 
 > [ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 命令现在支持新的标志 `-d`。此标志显示后代信息，输出类似于 Linux 的 `-H`（或 `-f`）。
 
-[20100330] FreeBSD 7.3-RELEASE 的 `libc` 包含 [fdopendir(3)](https://man.freebsd.org/cgi/man.cgi?query=fdopendir&sektion=3&format=html) 函数，但 **<dirent.h>** 头文件未包含该函数原型。这可能导致在该系统上编译的程序在 FreeBSD/amd64 等 `sizeof(void *)` 大于 `sizeof(int)` 的平台上崩溃。此问题已在 [r205265 (RELENG_7)](http://svn.freebsd.org/changeset/base/205265) 中修复。计划发布 7.3-RELEASE 的勘误通知。
+[20100330] FreeBSD 7.3-RELEASE 的 `libc` 包含 [fdopendir(3)](https://man.freebsd.org/cgi/man.cgi?query=fdopendir&sektion=3&format=html) 函数，但 `<dirent.h>` 头文件未包含该函数原型。这可能导致在该系统上编译的程序在 FreeBSD/amd64 等 `sizeof(void *)` 大于 `sizeof(int)` 的平台上崩溃。此问题已在 [r205265 (RELENG_7)](http://svn.freebsd.org/changeset/base/205265) 中修复。计划发布 7.3-RELEASE 的勘误通知。
 
 [20100330] 事实证明，7.3-RELEASE 中的 `zfsloader`（一款类似于 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 但支持 ZFS 的新引导加载程序）无法正常工作。此问题已在 [r205539 (RELENG_7)](http://svn.freebsd.org/changeset/base/205539) 中修复。计划发布 7.3-RELEASE 的勘误通知。
 

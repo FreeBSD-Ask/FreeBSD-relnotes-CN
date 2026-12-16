@@ -472,7 +472,11 @@ Netfinity 3500 的板载以太网存在问题，我们目前无法确定原因�
 **4.3.20.** 安装到由 Mylex PCI RAID 控制器管理的磁盘上时，系统无法启动（例如显示 `read error` 消息）。
 
 Mylex 驱动程序有一个 bug，会忽略 BIOS 中的“8GB”几何模式设置。请改用 2GB 模式。
+
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
-所有 FreeBSD 4-STABLE 用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
+
+所有 FreeBSD 4-STABLE 用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
+
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -133,9 +133,9 @@ FreeBSD 目前支持以下平台：
 
 - Apple PowerMac G4 及更新型号。
 - IBM POWER4 及更新型号，使用 pseries VM 平台。
-- IBM POWER8 and later bare metal powernv
+- IBM POWER8 及更新型号的裸金属 powernv 平台
   - 大部分开发工作使用 Raptor TALOS-II 完成
-- Embedded NXP QorIQ and PowerQUICC III (MPC85XX, Pxxx)
+- 嵌入式 NXP QorIQ 和 PowerQUICC III（MPC85XX、Pxxx）
   - 已在 AmigaOne X5000 和 AmigaOne A1222 上测试
 
 ## 支持的设备
@@ -254,18 +254,18 @@ FreeBSD 目前支持以下平台：
 
 **ahc** 驱动支持以下 `SCSI` 主机适配器芯片和 `SCSI` 控制器卡：
 
-- Adaptec `AIC7770` host adapter chip
-- Adaptec `AIC7850` host adapter chip
-- Adaptec `AIC7860` host adapter chip
-- Adaptec `AIC7870` host adapter chip
-- Adaptec `AIC7880` host adapter chip
-- Adaptec `AIC7890` host adapter chip
-- Adaptec `AIC7891` host adapter chip
-- Adaptec `AIC7892` host adapter chip
-- Adaptec `AIC7895` host adapter chip
-- Adaptec `AIC7896` host adapter chip
-- Adaptec `AIC7897` host adapter chip
-- Adaptec `AIC7899` host adapter chip
+- Adaptec `AIC7770` 主适配器芯片
+- Adaptec `AIC7850` 主适配器芯片
+- Adaptec `AIC7860` 主适配器芯片
+- Adaptec `AIC7870` 主适配器芯片
+- Adaptec `AIC7880` 主适配器芯片
+- Adaptec `AIC7890` 主适配器芯片
+- Adaptec `AIC7891` 主适配器芯片
+- Adaptec `AIC7892` 主适配器芯片
+- Adaptec `AIC7895` 主适配器芯片
+- Adaptec `AIC7896` 主适配器芯片
+- Adaptec `AIC7897` 主适配器芯片
+- Adaptec `AIC7899` 主适配器芯片
 - Adaptec `274X(W)`
 - Adaptec `274X(T)`
 - Adaptec `2910`
@@ -303,17 +303,17 @@ FreeBSD 目前支持以下平台：
 
 **ahci** 驱动支持具有 PCI 类别 1（大容量存储）、子类 6（SATA）和编程接口 1（AHCI）的 AHCI 兼容控制器。
 
-此外，它与 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 的 atamarvell 和 atajmicron 驱动协作，支持 legacy-PATA + AHCI-SATA 组合控制器的 AHCI 部分，例如 JMicron JMB36x 和 Marvell 88SE61xx。
+此外，它与 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 的 atamarvell 和 atajmicron 驱动协作，支持旧式 PATA 与 AHCI SATA 组合控制器的 AHCI 部分，例如 JMicron JMB36x 和 Marvell 88SE61xx。
 
 **ahci** 驱动还支持使用 Intel Rapid Storage Technology（RST）充当 [nvme(4)](https://man.freebsd.org/cgi/man.cgi?query=nvme&sektion=4&format=html) PCI 桥的 AHCI 设备。要使用该 [nvme(4)](https://man.freebsd.org/cgi/man.cgi?query=nvme&sektion=4&format=html) 设备，必须将 BIOS 中的 SATA 模式从 RST 设为 AHCI，或者在启用 RST 的情况下接受因中断共享而带来的性能影响。FreeBSD 会自动检测处于 RST 模式的此类带扩展的 AHCI 设备。此时，**ahci** 会将 [nvme(4)](https://man.freebsd.org/cgi/man.cgi?query=nvme&sektion=4&format=html) 子设备挂接到 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 设备上。
 
 **ahd** 驱动支持以下内容：
 
-- Adaptec `AIC7901` host adapter chip
-- Adaptec `AIC7901A` host adapter chip
-- Adaptec `AIC7902` host adapter chip
-- Adaptec `29320` host adapter
-- Adaptec `39320` host adapter
+- Adaptec `AIC7901` 主适配器芯片
+- Adaptec `AIC7901A` 主适配器芯片
+- Adaptec `AIC7902` 主适配器芯片
+- Adaptec `29320` 主适配器
+- Adaptec `39320` 主适配器
 - 许多带有板载 `SCSI` 支持的主板
 
 **amr** 驱动支持以下控制器：
@@ -504,7 +504,7 @@ VIA：
 
 上述部分芯片可配置为 AHCI 模式。此时它们改由 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持。
 
-未知的 ATA 芯片组以 PIO 模式受支持；如果存在标准总线主控 DMA 寄存器且其中包含有效设置，也会启用 DMA，但最高模式限于 UDMA33，因为无法得知芯片组的能力及其编程方式。
+对于未知的 ATA 芯片组，支持使用 PIO 模式；如果存在标准总线主控 DMA 寄存器且其中包含有效设置，也会启用 DMA，但最高模式限于 UDMA33，因为无法得知芯片组的能力及其编程方式。
 
 **ciss** 驱动支持以下控制器：
 
@@ -662,23 +662,23 @@ Qlogic 2422
 
 > 4Gb 光纤通道 PCI-X 卡（光口）。
 
-Qlogic 246x (aka 2432)
+Qlogic 246x（又名 2432）
 
 > 4Gb 光纤通道 PCIe 卡（光口）。
 
-Qlogic 256x (aka 2532)
+Qlogic 256x（又名 2532）
 
 > 8Gb 光纤通道 PCIe 卡（光口）。
 
-Qlogic 267x/836x (aka 2031/8031)
+Qlogic 267x/836x（又名 2031/8031）
 
 > 16Gb FC/FCoE PCIe 卡（光口）。
 
-Qlogic 2690/2692/2694 (aka 2684/2692)
+Qlogic 2690/2692/2694（又名 2684/2692）
 
 > 16Gb 光纤通道 PCIe 卡（光口）。
 
-Qlogic 2740/2742/2764 (aka 2722/2714)
+Qlogic 2740/2742/2764（又名 2722/2714）
 
 > 32Gb 光纤通道 PCIe 卡（光口）。
 
@@ -711,7 +711,7 @@ Qlogic 2740/2742/2764 (aka 2722/2714)
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB 缓存）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要的固件版本（2.x、3.x、4.x 和 5.x），但始终建议升级到控制器可用的最新固件。
 
@@ -899,7 +899,7 @@ Emulex 64/32G FC GEN 7 HBAS
 **smartpqi** 驱动支持以下控制器：
 
 - HPE Gen10 Smart Array Controller Family
-- OEM Controllers based on the Microsemi Chipset
+- 基于 Microsemi 芯片组的 OEM 控制器
 
 **sym** 驱动为以下 Symbios/LSI Logic PCI SCSI 控制器提供支持：
 
@@ -1055,7 +1055,7 @@ Emulex 64/32G FC GEN 7 HBAS
 - HP hn210e
 - I-O Data USB ETTX
 - Kingston KNU101TX
-- LinkSys USB10T adapters that contain the AN986 Pegasus chipset, USB10TA, USB10TX, USB100TX, USB100H1
+- 包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，以及 USB10TA、USB10TX、USB100TX、USB100H1
 - MELCO LUA-TX, LUA2-TX
 - Netgear FA101
 - Planex UE-200TX
@@ -1483,10 +1483,10 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 笼的大多数适配器，其�
 
 **jme** 驱动为以下以太网控制器提供支持：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
-- JMicron JMC251 PCI Express Gigabit Ethernet with Card Read Host controller
-- JMicron JMC260 PCI Express Fast Ethernet controller
-- JMicron JMC261 PCI Express Gigabit Ethernet with Card Read Host controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
+- JMicron JMC251 PCI Express 千兆以太网，带读卡主机控制器
+- JMicron JMC260 PCI Express 快速以太网控制器
+- JMicron JMC261 PCI Express 千兆以太网，带读卡主机控制器
 
 **kue** 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1600,7 +1600,7 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 笼的大多数适配器，其�
 
 - Microchip LAN7800 USB 3.1 Gigabit Ethernet controller with PHY
 - Microchip LAN7850 USB 2.0 Gigabit Ethernet controller with PHY
-- Microchip LAN7515 USB 2 hub and Gigabit Ethernet controller with PHY
+- Microchip LAN7515，USB 2 集线器与带 PHY 的千兆以太网控制器
 
 **mxge** 驱动支持基于 Myricom LANai Z8E 芯片的 10 千兆以太网适配器：
 
@@ -1822,9 +1822,9 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 笼的大多数适配器，其�
 
 以下设备受 **smsc** 驱动支持：
 
-- SMSC LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
-- SMSC LAN89530, LAN9530 and LAN9730 based Ethernet adapters
-- SMSC LAN951x Ethernet adapters with integrated USB hub
+- 基于 SMSC LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+- 基于 SMSC LAN89530、LAN9530 和 LAN9730 的以太网适配器
+- 带集成 USB 集线器的 SMSC LAN951x 以太网适配器
 
 **ste** 驱动支持基于 Sundance Technologies ST201 的快速以太网适配器及嵌入式控制器，包括：
 
@@ -1948,7 +1948,7 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 笼的大多数适配器，其�
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都带有内置的专有调制解调器。**xl** 驱动和任何其他 FreeBSD 驱动都不支持此调制解调器。
@@ -2930,11 +2930,11 @@ Cronyx Tau-PCI-STS1
 
 > **注意**：
 >
-> [amd64、i386] USB 以太网适配器可在列出[以太网接口](https://www.freebsd.org/releases/13.3R/hardware/#ethernet)的章节中找到。
+> [amd64、i386] USB 以太网适配器可在列出[以太网接口](https://www.freebsd.org/releases/13.3R/hardware.html#ethernet)的章节中找到。
 
 > **注意**：
 >
-> [amd64、i386] USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/13.3R/hardware/#bluetooth)章节中找到。
+> [amd64、i386] USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/13.3R/hardware.html#bluetooth)章节中找到。
 
 Altera University Program Secure Data Card IP Core（[altera_sdcard(4)](https://man.freebsd.org/cgi/man.cgi?query=altera_sdcard&sektion=4&format=html) 驱动）
 
@@ -3171,7 +3171,7 @@ Most Windows CE based phones
 
 以下设备应可与 **uslcom** 驱动配合工作：
 
-- AC-Services CAN, CIS-IBUS, IBUS and OBD interfaces
+- AC-Services CAN、CIS-IBUS、IBUS 与 OBD 接口
 - Aerocomm Radio
 - AKTACOM ACE-1001 cable
 - AMBER Wireless AMB2560
@@ -3237,7 +3237,7 @@ Most Windows CE based phones
 - VStabi Controller
 - WAGO 750-923 USB Service Cable
 - WaveSense Jazz Blood Glucose Meter
-- WIENER Plein & Baus CML Data Logger, RCM Remote, and PL512 and MPOD PSUs
+- WIENER Plein & Baus CML 数据记录器、RCM Remote，以及 PL512 与 MPOD 电源
 - WMR RIGblaster Plug&Play and RIGtalk RT1
 - Zephyr Bioharness
 
@@ -3494,7 +3494,7 @@ SafeNet 1741
 - PEX 8733
 - PEX 8749
 
-，但它也可能适用于其他兼容的型号。
+但它也可能适用于其他兼容的芯片。
 
 以下温度传感器受 **ow_temp** 驱动支持：
 

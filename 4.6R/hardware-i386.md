@@ -371,9 +371,9 @@ NE2000 兼容 PC-Card（PCMCIA）以太网和 FastEthernet 卡（[ed(4)](https:/
 - Elecom Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)，用于 JEIDA 的 MACNICA Ethernet ME1
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
-- Linksys EC2T/PCMPC100/PCM100, PCMLM56, EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Melco LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
 - NDC Ethernet Instant-Link
 - National Semiconductor InfoMover NE4100
@@ -957,7 +957,7 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的帧采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 

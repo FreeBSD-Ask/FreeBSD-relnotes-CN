@@ -28,7 +28,7 @@ FreeBSD 4-STABLE 的源代码和二进制快照也包含本文档的最新副本
 
 [realpath(3)](https://man.freebsd.org/cgi/man.cgi?query=realpath&sektion=3&format=html) 函数的实现包含一个单字节缓冲区溢出 bug。这可能产生各种影响，具体取决于使用 [realpath(3)](https://man.freebsd.org/cgi/man.cgi?query=realpath&sektion=3&format=html) 的应用程序及其他因素。此 bug 已在 4.8-RELEASE 安全修复分支和 4-STABLE 开发分支上修复。更多信息请参见安全公告 [FreeBSD-SA-03:08](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:08.realpath.asc)。
 
-内核中存在一个 bug，可能使其尝试投递无效信号，从而导致内核崩溃。此 bug 已在 4-STABLE 开发分支和 4.8-RELEASE 安全修复分支上修复。更多信息请参见安全公告 [FreeBSD-SA-03:09](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:09.signal.asc)。
+内核中存在一个 bug，可能使其尝试投递无效信号，从而导致内核 panic。此 bug 已在 4-STABLE 开发分支和 4.8-RELEASE 安全修复分支上修复。更多信息请参见安全公告 [FreeBSD-SA-03:09](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:09.signal.asc)。
 
 iBCS2 仿真模块中的一个 bug 可能导致内核内存内容泄露。（注意，此模块在 FreeBSD 中默认未启用。）此 bug 已在 4-STABLE 开发分支和 4.8-RELEASE 安全修复分支上修复。更多信息可参见安全公告 [FreeBSD-SA-03:10](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:10.ibcs2.asc)。
 
@@ -88,8 +88,8 @@ patch-gst-libs_ext_ffmpeg_ffmpeg_libavcodec_alpha_simple_idct_alpha.c
 
 本文件及其他发行相关文档可从 [http://snapshots.jp.FreeBSD.org/](http://snapshots.jp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 4-STABLE 用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 4-STABLE 用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -42,7 +42,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 镜像 FreeBSD 的站点列表可在手册的 [FTP 站点](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)部分或 [http://www.freebsdmirrors.org/](http://www.freebsdmirrors.org/) 网页上找到。强烈建议从网络距离较近的镜像站点下载发行版。
 
-我们始终欢迎提供额外的镜像站点。有关成为官方镜像站点的更多详情，请联系 <[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)>。
+我们始终欢迎提供额外的镜像站点。有关成为官方镜像站点的更多详情，请联系 [freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)。
 
 镜像通常包含开始安装所需的软盘镜像，以及安装过程本身所需的发行文件。许多镜像还包含创建 FreeBSD 发行版 CDROM 所需的 ISO 镜像。
 
@@ -60,7 +60,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 所有邮件列表都可由任何愿意加入的人自由加入。请访问 [FreeBSD Mailman 信息页面](http://www.freebsd.org/mailman/listinfo)。你可以在那里了解有关加入各种列表、访问归档等的更多信息。还有许多针对此处未提及的特殊兴趣群体的邮件列表；可通过 majordomo 或 FreeBSD 网站的[邮件列表部分](http://www.freebsd.org/support.html#mailing-list)获取更多信息。
 
-> **重要：** **不要**向邮件列表发送要求订阅的邮件，请改用 <[majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org)> 地址。
+> **重要：** **不要**向邮件列表发送要求订阅的邮件，请改用 [majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org) 地址。
 
 ### 3.2 提交问题报告
 
@@ -114,6 +114,6 @@ FreeBSD 凝聚了来自世界各地的数百甚至数千人的累积工作，他
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -37,9 +37,9 @@ FreeBSD 6-STABLE 的源代码和二进制快照也包含本文档的最新副本
 以下安全公告适用于 FreeBSD 6.0-RELEASE。更多信息请查阅 [ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/) 上的各个公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [06:07.pf](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:07.pf.asc) | 2006 年 1 月 25 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中的 IP 分片处理 panic |
-| [06:06.kmem](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:06.kmem.asc) | 2006 年 1 月 25 日 | 本地内核内存泄漏 |
+| [06:06.kmem](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:06.kmem.asc) | 2006 年 1 月 25 日 | 本地内核内存泄露 |
 | [06:05.80211](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:05.80211.asc) | 2006 年 1 月 18 日 | IEEE 802.11 缓冲区溢出 |
 | [06:04.ipfw](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:04.ipfw.asc) | 2006 年 1 月 11 日 | [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 的 IP 分片拒绝服务 |
 | [06:03.cpio](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:03.cpio.asc) | 2006 年 1 月 11 日 | [cpio(1)](https://man.freebsd.org/cgi/man.cgi?query=cpio&sektion=1&format=html) 中的多个漏洞 |
@@ -108,8 +108,8 @@ Aug 26 19:31:27 hostname getty[429]: open /dev/ttyv1: No such file or directory
 
 本文件及其他与发布相关的文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 6-STABLE 的用户应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 6-STABLE 的用户应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -6,9 +6,9 @@
 - 修订：1.1a：更正 AWS URL 和公告日期。
 - 修订：1.1b：更正重复的 RPI-B 条目，并新增 RPI2。
 
-FreeBSD 发布工程团队很高兴地宣布 FreeBSD 12.4-RELEASE 现已发布。这是 stable/12 分支的第五个发行版。
+FreeBSD 发布工程团队欣然宣布 FreeBSD 12.4-RELEASE 正式发布。这是 stable/12 分支的第五个发行版。
 
-部分亮点：
+亮点包括：
 
 - [ena(4)](https://man.freebsd.org/cgi/man.cgi?query=ena&sektion=4&format=html) 内核驱动已更新至 2.6.1。
 - [if_epair(4)](https://man.freebsd.org/cgi/man.cgi?query=if_epair&sektion=4&format=html) 驱动现在允许多个核心处理流量，以提升性能。
@@ -32,11 +32,11 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 12.4-RELEASE 现已发布�
 
 - [https://www.FreeBSD.org/releng/](https://www.FreeBSD.org/releng/)
 
-FreeBSD 12.4-RELEASE 现已支持 amd64、i386、powerpc、powerpc64、powerpc64le、powerpcspe、armv6、armv7、aarch64 和 riscv64 架构。
+FreeBSD 12.4-RELEASE 现已可用于 amd64、i386、powerpc、powerpc64、powerpc64le、powerpcspe、armv6、armv7、aarch64 和 riscv64 架构。
 
-FreeBSD 12.4-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架构还支持从 U 盘安装。所需文件可按下文所述下载。
+FreeBSD 12.4-RELEASE 可从可启动 ISO 镜像安装，也可通过网络安装。部分架构还支持从 USB 存储棒安装。所需文件可按下一节所述下载。
 
-本公告末尾附有发行版 ISO、U 盘和 SD 卡镜像的 SHA512 与 SHA256 哈希值。
+本公告末尾附有发行版 ISO、存储棒和 SD 卡镜像的 SHA512 与 SHA256 哈希值。
 
 发行镜像的 PGP 签名校验和也可从以下地址获取：
 
@@ -46,99 +46,99 @@ FreeBSD 12.4-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 - [https://www.FreeBSD.org/releases/12.4R/announce.asc](https://www.FreeBSD.org/releases/12.4R/announce.asc)
 
-发行版提供的各镜像用途如下：
+发行版所提供的各镜像用途如下：
 
 **dvd1**
 
-包含安装 FreeBSD 基本操作系统、文档、调试发行版集，以及少量旨在让图形工作站运行起来的预构建软件包所需的全部内容。它还支持启动进入基于“livefs”的救援模式。如果你能刻录并使用 DVD 大小的介质，这应当就是所需的全部内容。
+包含安装 FreeBSD 基本操作系统、文档和调试发行版集所需的全部内容，以及少量旨在让图形工作站运行起来的预构建软件包。它还支持启动进入基于“livefs”的救援模式。如果你能刻录并使用 DVD 大小的介质，这应当就是所需的全部内容。
 
-此外，该镜像可写入 U 盘（闪存盘），用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。
+此外，该镜像可写入 USB 存储棒（闪存盘）用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。
 
-以使用该镜像为例，假设 U 盘在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.4-RELEASE-amd64-dvd1.iso \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **disc1**
 
 包含 FreeBSD 基本操作系统。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-此外，该镜像可写入 U 盘（闪存盘），用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
+此外，该镜像可写入 USB 存储棒（闪存盘）用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-以使用该镜像为例，假设 U 盘在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.4-RELEASE-amd64-disc1.iso \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **bootonly**
 
-支持使用 CDROM 驱动器启动机器，但不包含从 CD 本身安装 FreeBSD 所需的安装发行版集。从 CD 启动后，需要执行基于网络的安装（例如从 HTTP 或 FTP 服务器）。
+支持使用 CDROM 驱动器启动机器，但不包含从 CD 本身安装 FreeBSD 所需的安装发行版集。从 CD 启动后，你需要执行基于网络的安装（例如从 HTTP 或 FTP 服务器）。
 
-此外，该镜像可写入 U 盘（闪存盘），用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
+此外，该镜像可写入 USB 存储棒（闪存盘）用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-以使用该镜像为例，假设 U 盘在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.4-RELEASE-amd64-bootonly.iso \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **memstick**
 
-该镜像可写入 U 盘（闪存盘），并用于在支持从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
+该镜像可写入 USB 存储棒（闪存盘），并在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-以使用该镜像为例，假设 U 盘在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.4-RELEASE-amd64-memstick.img \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **mini-memstick**
 
-该镜像可写入 U 盘（闪存盘）并用于启动机器，但介质本身不包含安装发行版集，与 bootonly 镜像类似。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
+该镜像可写入 USB 存储棒（闪存盘），用于启动机器，但介质本身不包含安装发行版集，与 bootonly 镜像类似。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-以使用该镜像为例，假设 U 盘在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
+以使用该 mini-memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.4-RELEASE-amd64-mini-memstick.img \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **FreeBSD/arm SD 卡镜像**
 
-这些镜像可写入 SD 卡，并用于启动受支持的 arm 系统。SD 卡镜像包含完整的 FreeBSD 安装，可安装到容量低至 512 MB 的 SD 卡上。
+这些镜像可写入 SD 卡，用于启动受支持的 arm 系统。SD 卡镜像包含完整的 FreeBSD 安装，可安装到容量小至 512 MB 的 SD 卡上。
 
-为方便无法通过控制台访问系统的用户，默认提供用户 `freebsd`、密码 `freebsd`，可通过 `ssh(1)` 访问。此外，`root` 用户密码设为 `root`；强烈建议在获得系统访问权限后更改这两个用户的密码。
+为方便无法通过控制台访问系统的用户，默认提供用户 `freebsd`、密码 `freebsd`，可通过 **ssh(1)** 访问。此外，`root` 用户的密码被设为 `root`，强烈建议在获得系统访问权限后更改这两个用户的密码。
 
-要将 FreeBSD/arm 镜像写入 SD 卡，请使用 `dd(1)` 工具，并将 `KERNEL` 替换为系统对应的内核配置名称。
+要将 FreeBSD/arm 镜像写入 SD 卡，请使用 **dd(1)** 工具，并将 `KERNEL` 替换为系统对应的内核配置名称。
 
 ```sh
 # dd if=FreeBSD-12.4-RELEASE-arm-armv6-KERNEL.img \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
-也可从多家供应商购买 FreeBSD 12.4-RELEASE 的 CD-ROM 或 DVD。将提供基于 FreeBSD 12.4 产品的供应商之一是：
+还可从多家供应商购买 FreeBSD 12.4-RELEASE 的 CD-ROM 或 DVD。将提供基于 FreeBSD 12.4 产品的供应商之一是：
 
 - [FreeBSD Mall, Inc.](https://www.freebsdmall.com)
 
-还提供适用于 amd64（x86_64）、i386（x86_32）、AArch64（arm64）和 RISCV 架构的预装虚拟机镜像，格式包括 `QCOW2`、`VHD` 和 `VMDK` 磁盘镜像，以及原始（未格式化）镜像。
+此外还提供适用于 amd64（x86_64）、i386（x86_32）、AArch64（arm64）和 RISC-V 架构的预装虚拟机镜像，格式包括 `QCOW2`、`VHD` 和 `VMDK` 磁盘镜像，以及原始（未格式化）镜像。
 
 FreeBSD 12.4-RELEASE amd64 还可用于以下云托管平台：
 
@@ -181,7 +181,7 @@ AMI 可在以下区域获取：
 
 AMI 也可在 Amazon Marketplace 获取：[https://aws.amazon.com/marketplace/pp/prodview-5u5eckd56z6my](https://aws.amazon.com/marketplace/pp/prodview-5u5eckd56z6my)
 
-- **FreeBSD/arm64 Amazon EC2(TM)**：
+**FreeBSD/arm64 Amazon EC2(TM)**：
 
 AMI 可在以下区域获取：
 
@@ -220,9 +220,7 @@ AMI 可在以下区域获取：
 
 AMI 也可在 Amazon Marketplace 获取：[https://aws.amazon.com/marketplace/pp/prodview-5u5eckd56z6my](https://aws.amazon.com/marketplace/pp/prodview-5u5eckd56z6my)
 
-- **Google Compute Engine(TM)**：
-
-可使用 `gcloud` 工具部署实例：
+- **Google Compute Engine(TM)**：可使用 `gcloud` 工具部署实例：
 
 ```sh
       % gcloud compute instances create INSTANCE \
@@ -260,11 +258,11 @@ FreeBSD 12.4-RELEASE 虚拟机镜像可从以下地址下载：
 
 ## 支持
 
-根据新的 FreeBSD 支持模型，FreeBSD 12 发行系列将至少支持至 2023 年 1 月 31 日。本点发行版 FreeBSD 12.4-RELEASE 将支持至 FreeBSD 12.4-RELEASE 生命周期结束。其他支持信息可在以下地址找到：
+根据新的 FreeBSD 支持模式，FreeBSD 12 发行系列将至少支持至 2023 年 1 月 31 日。本点发行版 FreeBSD 12.4-RELEASE 将支持至 FreeBSD 12.4-RELEASE 生命周期结束。其他支持信息可在以下地址找到：
 
 - [https://www.FreeBSD.org/security/](https://www.FreeBSD.org/security/)
 
-请注意，12.3 将支持至 12.4 发行日期后三个月；截至本文撰写时，该日期尚未确定。
+请注意，12.3 将支持至 12.4 发行日期后三个月；截至本文撰写时，该日期尚未排定。
 
 ## 致谢
 

@@ -633,8 +633,8 @@ AS1000/800 在串行控制台方面有点顽固。它们需要先执行
 
 ```sh
 options    DEC_1000A
-cpu EV4     # depends on the CPU model installed
-cpu EV5     # depends on the CPU model installed
+cpu EV4     # 取决于所安装的 CPU 型号
+cpu EV5     # 取决于所安装的 CPU 型号
 ```
 
 #### 2.3.8 DS10/VS10/XP900（“Webbrick”）/ XP1000（“Monet”）/ DS10L（“Slate”）
@@ -946,8 +946,8 @@ DemiSable 有 7 个 EISA 插槽和 3 个 PCI 插槽。Sable 有 8 个 EISA 和 3
 
 ```sh
 options    DEC_2100_A500
-cpu EV4 #dependent on CPU model installed
-cpu EV5 #dependent on CPU model installed
+cpu EV4 # 取决于所安装的 CPU 型号
+cpu EV5 # 取决于所安装的 CPU 型号
 ```
 
 #### 2.3.12 AlphaServer 4x00（“Rawhide”）
@@ -1220,11 +1220,11 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 热情帮助我创建本节的人员：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1521,7 +1521,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1762,7 +1762,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何驱动都不支持此调制解调器。
@@ -1978,6 +1978,6 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

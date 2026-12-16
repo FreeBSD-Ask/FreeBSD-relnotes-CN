@@ -6,10 +6,10 @@
 
 ## 目录
 
-- [安装 FreeBSD](https://www.freebsd.org/releases/11.2R/installation/#install)
-- [升级 FreeBSD](https://www.freebsd.org/releases/11.2R/installation/#upgrade)
-  - [从源码升级](https://www.freebsd.org/releases/11.2R/installation/#upgrade-source)
-  - [使用 FreeBSD Update 升级](https://www.freebsd.org/releases/11.2R/installation/#upgrade-binary)
+- [安装 FreeBSD](https://www.freebsd.org/releases/11.2R/installation.html#install)
+- [升级 FreeBSD](https://www.freebsd.org/releases/11.2R/installation.html#upgrade)
+  - [从源码升级](https://www.freebsd.org/releases/11.2R/installation.html#upgrade-source)
+  - [使用 FreeBSD Update 升级](https://www.freebsd.org/releases/11.2R/installation.html#upgrade-binary)
 
 ## 安装 FreeBSD
 
@@ -50,7 +50,7 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 # shutdown -r now
 ```
 
-重启后，需要再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以安装新的用户态组件：
+重启后，需要再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以安装新的用户空间组件：
 
 ```sh
 # freebsd-update install

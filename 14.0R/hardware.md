@@ -16,7 +16,7 @@ FreeBSD 支持 AMD64（“Hammer”）和 Intel EM64T 架构。AMD64（也称为
 
 FreeBSD 维护对 i386（x86）作为 Tier 2 架构的支持。不建议用于新安装。
 
-> **警告**：此架构的支持将在 FreeBSD 15.0 中移除，因此强烈建议所有用户和管理员将其安装升级为 [AMD64](#64-位-x86amd64-架构支持)。
+> **警告**：此架构的支持将在 FreeBSD 15.0 中移除，因此强烈建议所有用户和管理员将其安装升级为 [AMD64](https://www.freebsd.org/releases/14.0R/hardware.html#proc-amd64)。
 
 ### 64 位 ARM（aarch64）架构支持
 
@@ -51,10 +51,10 @@ Allwinner (64-bit)，更多信息请参阅 [Wiki page](https://wiki.freebsd.org/
 * Pine H64
 * Orange Pi 3 LTS
 
-树莓派，更多信息请参阅 [Wiki page](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
+Raspberry Pi，更多信息请参阅 [Wiki page](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
 
-* 树莓派 3
-* 树莓派 4
+* Raspberry Pi 3
+* Raspberry Pi 4
 
 RockChip (64-bit)，更多信息请参阅 [Wiki page](https://wiki.freebsd.org/arm/RockChip)：
 
@@ -105,11 +105,11 @@ NXP i.MX6 (32-bit)，更多信息请参阅 [Wiki page](https://wiki.freebsd.org/
 * CuBox i
 * HummingBoard
 
-树莓派，更多信息请参阅 [Wiki page](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
+Raspberry Pi，更多信息请参阅 [Wiki page](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
 
-* 树莓派 1
-* 树莓派 2
-* 树莓派 Zero
+* Raspberry Pi 1
+* Raspberry Pi 2
+* Raspberry Pi Zero
 * RPi Zero W
 
 ### RISC-V 架构支持
@@ -1234,7 +1234,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 *	ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 *	Hawking CB102 CardBus
 *	IBM EtherJet Cardbus Adapter
-*	Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+*	Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 *	Jaton XpressNet (Davicom DM9102)
 *	Kingston KNE100TX (21143, MII)
 *	Kingston KNE110TX (PNIC 82c169)
@@ -1324,7 +1324,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 *	Sun Gigabit Ethernet PCI 2.0/3.0 (GBE/P) (part no. 501-4373)
 
-[genet(4)](https://man.freebsd.org/cgi/man.cgi?query=genet&sektion=4&format=html) 驱动支持 Broadcom BCM2711 的以太网控制器部分（用于 树莓派 4 Model B 及相关系统）。它采用 BCM54213PE PHY。
+[genet(4)](https://man.freebsd.org/cgi/man.cgi?query=genet&sektion=4&format=html) 驱动支持 Broadcom BCM2711 的以太网控制器部分（用于 Raspberry Pi 4 Model B 及相关系统）。它采用 BCM54213PE PHY。
 
 [gve(4)](https://man.freebsd.org/cgi/man.cgi?query=gve&sektion=4&format=html) 驱动支持 Google Cloud Compute Engine（GCE）Virtual NIC（gVNIC）。
 
@@ -1383,10 +1383,10 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 [jme(4)](https://man.freebsd.org/cgi/man.cgi?query=jme&sektion=4&format=html) 设备驱动为以下以太网控制器提供支持：
 
-*	JMicron JMC250 PCI Express Gigabit Ethernet controller
-*	JMicron JMC251 PCI Express Gigabit Ethernet with Card Read Host controller
-*	JMicron JMC260 PCI Express Fast Ethernet controller
-*	JMicron JMC261 PCI Express Gigabit Ethernet with Card Read Host controller
+*	JMicron JMC250 PCI Express 千兆以太网控制器
+*	JMicron JMC251 PCI Express 千兆以太网，带读卡主机控制器
+*	JMicron JMC260 PCI Express 快速以太网控制器
+*	JMicron JMC261 PCI Express 千兆以太网，带读卡主机控制器
 
 [kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1500,7 +1500,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 *	Microchip LAN7800 USB 3.1 Gigabit Ethernet controller with PHY
 *	Microchip LAN7850 USB 2.0 Gigabit Ethernet controller with PHY
-*	Microchip LAN7515 USB 2 hub and Gigabit Ethernet controller with PHY
+*	Microchip LAN7515，USB 2 集线器与带 PHY 的千兆以太网控制器
 
 [mxge(4)](https://man.freebsd.org/cgi/man.cgi?query=mxge&sektion=4&format=html) 驱动支持基于 Myricom LANai Z8E 芯片：
 
@@ -1664,8 +1664,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 [smsc(4)](https://man.freebsd.org/cgi/man.cgi?query=smsc&sektion=4&format=html) 驱动支持以下设备：
 
-*	LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
-*	LAN89530, LAN9530 and LAN9730 based Ethernet adapters
+*	基于 LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+*	基于 LAN89530、LAN9530 和 LAN9730 的以太网适配器
 *	LAN951x Ethernet adapters with integrated USB hub
 
 [ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动支持基于 Sundance Technologies ST201 的快速以太网适配器及嵌入式控制器，包括：
@@ -1772,7 +1772,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 *	3Com 3cSOHO100-TX OfficeConnect adapters
 *	3Com 3c450 HomeConnect adapters
 *	3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-*	3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+*	3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 *	3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列的 CardBus 卡和 3C556 系列的 MiniPCI 卡均内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和任何其他 FreeBSD 驱动都不支持此调制解调器。
@@ -2448,7 +2448,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 *	Vodafone Mobile Connect Card 3G
 *	Vodafone Mobile Broadband K3772-Z
 *	Qualcomm Inc. CDMA MSM
-*	Qualcomm Inc. GOBI 1000, 2000 and 3000 devices with MDM1000 or MDM2000 chipsets
+*	Qualcomm Inc. GOBI 1000、2000 和 3000 设备，采用 MDM1000 或 MDM2000 芯片组
 *	QUECTEL BGX, ECX, EGX, EMX, EPX, RGX series.
 *	Quectel EM160R (see CAVEATS)
 *	Huawei B190, E180v, E220, E3372, E3372v153, E5573Cs322, (‘`<Huawei Mobile>`’)
@@ -2929,7 +2929,7 @@ Sharp W-ZERO3 ES Spart Phone
 *	Sony QN3 Phone Cable
 *	Sony Ericsson Datapilot
 *	Sony Ericsson DCU-10 and DCU-11 (Susteen) USB Cables
-*	SOURCENEXT KeikaiDenwa 8 (with and without charger)
+*	SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 *	Speed Dragon USB-Serial Cable
 *	Syntech CPT-8001C Barcode Scanner
 *	TDK UHA6400 and UPA9664 USB-PHS Adapters
@@ -2958,7 +2958,7 @@ Sharp W-ZERO3 ES Spart Phone
 
 [uslcom(4)](https://man.freebsd.org/cgi/man.cgi?query=uslcom&sektion=4&format=html) 驱动应支持以下设备：
 
-*	AC-Services CAN, CIS-IBUS, IBUS and OBD interfaces
+*	AC-Services CAN、CIS-IBUS、IBUS 与 OBD 接口
 *	Aerocomm Radio
 *	AKTACOM ACE-1001 cable
 *	AMBER Wireless AMB2560
@@ -3024,7 +3024,7 @@ Sharp W-ZERO3 ES Spart Phone
 *	VStabi Controller
 *	WAGO 750-923 USB Service Cable
 *	WaveSense Jazz Blood Glucose Meter
-*	WIENER Plein & Baus CML Data Logger, RCM Remote, and PL512 and MPOD PSUs
+*	WIENER Plein & Baus CML 数据记录器、RCM Remote，以及 PL512 与 MPOD 电源
 *	WMR RIGblaster Plug&Play and RIGtalk RT1
 *	Zephyr Bioharness
 

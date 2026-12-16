@@ -31,11 +31,11 @@ FreeBSD 4.9-RELEASE 支持 i386 和 alpha 架构，可以使用启动软盘直�
 请继续通过从支持我们的厂商处购买介质来支持 FreeBSD 项目。以下公司为 FreeBSD 的开发做出了重大贡献：
 
 | 公司 | 网址 |
-| :--- | :--- |
+| :--: | :--: |
 | FreeBSD Mall, Inc. | [http://www.freebsdmall.com/](http://www.freebsdmall.com/) |
 | Daemon News | [http://www.bsdmall.com/freebsd1.html](http://www.bsdmall.com/freebsd1.html) |
 
-每套 CD 或 DVD 都包含 i386（“PC”）架构的 FreeBSD 安装程序和应用程序软件包。如需用于在 Ports 集合中构建 port 的 distfiles 集合，请参见 FreeBSD Toolkit，这是一套 6 张 CD，包含 4 张 CD 套装已无法容纳的额外内容，或参见 DVD 发行版。
+每套 CD 或 DVD 都包含 i386（“PC”）架构的 FreeBSD 安装程序和应用程序软件包。如需用于在 Ports 集合中构建 Port 的 distfiles 集合，请参见 FreeBSD Toolkit，这是一套 6 张 CD，包含 4 张 CD 套装已无法容纳的额外内容，或参见 DVD 发行版。
 
 如果你无力购买介质形式的 FreeBSD，或只是想将其用于推广目的，那就尽管下载 ISO 镜像。我们无法保证所有镜像站点都会提供较大的 ISO 镜像，但至少可以从以下站点获取：
 
@@ -43,7 +43,7 @@ FreeBSD 4.9-RELEASE 支持 i386 和 alpha 架构，可以使用启动软盘直�
 - [ftp://ftp3.FreeBSD.org/pub/FreeBSD/](ftp://ftp3.FreeBSD.org/pub/FreeBSD/)
 - [ftp://ftp.tw.FreeBSD.org/pub/FreeBSD/](ftp://ftp.tw.FreeBSD.org/pub/FreeBSD/)
 - [ftp://ftp6.tw.FreeBSD.org/pub/FreeBSD/](ftp://ftp6.tw.FreeBSD.org/pub/FreeBSD/)
-- [ftp://ftp{2,4,7}.de.FreeBSD.org/pub/FreeBSD/](ftp://ftp.de.FreeBSD.org/pub/FreeBSD/)
+- [ftp://ftp{2,4,7}.de.FreeBSD.org/pub/FreeBSD/](ftp://ftp7.de.FreeBSD.org/pub/FreeBSD/)
 - [ftp://ftp.au.FreeBSD.org/pub/FreeBSD/](ftp://ftp.au.FreeBSD.org/pub/FreeBSD/)
 
 FreeBSD 还可以通过以下国家的匿名 FTP 镜像站点获取：阿根廷、澳大利亚、巴西、保加利亚、加拿大、中国、捷克共和国、丹麦、爱沙尼亚、芬兰、法国、德国、香港、匈牙利、冰岛、爱尔兰、日本、韩国、立陶宛、荷兰、新西兰、波兰、葡萄牙、罗马尼亚、俄罗斯、沙特阿拉伯、南非、斯洛伐克共和国、斯洛文尼亚、西班牙、瑞典、台湾、泰国、乌克兰和英国。
@@ -69,17 +69,17 @@ FreeBSD 还可以通过以下国家的匿名 FTP 镜像站点获取：阿根廷�
 除我本人之外，4.9-RELEASE 的发布工程团队还包括：
 
 | 姓名 | 职责 |
-| :--- | :--- |
-| Scott Long <[scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)> | 发布工程 |
-| Bruce Mah <[bmah@FreeBSD.org](mailto:bmah@FreeBSD.org)> | 发布工程，文档 |
-| Wilko Bulte <[wilko@FreeBSD.org](mailto:wilko@FreeBSD.org)> | 发布工程，alpha 构建 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发布工程，安全 |
-| John Baldwin <[jhb@FreeBSD.org](mailto:jhb@FreeBSD.org)> | 发布工程 |
-| Mike Silbersack <[silby@silby.com](mailto:silby@silby.com)> | PAE 测试 |
-| Luoqi Chen <[luoqi@freebsd.org](mailto:luoqi@freebsd.org)> | PAE 合并 |
-| Joe Marcus Clarke <[marcus@FreeBSD.org](mailto:marcus@FreeBSD.org)> | 软件包构建，GNOME |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
-| Will Andrews <[will@FreeBSD.org](mailto:will@FreeBSD.org)> | 软件包构建，KDE |
+| :--: | :--: |
+| Scott Long [scottl@FreeBSD.org](mailto:scottl@FreeBSD.org) | 发布工程 |
+| Bruce Mah [bmah@FreeBSD.org](mailto:bmah@FreeBSD.org) | 发布工程，文档 |
+| Wilko Bulte [wilko@FreeBSD.org](mailto:wilko@FreeBSD.org) | 发布工程，alpha 构建 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发布工程，安全 |
+| John Baldwin [jhb@FreeBSD.org](mailto:jhb@FreeBSD.org) | 发布工程 |
+| Mike Silbersack [silby@silby.com](mailto:silby@silby.com) | PAE 测试 |
+| Luoqi Chen [luoqi@freebsd.org](mailto:luoqi@freebsd.org) | PAE 合并 |
+| Joe Marcus Clarke [marcus@FreeBSD.org](mailto:marcus@FreeBSD.org) | 软件包构建，GNOME |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
+| Will Andrews [will@FreeBSD.org](mailto:will@FreeBSD.org) | 软件包构建，KDE |
 
 请与我一起感谢他们为制作此发行版所付出的辛勤努力。还要特别感谢 FreeBSD 提交者（[committers@FreeBSD.org](mailto:committers@FreeBSD.org)），没有他们就没有可发行的内容；同时也感谢全球数以千计的 FreeBSD 用户，他们贡献了 bug 修复、功能和建议。
 

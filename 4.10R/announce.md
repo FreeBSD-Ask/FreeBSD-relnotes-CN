@@ -31,7 +31,7 @@ FreeBSD 4.10-RELEASE 支持 i386 和 alpha 架构，可通过网络直接安装�
 请继续通过从我们的支持厂商处购买介质来支持 FreeBSD 项目。以下公司将提供基于 FreeBSD 4.10 的产品：
 
 | 公司 | 网址 |
-| :--- | :--- |
+| :--: | :--: |
 | FreeBSD Mall, Inc. | [http://www.freebsdmall.com/](http://www.freebsdmall.com/) |
 | Daemon News | [http://www.bsdmall.com/freebsd1.html](http://www.bsdmall.com/freebsd1.html) |
 
@@ -80,17 +80,17 @@ FreeBSD 还可通过以下国家和地区的匿名 FTP 镜像站点获取：阿�
 4.10-RELEASE 的发布工程团队包括：
 
 | 姓名 | 职责 |
-| :--- | :--- |
-| Scott Long <[scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)> | 发布工程，Alpha 发布构建 |
-| Bruce A. Mah <[bmah@FreeBSD.org](mailto:bmah@FreeBSD.org)> | 发布工程，文档 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发布工程，安全 |
-| John Baldwin <[jhb@FreeBSD.org](mailto:jhb@FreeBSD.org)> | 发布工程 |
-| Murray Stokely <[murray@FreeBSD.org](mailto:murray@FreeBSD.org)> | 发布工程 |
-| Ken Smith <[kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org)> | 发布工程，i386 发布构建，镜像站点协调 |
-| Hiroki Sato <[hrs@FreeBSD.org](mailto:hrs@FreeBSD.org)> | 发布工程，文档 |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
-| Joe Marcus Clarke <[marcus@FreeBSD.org](mailto:marcus@FreeBSD.org)> | 软件包构建 |
-| Jacques A. Vidrine <[nectar@FreeBSD.org](mailto:nectar@FreeBSD.org)> | 安全官 |
+| :--: | :--: |
+| Scott Long [scottl@FreeBSD.org](mailto:scottl@FreeBSD.org) | 发布工程，Alpha 发布构建 |
+| Bruce A. Mah [bmah@FreeBSD.org](mailto:bmah@FreeBSD.org) | 发布工程，文档 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发布工程，安全 |
+| John Baldwin [jhb@FreeBSD.org](mailto:jhb@FreeBSD.org) | 发布工程 |
+| Murray Stokely [murray@FreeBSD.org](mailto:murray@FreeBSD.org) | 发布工程 |
+| Ken Smith [kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org) | 发布工程，i386 发布构建，镜像站点协调 |
+| Hiroki Sato [hrs@FreeBSD.org](mailto:hrs@FreeBSD.org) | 发布工程，文档 |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
+| Joe Marcus Clarke [marcus@FreeBSD.org](mailto:marcus@FreeBSD.org) | 软件包构建 |
+| Jacques A. Vidrine [nectar@FreeBSD.org](mailto:nectar@FreeBSD.org) | 安全官 |
 
 ## CD 镜像校验和
 

@@ -1,14 +1,14 @@
 # FreeBSD 6.3-RELEASE 硬件兼容列表
 
-FreeBSD 的硬件说明针对不同平台进行了定制，因为许多设备仅在特定的处理器或架构上受支持（或仅与特定的处理器或架构相关）。
+FreeBSD 的硬件说明针对不同的平台分别定制，因为许多设备仅在特定的处理器或架构上受支持（或只与它们相关）。
 
-FreeBSD 6.3-RELEASE 的硬件说明可在以下平台获取：
+FreeBSD 6.3-RELEASE 的硬件说明适用于以下平台：
 
-- [alpha](https://www.freebsd.org/releases/6.3R/hardware-alpha/)
-- [amd64](https://www.freebsd.org/releases/6.3R/hardware-amd64/)
-- [i386](https://www.freebsd.org/releases/6.3R/hardware-i386/)
-- [pc98](https://www.freebsd.org/releases/6.3R/hardware-pc98/)
-- [powerpc](https://www.freebsd.org/releases/6.3R/hardware-powerpc/)
-- [sparc64](https://www.freebsd.org/releases/6.3R/hardware-sparc64/)
+- [alpha](hardware-alpha.md)
+- [amd64](hardware-amd64.md)
+- [i386](hardware-i386.md)
+- [pc98](hardware-pc98.md)
+- [powerpc](hardware-powerpc.md)
+- [sparc64](hardware-sparc64.md)
 
-当前所有正在开发中的平台列表可在[支持的平台](https://www.freebsd.org/platforms/)页面查看。
+当前仍在开发中的全部平台列表，可在[支持的平台](https://www.freebsd.org/platforms/)页面找到。

@@ -6,11 +6,11 @@
 
 ## 目录
 
-- [引言](https://www.freebsd.org/releases/13.3R/readme/#intro)
-- [获取 FreeBSD](https://www.freebsd.org/releases/13.3R/readme/#obtain)
-- [联系 FreeBSD 项目](https://www.freebsd.org/releases/13.3R/readme/#contacting)
-- [延伸阅读](https://www.freebsd.org/releases/13.3R/readme/#seealso)
-- [致谢](https://www.freebsd.org/releases/13.3R/readme/#acknowledgements)
+- [引言](https://www.freebsd.org/releases/13.3R/readme.html#intro)
+- [获取 FreeBSD](https://www.freebsd.org/releases/13.3R/readme.html#obtain)
+- [联系 FreeBSD 项目](https://www.freebsd.org/releases/13.3R/readme.html#contacting)
+- [延伸阅读](https://www.freebsd.org/releases/13.3R/readme.html#seealso)
+- [致谢](https://www.freebsd.org/releases/13.3R/readme.html#acknowledgements)
 
 ## 引言
 
@@ -22,9 +22,9 @@ FreeBSD 是一款源自 4.4 BSD Lite2 的开源操作系统，适用于 64 位 x
 
 FreeBSD 可搭配各种外设和配置使用，可用于从软件开发、游戏到互联网服务提供的各类场景。
 
-本 FreeBSD 发行版包含运行此类系统所需的全部内容，包括内核和基本发行版中所有实用工具的完整源代码。安装源代码发行版后，你确实可以用一条命令从头重新编译整个系统，这使其非常适合学生、研究人员，或只是想了解系统运作方式的用户。
+本 FreeBSD 发行版包含运行此类系统所需的一切，包括内核和基本发行版中所有实用工具的完整源代码。安装源代码发行版后，你确实可以用一条命令从头重新编译整个系统，这使其非常适合学生、研究人员，或只是想了解系统运作方式的用户。
 
-FreeBSD 还提供大量第三方移植软件（Ports 集合），便于获取和安装你喜爱的各种传统 UNIX 实用工具。每个 Port 都包含一组脚本，用一条命令即可完成软件的获取、配置、构建和安装。超过 37,000 个 Port，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。大多数 Port 也提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 实用工具快速安装。
+项目中还提供大量第三方移植软件（Ports 集合），便于你获取并安装喜爱的各种传统 UNIX 实用工具。每个 Port 都包含一组脚本，用一条命令即可完成软件的获取、配置、构建和安装。数以万计的 Port，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。大多数 Port 也提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具快速安装。
 
 ## 目标受众
 
@@ -32,7 +32,7 @@ FreeBSD 还提供大量第三方移植软件（Ports 集合），便于获取和
 
 ## 获取 FreeBSD
 
-FreeBSD 可通过多种方式获取。最便捷的方式是下载发行版镜像。最近发行版的镜像链接可在 FreeBSD 网站的[下载页面](https://www.freebsd.org/where/)找到。该页面包含关于不同类型可用镜像的信息，以及获取 FreeBSD 副本的其他方式。
+FreeBSD 可通过多种方式获取。最便捷的方式是下载发行版镜像。最近发行版的镜像链接可在 FreeBSD 网站的[下载页面](https://www.freebsd.org/where/)找到。该页面包含关于各类可用镜像的信息，以及获取 FreeBSD 副本的其他方式。
 
 ## 联系 FreeBSD 项目
 

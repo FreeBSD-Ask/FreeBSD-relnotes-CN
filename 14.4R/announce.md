@@ -234,13 +234,15 @@ FreeBSD 14.4-RELEASE OCI 容器镜像可从以下位置下载：
 
 许多公司为 FreeBSD 14.4 的发布工程活动捐赠了设备、网络访问权限或人力，包括：
 
-* [The FreeBSD Foundation](https://www.freebsdfoundation.org)
-* [Juniper Networks](https://www.juniper.net)
-* [New York Internet](https://www.nyi.net)
-* [Open Sats Initiative](https://opensats.org)
-* [Sentex Data Communications](https://www.sentex.ca)
-* [Tarsnap](https://www.tarsnap.com)
-* [365 Data Centers](https://365datacenters.com)
+| 供应商 |
+| :----- |
+| [The FreeBSD Foundation](https://www.freebsdfoundation.org) |
+| [Juniper Networks](https://www.juniper.net) |
+| [New York Internet](https://www.nyi.net) |
+| [Open Sats Initiative](https://opensats.org) |
+| [Sentex Data Communications](https://www.sentex.ca) |
+| [Tarsnap](https://www.tarsnap.com) |
+| [365 Data Centers](https://365datacenters.com) |
 
 14.4-RELEASE 的发布工程团队包括：
 

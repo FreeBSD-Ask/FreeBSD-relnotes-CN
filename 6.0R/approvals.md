@@ -9,7 +9,7 @@
 ## 批准清单
 
 | 提交者 | 领域 | 截止日期 |
-| :----- | :--- | :------- |
+| :----: | :--: | :------: |
 | Ruslan Ermilov | 手册页 | 2005 年 7 月 1 日 |
 | Joseph Koshy | 性能测量工具集工作：**sys/dev/hwpmc**、**usr.sbin/pmcstat** 等。 | 2005 年 7 月 1 日 |
 | Max Laier | 移除 IP6FW、修复 **contrib/pf** 的 PR 缺陷、清理 if_bridge。 | 2005 年 7 月 1 日 |
@@ -24,6 +24,6 @@
 
 ## 更多信息
 
-- [FreeBSD 6.0 开发者待办事项清单。](https://www.freebsd.org/releases/6.0R/todo/)
-- [FreeBSD 6.0 发布工程计划。](https://www.freebsd.org/releases/6.0R/schedule/)
+- [FreeBSD 6.0 开发者待办事项清单。](todo.md)
+- [FreeBSD 6.0 发布工程计划。](schedule.md)
 - [FreeBSD 发布工程网站。](https://www.freebsd.org/releng/)

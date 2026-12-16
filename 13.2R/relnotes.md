@@ -16,13 +16,13 @@ FreeBSD 13.2-RELEASE 的发行说明汇总了 13-STABLE 开发分支上对 FreeB
 
 建议所有用户在安装 FreeBSD 之前先查阅发行勘误。勘误文档会更新发布周期后期或发布之后发现的“最新”信息，通常包含已知缺陷、安全公告和文档更正。最新版本的 FreeBSD 13.2-RELEASE 勘误可在 FreeBSD 网站上找到。
 
-本文介绍自 13.1-RELEASE 以来 FreeBSD 中最受用户关注的新增或变更功能。一般来说，除非特别标注为 MERGED 功能，此处描述的变更仅适用于 13-STABLE 分支。
+本文介绍自 13.1-RELEASE 以来 FreeBSD 中最受用户关注的新增或变更功能。一般而言，除非特别标注为已合并（MERGED）的功能，此处描述的变更为 13-STABLE 分支所独有。
 
 典型的发行说明条目记录 13.1-RELEASE 之后发布的安全公告、新的驱动程序或硬件支持、新的命令或选项、重大缺陷修复或第三方软件升级。也可能列出主要 Ports/软件包或发布工程实践的变更。显然，发行说明无法列出 FreeBSD 各版本之间的每一项变更；本文主要关注安全公告、用户可见的变更和重大架构改进。
 
 ## 从旧版 FreeBSD 升级
 
-使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具，可以在 RELEASE 版本之间（以及各安全分支的快照）进行二进制升级。[二进制升级过程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade) 将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有互联网连接。
+使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具，可以在 RELEASE 版本之间（以及各安全分支的快照）进行二进制升级。[二进制升级过程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade) 将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求执行升级的主机具备互联网连接。
 
 从旧版本进行基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统）是受支持的，请按照 **/usr/src/UPDATING** 中的说明操作。
 
@@ -47,7 +47,7 @@ FreeBSD 13.2-RELEASE 的发行说明汇总了 13-STABLE 开发分支上对 FreeB
 | [FreeBSD-SA-22:07.wifi_meshid](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:07.wifi_meshid.asc) | 2022 年 4 月 6 日 | 802.11 堆缓冲区溢出 |
 | [FreeBSD-SA-22:08.zlib](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:08.zlib.asc) | 2022 年 4 月 6 日 | zlib 压缩越界写入 |
 | [FreeBSD-SA-22:09.elf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:09.elf.asc) | 2022 年 8 月 9 日 | elf_note_prpsinfo() 中的越界读取 |
-| [FreeBSD-SA-22:11.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:11.vm.asc) | 2022 年 8 月 9 日 | 陈旧虚拟内存映射导致内存泄漏 |
+| [FreeBSD-SA-22:11.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:11.vm.asc) | 2022 年 8 月 9 日 | 陈旧的虚拟内存映射导致内存泄露 |
 | [FreeBSD-SA-22:12.lib9p](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:12.lib9p.asc) | 2022 年 8 月 9 日 | 9p 消息处理中缺少边界检查 |
 | [FreeBSD-SA-22:13.zlib](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:13.zlib.asc) | 2022 年 8 月 30 日 | zlib 堆缓冲区溢出 |
 | [FreeBSD-SA-22:14.heimdal](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:14.heimdal.asc) | 2022 年 11 月 15 日 | Heimdal 中的多个漏洞 [已修订] |
@@ -252,7 +252,7 @@ KTLS（内核 TLS 实现）新增了对 TLS 1.3 的接收卸载支持。现在 T
 
 [netlink(4)](https://man.freebsd.org/cgi/man.cgi?query=netlink&sektion=4&format=html) 网络配置协议现已可用。它是 RFC 3549 中定义的通信协议，使用原始套接字在用户空间与内核之间交换配置信息。第三方路由程序和 [linux(4)](https://man.freebsd.org/cgi/man.cgi?query=linux&sektion=4&format=html) ABI 都会使用它。在 13.2-RELEASE 中，[netlink(4)](https://man.freebsd.org/cgi/man.cgi?query=netlink&sektion=4&format=html) 协议未包含在 GENERIC 配置中，但可作为内核模块使用。[6058f6cc48f5](https://cgit.freebsd.org/src/commit/?id=6058f6cc48f5)
 
-[ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 中的 MAC 地址现在支持基数表和查找。这样就可以为过滤构建和使用 MAC 地址表。[c31f8b7bd895](https://cgit.freebsd.org/src/commit/?id=c31f8b7bd895)
+[ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 现在支持对 MAC 地址使用基数表和查找。这样就能构建 MAC 地址表并用于过滤。[c31f8b7bd895](https://cgit.freebsd.org/src/commit/?id=c31f8b7bd895)
 
 内核模块 dpdk_lpm4 和 dpdk_lpm6 现已可用，可通过 [loader.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=loader.conf&sektion=5&format=html) 加载。它们为拥有大量路由表的主机提供优化的路由功能。可通过 [route(8)](https://man.freebsd.org/cgi/man.cgi?query=route&sektion=8&format=html) 进行配置，并属于模块化 FIB 查找机制的一部分。[0ca122044369](https://cgit.freebsd.org/src/commit/?id=0ca122044369)
 

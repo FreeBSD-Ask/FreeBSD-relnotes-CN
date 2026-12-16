@@ -6,7 +6,7 @@
 
 ## 1 引言
 
-本文档包含 FreeBSD 6.1-RELEASE 在 i386 硬件平台（也称为 FreeBSD/i386 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 6.1-RELEASE 在 i386 硬件平台（也称为 FreeBSD/i386 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
 > **注意**
 >
@@ -44,9 +44,9 @@ ACPI 依赖每台机器 BIOS 提供的差异化系统描述表（DSDT）。某�
 $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.9.2.2 2006/05/01 08:26:00 brueffer Exp $
 ```
 
-本节描述当前已知 FreeBSD 在 AMD64 平台上支持哪些设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
+本节描述当前已知 FreeBSD 在 i386 平台上支持哪些设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备、控制器等型号的信息，可在手册页中找到。
+在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备、控制器等型号的信息，可在手册页中找到。
 
 > **注意**
 >
@@ -782,7 +782,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Danpex EN-6200P2
 - D-Link DE-298, DE-298P (flags 0x500000) (PC-98)
 - D-Link DE-650/660
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P (flags 0x500000) (PC-98)
 - ELECOM LD-BDN, LD-NW801G (flags 0x200000) (PC-98)
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -795,7 +795,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Kansai KLA-98C/T (flags 0x900000) (PC-98)
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T (flags 0xb00000) (PC-98)
 - MACNICA Ethernet ME1 for JEIDA
 - MACNICA ME98 (flags 0x900000) (PC-98)
@@ -920,7 +920,7 @@ C-Bus、ISA、PCI 和 PC Card 设备均受支持。
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持的卡包括：
 
 - Sun PCI SunSwift Adapter
-- Sun SBus SunSwift Adapter “( hme”和“SUNW,hme”）
+- Sun SBus SunSwift Adapter “( hme”和“SUNW,hme”)
 - Sun PCI Sun100BaseT Adapter 2.0
 - Sun SBus Sun100BaseT 2.0
 - Sun PCI Quad FastEthernet Controller
@@ -1102,11 +1102,11 @@ C-Bus、ISA、PCI 和 PC Card 设备均受支持。
 - 3Com Megahertz X-Jack Ethernet PC-Card XJ10BC
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -1486,15 +1486,15 @@ USRobotics Sportster ISDN TA intern
 
 ARNET 串行卡（[ar(4)](https://man.freebsd.org/cgi/man.cgi?query=ar&sektion=4&format=html) 驱动）
 
-- ARNET 8 port serial card using shared IRQ
+- 使用共享 IRQ 的 ARNET 8 端口串行卡
 - ARNET (now Digiboard) Sync 570/i high-speed serial
 
 Boca 多端口串行卡
 
-- Boca BB1004 4-Port serial card (Modems not supported)
-- Boca IOAT66 6-Port serial card (Modems supported)
-- Boca BB1008 8-Port serial card (Modems not supported)
-- Boca BB2016 16-Port serial card (Modems supported)
+- Boca BB1004 4 端口串行卡（不支持调制解调器）
+- Boca IOAT66 6 端口串行卡（支持调制解调器）
+- Boca BB1008 8 端口串行卡（不支持调制解调器）
+- Boca BB2016 16 端口串行卡（支持调制解调器）
 
 Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&sektion=4&format=html) 驱动）
 
@@ -1730,7 +1730,7 @@ DigiBoard 智能串行卡（digi 驱动）
 
 - S3 SonicVibes
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 
@@ -1765,11 +1765,11 @@ Connectix QuickCam
 
 > **注意**
 >
-> USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.1R/hardware-amd64.html#ETHERNET)一节中找到。
+> USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.1R/hardware-i386.html#ETHERNET)一节中找到。
 
 > **注意**
 >
-> USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.1R/hardware-amd64.html#BLUETOOTH)一节中找到。
+> USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.1R/hardware-i386.html#BLUETOOTH)一节中找到。
 
 [ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动支持所有符合 OHCI v1.0 的控制器，包括：
 

@@ -4,6 +4,14 @@
 
 本文档简要介绍 FreeBSD 14.6-RELEASE。内容包括如何获取 FreeBSD、联系 FreeBSD 项目的各种途径，以及其他信息来源的指引。
 
+## 目录
+
+* [引言](#引言)
+* [获取 FreeBSD](#获取-freebsd)
+* [联系 FreeBSD 项目](#联系-freebsd-项目)
+* [延伸阅读](#延伸阅读)
+* [致谢](#致谢)
+
 ## 引言
 
 本发行版属于 FreeBSD 14.6-RELEASE，是 14-STABLE 分支上的最新版本。

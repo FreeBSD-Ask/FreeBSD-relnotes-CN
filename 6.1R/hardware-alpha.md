@@ -6,7 +6,7 @@
 
 ## 1 引言
 
-本文档包含 FreeBSD 6.1-RELEASE 在 Alpha/AXP 硬件平台（也称为 FreeBSD/alpha 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 6.1-RELEASE 在 Alpha/AXP 硬件平台（也称为 FreeBSD/alpha 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
 > **注意**
 >
@@ -138,7 +138,7 @@ NoName 的缓存是 15 或 20 ns 的 DIL 芯片。要 256 kByte 缓存，可以�
 
 NoName 主板有 PC/AT 标准的电源接口。它还有一个 3.3 伏电源接口。不必急着去买新电源。只有当你使用 3.3 伏的 PCI 扩展板时才需要 3.3 伏。这些扩展板相当罕见。
 
-FreeBSD 支持 IDE 接口，需要在 Preparing Your Own Kernel Configuration File 中加入如下一行：
+FreeBSD 支持 IDE 接口，需要在内核配置文件中加入如下一行：
 
 ```sh
 device ata
@@ -1205,11 +1205,11 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 感谢以下人士帮助我编写了这一节：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1803,7 +1803,7 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 - ESS ES1879
 - ESS ES1888
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 

@@ -17,16 +17,19 @@ Wilko Bulte。
 ### 2.1 概述
 
 本文档旨在为想在基于 Alpha 的机器上运行 FreeBSD 的人提供一个起点。它旨在提供有关各种硬件设计的背景信息。它不能替代系统手册。
+
 信息的组织方式如下：
 
-- general hardware requirements to run FreeBSD on alpha;
-- system specific information for each of the systems/boards supported by FreeBSD;
-- information on expansion boards for FreeBSD, including things that differ from what is in the generic supported hardware list.
+- 在 Alpha 上运行 FreeBSD 的一般硬件要求；
+- FreeBSD 所支持的每种系统/主板的机型特定信息；
+- FreeBSD 扩展板的信息，包括与通用支持硬件列表不同的地方。
 
 > **注意：** 你会看到 DEC、Digital Equipment Corporation 和 Compaq 这几个名称或多或少被交替使用。既然 Compaq 已收购 Digital Equipment，只提 Compaq 会更准确。考虑到到处都会看到这些名称混用，我也就不费心了。
+
 > **注意：** SRM 命令将使用大写形式。SRM 也接受小写输入。使用大写是为了清晰。
+
 > **注意：** Compaq 在网络上为 Linux 开发者发布了一些信息，对 FreeBSD 用户也非常有用。请查看 Linux Alpha Power tools。
->
+
 ### 2.2 一般情况下，在 Alpha 上运行 FreeBSD 需要什么？
 
 显然，你需要一台 FreeBSD 支持的 Alpha 机器。Alpha 机器与 PC 不同。各种核心逻辑芯片组和主板设计之间存在相当大的差异。这意味着内核在能够运行于某台机器之前，必须了解该机器的内部细节。向未知硬件随意套用某个 `GENERIC` 内核，几乎注定会惨败。
@@ -34,15 +37,17 @@ Wilko Bulte。
 配备 ARC 或 AlphaBIOS 控制台固件的机器是为 WindowsNT 设计的。有些机器的系统 ROM 中提供 SRM 控制台固件，你只需（通过 ARC 或 AlphaBIOS 菜单）选择即可。在其他情况下，你需要用 SRM 代码重新刷新 ROM。请访问 [http://ftp.digital.com/pub/DEC/Alpha/firmware](http://ftp.digital.com/pub/DEC/Alpha/firmware) 查看你的系统有哪些可用固件。无论如何：没有 SRM 就*没有* FreeBSD（就此而言，也没有 NetBSD、OpenBSD、Tru64 Unix 或 OpenVMS）。随着 WindowsNT/alpha 的消亡，许多原 NT 机器在二手市场出售。从控制台固件的角度看，它们只是 NT-only 机器，几乎没有折价价值。所以，如果价格显得过于便宜，就要起疑。
 已知的非 SRM 机器有：
 
-- Digital XL series
-- Digital XLT series
-- Samsung PC164UX (“Ruffian”)
+- Digital XL 系列
+- Digital XLT 系列
+- Samsung PC164UX（“Ruffian”）
 - Samsung 164B
-有 SRM 但 FreeBSD 不支持的机器有：
-- DECpc 150 (“Jensen”)
-- DEC 2000/300 (“Jensen”)
-- DEC 2000/500 (“Culzean”)
-- AXPvme series (“Medulla”)
+
+有 SRM 但 FreeBSD 不支持的机器：
+
+- DECpc 150（“Jensen”）
+- DEC 2000/300（“Jensen”）
+- DEC 2000/500（“Culzean”）
+- AXPvme 系列（“Medulla”）
 更复杂的是：Digital 以前有所谓的“白盒”Alpha 机器，面向 NT-only 用途，以及“蓝盒”Alpha 机器，面向 OpenVMS 和 Digital Unix。这些名称源于机箱颜色，分别为“FrostWhite”和“TopGunBlue”。虽然你可以把 SRM 控制台固件装到白盒上，但 OpenVMS 和 Digital Unix 会拒绝在其上启动。4.0-RELEASE 之后的 FreeBSD 可在白盒和蓝盒两种机型上运行。顺便回答可能有人问的：白盒的 Digital 标价相当不同（读作：更便宜）。
 作为 SRM 的一部分，你会得到所谓的 OSF/1 PAL 代码（OSF/1 是 Digital 在 Alpha 上提供的 UNIX 的最初名称）。PAL 代码可以看作硬件与操作系统之间的软件抽象层。它使用普通 CPU 指令，外加少量 PAL 专用的特权指令。PAL 不是微码。ARC 控制台固件包含不同的 PAL 代码，面向 WinNT，绝不适合 FreeBSD（或更一般地说，Unix 或 OpenVMS）使用。顺便回答可能有人问的：Linux/alpha 自带 PAL 代码，使其能在 ARC 和 AlphaBIOS 上启动。在 *BSD 人士看来，这不是个好主意，原因有很多。我不想在此详述。如果你对细节感兴趣，请搜索 FreeBSD 和 NetBSD 网站。
 前面还有另一个陷阱：为了能从磁盘启动，你需要一个 SRM 控制台固件能够识别的磁盘适配器。遗憾的是，SRM 认可哪些启动适配器，高度取决于系统和 SRM 版本。对于较旧的基于 PCI 的机器，这意味着你需要基于 NCR/Symbios 53C810 的适配器，或基于 Qlogic 1020/1040 的适配器。有些机器主板上集成了 SCSI 芯片。较新的机器设计和 SRM 版本将能配合更现代的 SCSI 芯片/适配器工作。请查看下面的机型特定信息。请注意，本讨论的其余部分只提到 Symbios 芯片，这是为了涵盖那些仍印有 NCR 字样的旧芯片。Symbios 曾收购 NCR。
@@ -78,28 +83,32 @@ NoName 是采用基于 21066 LCA（低成本 Alpha）处理器的 baby-AT 主板
 由于内存接口有限，在缓存未命中时系统并不是特别快。只要你能待在片上缓存内，CPU 的性能就相当于 21064（第一代 Alpha）。这些主板如今应该非常便宜。它是完整的 64 位 CPU，只是别指望速度上有什么奇迹。
 特性：
 
-- 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz. 21068 CPUs are also possible, but are even slower.
-- on-board Bcache / L2 cache: 0, 256k or 1 Mbyte (uses DIL chips)
-- PS/2 mouse & keyboard port OR 5pin DIN keyboard (2 mainboard models)
-- memory:
-  - bus width: 64 bits
-  - PS/2 style 72 pin 36 bit Fast Page Mode SIMMs
-  - 70ns or better
-  - installed in pairs of 2
-  - 4 SIMM sockets
-  - uses ECC
-- 512kB Flash ROM for the console code.
-- 2 16550A serial ports
-- 1 parallel port
-- floppy interface
-- 1 embedded IDE interface
-- expansion:
-  - 3 32 bit PCI slots (1 shared with ISA)
-  - 5 ISA slots (1 shared with PCI)
-- embedded Fast SCSI using a Symbios 53C810 chip
+- 21066 Alpha CPU，166 MHz；或 21066A CPU，233 MHz。也可以使用 21068 CPU，但速度更慢。
+- 板载 Bcache / L2 缓存：0、256 KB 或 1 MB（使用 DIL 芯片）
+- PS/2 鼠标与键盘端口，或 5 针 DIN 键盘（有两种主板型号）
+- 内存：
+  - 总线宽度：64 位
+  - PS/2 式 72 针 36 位快速页模式 SIMM
+  - 70 ns 或更快
+  - 成对安装（2 条一组）
+  - 4 个 SIMM 插槽
+  - 使用 ECC
+- 512 KB 控制台代码用 Flash ROM。
+- 2 个 16550A 串行端口
+- 1 个并行端口
+- 软驱接口
+- 1 个嵌入式 IDE 接口
+- 扩展：
+  - 3 个 32 位 PCI 插槽（1 个与 ISA 共用）
+  - 5 个 ISA 插槽（1 个与 PCI 共用）
+- 使用 Symbios 53C810 芯片的嵌入式 Fast SCSI
+
 NoName 的 Flash ROM 中可以装 SRM *或* ARC 控制台固件。Flash ROM 不够大，无法同时容纳 ARC 和 SRM 并允许通过软件选择替代控制台代码。不过你只需要 SRM。
-NoName 的缓存是 15 或 20 ns 的 DIL 芯片。若想要 256 kByte 缓存，可以到你淘汰的 486 主板上找。遗憾的是，1 Mbyte 缓存的芯片较为罕见。从性能角度建议至少配备 256kByte 缓存。没有缓存时它们非常慢。
+
+NoName 的缓存是 15 或 20 ns 的 DIL 芯片。若想要 256 KB 缓存，可以到你淘汰的 486 主板上找。遗憾的是，1 MB 缓存的芯片较为罕见。从性能角度建议至少配备 256 KB 缓存。没有缓存时这些机器非常慢。
+
 NoName 主板使用 PC/AT 标准电源接口。它还有一个 3.3 伏电源接口。不必急着去买新电源。只有在使用 3.3 伏 PCI 扩展板时才需要 3.3 伏。这类扩展板相当罕见。
+
 FreeBSD 支持 IDE 接口，需要在内核配置文件中加入如下一行：
 
 ```sh
@@ -134,30 +143,34 @@ NoName 内核的内核配置文件必须包含：
 #### 2.3.2 通用桌面机箱（UDB 或“Multia”）
 >
 > **注意：** Multia 可能基于 Intel 或 Alpha CPU。出于显而易见的原因，这里假定是 Alpha 版本。
+
 Multia 是一个小型台式机箱，定位为一种个人工作站。它有相当多的变体，请仔细检查你买到的是什么。
+
 特性：
 
-- 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz
-- on-board Bcache / L2 cache: COAST-like 256 kByte cache module; 233MHz models have 512kByte of cache; 166MHz models have soldered-on 256kB caches
-- PS/2 mouse & keyboard port
-- memory:
-  - bus width: 64 bits
-  - PS/2 style 72 pin 36 bit Fast Page Mode SIMMs
-  - 70ns or better
-  - SIMMs are installed in pairs of 2
-  - 4 SIMM sockets
-  - uses ECC
-- 2 16550A serial ports
-- 1 parallel port
-- floppy interface
-- Intel 82378ZB PCI to ISA bridge
-- 1 embedded 21040 based 10Mbit Ethernet, AUI and 10base2 connector
-- expansion:
-  - 1 32 bit PCI slot
-  - 2 PCMCIA slots
-- on-board Crystal CS4231 or AD1848 sound chip
-- embedded Fast SCSI, using a Symbios 53C810[A] chip on the PCI riser card
+- 21066 Alpha CPU，166 MHz；或 21066A CPU，233 MHz
+- 板载 Bcache / L2 缓存：COAST 式 256 KB 缓存模块；233 MHz 型号有 512 KB 缓存；166 MHz 型号的 256 KB 缓存为焊接式
+- PS/2 鼠标与键盘端口
+- 内存：
+  - 总线宽度：64 位
+  - PS/2 式 72 针 36 位快速页模式 SIMM
+  - 70 ns 或更快
+  - SIMM 成对安装（2 条一组）
+  - 4 个 SIMM 插槽
+  - 使用 ECC
+- 2 个 16550A 串行端口
+- 1 个并行端口
+- 软驱接口
+- Intel 82378ZB PCI 转 ISA 桥
+- 1 个嵌入式基于 21040 的 10 Mbit 以太网，AUI 与 10base2 接口
+- 扩展：
+  - 1 个 32 位 PCI 插槽
+  - 2 个 PCMCIA 插槽
+- 板载 Crystal CS4231 或 AD1848 声卡芯片
+- 嵌入式 Fast SCSI，在 PCI 转接卡上使用 Symbios 53C810[A] 芯片
+
 Multia 有足够的 Flash ROM 同时存放 SRM 和 ARC 代码，并允许通过软件选择其中之一。
+
 内嵌的 TGA 视频适配器目前*不能*用作 FreeBSD 控制台。你将需要使用串行控制台。
 Multia 只有一个 32 位 PCI 扩展槽，且仅适合小型 PCI 卡。牺牲 PCI 槽空间后，你可以安装一块 3.5 英寸硬盘。安装用的部件可能随你的 Multia 附带。由于电源额定功率有限且机箱散热极其勉强，添加 3.5 英寸磁盘*不是*推荐的升级方式。
 Multia 还有 2 个 PCMCIA 扩展槽。FreeBSD 目前不支持它们。
@@ -214,19 +227,19 @@ Miata 是一台小型塔式机器，设计用于放在桌子下面。Miata 有�
   - 6 DIMM sockets
   - maximum memory 1.5 GBytes
 - on-board Fast Ethernet:
-  - MX5 uses a 21142 or 21143 Ethernet chip, dependent on the version of the PCI riser card
-  - MiataGL has a 21143 chip
-  - the bulkhead can be 10/100 Mbit UTP, or 10 Mbit UTP/BNC
-- 2 on-board [E]IDE disk interfaces, based on the CMD646 (MX5) or the Cypress 82C693 (MiataGL)
+- MX5 使用 21142 或 21143 以太网芯片，具体取决于 PCI 转接卡的版本
+- MiataGL 使用 21143 芯片
+- 挡板接口可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
+- 2 个板载 [E]IDE 磁盘接口，基于 CMD646（MX5）或 Cypress 82C693（MiataGL）
 - 1 Ultra-Wide SCSI Qlogic 1040 [MiataGL only]
 - 2 64-bit PCI slots
 - 3 32-bit PCI slots (behind a DEC PCI-PCI bridge chip)
-- 3 ISA slots (physically shared with the 32 bit PCI slots, via an Intel 82378IB PCI to ISA bridge chip)
+- 3 个 ISA 插槽（通过 Intel 82378IB PCI 转 ISA 桥芯片与 32 位 PCI 插槽物理共用）
 - 2 16550A serial port
 - 1 parallel port
 - PS/2 keyboard & mouse port
 - USB interface [MiataGL only]
-- embedded sound based on an ESS1888 chip
+- 基于 ESS1888 芯片的嵌入式声卡
 Miata 的逻辑电路分为两块印刷电路板。机器底部的下板有 PCI 和 ISA 插槽以及声音芯片等部件。上板有 CPU、Pyxis 芯片、内存等。注意 MX5 和 MiataGL 使用不同的 PCI 转接板。这意味着你不能只升级到 MiataGL CPU 板（带更新的 Pyxis 芯片），还需要不同的转接板。据说 MX5 的转接板配 MiataGL CPU 板可以工作，但这绝对不是受支持或经过测试的配置。其他所有部分（机箱、布线等）在 MX5 和 MiataGL 上都是相同的。
 当通过 2 个 64 位 PCI 槽进行的 DMA 跨越页边界时，MX5 会出现问题。32 位槽没有这个问题，因为 PCI-PCI 桥接芯片不允许有问题的传输。SRM 代码知道这个问题，如果 64 位槽中插有它不认识的 PCI 卡，就会拒绝启动系统。SRM 认为“已知良好”的卡才允许用在 64 位槽中。
 如果你想糊弄 SRM，可以在 SRM 提示符下输入 `set pci_device_override`。只是如果你的数据莫名其妙地损坏了，别抱怨。
@@ -322,7 +335,7 @@ DEC3000 可分为 DEC3000/500 级和 DEC3000/300 级。DEC3000/500 级是早期�
 
 特性：
 
-- 21064 CPU (100 to 200 MHz) or 21064A CPU (225 to 275 MHz)
+- 21064 CPU（100 至 200 MHz）或 21064A CPU（225 至 275 MHz）
 - memory DEC3000/500 class:
   - bus width: 256 bit, with ECC
   - proprietary 100pin SIMMs
@@ -332,12 +345,12 @@ DEC3000 可分为 DEC3000/500 级和 DEC3000/300 级。DEC3000/500 级是早期�
   - PS/2 style 72pin 36 bit FPM SIMMs 70ns or better
   - used in pairs of 2
 - Bcache / L2 cache: varying sizes, 512 kB to 2 Mbyte
-- built-in 10Mbit Ethernet based on a Lance 7990 chip, AUI and UTP
-- one or two SCSI buses based on a NCR53C94 or a NCR53CF94-2 chip
+- 内置的 10 Mbit 以太网，基于 Lance 7990 芯片，带 AUI 与 UTP
+- 基于 NCR53C94 或 NCR53CF94-2 芯片的 1 条或 2 条 SCSI 总线
 - 2 serial ports based on Zilog 8530 (one usable as a serial console)
 - embedded ISDN interface
 - on-board 8 bit sound
-- 8 bit graphics on-board or via a TC card (depending on model)
+- 板载 8 位图形，或通过 TC 卡提供（视型号而定）
 目前 DEC3000 机器在 FreeBSD 上只能无盘使用。原因是 TC SCSI 适配器所需的 SCSI 驱动程序没有移植到近期 FreeBSD 版本所使用的 CAM 中。也有用于单通道（PMAZ-A）或双通道快速 SCSI（PMAZC-AA）的 TC 选件卡。这些卡目前在 FreeBSD 上也没有驱动程序。
 DEC3000/300 板载 5 MBytes/秒的 SCSI。该总线同时用于内部和外部设备。DEC3000/500 有 2 条 SCSI 总线。一条仅用于内部设备，另一条仅用于外部设备。
 DEC3000 中的软盘设备通过桥接卡连接到 SCSI 总线。这使得可以用与普通 SCSI 硬盘相同的设备名从软盘启动，例如：
@@ -400,7 +413,7 @@ Bird 可从清仓销售等渠道获得。由于它们并非基于 PCI，已不�
   - uses parity memory
 - Bcache / L2 cache: 0, 512 kByte, 1 Mbyte or 2 Mbytes
 - 21072 (“APECS”) chip set
-- Intel 82378ZB PCI to ISA bridge chip (“Saturn”)
+- Intel 82378ZB PCI 转 ISA 桥芯片（“Saturn”）
 - dual 16550A serial ports
 - parallel printer port
 - Symbios 53C810 Fast-SCSI (not on AlphaPC64)
@@ -448,14 +461,14 @@ EB164 是较新的评估板设计，基于 21164A CPU。此设计已被用于“
 - parallel port
 - 32 bits PCI
 - 64 bits PCI [some models]
-- ISA slots via an Intel 82378ZB PCI to ISA bridge chip
+- 经 Intel 82378ZB PCI 转 ISA 桥芯片的 ISA 插槽
 使用 8 条 SIMM 构成 256 位宽内存，相比 4 条 SIMM/128 位宽内存可以带来有趣的加速效果。显然，要让其生效，所有 8 条 SIMM 必须是同一类型。系统必须显式设置以使用 8 条 SIMM 的内存布局。你必须有 8 条 SIMM，分布在 2 个 bank 上的 4 条 SIMM 无法工作。对于 AlphaPC164，使用 8 条 128Mbyte SIMM 时最多可有 1Gbyte RAM。手册标明的最大值为 512 Mbyte。
 SRM 可以从 Qlogic 10xx 板或 Symbios 53C810[A] 启动。PC164 上的 SRM 无法识别较新的 Symbios 810 修订版，如 Symbios 810AE。PC164 的 SRM 似乎无法识别基于 Symbios 53C895 的主机适配器（用 Tekram DC-390U2W 测试过）。另一方面，据报道某款无名 Symbios 53C985 板可以工作。像 Tekram DC-390F（基于 Symbios875）这样的卡已确认在 PC164 上工作良好。遗憾的是，这似乎取决于芯片/板卡的实际版本。
 Symbios 53C825[a] 也可以作为启动适配器工作。Diamond FirePort 虽然基于 Symbios 芯片，但 PC164SX 的 SRM 无法从其启动。据报道，PC164SX 可以正常地从基于 Symbios825、Symbios875、Symbios895 和 Symbios876 的卡启动。此外，据报道 Adaptec 2940U 和 2940UW 可用于启动（在 SRM V5.7-1 上验证过）。Adaptec 2930U2 和 2940U2[W] 则不行。
 装有 SRM 固件 5.8 或更高版本的 164LX 和 164SX 可以从 Adaptec 2940 系列适配器启动。
 总结：就 SCSI 适配器而言，这个机器系列可谓“兼容性颇具挑战”。
 在 164SX 上最多可有 1 Gbyte RAM。据报道，4 条普通的 256MB PC133 ECC DIMM 可以正常工作。512MB DIMM 是否也能工作目前尚不清楚。
-164SX 有时不喜欢 PCI 桥接芯片，这会导致 SRM 错误和内核崩溃。这似乎取决于卡是否被 SRM 控制台识别并因此被正确初始化。164SX 的板载 IDE 接口相当慢，使用 Promise 卡可带来 3-4 倍的速度提升。
+164SX 有时不喜欢 PCI 桥接芯片，这会导致 SRM 错误和内核 panic。这似乎取决于卡是否被 SRM 控制台识别并因此被正确初始化。164SX 的板载 IDE 接口相当慢，使用 Promise 卡可带来 3-4 倍的速度提升。
 在 PC164 上，SRM 有时似乎会丢失其变量设置。“对于 PC164，目前的迷信说法是：为避免丢失设置，你要先降级到 SRM 4.x，然后再升级到 5.x。”曾观察到的一个错误示例如下：
 
 ```sh
@@ -491,7 +504,7 @@ EB164 需要提供 3.3 伏电压的电源。PC164 未实现 ATX 电源开启所�
 Digital AlphaStation 200 和 400 系列系统是早期的低端 PCI 工作站。200 和 250 系列是台式机箱，400 系列是桌边小型塔式机箱。
 特性：
 
-- 21064 or 21064A CPU at speeds of 166 up to 333 MHz
+- 21064 或 21064A CPU，速度 166 至 333 MHz
 - DECchip 21071-AA core logic chip set
 - Bcache / L2 cache: 512 Kbytes (200 and 400 series) or 2048KBytes (250 series)
 - memory:
@@ -505,8 +518,8 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端 PCI 工作站。
 - two 16550 serial ports
 - parallel port
 - floppy disk interface
-- 32 bit PCI expansion slots (3 for the AS400-series, 2 for the AS200 & 250-series)
-- ISA expansion slots (4 for the AS400-series, 2 for the AS200 & 250-series) (some ISA/PCI slots are physically shared)
+- 32 位 PCI 扩展插槽（AS400 系列 3 个，AS200 与 250 系列 2 个）
+- ISA 扩展插槽（AS400 系列 4 个，AS200 与 250 系列 2 个）（部分 ISA/PCI 插槽物理共用）
 - embedded 21040-based Ethernet (200 & 250 series)
 - embedded Symbios 53c810 Fast SCSI-2 chip
 - Intel 82378IB (“Saturn”) PCI-ISA bridge chip
@@ -564,8 +577,8 @@ AS500 和 600 是高端 EV5/PCI 工作站。与此同时，基于 EV6 的机器�
   - installed in sets of 8
   - maximum memory is 1 GB
   - uses ECC
-- Qlogic 1020 based wide SCSI bus (1 bus/chip for AS500, 2 buses/chip for AS600)
-- 21040 based 10 Mbit Ethernet adapter, both Thinwire and UTP connectors
+- 基于 Qlogic 1020 的宽 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
+- 基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 与 UTP 两种接头
 - expansion:
   - AS500:
     - 3 32-bit PCI slots
@@ -575,12 +588,12 @@ AS500 和 600 是高端 EV5/PCI 工作站。与此同时，基于 EV6 的机器�
     - 3 64-bit PCI slots
     - 1 PCI/EISA physically shared slot
     - 3 EISA slots
-    - 1 PCI and 1 EISA slot are occupied by default
-- 21050 PCI-to-PCI bridge chip
+- 默认占用 1 个 PCI 与 1 个 EISA 插槽
+- 21050 PCI 转 PCI 桥芯片
 - Intel 82375EB PCI-EISA bridge (AS600 only)
 - 2 16550A serial ports
 - 1 parallel port
-- 16 bit audio Windows Sound System, in a dedicated slot (AS500) in EISA slot (AS600, this is an ISA card)
+- 16 位音频 Windows Sound System，位于专用插槽（AS500）或 EISA 插槽（AS600，此为 ISA 卡）
 - PS/2 keyboard and mouse port
 早期机器有 Fast SCSI 接口，后期机器支持 Ultra SCSI。AS500 的单一 SCSI 总线由内部和外部设备共享。对于 Fast SCSI 总线，机箱外部的总线长度限制为 1.8 米。通过设置 SRM 变量，可将 AS500 的 Qlogic ISP1020A 芯片设为 Ultra 模式运行。不过 FreeBSD 遵循 Qlogic 芯片的勘误，将总线速度限制为 Fast。
 小心 AS500 上古老的 SRM 版本。当 FreeBSD 报告奇怪的 SCSI 速度时，例如
@@ -677,14 +690,14 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
   - industry standard 200 pin 83 MHz buffered ECC SDRAM DIMMs
   - 4 DIMM slots for DS10; 2GB max memory
   - 2 DIMM slots for DS10L; 1GB max memory
-  - DIMMs are installed in pairs of 2
+- DIMM 成对安装（2 条一组）
 - 21271 Core Logic chipset (“Tsunami”)
 - 2 on-board 21143 Fast Ethernet controllers
 - AcerLabs M5237 (Aladdin-V) USB controller (disabled)
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
 - embedded dual EIDE
-- expansion: 3 64-bit PCI slots and 1 32-bit PCI slot. DS10L has a single 64bit PCI slot
+- 扩展：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有单个 64 位 PCI 插槽
 - 2 16550A serial ports
 - 1 parallel port
 - 2 USB
@@ -725,7 +738,7 @@ USB 端口不受支持，并且在所有近期 SRM 版本中都被 SRM 控制台
   - 所有 32 位 PCI 插槽均用于短卡
   - 其中 1 个 32 位 PCI 插槽与 ISA 插槽物理共享
   - 所有 PCI 插槽均以 33MHz 运行
-- 1 Ultra-Wide SCSI port based on a Qlogic 1040 chip
+- 1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
 - 2 16550A serial port
 - 1 parallel port
 - PS/2 keyboard & mouse port
@@ -814,7 +827,7 @@ UP2000 由 Alpha Processor Inc. 制造。
 - memory: SDRAM DIMMs installed in sets of 4, uses ECC, 16 DIMM slots, max. 4GB
 - 21272 core logic chip set (“Tsunami”)
 - embedded Adaptec AIC7890/91 Wide Ultra SCSI
-- 2 embedded IDE based on Cypress 82C693 chips
+- 2 个基于 Cypress 82C693 芯片的嵌入式 IDE
 - embedded USB via Cypress 82C693
 - expansion:
   - 2 independent PCI buses, driven by high-speed I/O channels called “hoses”
@@ -837,7 +850,7 @@ FreeBSD 目前最多支持 2GB 内存。
 AlphaServer 2[01]00 机器定位为部门级服务器。这属于中型机器。它们是多 CPU 机器，最多可安装 2 个 CPU（AS2000）或 4 个 CPU（2100[A]）。有落地式和 19 英寸机架式两种机箱。机架式变体的 I/O 扩展槽数量、最大 CPU 数和最大内存容量各不相同。有些机箱集成了 StorageWorks 架，用于放置热插拔 SCSI 磁盘。曾有一项升级计划，可通过更换 I/O 背板（C-bus 背板保留）将 Sable 机器转换为 Lynx。CPU 升级也曾提供。
 
 - 21064 EV4[5] CPU[s] at 200, 233, 275 MHz or 21164 EV5[6] CPU[s]s at 250, 300, 375, 400 MHz
-- cache: varies in size with the CPU model; 1, 4 or 8Mbyte per CPU
+- 缓存：大小随 CPU 型号而异；每个 CPU 1、4 或 8 MB
 - embedded floppy controller driving a 2.88 Mbytes drive
 - embedded 10Mbit 21040 Ethernet [AS2100 only]
 - 2 serial ports
@@ -947,7 +960,7 @@ AlphaServer 1200 机器是 AlphaServer 1000A 的后继产品。它使用与 1000
 
 - 21164A EV56 CPUs at 400 or 533 Mhz
 - cache: 4 Mbytes per CPU
-- memory bus: 128 bit with ECC, DIMM memory on two memory daughter boards
+- 内存总线：128 位带 ECC，DIMM 内存分布在两块内存子板上
 - embedded floppy controller
 - 2 serial ports
 - 1 parallel port
@@ -971,12 +984,12 @@ AlphaServer 8200 和 8400 机器是企业级服务器。可能是高大的 19 �
 基本磁盘存储位于 StorageWorks 架中。AS8400 使用三相电源，AS8200 使用单相电源。
 特性：
 
-- 21164 EV5/EV56 CPUs at up to 467 MHz or 21264 EV67 CPUs at up to 625 MHz
+- 21164 EV5/EV56 CPU，最高 467 MHz；或 21264 EV67 CPU，最高 625 MHz
 - one or two CPUs per CPU module
 - cache: 4Mbytes B-cache per CPU
 - memory bus: 256 bit with ECC
-- memory: big memory modules that plug into the TLSB, which in turn hold special SIMM modules. Memory modules come in varying sizes, up to 4 GBytes a piece. Uses ECC (8 bits per 64 bits of data) 7 memory modules max for AS8400, 3 modules max for AS8200. Maximum memory is 28 GBytes.
-- expansion: 3 system “I/O ports” that allow up to 12 I/O channels each I/O channel can connect to XMI, Futurebus+ or PCI boxes
+- 内存：插入 TLSB 的大型内存模块，TLSB 再容纳专用 SIMM 模块。内存模块大小各异，单块最大 4 GB。使用 ECC（每 64 位数据 8 位）。AS8400 最多 7 个内存模块，AS8200 最多 3 个。最大内存 28 GB。
+- 扩展：3 个系统“I/O 端口”，最多支持 12 个 I/O 通道；每个 I/O 通道可连接 XMI、Futurebus+ 或 PCI 机箱
 FreeBSD 在 TurboLaser 上最多支持（并已测试）2 GBytes 内存。在占用 TLSB 插槽的内存模块与 CPU 模块之间需要权衡。例如，你可以拥有 28GBytes 内存但只能同时有 2 个 CPU（1 个模块）。
 FreeBSD 仅支持 PCI 扩展。XMI 或 Futurebus+（仅 AS8400 有）均不受支持。
 I/O 端口模块的型号为 KFTIA 或 KFTHA。I/O 端口模块提供所谓的“hose”，最多连接 4 条（KFTHA）PCI 总线或 1 条 PCI 总线（KFTIA）。KFTIA 集成了双 10baseT 以太网、单 FDDI、3 条 SCSI Fast Wide 差分 SCSI 总线和 1 条 Fast Wide 单端 SCSI 总线。FWSE SCSI 用于 CDROM。
@@ -1012,12 +1025,12 @@ UP1000 是基于 21264a CPU（本身位于 Slot B 模块中）的 ATX 主板。�
 特性：
 
 - 21264a Alpha CPU at 600 or 700 MHz in a Slot B module (includes cooling fans)
-- memory bus: 128 bits to the L2 cache, 64 bits from Slot B to the AMD-751
+- 内存总线：到 L2 缓存 128 位，从 Slot B 到 AMD-751 为 64 位
 - on-board Bcache / L2 cache: 2MB (600Mhz) or 4MB (700Mhz)
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1543C PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1052,7 +1065,7 @@ UP1100 是基于 600 MHz 21264a CPU 的 ATX 主板。它通常装在 ATX 塔式�
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1535D PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1300,7 +1313,7 @@ AMD PCnet 网卡（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektio
 - RealTek 8029
 - SMC Elite 16 WD8013 Ethernet interface
 - SMC Elite Ultra
-- SMC WD8003E, WD8003EBT, WD8003W, WD8013W, WD8003S, WD8003SBT and WD8013EBT and clones
+- SMC WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 及其兼容卡
 - Surecom NE-34
 - VIA VT86C926
 - Winbond W89C940
@@ -1444,7 +1457,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - SoundBlaster AWE-64 GOLD
 - SoundBlaster ViBRA-16
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
@@ -1520,7 +1533,11 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - USB mice (specific instances are listed in the section describing [USB devices](https://www.freebsd.org/releases/4.8R/hardware-alpha.html#USB))
 “PC 标准”并行端口（[ppc(4)](https://man.freebsd.org/cgi/man.cgi?query=ppc&sektion=4&format=html) 驱动程序）
 基于“PC 标准”8250、16450 和 16550 的串行端口（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动程序）
+
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
-所有 FreeBSD 4-STABLE 用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
+
+所有 FreeBSD 4-STABLE 用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
+
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

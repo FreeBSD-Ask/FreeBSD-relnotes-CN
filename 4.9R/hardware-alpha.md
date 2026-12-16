@@ -76,7 +76,7 @@ Alpha 机器可以在图形控制台或串口控制台上运行 SRM。如有需�
 
 大多数基于 PCI 的 Alpha 可以使用普通的 PC 型 VGA 卡。SRM 有足够的智能让它们工作。然而，这并不意味着市面上每一块 PCI VGA 卡都能在 Alpha 机器上工作。S3 Trio64、Mach64 和 Matrox Millennium 之类的卡一般可用。旧的基于 ET4000 的 ISA 卡在我这里也用过。但购买前请先打听一下。
 
-许多来自 PC 世界的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥接芯片的 PCI 卡，请查看相应机型的讨论。在某些情况下，你可能会遇到 PCI 卡未能正确处理 PCI 奇偶校验的问题，这可能导致内核恐慌。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
+许多来自 PC 世界的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥接芯片的 PCI 卡，请查看相应机型的讨论。在某些情况下，你可能会遇到 PCI 卡未能正确处理 PCI 奇偶校验的问题，这可能导致内核panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -112,30 +112,21 @@ NoName 是基于 21066 LCA（低成本 Alpha）处理器的 baby-AT 主板。NoN
 - 板载 Bcache / L2 缓存：0、256k 或 1 Mbyte（使用 DIL 芯片）
 - PS/2 鼠标和键盘端口，或 5 针 DIN 键盘（两种主板型号）
 - 内存：
-
-  总线宽度：64 位
-- PS/2 风格 72 针 36 位快速页模式 SIMM
-- 70ns 或更快
-- 成对安装（每对 2 条）
-- 4 个 SIMM 插槽
-- 使用 ECC
-
-控制台代码使用 512kB 闪存 ROM。
-
-2 个 16550A 串口
-
-1 个并口
-
-软驱接口
-
-1 个嵌入式 IDE 接口
-
-扩展插槽：
-
-- 3 个 32 位 PCI 插槽（1 个与 ISA 共用）
-- 5 个 ISA 插槽（1 个与 PCI 共用）
-
-使用 Symbios 53C810 芯片的嵌入式快速 SCSI
+  - 总线宽度：64 位
+  - PS/2 风格 72 针 36 位快速页模式 SIMM
+  - 70ns 或更快
+  - 成对安装（每对 2 条）
+  - 4 个 SIMM 插槽
+  - 使用 ECC
+- 控制台代码使用 512kB 闪存 ROM。
+- 2 个 16550A 串口
+- 1 个并口
+- 软驱接口
+- 1 个嵌入式 IDE 接口
+- 扩展插槽：
+  - 3 个 32 位 PCI 插槽（1 个与 ISA 共用）
+  - 5 个 ISA 插槽（1 个与 PCI 共用）
+- 使用 Symbios 53C810 芯片的嵌入式快速 SCSI
 
 NoName 的闪存 ROM 中要么装有 SRM，*要么*装有 ARC 控制台固件。闪存 ROM 不够大，无法同时容纳 ARC 和 SRM 并允许通过软件选择备用控制台代码。不过反正你只需要 SRM。
 
@@ -190,32 +181,22 @@ Multia 是一个小型台式机箱，定位类似个人工作站。它们有相�
 - 板载 Bcache / L2 缓存：类 COAST 的 256 kByte 缓存模块；233MHz 型号有 512kByte 缓存；166MHz 型号焊有 256kB 缓存
 - PS/2 鼠标和键盘端口
 - 内存：
-
-  总线宽度：64 位
-- PS/2 风格 72 针 36 位快速页模式 SIMM
-- 70ns 或更快
-- SIMM 成对安装（每对 2 条）
-- 4 个 SIMM 插槽
-- 使用 ECC
-
-2 个 16550A 串口
-
-1 个并口
-
-软驱接口
-
-Intel 82378ZB PCI 转 ISA 桥
-
-1 个嵌入式基于 21040 的 10Mbit 以太网，带 AUI 和 10base2 连接器
-
-扩展插槽：
-
-- 1 个 32 位 PCI 插槽
-- 2 个 PCMCIA 插槽
-
-板载 Crystal CS4231 或 AD1848 声音芯片
-
-嵌入式快速 SCSI，在 PCI 转接卡上使用 Symbios 53C810[A] 芯片
+  - 总线宽度：64 位
+  - PS/2 风格 72 针 36 位快速页模式 SIMM
+  - 70ns 或更快
+  - SIMM 成对安装（每对 2 条）
+  - 4 个 SIMM 插槽
+  - 使用 ECC
+- 2 个 16550A 串口
+- 1 个并口
+- 软驱接口
+- Intel 82378ZB PCI 转 ISA 桥
+- 1 个嵌入式基于 21040 的 10Mbit 以太网，带 AUI 和 10base2 连接器
+- 扩展插槽：
+  - 1 个 32 位 PCI 插槽
+  - 2 个 PCMCIA 插槽
+- 板载 Crystal CS4231 或 AD1848 声音芯片
+- 嵌入式快速 SCSI，在 PCI 转接卡上使用 Symbios 53C810[A] 芯片
 
 Multia 的闪存 ROM 足以同时存放 SRM 和 ARC 代码，并允许通过软件选择其中之一。
 
@@ -286,37 +267,24 @@ Miata 是一台小型塔式机器，设计用于放在桌下。Miata 有多个�
 - 21174 核心逻辑（“Pyxis”）芯片
 - 板载 Bcache / L3 缓存：0、2 或 4 Mbyte（使用缓存模块）
 - 内存：
-
-  总线宽度：128 位宽，带 ECC 保护
-- 无缓冲 72 位宽 SDRAM DIMM，成对安装（每对 2 条）
-- 6 个 DIMM 插槽
-- 最大内存 1.5 GByte
-
-板载快速以太网：
-
-- MX5 使用 21142 或 21143 以太网芯片，取决于 PCI 转接卡的版本
-- MiataGL 使用 21143 芯片
-- 接口挡板可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
-
-2 个板载 [E]IDE 磁盘接口，基于 CMD646（MX5）或 Cypress 82C693（MiataGL）
-
-1 个 Ultra-Wide SCSI Qlogic 1040 [仅 MiataGL]
-
-2 个 64 位 PCI 插槽
-
-3 个 32 位 PCI 插槽（位于 DEC PCI-PCI 桥接芯片之后）
-
-3 个 ISA 插槽（通过 Intel 82378IB PCI 转 ISA 桥接芯片与 32 位 PCI 插槽物理共用）
-
-2 个 16550A 串口
-
-1 个并口
-
-PS/2 键盘和鼠标端口
-
-USB 接口 [仅 MiataGL]
-
-基于 ESS1888 芯片的嵌入式声音
+  - 总线宽度：128 位宽，带 ECC 保护
+  - 无缓冲 72 位宽 SDRAM DIMM，成对安装（每对 2 条）
+  - 6 个 DIMM 插槽
+  - 最大内存 1.5 GByte
+- 板载快速以太网：
+  - MX5 使用 21142 或 21143 以太网芯片，取决于 PCI 转接卡的版本
+  - MiataGL 使用 21143 芯片
+  - 接口挡板可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
+- 2 个板载 [E]IDE 磁盘接口，基于 CMD646（MX5）或 Cypress 82C693（MiataGL）
+- 1 个 Ultra-Wide SCSI Qlogic 1040 [仅 MiataGL]
+- 2 个 64 位 PCI 插槽
+- 3 个 32 位 PCI 插槽（位于 DEC PCI-PCI 桥接芯片之后）
+- 3 个 ISA 插槽（通过 Intel 82378IB PCI 转 ISA 桥接芯片与 32 位 PCI 插槽物理共用）
+- 2 个 16550A 串口
+- 1 个并口
+- PS/2 键盘和鼠标端口
+- USB 接口 [仅 MiataGL]
+- 基于 ESS1888 芯片的嵌入式声音
 
 Miata 的逻辑电路分布在两块印刷电路板上。机器底部的下层板有 PCI 和 ISA 插槽以及声音芯片之类的东西。上层板有 CPU、Pyxis 芯片、内存等。注意 MX5 和 MiataGL 使用不同的 PCI 转接卡。这意味着你不能只把 CPU 板升级为 MiataGL 的（带较新 Pyxis 芯片），还需要换一块转接卡。据说 MX5 转接卡配 MiataGL CPU 板可以工作，但这绝对不是受支持或经过测试的配置。其他所有部分（机箱、布线等）在 MX5 和 MiataGL 上都是相同的。
 
@@ -435,30 +403,20 @@ DEC3000 可细分为 DEC3000/500 级和 DEC3000/300 级。DEC3000/500 级是早�
 
 - 21064 CPU（100 至 200 MHz）或 21064A CPU（225 至 275 MHz）
 - DEC3000/500 级内存：
-
-  总线宽度：256 位，带 ECC
-- 专有 100 针 SIMM
-- 以 8 条为一组安装
-
-DEC3000/300 级内存：
-
-- 总线宽度：64 位，带 ECC
-- PS/2 风格 72 针 36 位 FPM SIMM，70ns 或更快
-- 成对使用（每对 2 条）
-
-Bcache / L2 缓存：大小不一，512 kB 至 2 Mbyte
-
-内置 10Mbit 以太网，基于 Lance 7990 芯片，带 AUI 和 UTP
-
-一条或两条 SCSI 总线，基于 NCR53C94 或 NCR53CF94-2 芯片
-
-2 个串口，基于 Zilog 8530（其中一个可用作串口控制台）
-
-嵌入式 ISDN 接口
-
-板载 8 位声音
-
-板载 8 位图形或通过 TC 卡提供（取决于型号）
+  - 总线宽度：256 位，带 ECC
+  - 专有 100 针 SIMM
+  - 以 8 条为一组安装
+- DEC3000/300 级内存：
+  - 总线宽度：64 位，带 ECC
+  - PS/2 风格 72 针 36 位 FPM SIMM，70ns 或更快
+  - 成对使用（每对 2 条）
+- Bcache / L2 缓存：大小不一，512 kB 至 2 Mbyte
+- 内置 10Mbit 以太网，基于 Lance 7990 芯片，带 AUI 和 UTP
+- 一条或两条 SCSI 总线，基于 NCR53C94 或 NCR53CF94-2 芯片
+- 2 个串口，基于 Zilog 8530（其中一个可用作串口控制台）
+- 嵌入式 ISDN 接口
+- 板载 8 位声音
+- 板载 8 位图形或通过 TC 卡提供（取决于型号）
 
 目前 DEC3000 机器在 FreeBSD 上只能无盘使用。原因是 TC SCSI 适配器所需的 SCSI 驱动没有移植到近期 FreeBSD 版本使用的 CAM 中。也有用于单通道（PMAZ-A）或双通道快速 SCSI（PMAZC-AA）的 TC 选配卡，但这些卡目前在 FreeBSD 上也没有驱动。
 
@@ -526,33 +484,22 @@ cpu EV4
 
 - 21064 或 21064A CPU，150 至 275 MHz
 - 内存：
-
-  内存总线宽度：128 位
-- PS/2 风格 72 针 33 位快速页模式 SIMM
-- 70ns 或更快
-- 以 4 条为一组安装
-- 8 个 SIMM 插槽
-- 使用奇偶校验内存
-
-Bcache / L2 缓存：0、512 kByte、1 Mbyte 或 2 Mbytes
-
-21072（“APECS”）芯片组
-
-Intel 82378ZB PCI 转 ISA 桥接芯片（“Saturn”）
-
-双 16550A 串口
-
-并口打印机端口
-
-Symbios 53C810 快速 SCSI（AlphaPC64 上没有）
-
-IDE 接口（仅 AlphaPC64 上有）
-
-嵌入式 10 Mbit 以太网（AlphaPC64 上没有）
-
-2 个 PCI 插槽（AlphaPC64 上有 4 个）
-
-3 个 ISA 插槽
+  - 内存总线宽度：128 位
+  - PS/2 风格 72 针 33 位快速页模式 SIMM
+  - 70ns 或更快
+  - 以 4 条为一组安装
+  - 8 个 SIMM 插槽
+  - 使用奇偶校验内存
+- Bcache / L2 缓存：0、512 kByte、1 Mbyte 或 2 Mbytes
+- 21072（“APECS”）芯片组
+- Intel 82378ZB PCI 转 ISA 桥接芯片（“Saturn”）
+- 双 16550A 串口
+- 并口打印机端口
+- Symbios 53C810 快速 SCSI（AlphaPC64 上没有）
+- IDE 接口（仅 AlphaPC64 上有）
+- 嵌入式 10 Mbit 以太网（AlphaPC64 上没有）
+- 2 个 PCI 插槽（AlphaPC64 上有 4 个）
+- 3 个 ISA 插槽
 
 Aspen Alpine 略有不同，但与 EB64+ 足够接近，可以运行 EB64+ 的 SRM EPROM（我的机器就是这样）。Aspen Alpine 没有嵌入式以太网，PCI 插槽是 3 个而不是 2 个。它主板上已焊有 2 Mbytes 缓存。它有跳线可选择使用 60、70 或 80ns 的 SIMM 速度。
 
@@ -593,24 +540,16 @@ EB164 是较新的评估板设计，基于 21164A CPU。此设计被用来“衍
 - Bcache / L3 缓存：EB164 使用特殊的缓存 SIMM
 - 内存总线：128 位 / 256 位
 - 内存：
-
-  PS/2 风格 SIMM，以 4 条或 8 条为一组
-- 36 位，快速页模式，使用 ECC，[EB164 / PC164]
-- SDRAM DIMM，以 2 条为一组，使用 ECC [PC164SX / PC164LX]
-
-2 个 16550A 串口
-
-PS/2 风格键盘和鼠标
-
-软盘控制器
-
-并口
-
-32 位 PCI
-
-64 位 PCI [某些型号]
-
-通过 Intel 82378ZB PCI 转 ISA 桥接芯片提供的 ISA 插槽
+  - PS/2 风格 SIMM，以 4 条或 8 条为一组
+  - 36 位，快速页模式，使用 ECC，[EB164 / PC164]
+  - SDRAM DIMM，以 2 条为一组，使用 ECC [PC164SX / PC164LX]
+- 2 个 16550A 串口
+- PS/2 风格键盘和鼠标
+- 软盘控制器
+- 并口
+- 32 位 PCI
+- 64 位 PCI [某些型号]
+- 通过 Intel 82378ZB PCI 转 ISA 桥接芯片提供的 ISA 插槽
 
 使用 8 条 SIMM 实现 256 位宽内存，比 4 条 SIMM/128 位宽内存能带来有趣的加速效果。显然，要让这生效，所有 8 条 SIMM 必须是同一类型。系统必须明确设置为使用 8 条 SIMM 的内存布局。你必须有 8 条 SIMM，分布在 2 个 bank 中的 4 条 SIMM 是不行的。对于 AlphaPC164，使用 8 条 128Mbyte SIMM 时最大可有 1Gbyte RAM。手册上写最大值是 512 Mbyte。
 
@@ -624,7 +563,7 @@ Symbios 53C825[a] 也可以作为引导适配器。Diamond FirePort 虽然基于
 
 164SX 上最大可有 1 Gbyte RAM。据报告 4 条普通 256MB PC133 ECC DIMM 可以正常工作。512MB DIMM 是否也能工作目前未知。
 
-164SX 有时不喜欢 PCI 桥接芯片，这种情况下会导致 SRM 错误和内核恐慌。这似乎取决于卡是否被 SRM 控制台识别并因此正确初始化。164SX 的板载 IDE 接口相当慢，用一块 Promise 卡可提速 3-4 倍。
+164SX 有时不喜欢 PCI 桥接芯片，这种情况下会导致 SRM 错误和内核panic。这似乎取决于卡是否被 SRM 控制台识别并因此正确初始化。164SX 的板载 IDE 接口相当慢，用一块 Promise 卡可提速 3-4 倍。
 
 在 PC164 上，SRM 有时似乎会丢失其变量设置。“对 PC164 来说，目前的迷信说法是：为避免丢失设置，先降级到 SRM 4.x，然后再升级到 5.x。”曾观察到的一个错误示例如下：
 
@@ -671,35 +610,23 @@ Digital AlphaStation 200 和 400 系列系统是早期低端基于 PCI 的工作
 - DECchip 21071-AA 核心逻辑芯片组
 - Bcache / L2 缓存：512 Kbytes（200 和 400 系列）或 2048KBytes（250 系列）
 - 内存：
-
-  64 位总线宽度
-- 8 至 384 MBytes RAM
-- 70 ns 或更快的快速页模式 DRAM
-- 三对（200 和 400 系列）
-- 两个四元组，即每组四条（250 系列）
-- 内存子系统使用奇偶校验
-
-PS/2 键盘和鼠标端口
-
-两个 16550 串口
-
-并口
-
-软盘接口
-
-32 位 PCI 扩展插槽（AS400 系列 3 个，AS200 和 250 系列 2 个）
-
-ISA 扩展插槽（AS400 系列 4 个，AS200 和 250 系列 2 个）（部分 ISA/PCI 插槽物理共用）
-
-嵌入式基于 21040 的以太网（200 和 250 系列）
-
-嵌入式 Symbios 53c810 快速 SCSI-2 芯片
-
-Intel 82378IB（“Saturn”）PCI-ISA 桥接芯片
-
-图形为嵌入式 TGA 或 PCI VGA（取决于型号）
-
-16 位声音（200 和 250 系列）
+  - 64 位总线宽度
+  - 8 至 384 MBytes RAM
+  - 70 ns 或更快的快速页模式 DRAM
+  - 三对（200 和 400 系列）
+  - 两个四元组，即每组四条（250 系列）
+  - 内存子系统使用奇偶校验
+- PS/2 键盘和鼠标端口
+- 两个 16550 串口
+- 并口
+- 软盘接口
+- 32 位 PCI 扩展插槽（AS400 系列 3 个，AS200 和 250 系列 2 个）
+- ISA 扩展插槽（AS400 系列 4 个，AS200 和 250 系列 2 个）（部分 ISA/PCI 插槽物理共用）
+- 嵌入式基于 21040 的以太网（200 和 250 系列）
+- 嵌入式 Symbios 53c810 快速 SCSI-2 芯片
+- Intel 82378IB（“Saturn”）PCI-ISA 桥接芯片
+- 图形为嵌入式 TGA 或 PCI VGA（取决于型号）
+- 16 位声音（200 和 250 系列）
 
 这些系统使用奇偶校验内存 SIMM，但不需要 36 位宽的 SIMM。33 位宽的 SIMM 就足够，36 位 SIMM 也可以接受。EDO 或 32 位 SIMM 无法工作。支持 4、8、16、32 和 64 Mbyte SIMM。
 
@@ -739,60 +666,41 @@ AS500 和 600 是高端 EV5 / PCI 工作站。与此同时，基于 EV6 的机�
 - 21164 EV5 CPU，266、300、333、366、400、433、466 或 500 MHz（AS500），或 266、300 或 333 MHz（AS600）
 - 21171（Alcor）或 21172（Alcor2）核心逻辑芯片组
 - 缓存：
-
-  2 或 4 Mb L3 / Bcache（266 MHz 的 AS600）
-- 4 Mb L3 / Bcache（300 MHz 的 AS600）
-- 2 或 8 Mb L3 / Bcache（8 Mb 仅限 500 MHz 版本）
-- 2 至 16 Mb L3 / Bcache（AS600；3 个缓存 SIMM 插槽）
-
-内存总线宽度：256 位
-
-AS500 内存：
-
-- 工业标准 72 位宽带缓冲快速页模式 DIMM
-- 8 个 DIMM 插槽
-- 以 4 条为一组安装
-- 最大内存 1 GB（333 MHz CPU 上最大 512 Mb）
-- 使用 ECC
-
-AS600 内存：
-
-- 工业标准 36 位快速页模式 SIMM
-- 32 个 SIMM 插槽
-- 以 8 条为一组安装
-- 最大内存 1 GB
-- 使用 ECC
-
-基于 Qlogic 1020 的宽 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
-
-基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 和 UTP 两种连接器
-
-扩展插槽：
-
-- AS500：
-
-  3 个 32 位 PCI 插槽
-- 1 个 64 位 PCI 插槽
-
-AS600：
-
-- 2 个 32 位 PCI 插槽
-- 3 个 64 位 PCI 插槽
-- 1 个 PCI/EISA 物理共用插槽
-- 3 个 EISA 插槽
-- 默认占用 1 个 PCI 和 1 个 EISA 插槽
-
-21050 PCI 转 PCI 桥接芯片
-
-Intel 82375EB PCI-EISA 桥（仅 AS600）
-
-2 个 16550A 串口
-
-1 个并口
-
-16 位音频 Windows Sound System，AS500 使用专用插槽，AS600 使用 EISA 插槽（这是 ISA 卡）
-
-PS/2 键盘和鼠标端口
+  - 2 或 4 Mb L3 / Bcache（266 MHz 的 AS600）
+  - 4 Mb L3 / Bcache（300 MHz 的 AS600）
+  - 2 或 8 Mb L3 / Bcache（8 Mb 仅限 500 MHz 版本）
+  - 2 至 16 Mb L3 / Bcache（AS600；3 个缓存 SIMM 插槽）
+- 内存总线宽度：256 位
+- AS500 内存：
+  - 工业标准 72 位宽带缓冲快速页模式 DIMM
+  - 8 个 DIMM 插槽
+  - 以 4 条为一组安装
+  - 最大内存 1 GB（333 MHz CPU 上最大 512 Mb）
+  - 使用 ECC
+- AS600 内存：
+  - 工业标准 36 位快速页模式 SIMM
+  - 32 个 SIMM 插槽
+  - 以 8 条为一组安装
+  - 最大内存 1 GB
+  - 使用 ECC
+- 基于 Qlogic 1020 的宽 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
+- 基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 和 UTP 两种连接器
+- 扩展插槽：
+  - AS500：
+    - 3 个 32 位 PCI 插槽
+    - 1 个 64 位 PCI 插槽
+  - AS600：
+    - 2 个 32 位 PCI 插槽
+    - 3 个 64 位 PCI 插槽
+    - 1 个 PCI/EISA 物理共用插槽
+    - 3 个 EISA 插槽
+    - 默认占用 1 个 PCI 和 1 个 EISA 插槽
+- 21050 PCI 转 PCI 桥接芯片
+- Intel 82375EB PCI-EISA 桥（仅 AS600）
+- 2 个 16550A 串口
+- 1 个并口
+- 16 位音频 Windows Sound System，AS500 使用专用插槽，AS600 使用 EISA 插槽（这是 ISA 卡）
+- PS/2 键盘和鼠标端口
 
 早期机器有快速 SCSI 接口，后期的则支持 Ultra SCSI。AS500 的单条 SCSI 总线由内部和外部设备共用。对于快速 SCSI 总线，机箱外部的总线长度限于 1.8 米。AS500 的 Qlogic ISP1020A 芯片可以通过设置 SRM 变量来以 Ultra 模式运行。不过 FreeBSD 遵循 Qlogic 芯片的勘误，把总线速度限制为 Fast。
 
@@ -849,26 +757,18 @@ AlphaServer 800 的迷你塔式机箱小得多，没有 StorageWorks SCSI 热插
 
 - 21064 EV4[5] CPU，200、233 或 266 MHz；21164 EV5[6] CPU，300、333 或 400 MHz（AS800 另有 500 MHz）
 - 内存：
-
-  总线宽度：128 位，带 ECC
-- AS1000[A]：
-
-  72 针 36 位快速页模式 SIMM，70ns 或更快
-- 16 个（EV5 机器）或 20 个（EV4 机器）SIMM 插槽
-- 最大内存 1 GB
-- 使用 ECC
-
-AS800：使用 60ns 的 3.3 伏 EDO DIMM
-
-嵌入式 VGA（某些主板型号）
-
-3 个 PCI、2 个 EISA、1 个 64 位 PCI/EISA 组合（AS800）
-
-7 个 PCI、2 个 EISA（AS1000A）
-
-2 个 PCI、1 个 EISA/PCI、7 个 EISA（AS1000）
-
-基于 Symbios 810 [AS1000] 或 Qlogic 1020 [AS1000A] 的嵌入式 SCSI
+  - 总线宽度：128 位，带 ECC
+  - AS1000[A]：
+    - 72 针 36 位快速页模式 SIMM，70ns 或更快
+    - 16 个（EV5 机器）或 20 个（EV4 机器）SIMM 插槽
+    - 最大内存 1 GB
+    - 使用 ECC
+  - AS800：使用 60ns 的 3.3 伏 EDO DIMM
+- 嵌入式 VGA（某些主板型号）
+- 3 个 PCI、2 个 EISA、1 个 64 位 PCI/EISA 组合（AS800）
+- 7 个 PCI、2 个 EISA（AS1000A）
+- 2 个 PCI、1 个 EISA/PCI、7 个 EISA（AS1000）
+- 基于 Symbios 810 [AS1000] 或 Qlogic 1020 [AS1000A] 的嵌入式 SCSI
 
 基于 AS1000 的机器有多种机箱类型：落地式、机架式，带或不带 StorageWorks SCSI 机箱等。电子部分相同。
 
@@ -908,33 +808,21 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - L2 / Bcache：2MB，带 ECC 保护
 - 内存总线：128 位，经交叉开关，内存带宽 1.3GB/秒
 - 内存：
-
-  工业标准 200 针 83 MHz 带缓冲 ECC SDRAM DIMM
-- DS10 有 4 个 DIMM 插槽；最大内存 2GB
-- DS10L 有 2 个 DIMM 插槽；最大内存 1GB
-- DIMM 成对安装（每对 2 条）
-
-21271 核心逻辑芯片组（“Tsunami”）
-
-2 个板载 21143 快速以太网控制器
-
-AcerLabs M5237（Aladdin-V）USB 控制器（已禁用）
-
-AcerLabs M1533 PCI-ISA 桥
-
-AcerLabs Aladdin ATA-33 控制器
-
-嵌入式双 EIDE
-
-扩展插槽：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有一个 64 位 PCI 插槽
-
-2 个 16550A 串口
-
-1 个并口
-
-2 个 USB 接口
-
-PS/2 键盘和鼠标端口
+  - 工业标准 200 针 83 MHz 带缓冲 ECC SDRAM DIMM
+  - DS10 有 4 个 DIMM 插槽；最大内存 2GB
+  - DS10L 有 2 个 DIMM 插槽；最大内存 1GB
+  - DIMM 成对安装（每对 2 条）
+- 21271 核心逻辑芯片组（“Tsunami”）
+- 2 个板载 21143 快速以太网控制器
+- AcerLabs M5237（Aladdin-V）USB 控制器（已禁用）
+- AcerLabs M1533 PCI-ISA 桥
+- AcerLabs Aladdin ATA-33 控制器
+- 嵌入式双 EIDE
+- 扩展插槽：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有一个 64 位 PCI 插槽
+- 2 个 16550A 串口
+- 1 个并口
+- 2 个 USB 接口
+- PS/2 键盘和鼠标端口
 
 系统有一个智能电源控制器。这意味着系统关闭时部分组件仍带电（就像 ATX 风格的 PC 电源）。维修机器前请拔掉电源线。
 
@@ -975,27 +863,19 @@ cpu EV5
 - Cypress 82C693 PCI-ISA 桥
 - Cypress 82C693 控制器
 - 扩展插槽：2 条独立 PCI 总线，由称为“hose”的高速 I/O 通道驱动：
-
-  hose 0：（上方 3 个插槽）2 个 64 位 PCI 插槽，1 个 32 位 PCI 插槽
-- hose 1：（下方 2 个插槽）2 个 32 位 PCI 插槽（位于 21154 PCI-PCI 桥之后）
-- 其中 2 个 64 位 PCI 插槽可用于全长卡
-- 所有 32 位 PCI 插槽都只能用于短卡
-- 其中 1 个 32 位 PCI 插槽与一个 ISA 插槽物理共用
-- 所有 PCI 插槽均以 33MHz 运行
-
-1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
-
-2 个 16550A 串口
-
-1 个并口
-
-PS/2 键盘和鼠标端口
-
-嵌入式 16 位 ESS ES1888 声音芯片
-
-2 个 USB 端口
-
-图形选项：ELSA Gloria Synergy 或 DEC/Compaq PowerStorm 3D 加速卡
+  - hose 0：（上方 3 个插槽）2 个 64 位 PCI 插槽，1 个 32 位 PCI 插槽
+  - hose 1：（下方 2 个插槽）2 个 32 位 PCI 插槽（位于 21154 PCI-PCI 桥之后）
+  - 其中 2 个 64 位 PCI 插槽可用于全长卡
+  - 所有 32 位 PCI 插槽都只能用于短卡
+  - 其中 1 个 32 位 PCI 插槽与一个 ISA 插槽物理共用
+  - 所有 PCI 插槽均以 33MHz 运行
+- 1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
+- 2 个 16550A 串口
+- 1 个并口
+- PS/2 键盘和鼠标端口
+- 嵌入式 16 位 ESS ES1888 声音芯片
+- 2 个 USB 端口
+- 图形选项：ELSA Gloria Synergy 或 DEC/Compaq PowerStorm 3D 加速卡
 
 Monet 装在一个类似迷你塔的机箱中，与 Miata 机箱相当相似。
 
@@ -1035,21 +915,16 @@ cpu EV5
 - L2 / Bcache：每个 CPU 4 Mbytes
 - 内存总线：双 256 位宽，带交叉开关
 - 内存：
-
-  SDRAM DIMM
-- 以 4 条为一组安装
-- 16 个 DIMM 插槽，最大 4GB
-- 使用 ECC
-
-21271 核心逻辑芯片组（“Tsunami”）
-
-嵌入式 Adaptec ? Wide Ultra SCSI
-
-扩展插槽：
-
-- 2 条独立 PCI 总线，由称为“hose”的高速 I/O 通道驱动
-- 6 个 64 位 PCI 插槽，每条 hose 3 个
-- 1 个 ISA 插槽
+  - SDRAM DIMM
+  - 以 4 条为一组安装
+  - 16 个 DIMM 插槽，最大 4GB
+  - 使用 ECC
+- 21271 核心逻辑芯片组（“Tsunami”）
+- 嵌入式 Adaptec ? Wide Ultra SCSI
+- 扩展插槽：
+  - 2 条独立 PCI 总线，由称为“hose”的高速 I/O 通道驱动
+  - 6 个 64 位 PCI 插槽，每条 hose 3 个
+  - 1 个 ISA 插槽
 
 DS20 需要：
 
@@ -1104,10 +979,9 @@ UP2000 由 Alpha Processor Inc. 制造。
 - 2 个基于 Cypress 82C693 芯片的嵌入式 IDE
 - 通过 Cypress 82C693 提供的嵌入式 USB
 - 扩展插槽：
-
-  2 条独立 PCI 总线，由称为“hose”的高速 I/O 通道驱动
-- 6 个 64 位 PCI 插槽，每条 hose 3 个
-- 1 个 ISA 插槽
+  - 2 条独立 PCI 总线，由称为“hose”的高速 I/O 通道驱动
+  - 6 个 64 位 PCI 插槽，每条 hose 3 个
+  - 1 个 ISA 插槽
 
 目前 FreeBSD 最大支持 2GB 内存。
 
@@ -1359,10 +1233,9 @@ UP1000 是基于 21264a CPU 的 ATX 主板，CPU 本身装在 Slot B 模块中�
 - 2 个嵌入式 Ultra DMA33 IDE 接口
 - 2 个 USB 端口
 - 扩展插槽：
-
-  4 个 32 位 PCI 插槽
-- 2 个 ISA 插槽
-- 1 个 AGP 插槽
+  - 4 个 32 位 PCI 插槽
+  - 2 个 ISA 插槽
+  - 1 个 AGP 插槽
 
 Slot B 是一个盒状外壳，内装 CPU 和缓存子板。它有两个小风扇用于散热。风扇很吵。
 
@@ -1537,11 +1410,11 @@ ISDN（i4b）在 FreeBSD/alpha 上不受支持。
 
 感谢以下人士帮助我创建了这一部分：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1592,8 +1465,8 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 
 Adaptec SCSI 控制器
 
-- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x series PCI SCSI controllers, including Narrow/Wide/Twin/Ultra/Ultra2 variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
-- Adaptec AIC7770, AIC7850, AIC7860, AIC7870, AIC7880, and AIC789x on-board SCSI controllers ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
+- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x 系列 PCI SCSI 控制器，包括 Narrow/Wide/Twin/Ultra/Ultra2 变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
+- 板载 Adaptec AIC7770、AIC7850、AIC7860、AIC7870、AIC7880 和 AIC789x SCSI 控制器（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
 
 AMI MegaRAID Express 和 Enterprise 系列 RAID 控制器（[amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动）
 
@@ -1649,10 +1522,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 
 - Qlogic 1020, 1040 SCSI and Ultra SCSI host adapters
 - Qlogic 1240 dual Ultra SCSI controllers
-- Qlogic 1080 Ultra2 LVD and 1280 Dual Ultra2 LVD controllers
+- Qlogic 1080 Ultra2 LVD 和 1280 双 Ultra2 LVD 控制器
 - Qlogic 12160 Ultra3 LVD controllers
 - Qlogic 2100 and Qlogic 2200 Fibre Channel SCSI controllers
-- Qlogic 2300 and Qlogic 2312 2-Gigabit Fibre Channel SCSI controllers
+- Qlogic 2300 和 Qlogic 2312 2-Gigabit 光纤通道 SCSI 控制器
 - Performance Technology SBS440 ISP1000 variants
 - Performance Technology SBS450 ISP1040 variants
 - Performance Technology SBS470 ISP2100 variants
@@ -1667,7 +1540,7 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 
 目前支持以下 CD-ROM 类型系统：
 
-- SCSI interface (also includes ProAudio Spectrum and SoundBlaster SCSI) ([cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html))
+- SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - ATAPI IDE interface ([acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html))
 
 ### 3.2 以太网接口
@@ -1700,7 +1573,7 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - RealTek 8029
 - SMC Elite 16 WD8013 Ethernet interface
 - SMC Elite Ultra
-- SMC WD8003E, WD8003EBT, WD8003W, WD8013W, WD8003S, WD8003SBT and WD8013EBT and clones
+- SMC WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 及克隆品
 - Surecom NE-34
 - VIA VT86C926
 - Winbond W89C940
@@ -1895,7 +1768,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - SoundBlaster AWE-64 GOLD
 - SoundBlaster ViBRA-16
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
@@ -1919,7 +1792,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - OPTi 82C861 (FireLink)
 - SiS 5571
 - VIA 83C572 USB
-- UHCI or OHCI compliant motherboard chipsets (no exceptions known)
+- 兼容 UHCI 或 OHCI 的主板芯片组（未发现例外）
 
 集线器
 
@@ -1998,6 +1871,6 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 
 本文档及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

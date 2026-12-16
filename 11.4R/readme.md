@@ -2,7 +2,7 @@
 
 ## 摘要
 
-本文简要介绍 FreeBSD 11.4-RELEASE。包括如何获取 FreeBSD 的相关信息、联系 FreeBSD 项目的各种方式，以及其他信息来源的指引。
+本文简要介绍 FreeBSD 11.4-RELEASE，包括获取 FreeBSD 的相关信息、联系 FreeBSD 项目的各种方式，以及其他信息来源的指引。
 
 ## 引言
 
@@ -52,7 +52,7 @@ FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。这通常�
 
 如果你跟踪 `11.4-STABLE` 开发进展，*必须* 加入 [freebsd-stable 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-stable)，以了解可能影响系统使用和维护的最新开发和变更动态。
 
-作为主要由志愿者推动的项目，FreeBSD 项目始终欢迎愿意提供帮助的人手——期望实现的增强功能远多于实现这些功能所拥有的时间。如需就技术问题联系开发者或提供帮助，请联系 [freebsd-hackers 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-hackers)。
+作为主要由志愿者推动的项目，FreeBSD 项目始终欢迎愿意提供帮助的人手——人们期望的增强功能，早已远多于实现它们所需的时间。如需就技术问题联系开发者或提供帮助，请联系 [freebsd-hackers 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-hackers)。
 
 请注意，这些邮件列表的流量可能*非常*大。如果你的邮件访问速度较慢或费用较高，或只关注重大公告，可订阅 [freebsd-announce 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-announce)。
 
@@ -70,7 +70,7 @@ FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。这通常�
 
 请注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 已弃用。
 
-更多信息，请参阅 FreeBSD 网站上的 [编写 FreeBSD 问题报告](https://docs.freebsd.org/en/articles/problem-reports/)，其中包含编写和提交有效问题报告的诸多实用提示。
+更多信息，请参阅 FreeBSD 网站上的[“编写 FreeBSD 问题报告”](https://docs.freebsd.org/en/articles/problem-reports/)，其中包含编写和提交有效问题报告的诸多实用提示。
 
 ## 延伸阅读
 
@@ -101,7 +101,7 @@ FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。这通常�
 
 ### 书籍和文章
 
-FreeBSD 项目维护的两个极为实用的 FreeBSD 相关信息集合是 *FreeBSD 手册* 和 *FreeBSD FAQ*（常见问题解答）。[手册](https://docs.freebsd.org/en/books/handbook/) 和 [FAQ](https://docs.freebsd.org/en/books/faq/) 的在线版本可从 [FreeBSD 文档页面](https://docs.freebsd.org/) 或其镜像获取。如果安装 `doc` 发行版，可使用 Web 浏览器在本地阅读手册和 FAQ。特别地，手册包含 FreeBSD 安装的分步指南。
+FreeBSD 项目维护的两个极为实用的 FreeBSD 相关信息集合是 FreeBSD 手册和 FreeBSD FAQ（常见问题解答）。[手册](https://docs.freebsd.org/en/books/handbook/) 和 [FAQ](https://docs.freebsd.org/en/books/faq/) 的在线版本可从 [FreeBSD 文档页面](https://docs.freebsd.org/) 或其镜像获取。如果安装 `doc` 发行版，可使用 Web 浏览器在本地阅读手册和 FAQ。特别地，手册包含 FreeBSD 安装的分步指南。
 
 FreeBSD 项目维护的若干联机书籍和文章涵盖更专门的 FreeBSD 相关主题。这些材料涵盖广泛的主题，从邮件列表的有效使用，到 FreeBSD 与其他操作系统的双启动，再到新提交者的指南。与手册和 FAQ 一样，这些文档可从 FreeBSD 文档页面或 `doc` 发行版获取。
 
@@ -109,6 +109,6 @@ FreeBSD 项目维护的若干联机书籍和文章涵盖更专门的 FreeBSD 相
 
 ## 致谢
 
-FreeBSD 是世界各地数百甚至数千人累计工作的成果，他们投入了无数时间来完成本发行版。完整的 FreeBSD 开发者和贡献者列表，请参阅 FreeBSD 网站或其任何镜像上的 [FreeBSD 贡献者](https://docs.freebsd.org/en/articles/contributors/)。
+FreeBSD 是世界各地数百甚至数千人累计工作的成果，他们投入了无数时间来完成本发行版。完整的 FreeBSD 开发者和贡献者列表，请参阅 FreeBSD 网站或其任何镜像上的[“FreeBSD 贡献者”](https://docs.freebsd.org/en/articles/contributors/)。
 
-此外，特别感谢全世界数以千计的 FreeBSD 用户和测试者，没有他们，本发行版将无法实现。
+此外，特别感谢全世界成千上万的 FreeBSD 用户和测试者，没有他们，本发行版将无法实现。

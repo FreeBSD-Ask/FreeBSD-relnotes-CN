@@ -34,7 +34,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，支持 DEC/Compaq/HP Alph
 
 ### 1.2 目标读者
 
-本 FreeBSD 发行版适合所有用户。它经过了为期一段时间的测试和质量保证检查，以确保最高的可靠性和可信赖性。
+本 FreeBSD 发行版适合所有用户。它经过了一段时间的测试和质量保证检查，以确保最高的可靠性和可信赖性。
 
 ## 2 获取 FreeBSD
 
@@ -48,11 +48,11 @@ FreeBSD -RELEASE 发行版可从若干出版商处订购 CDROM 或 DVD。对于�
 
 ### 2.2 FTP
 
-你可以使用 FTP 从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/)（FreeBSD 官方发行站点）或其任何“镜像”站点获取 FreeBSD 及其全部或部分可选软件包。
+你可以使用 FTP 从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/)（FreeBSD 官方发行站点）或其任何“镜像”站点获取 FreeBSD 及其任意或全部可选软件包。
 
 镜像 FreeBSD 的站点列表可在《FreeBSD 手册》的 [FTP 站点](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)一节中找到，也可在 [http://mirrorlist.FreeBSD.org/](http://mirrorlist.FreeBSD.org/) 网页上找到。强烈建议寻找一个（从网络角度而言）较近的镜像站点来下载发行版。
 
-我们始终欢迎额外的镜像站点。有关成为官方镜像站点的更多详情，请联系 <freebsd-admin@FreeBSD.org>。你还可以在[镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
+我们始终欢迎额外的镜像站点。有关成为官方镜像站点的更多详情，请联系 <freebsd-admin@FreeBSD.org>。你还可以在[镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/)一文中找到对镜像站点有用的信息。
 
 镜像站点通常包含开始安装所需的软盘镜像，以及安装过程本身所需的发行文件。许多镜像还包含制作 FreeBSD 发行版 CDROM 所需的 ISO 镜像。
 
@@ -96,7 +96,7 @@ FreeBSD -RELEASE 发行版可从若干出版商处订购 CDROM 或 DVD。对于�
 - `RELNOTES.TXT`：发行说明，展示 FreeBSD 6.3-RELEASE 相较于上一发行版（FreeBSD 6.2-RELEASE）的新增内容和不同之处。
 - `HARDWARE.TXT`：硬件兼容列表，展示 FreeBSD 已经过测试并已知可正常工作的设备。
 - `INSTALL.TXT`：从发行介质安装 FreeBSD 的安装说明。
-- `ERRATA.TXT`：发行勘误。最新发布的、发行后的信息可在本文件中找到，它主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前查阅本文件非常重要，因为它包含自发行版创建以来发现并修复的问题的最新信息。
+- `ERRATA.TXT`：发行勘误。最新的、发行后的信息可在本文件中找到，它主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前查阅本文件非常重要，因为它包含自发行版创建以来发现并修复的问题的最新信息。
 
 > **注意**
 >

@@ -2,13 +2,13 @@
 
 **日期：** 2007 年 1 月 15 日星期一 00:29:19 -0500
 
-**发件人：** Ken Smith <[kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org)>
+**发件人：** Ken Smith [kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org)
 
 **收件人：** [freebsd-announce@FreeBSD.org](mailto:freebsd-announce@FreeBSD.org)
 
 **主题：** [FreeBSD-Announce] FreeBSD 6.2 已发布
 
-FreeBSD 发布工程团队很高兴地宣布 FreeBSD 6.2-RELEASE 已可获取。此发行版延续了 6-STABLE 分支的开发，提供了性能和稳定性改进、许多错误修复和新功能。部分亮点如下：
+FreeBSD 发布工程团队很高兴地宣布 FreeBSD 6.2-RELEASE 现已发布。此发行版延续了 6-STABLE 分支的开发，带来了性能和稳定性改进、许多错误修复和新功能。部分亮点如下：
 
 - [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 为安全修复和勘误补丁提供官方支持的二进制更新
 - 实验性的 CAPP 安全事件审计支持
@@ -32,15 +32,15 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 6.2-RELEASE 已可获取。
 
 [http://www.FreeBSD.org/releng/](http://www.FreeBSD.org/releng/)
 
-## 可获取性
+## 可用性
 
 FreeBSD 6.2-RELEASE 现可用于 alpha、amd64、i386、ia64、pc98、powerpc 和 sparc64 架构。你可以从可引导的 ISO 镜像安装，也可以通过互联网安装；所需文件可按下文各节所述通过 FTP 或 BitTorrent 下载。虽然一些较小的 FTP 镜像站点可能不提供全部架构，但它们通常都会包含较常见的架构，如 i386 和 amd64。
 
 发行版 ISO 镜像的 MD5 和 SHA256 哈希值附在本消息末尾。
 
-大多数架构随发行版提供的 ISO 镜像的内容已发生变化。以 i386 架构为例，有名为 “bootonly”、“disc1”、“disc2” 和 “docs” 的 ISO 镜像。“bootonly” 镜像适用于将机器引导起来，通过 FTP 或 NFS 进行基于网络的安装。“disc1” 和 “disc2” 镜像用于进行完整安装，其中包含一组基本的软件包，安装期间无需访问 FTP 或 NFS 服务器。此外，“disc1” 支持引导进入“基于 live CD 的文件系统”和系统救援模式。“docs” 镜像包含所有受支持语言的全部文档。大多数人会发现只需要 “disc1” 和 “disc2”。
+多数架构随发行版提供的 ISO 镜像内容有所变化。以 i386 架构为例，有名为“bootonly”、“disc1”、“disc2”和“docs”的 ISO 镜像。“bootonly”镜像适用于引导机器，以便通过 FTP 或 NFS 进行基于网络的安装。“disc1”和“disc2”镜像用于进行完整安装，其中包含一组基本软件包，安装期间无需访问 FTP 或 NFS 服务器。此外，“disc1”支持引导进入“基于 live CD 的文件系统”和系统救援模式。“docs”镜像包含所有受支持语言的全部文档。大多数人会发现只需要“disc1”和“disc2”。
 
-FreeBSD 6.2-RELEASE 也可从几家供应商处购买 CD-ROM。将提供基于 FreeBSD 6.2 的产品的两家供应商是：
+FreeBSD 6.2-RELEASE 也可从几家供应商处购买 CD-ROM。提供基于 FreeBSD 6.2 产品的两家供应商是：
 
 - FreeBSD Mall, Inc. [http://www.freebsdmall.com/](http://www.freebsdmall.com/)
 - Daemonnews, Inc. [http://www.bsdmall.com/freebsd1.html](http://www.bsdmall.com/freebsd1.html)
@@ -105,18 +105,18 @@ FreeBSD 还可通过匿名 FTP 从以下国家和地区镜像站点获取：阿�
 
 | 成员 | 职责 |
 | :--- | :--- |
-| Ken Smith <[kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org)> | 发布工程，amd64、i386、sparc64 发行构建，镜像站点协调 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发布工程，安全 |
-| Doug White <[dwhite@FreeBSD.org](mailto:dwhite@FreeBSD.org)> | 发布工程 |
-| Maxime Henrion <[mux@FreeBSD.org](mailto:mux@FreeBSD.org)> | 发布工程 |
-| Hiroki Sato <[hrs@FreeBSD.org](mailto:hrs@FreeBSD.org)> | 发布工程，文档 |
-| Murray Stokely <[murray@FreeBSD.org](mailto:murray@FreeBSD.org)> | 发布工程 |
-| Bruce A. Mah <[bmah@FreeBSD.org](mailto:bmah@FreeBSD.org)> | 发布工程，文档 |
-| Marcel Moolenaar <[marcel@FreeBSD.org](mailto:marcel@FreeBSD.org)> | ia64、powerpc 发行构建 |
-| Takahashi Yoshihiro <[nyan@FreeBSD.org](mailto:nyan@FreeBSD.org)> | PC98 发行构建 |
-| Wilko Bulte <[wilko@FreeBSD.org](mailto:wilko@FreeBSD.org)> | alpha 发行构建 |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
-| Colin Percival <[cperciva@FreeBSD.org](mailto:cperciva@FreeBSD.org)> | 安全官 |
+| Ken Smith [kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org) | 发布工程，amd64、i386、sparc64 发行构建，镜像站点协调 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发布工程，安全 |
+| Doug White [dwhite@FreeBSD.org](mailto:dwhite@FreeBSD.org) | 发布工程 |
+| Maxime Henrion [mux@FreeBSD.org](mailto:mux@FreeBSD.org) | 发布工程 |
+| Hiroki Sato [hrs@FreeBSD.org](mailto:hrs@FreeBSD.org) | 发布工程，文档 |
+| Murray Stokely [murray@FreeBSD.org](mailto:murray@FreeBSD.org) | 发布工程 |
+| Bruce A. Mah [bmah@FreeBSD.org](mailto:bmah@FreeBSD.org) | 发布工程，文档 |
+| Marcel Moolenaar [marcel@FreeBSD.org](mailto:marcel@FreeBSD.org) | ia64、powerpc 发行构建 |
+| Takahashi Yoshihiro [nyan@FreeBSD.org](mailto:nyan@FreeBSD.org) | PC98 发行构建 |
+| Wilko Bulte [wilko@FreeBSD.org](mailto:wilko@FreeBSD.org) | alpha 发行构建 |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
+| Colin Percival [cperciva@FreeBSD.org](mailto:cperciva@FreeBSD.org) | 安全官 |
 
 ## ISO 镜像校验和
 

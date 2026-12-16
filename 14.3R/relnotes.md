@@ -24,7 +24,7 @@ FreeBSD 14.3-RELEASE 的此发行版属于正式发行版，可从 [https://www.
 
 ## 从旧版 FreeBSD 升级
 
-不同 RELEASE 版本（以及各安全分支快照）之间的二进制升级可通过 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。请参阅针对本发行版的升级步骤 [FreeBSD 14.3-RELEASE 升级信息](https://www.freebsd.org/releases/14.3R/installation/#upgrade-binary)，更多细节见 FreeBSD 手册的 [二进制升级过程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。该工具会更新未修改的用户空间工具，以及作为 FreeBSD 官方发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机能够连接互联网。
+不同 RELEASE 版本（以及各安全分支快照）之间的二进制升级可通过 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。请参阅针对本发行版的升级步骤 [FreeBSD 14.3-RELEASE 升级信息](https://www.freebsd.org/releases/14.3R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册的 [二进制升级过程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。该工具会更新未修改的用户空间工具，以及作为 FreeBSD 官方发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机能够连接互联网。
 
 从旧版本进行基于源代码的升级（即通过从源代码重新编译 FreeBSD 基本系统）是受支持的，具体操作请遵循 **/usr/src/UPDATING** 中的说明。
 
@@ -231,7 +231,7 @@ LinuxKPI（尤其是 802.11 相关部分）已增强，以支持加密卸载以�
 
 本节介绍基本系统中随附的手册（[man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html)）页和其他文档的变更。
 
-### Man 页
+### 手册页
 
 [ccdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ccdconfig&sektion=8&format=html) 现改为引用 [graid(8)](https://man.freebsd.org/cgi/man.cgi?query=graid&sektion=8&format=html) 和 [zfs(8)](https://man.freebsd.org/cgi/man.cgi?query=zfs&sektion=8&format=html)，而不再引用 [gvinum(8)](https://man.freebsd.org/cgi/man.cgi?query=gvinum&sektion=8&format=html)。（[55cb3a33d920](https://cgit.freebsd.org/src/commit/?id=55cb3a33d920)）。
 

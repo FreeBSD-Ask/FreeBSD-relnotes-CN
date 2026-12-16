@@ -6,6 +6,14 @@
 
 FreeBSD 14.2-RELEASE 的勘误文档将维护至 FreeBSD 14.3-RELEASE 发布为止。
 
+## 目录
+
+- [引言](#引言)
+- [安全公告](#安全公告)
+- [勘误通知](#勘误通知)
+- [未决问题](#未决问题)
+- [最新消息](#最新消息)
+
 ## 引言
 
 本勘误文档包含有关 FreeBSD 14.2-RELEASE 的“最新消息”。安装此版本前，务必查阅本文档，了解发行后发现、可能已经发现并修复的问题。
@@ -41,16 +49,16 @@ FreeBSD 14-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-EN-25:08.caroot](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:08.caroot.asc) | 2025 年 4 月 10 日 | 根证书包更新 |
 | [FreeBSD-EN-25:09.libc](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:09.libc.asc) | 2025 年 7 月 2 日 | 动态加载的 C++ 库在退出时崩溃 |
 | [FreeBSD-EN-25:10.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:10.zfs.asc) | 2025 年 7 月 2 日 | 来自加密数据集的 ZFS 复制流损坏 |
-| [FreeBSD-EN-25:11.ena](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:11.ena.asc) | 2025 年 7 月 2 日 | ena 在 Nitro v4 或更新实例上重置并导致内核崩溃 |
+| [FreeBSD-EN-25:11.ena](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:11.ena.asc) | 2025 年 7 月 2 日 | ena 在 Nitro v4 或更新实例上重置并导致内核 panic |
 | [FreeBSD-EN-25:14.route](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:14.route.asc) | 2025 年 8 月 8 日 | [route(8)](https://man.freebsd.org/cgi/man.cgi?query=route&sektion=8&format=html) monitor 重定向到文件时缓冲过多 |
-| [FreeBSD-EN-25:15.arm64](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:15.arm64.asc) | 2025 年 9 月 16 日 | arm64 [syscall(2)](https://man.freebsd.org/cgi/man.cgi?query=syscall&sektion=2&format=html) 允许非特权用户使内核崩溃 |
+| [FreeBSD-EN-25:15.arm64](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:15.arm64.asc) | 2025 年 9 月 16 日 | arm64 [syscall(2)](https://man.freebsd.org/cgi/man.cgi?query=syscall&sektion=2&format=html) 允许非特权用户使内核 panic |
 | [FreeBSD-EN-25:18.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:18.freebsd-update.asc) | 2025 年 9 月 30 日 | [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以错误顺序安装库 |
 
 ## 未决问题
 
-- 某些 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 设备如果在系统启动前未加载固件，会导致内核崩溃。在受影响的系统上，应从引导加载器加载 [ispfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ispfw&sektion=4&format=html) 内核模块。
+- 某些 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 设备如果在系统启动前未加载固件，会导致内核 panic。在受影响的系统上，应从引导加载器加载 [ispfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ispfw&sektion=4&format=html) 内核模块。
 
-- 通过引导加载器提示禁用设备（如 `hint.foo.0.disabled="1"`）可能导致挂起/恢复时内核崩溃。
+- 通过引导加载器提示禁用设备（如 `hint.foo.0.disabled="1"`）可能导致挂起/恢复时内核 panic。
 
 - 在 FreeBSD 14.1 上编译的 `drm-kmod` 软件包会导致加载该内核模块时文本控制台无法使用。从 Ports 树重新编译该软件包可恢复失去的功能。FreeBSD 14.1 生命周期结束后，为 14-STABLE 构建的软件包将改为在 FreeBSD 14.2-RELEASE 上构建，此问题届时也会自行解决。
 

@@ -30,11 +30,11 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 DEC/Compaq/HP A
 
 本 FreeBSD 发行版包含运行这样一个系统所需的一切，包括内核的完整源码以及基本发行版中所有工具的源码。安装了源码发行版后，你真正可以用一条命令从零开始重新编译整个系统，这使其非常适合学生、研究人员，或者只是想知道这一切如何运作的用户。
 
-还提供了大量第三方移植软件（“Ports Collection”），方便你获取并安装自己喜爱的各种传统 UNIX® 工具。每个“port”都包含一组脚本，用一条命令即可获取、配置、构建并安装一款软件。从编辑器到编程语言再到图形应用，超过 16,000 个 Port 使 FreeBSD 成为一个强大而全面的操作环境，远超许多商业版 UNIX 所提供的功能。大多数 Port 还可以作为预编译的“软件包”获取，可以从安装程序中快速安装。
+还提供了大量第三方移植软件（“Ports Collection”），方便你获取并安装自己喜爱的各种传统 UNIX® 工具到 FreeBSD 上。每个“Port”都包含一组脚本，用一条命令即可获取、配置、构建并安装一款软件。从编辑器到编程语言再到图形应用，超过 16,000 个 Port 使 FreeBSD 成为一个强大而全面的操作环境，远超许多商业版 UNIX 所提供的功能。大多数 Port 还可以作为预编译的“软件包”获取，可以从安装程序中快速安装。
 
 ### 1.2 目标读者
 
-本 FreeBSD 发行版适合所有用户。它经过了测试和质量保证检查，以确保最高的可靠性和可信赖性。
+本 FreeBSD 发行版适合所有用户。它经过了一段时间的测试和质量保证检查，以确保最高的可靠性和可信赖性。
 
 ## 2 获取 FreeBSD
 
@@ -52,7 +52,7 @@ FreeBSD 发行版可以从多家发行商处以 CDROM 或 DVD 形式订购。对
 
 镜像 FreeBSD 的站点列表可在《FreeBSD 手册》的[FTP 站点](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)一节，或 [http://mirrorlist.FreeBSD.org/](http://mirrorlist.FreeBSD.org/) 网页中找到。强烈建议选择一个（从网络角度来说）较近的镜像站点来下载发行版。
 
-我们始终欢迎新的镜像站点。有关成为官方镜像站点的更多细节，请联系 <[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)>。你还可以在[Mirroring FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
+我们始终欢迎新的镜像站点。有关成为官方镜像站点的更多细节，请联系 [freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)。你还可以在[Mirroring FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
 
 镜像站点通常包含开始安装所需的软盘镜像，以及安装过程本身所需的发行文件。许多镜像站点还包含制作 FreeBSD 发行版 CDROM 所需的 ISO 镜像。
 
@@ -132,8 +132,8 @@ FreeBSD 代表着世界各地成百上千（甚至数以千计）个人累积的
 
 此文件及其他与发行相关的文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-FreeBSD 6.2-STABLE 的所有用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+FreeBSD 6.2-STABLE 的所有用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

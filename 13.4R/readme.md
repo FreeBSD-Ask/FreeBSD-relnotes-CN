@@ -6,11 +6,11 @@
 
 ## 目录
 
-- [引言](https://www.freebsd.org/releases/13.4R/readme/#intro)
-- [获取 FreeBSD](https://www.freebsd.org/releases/13.4R/readme/#obtain)
-- [联系 FreeBSD 项目](https://www.freebsd.org/releases/13.4R/readme/#contacting)
-- [延伸阅读](https://www.freebsd.org/releases/13.4R/readme/#seealso)
-- [致谢](https://www.freebsd.org/releases/13.4R/readme/#acknowledgements)
+- [引言](https://www.freebsd.org/releases/13.4R/readme.html#intro)
+- [获取 FreeBSD](https://www.freebsd.org/releases/13.4R/readme.html#obtain)
+- [联系 FreeBSD 项目](https://www.freebsd.org/releases/13.4R/readme.html#contacting)
+- [延伸阅读](https://www.freebsd.org/releases/13.4R/readme.html#seealso)
+- [致谢](https://www.freebsd.org/releases/13.4R/readme.html#acknowledgements)
 
 ## 引言
 

@@ -1,5 +1,11 @@
 # FreeBSD 13.0-RELEASE 硬件兼容列表
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/13.0R/hardware.html#intro)
+- [支持的处理器和系统板](https://www.freebsd.org/releases/13.0R/hardware.html#proc)
+- [支持的设备](https://www.freebsd.org/releases/13.0R/hardware.html#support)
+
 ## 引言
 
 本文档包含 FreeBSD 13.0-RELEASE 的硬件兼容性说明。其中列出了 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等），并给出这些设备的已知可用型号。
@@ -236,7 +242,7 @@ FreeBSD/i386 仅支持从使用传统 BIOS 的系统引导，无法从 UEFI 引�
 - Adaptec 39160
 - Adaptec 3985
 - Adaptec 4944UW
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持具有 PCI 类 1（海量存储）、子类 6（SATA）和编程接口 1（AHCI）的 AHCI 兼容控制器。
 
@@ -249,7 +255,7 @@ FreeBSD/i386 仅支持从使用传统 BIOS 的系统引导，无法从 UEFI 引�
 - Adaptec AIC7902 host adapter chip
 - Adaptec 29320 host adapter
 - Adaptec 39320 host adapter
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [aic(4)](https://man.freebsd.org/cgi/man.cgi?query=aic&sektion=4&format=html) 驱动支持的适配器包括：
 
@@ -510,7 +516,7 @@ FreeBSD/i386 仅支持从使用传统 BIOS 的系统引导，无法从 UEFI 引�
 - Intel Server RAID Controller U3-l (SRCU31a)
 - Intel Server RAID Controller U3-1L (SRCU31La)
 - Intel Server RAID Controller U3-2 (SRCU32)
-- All past and future releases of Intel and ICP RAID Controllers.
+- Intel 与 ICP RAID 控制器的过去和未来所有发行版本。
 - Intel RAID Controller SRCU21 (discontinued)
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
@@ -827,7 +833,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 
 - Tekram DC-315 PCI Ultra SCSI adapter without BIOS and internal SCSI connector
 - Tekram DC-315U PCI Ultra SCSI adapter without BIOS
-- Tekram DC-395F PCI Ultra-Wide SCSI adapter with flash BIOS and 68-pin external SCSI connector
+- Tekram DC-395F PCI Ultra-Wide SCSI 适配器，带 Flash BIOS 与 68 针外置 SCSI 接头
 - Tekram DC-395U PCI Ultra SCSI adapter with flash BIOS
 - Tekram DC-395UW PCI Ultra-Wide SCSI adapter with flash BIOS
 - Tekram DC-395U2W PCI Ultra2-Wide SCSI adapter with flash BIOS
@@ -939,7 +945,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 - HP hn210e
 - I-O Data USB ETTX
 - Kingston KNU101TX
-- LinkSys USB10T adapters that contain the AN986 Pegasus chipset, USB10TA, USB10TX, USB100TX, USB100H1
+- 包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，以及 USB10TA、USB10TX、USB100TX、USB100H1
 - MELCO LUA-TX, LUA2-TX
 - Netgear FA101
 - Planex UE-200TX
@@ -1190,7 +1196,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1308,10 +1314,10 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，�
 
 [jme(4)](https://man.freebsd.org/cgi/man.cgi?query=jme&sektion=4&format=html) 设备驱动为以下以太网控制器提供支持：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
-- JMicron JMC251 PCI Express Gigabit Ethernet with Card Read Host controller
-- JMicron JMC260 PCI Express Fast Ethernet controller
-- JMicron JMC261 PCI Express Gigabit Ethernet with Card Read Host controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
+- JMicron JMC251 PCI Express 千兆以太网，带读卡主机控制器
+- JMicron JMC260 PCI Express 快速以太网控制器
+- JMicron JMC261 PCI Express 千兆以太网，带读卡主机控制器
 
 [kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1552,9 +1558,9 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，�
 
 [smsc(4)](https://man.freebsd.org/cgi/man.cgi?query=smsc&sektion=4&format=html) 驱动支持以下设备：
 
-- SMSC LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
-- SMSC LAN89530, LAN9530 and LAN9730 based Ethernet adapters
-- SMSC LAN951x Ethernet adapters with integrated USB hub
+- 基于 SMSC LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+- 基于 SMSC LAN89530、LAN9530 和 LAN9730 的以太网适配器
+- 带集成 USB 集线器的 SMSC LAN951x 以太网适配器
 
 [ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动支持基于 Sundance Technologies ST201 的快速以太网适配器及嵌入式控制器，包括：
 
@@ -1635,7 +1641,7 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，�
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和任何其他 FreeBSD 驱动都不支持此调制解调器。
@@ -2089,7 +2095,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 [uart(4)](https://man.freebsd.org/cgi/man.cgi?query=uart&sektion=4&format=html) 驱动支持以下类别的 UART：
 
-- NS8250: standard hardware based on the 8250, 16450, 16550, 16650, 16750 or the 16950 UARTs.
+- NS8250：基于 8250、16450、16550、16650、16750 或 16950 UART 的标准硬件。
 - SCC: serial communications controllers supported by the [scc(4)](https://man.freebsd.org/cgi/man.cgi?query=scc&sektion=4&format=html) device driver.
 
 [scc(4)](https://man.freebsd.org/cgi/man.cgi?query=scc&sektion=4&format=html) 驱动支持以下类别的 SCC：
@@ -2179,16 +2185,16 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 [snd_emu10kx(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_emu10kx&sektion=4&format=html) 驱动支持以下声卡：
 
-- Creative Sound Blaster Live! (EMU10K1 Chipset). Both PCM and MIDI interfaces are available.
-- Creative Sound Blaster Audigy (CA0100 and CA0101 Chipset). PCM and two MIDI interfaces available.
-- Creative Sound Blaster Audigy 2 and Creative Sound Blaster Audigy 4 (CA0102 Chipset). PCM support is limited to 48kHz/16 bit stereo (192kHz/24 bit part of this chipset is not supported).
-- Creative Sound Blaster Audigy 2 Value (CA0108 Chipset). PCM support is limited to 48kHz/16 bit stereo (192kHz/24 bit part of this chipset is not supported). There is no MIDI support for this card.
+- Creative Sound Blaster Live!（EMU10K1 芯片组）。提供 PCM 与 MIDI 接口。
+- Creative Sound Blaster Audigy（CA0100 和 CA0101 芯片组）。提供 PCM 与两个 MIDI 接口。
+- Creative Sound Blaster Audigy 2 和 Creative Sound Blaster Audigy 4（CA0102 芯片组）。PCM 支持限于 48 kHz/16 位立体声（该芯片组的 192 kHz/24 位部分不受支持）。
+- Creative Sound Blaster Audigy 2 Value（CA0108 芯片组）。PCM 支持限于 48 kHz/16 位立体声（该芯片组的 192 kHz/24 位部分不受支持）。此卡不支持 MIDI。
 
 [snd_emu10kx(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_emu10kx&sektion=4&format=html) 驱动不支持以下声卡（尽管它们的名称与某些受支持的声卡相似）：
 
 - Creative Sound Blaster Live! 24-Bit, identified by FreeBSD as
 - Creative Sound Blaster Audigy LS / ES, identified by FreeBSD as
-- All other Creative sound cards with -DAT chipsets.
+- 所有其他带 -DAT 芯片组的 Creative 声卡。
 - All Creative X-Fi series sound cards.
 
 [snd_envy24(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_envy24&sektion=4&format=html) 驱动支持以下音频设备：
@@ -2514,7 +2520,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Sony QN3 Phone Cable
 - Sony Ericsson Datapilot
 - Sony Ericsson DCU-10 and DCU-11 (Susteen) USB Cables
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Speed Dragon USB-Serial Cable
 - Syntech CPT-8001C Barcode Scanner
 - TDK UHA6400 and UPA9664 USB-PHS Adapters

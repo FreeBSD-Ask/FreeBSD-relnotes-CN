@@ -77,7 +77,7 @@ FreeBSD 13.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 **bootonly**
 
-支持使用 CDROM 驱动器引导机器，但不包含从 CD 本身安装 FreeBSD 的安装发行集。从 CD 引导后，你需要执行基于网络的安装（例如从 HTTP 或 FTP 服务器）。
+支持使用 CDROM 驱动器引导机器，但不包含从 CD 本身安装 FreeBSD 所需的安装发行集。从 CD 引导后，你需要执行基于网络的安装（例如从 HTTP 或 FTP 服务器）。
 
 此外，对于 amd64 架构，还可以将其写入 USB 闪存盘，并在能够从 USB 驱动器启动的机器上进行安装。它还支持引导进入基于“livefs”的救援模式。其中没有预构建的软件包。
 
@@ -131,7 +131,7 @@ FreeBSD 13.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 请务必确认目标（`of=`）正确无误。
 
-FreeBSD 13.3-RELEASE 还可以从多家供应商处购买 DVD。将提供基于 FreeBSD 13.3 产品的供应商之一是：
+FreeBSD 13.3-RELEASE 还可以从多家供应商处购买 DVD。其中一家提供基于 FreeBSD 13.3 产品的供应商是：
 
 - FreeBSD Mall, Inc. <https://www.freebsdmall.com>
 
@@ -222,9 +222,7 @@ AMI 也可在 Amazon Marketplace 上获取：<https://aws.amazon.com/marketplace
       % gcloud compute ssh INSTANCE
 ```
 
-将 *INSTANCE* 替换为 Google Compute Engine 实例的名称。
-
-预计在完成第三方特定验证后，FreeBSD 13.3-RELEASE 也将在 Google Compute Engine(TM) Marketplace 上提供：<https://console.cloud.google.com/marketplace/browse?filter=category:os&filter=price:free&q=freebsd>
+将 *INSTANCE* 替换为 Google Compute Engine 实例的名称。预计在完成第三方专项验证后，FreeBSD 13.3-RELEASE 也将在 Google Compute Engine(TM) Marketplace 上提供：<https://console.cloud.google.com/marketplace/browse?filter=category:os&filter=price:free&q=freebsd>
 
 - Microsoft Azure(TM)：FreeBSD 虚拟机镜像在完成发布认证后将在 Azure Marketplace 上提供。
 
@@ -263,7 +261,7 @@ FreeBSD 13.3-RELEASE amd64 BASIC-CI 镜像可从以下地址下载：
 
 ## 致谢
 
-许多公司捐赠了设备、网络访问权限或人力时间，以支持 FreeBSD 13.3 的发布工程活动，其中包括：
+许多公司捐赠了设备、网络访问权限或人力，以支持 FreeBSD 13.3 的发布工程活动，其中包括：
 
 | 公司 |
 | :--- |

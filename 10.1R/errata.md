@@ -2,7 +2,7 @@
 
 ## 摘要
 
-本文列出 FreeBSD 10.1-RELEASE 的勘误项，包含发行后或发行周期后期才发现、无法以其他方式纳入发行文档的重要信息。这些信息包括安全公告，以及可能影响软件或文档运行与可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
+本文列出 FreeBSD 10.1-RELEASE 的勘误项，包含发行后或发行周期后期才发现、无法以其他方式纳入发行文档的重要信息。这些信息包括安全公告，以及可能影响相关软件或文档运行与可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
 
 FreeBSD 10.1-RELEASE 的勘误文档将维护至 FreeBSD 10.2-RELEASE 发行之时。
 
@@ -27,7 +27,7 @@ FreeBSD 10.1-STABLE 的源码和二进制快照也包含本文档的最新副本
 ## 安全公告
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [FreeBSD-SA-14:27.stdio](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:27.stdio.asc) | 2014 年 12 月 10 日 | stdio 中的缓冲区溢出 |
 | [FreeBSD-SA-14:28.file](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:28.file.asc) | 2014 年 12 月 10 日 | [file(1)](https://man.freebsd.org/cgi/man.cgi?query=file&sektion=1&format=html) 和 [libmagic(3)](https://man.freebsd.org/cgi/man.cgi?query=libmagic&sektion=3&format=html) 中的多个漏洞 |
 | [FreeBSD-SA-14:30.unbound](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:30.unbound.asc) | 2014 年 12 月 17 日 | 远程拒绝服务漏洞 |
@@ -38,11 +38,11 @@ FreeBSD 10.1-STABLE 的源码和二进制快照也包含本文档的最新副本
 | [FreeBSD-SA-15:04.igmp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:04.igmp.asc) | 2015 年 2 月 25 日 | IGMP 协议中的整数溢出 |
 | [FreeBSD-SA-15:06.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:06.openssl.asc) | 2015 年 3 月 19 日 | 多个漏洞 |
 | [FreeBSD-SA-15:07.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:07.ntp.asc) | 2015 年 4 月 7 日 | 多个漏洞 |
-| [FreeBSD-SA-15:08.bsdinstall](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:08.bsdinstall.asc) | 2015 年 4 月 7 日 | GELI 密钥文件默认权限不安全 |
+| [FreeBSD-SA-15:08.bsdinstall](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:08.bsdinstall.asc) | 2015 年 4 月 7 日 | 默认 GELI 密钥文件权限不安全 |
 | [FreeBSD-SA-15:09.ipv6](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:09.ipv6.asc) | 2015 年 4 月 7 日 | 路由通告拒绝服务 |
 | [FreeBSD-SA-15:10.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:10.openssl.asc) | 2015 年 6 月 16 日 | 多个漏洞 |
 | [FreeBSD-SA-15:12.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:12.openssl.asc) | 2015 年 7 月 9 日 | OpenSSL 备用证书链证书伪造漏洞（注意：这不影响 FreeBSD 10.1-RELEASE） |
-| [FreeBSD-SA-15:13.tcp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:13.tcp.asc) | 2015 年 7 月 21 日 | 会话卡在 `LAST_ACK` 状态导致的资源耗尽。 |
+| [FreeBSD-SA-15:13.tcp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:13.tcp.asc) | 2015 年 7 月 21 日 | 因会话卡在 `LAST_ACK` 状态而导致资源耗尽。 |
 | [FreeBSD-SA-15:14.bsdpatch](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:14.bsdpatch.asc) | 2015 年 7 月 28 日 | Shell 注入漏洞 |
 | [FreeBSD-SA-15:15.tcp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:15.tcp.asc) | 2015 年 7 月 28 日 | TCP 重组中的资源耗尽 |
 | [FreeBSD-SA-15:16.openssh](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-15:16.openssh.asc) | 2015 年 7 月 28 日 | 多个漏洞 |
@@ -52,7 +52,7 @@ FreeBSD 10.1-STABLE 的源码和二进制快照也包含本文档的最新副本
 ## 勘误通知
 
 | 勘误 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [FreeBSD-EN-14:13.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-14:13.freebsd-update.asc) | 2014 年 12 月 23 日 | 修复 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 中的目录删除问题 |
 | [FreeBSD-EN-15:01.vt](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:01.vt.asc) | 2015 年 2 月 25 日 | [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 在 ioctl 参数不当的情况下崩溃 |
 | [FreeBSD-EN-15:02.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:02.openssl.asc) | 2015 年 2 月 25 日 | OpenSSL 更新 |
@@ -69,31 +69,32 @@ FreeBSD 10.1-STABLE 的源码和二进制快照也包含本文档的最新副本
 
 - 在 VirtualBox 上作为客户机操作系统运行的 FreeBSD/i386 10.1-RELEASE 可能在磁盘 I/O 访问方面出现问题。这取决于某些特定的硬件配置，而与 VirtualBox 或宿主操作系统的具体版本无关。
 
-  这会导致各种错误，并使 FreeBSD 相当不稳定。虽然原因仍不明确，但禁用非映射 I/O 可作为变通方法。要禁用它，请在引导菜单中选择 `Escape to loader prompt`，并在 `OK` 之后从 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 提示符输入以下各行：
+  这会导致各种错误，并使 FreeBSD 相当不稳定。虽然原因仍不明确，但禁用未映射 I/O 可作为变通方法。要禁用它，请在引导菜单选择 `Escape to loader prompt`，并在 `OK` 之后从 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 提示符输入以下各行：
 
   ```sh
   set vfs.unmapped_buf_allowed=0
   boot
   ```
 
-  请注意，启动后必须将以下行添加到 **/boot/loader.conf**。它会在每次启动时禁用非映射 I/O：
+  请注意，启动后必须将以下行添加到 **/boot/loader.conf**。它会在每次启动时禁用未映射 I/O：
 
   ```ini
   vfs.unmapped_buf_allowed=0
   ```
 
-  [2014-04-03 更新] 有报告称，在其他虚拟机监控程序（如 Xen 或 KVM）上运行的虚拟机中也可能存在不稳定性。
+  [2014-04-03 更新] 有报告称，运行在其他管理程序（如 Xen 或 KVM）上的虚拟机也可能出现不稳定。
+
 - 配置了多磁盘 ZFS 数据集（mirror、raidz1、raidz2、raidz3）的 FreeBSD/i386 10.1-RELEASE，在启动未修改的 `GENERIC` 内核并尝试挂载 ZFS 池时可能崩溃。
 
-  如 **/usr/src/UPDATING** 条目 `20121223` 所述，使用 `options KSTACK_PAGES=4` 重新构建内核据观察可解决启动时的崩溃。然而，这并不是纳入 `GENERIC` 内核配置的理想方案，因为增大 `KSTACK_PAGES` 会在本已资源紧张的环境中隐式减少可用的用户态线程。
+  如 **/usr/src/UPDATING** 条目 `20121223` 所述，已观察到用 `options KSTACK_PAGES=4` 重建内核可解决启动时崩溃。然而，这并非纳入 `GENERIC` 内核配置的理想方案，因为增大 `KSTACK_PAGES` 会在本已资源紧张的环境中隐式减少可用的用户态线程数。
 
-  考虑到 ZFS 的高资源需求，以及 i386 针对一般工作负载的特定调优要求，强烈不建议在 FreeBSD/i386 的 `GENERIC` 内核上使用 ZFS。
+  考虑到 ZFS 对资源的较高需求，加之 i386 对通用工作负载的特定调优要求，强烈不建议在 FreeBSD/i386 `GENERIC` 内核上使用 ZFS。
 
-  > **警告**
+  > **警告**：
   >
-  > 务必特别注意，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 默认会安装 `GENERIC` 内核配置，因此强烈建议使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 的用户避免在此类配置下进行 FreeBSD 提供的二进制内核升级。
+  > 务请注意，默认情况下 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 会安装 `GENERIC` 内核配置，因此强烈建议 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 的使用者避免在此类配置下进行 FreeBSD 提供的内核二进制升级。
 
-  > **注意**
+  > **注意**：
   >
   > 尽管 FreeBSD/i386 上崩溃的表现形式在 10.0-RELEASE 与 10.1-RELEASE 之间存在细微差异，但考虑到 **/usr/src/UPDATING** 条目的日期，没有证据表明这是 FreeBSD 10.0-RELEASE 与 FreeBSD 10.1-RELEASE 之间的直接回归。
 
@@ -106,29 +107,29 @@ FreeBSD 10.1-STABLE 的源码和二进制快照也包含本文档的最新副本
   # mount -t cd9660 /dev/cd0 /dist
   ```
 
-  > **注意**
+  > **注意**：
   >
   > 请务必为 `dvd1.iso` ISO 安装程序使用正确的 **/dev** 设备路径。
 
-  接下来，将 `REPOS_DIR` 设置为安装程序中 `repos/` 目录的路径，以便 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 使用正确的仓库元数据。
+  接下来，将 `REPOS_DIR` 设为安装程序中 `repos/` 目录的路径，以便 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 使用正确的仓库元数据。
 
-  如果使用 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)：
+  若使用 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)：
 
   ```sh
   # export REPOS_DIR=/dist/packages/repos
   ```
 
-  如果使用 [csh(1)](https://man.freebsd.org/cgi/man.cgi?query=csh&sektion=1&format=html)：
+  若使用 [csh(1)](https://man.freebsd.org/cgi/man.cgi?query=csh&sektion=1&format=html)：
 
   ```sh
   # setenv REPOS_DIR /dist/packages/repos
   ```
 
-  > **注意**
+  > **注意**：
   >
-  > 请记住，如果继续使用 `dvd1.iso` 安装程序提供的软件包，当前 shell 会话终止后需要重新设置 `REPOS_DIR`。
+  > 请记住，若继续使用 `dvd1.iso` 安装程序提供的软件包，在当前 shell 会话终止后需要重新设置 `REPOS_DIR`。
 
-  最后，从 ISO 引导 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html)，并安装所需的软件包：
+  最后，从 ISO 引导 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html)，并安装所需软件包：
 
   ```sh
   # pkg bootstrap
@@ -145,4 +146,4 @@ FreeBSD 10.1-STABLE 的源码和二进制快照也包含本文档的最新副本
 
 ## 最新消息
 
-无消息。
+暂无消息。

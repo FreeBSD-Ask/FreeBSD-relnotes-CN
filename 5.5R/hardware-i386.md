@@ -701,7 +701,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Danpex EN-6200P2
 - D-Link DE-298, DE-298P (flags 0x500000) (PC-98)
 - D-Link DE-650/660
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P (flags 0x500000) (PC-98)
 - ELECOM LD-BDN, LD-NW801G (flags 0x200000) (PC-98)
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -714,7 +714,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Kansai KLA-98C/T (flags 0x900000) (PC-98)
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T (flags 0xb00000) (PC-98)
 - 用于 JEIDA 的 MACNICA Ethernet ME1
 - MACNICA ME98 (flags 0x900000) (PC-98)
@@ -1610,7 +1610,7 @@ Specialix SI/XIO/SX 多端口串行卡，支持较旧的 SIHOST2.x 和“增强�
 
 - S3 SonicVibes
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动程序支持基于 Brooktree Bt848/849/878/879 芯片以及 Pinnacle PCTV 卡的视频采集卡，包括：
 

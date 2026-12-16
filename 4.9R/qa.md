@@ -9,10 +9,10 @@
 
 为了有效判断这一点，最好在多样化的环境中测试系统，施加各种工作负载，迫使系统在正常规格之内和之外运行。通常应特别关注系统在其他厂商的系统协同使用时保持（或新增）正确运行的能力。
 
-## 需仔细探索的功能：
+## 需仔细测试的功能：
 
-- 一个影响 IPFW2“limit”规则的 bug 在发行周期很晚时才修复；其他 ipfw2 功能应不受影响。我们希望听取有关 4.9-RC3 中 IFPW2 的任何反馈。
-- [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 工具已更新，支持多种邮件传输代理（MTA）。因此，熟悉的 Network Services 菜单经过了修改，新增了一个名为 Mail 的选项。
+- 影响 IPFW2“limit”规则的 bug 在发行周期很晚时才修复；其他 ipfw2 功能应不受影响。我们希望听取有关 4.9-RC3 中 IFPW2 的任何反馈。
+- **sysinstall(8)** 工具已更新，支持多种邮件传输代理（MTA）。因此，熟悉的 Network Services 菜单经过了修改，新增了一个名为 Mail 的选项。
 - `xl` 驱动程序最近已更新，除其他改进外，还具备了完整的 busdma 支持。此驱动程序现在可以在启用了 PAE 的大内存系统上工作。
 - 使用大内存配置（大于 4G）的用户应探索 4.9-RELEASE 中最近新增的 **PAE** 支持。
 
@@ -20,5 +20,5 @@
 
 ## 已知问题
 
-- 当系统安装了某些 SATA 控制器时，内核在设备配置期间会完全挂起。（[补丁](http://people.FreeBSD.org/~jhb/patches/sata.patch)）
-- 4.9-PRE 在负载很重的 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 系统上可重现地发生内核恐慌。[PR](http://www.FreeBSD.org/cgi/query-pr.cgi?pr=kern/57174)
+- 当系统安装了某些 SATA 控制器时，内核在设备配置期间彻底挂起。（[补丁](http://people.FreeBSD.org/~jhb/patches/sata.patch)）
+- 4.9-PRE 在负载很重的 **ata(4)** 系统上可重现地发生内核 panic。[PR](http://www.FreeBSD.org/cgi/query-pr.cgi?pr=kern/57174)

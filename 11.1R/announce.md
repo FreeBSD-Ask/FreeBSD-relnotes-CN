@@ -45,7 +45,7 @@ FreeBSD 11.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 > **注意**：从 11.1-RC2 在 VirtualBox(TM) 中升级的用户：
 >
-> 如果从 11.1-RC1 升级到 11.1-RC2 时遇到系统恐慌，并因此在本机构建了 `emulators/virtualbox-ose-additions-nox11` Port 作为解决方案，那么在从 11.1-RC2 升级到 11.1-RELEASE 时，需要重新构建该 Port，或使用以下任一命令从 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 镜像重新安装软件包：
+> 如果从 11.1-RC1 升级到 11.1-RC2 时遇到系统panic，并因此在本机构建了 `emulators/virtualbox-ose-additions-nox11` Port 作为解决方案，那么在从 11.1-RC2 升级到 11.1-RELEASE 时，需要重新构建该 Port，或使用以下任一命令从 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 镜像重新安装软件包：
 >
 > `# pkg install -f virtualbox-ose-additions`
 >
@@ -53,7 +53,7 @@ FreeBSD 11.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 >
 > `# pkg install -f virtualbox-ose-additions-nox11`
 >
-> 为确保系统在重启进入更新后的内核后不会恐慌，建议在可能的情况下于重启前在 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 中禁用 `vboxguest` 服务，或使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 强制重新安装该软件包。从 11.1-RC1 及更早版本以及从 11.1-RC3 升级到 11.1-RELEASE 的系统应不受影响。
+> 为确保系统在重启进入更新后的内核后不会panic，建议在可能的情况下于重启前在 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 中禁用 `vboxguest` 服务，或使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 强制重新安装该软件包。从 11.1-RC1 及更早版本以及从 11.1-RC3 升级到 11.1-RELEASE 的系统应不受影响。
 
 发行版所提供镜像的用途如下：
 

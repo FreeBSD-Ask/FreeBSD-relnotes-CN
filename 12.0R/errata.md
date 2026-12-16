@@ -2,23 +2,23 @@
 
 ## 摘要
 
-本文列出 FreeBSD 12.0-RELEASE 的勘误条目，包含发行后或发行周期后期才发现、无法以其他方式纳入发行文档的重要信息。这些信息包括安全公告，以及可能影响软件或文档运行与可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
+本文列出 FreeBSD 12.0-RELEASE 的勘误条目，包含发行后或发行周期后期才发现、无法以其他方式纳入发行文档的重要信息。这些信息包括安全公告，以及与软件或文档相关、可能影响其运行或可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
 
 FreeBSD 12.0-RELEASE 的勘误文档将维护至 FreeBSD 13.0-RELEASE 发布为止。
 
 ## 目录
 
-- [引言](#引言)
-- [安全公告](#安全公告)
-- [勘误通知](#勘误通知)
-- [未决问题](#未决问题)
-- [最新消息](#最新消息)
+- [引言](https://www.freebsd.org/releases/12.0R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/12.0R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/12.0R/errata.html#errata)
+- [未决问题](https://www.freebsd.org/releases/12.0R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/12.0R/errata.html#late-news)
 
 ## 引言
 
-本勘误文档包含有关 FreeBSD 12.0-RELEASE 的“最新消息”。安装此版本前，务必查阅本文档，了解发行后发现的、可能已经发现并修复的问题。
+本勘误文档包含有关 FreeBSD 12.0-RELEASE 的“最新消息”。安装此版本前，务必查阅本文档，了解发行后发现的情况，或可能已经发现并修复的问题。
 
-随发行版实际分发的任何勘误文档副本（例如 CDROM 发行介质上的副本）按定义都会过时，其他副本会在互联网上持续更新，应作为本发行版的“当前勘误”查阅。这些勘误副本位于 <https://www.FreeBSD.org/releases/>，以及该位置的所有最新镜像站点。
+随发行版实际分发的任何勘误文档副本（例如 CDROM 发行介质上的副本）按定义都会过时，但其他副本会在互联网上持续更新，应作为本发行版的“当前勘误”查阅。这些勘误副本位于 <https://www.FreeBSD.org/releases/>，以及任何为该位置保持最新镜像的站点。
 
 FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本（以快照生成时间为准）。
 
@@ -32,9 +32,9 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-SA-19:01.syscall](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:01.syscall.asc) | 2019 年 2 月 5 日 | 内核数据寄存器泄漏 |
 | [FreeBSD-SA-19:02.fd](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:02.fd.asc) | 2019 年 2 月 5 日 | 文件描述引用计数泄漏 |
 | [FreeBSD-SA-19:03.wpa](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:03.wpa.asc) | 2019 年 5 月 14 日 | 多个漏洞 |
-| [FreeBSD-SA-19:04.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:04.ntp.asc) | 2019 年 5 月 14 日 | [ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 中的经认证拒绝服务 |
-| [FreeBSD-SA-19:05.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:05.pf.asc) | 2019 年 5 月 14 日 | [pf(3)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=3&format=html) 中的 IPv6 分片重组 panic |
-| [FreeBSD-SA-19:06.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:06.pf.asc) | 2019 年 5 月 14 日 | [pf(3)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=3&format=html) 中的 ICMP/ICMP6 数据包过滤绕过 |
+| [FreeBSD-SA-19:04.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:04.ntp.asc) | 2019 年 5 月 14 日 | [ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 中的需认证的拒绝服务 |
+| [FreeBSD-SA-19:05.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:05.pf.asc) | 2019 年 5 月 14 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中的 IPv6 分片重组导致的内核 panic |
+| [FreeBSD-SA-19:06.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:06.pf.asc) | 2019 年 5 月 14 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中的 ICMP/ICMP6 数据包过滤绕过 |
 | [FreeBSD-SA-19:07.mds](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:07.mds.asc) | 2019 年 5 月 14 日 | 微架构数据采样 |
 | [FreeBSD-SA-19:08.rack](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:08.rack.asc) | 2019 年 6 月 19 日 | 非默认 RACK TCP 协议栈中的资源耗尽 |
 | [FreeBSD-SA-19:09.iconv](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:09.iconv.asc) | 2019 年 7 月 2 日 | [iconv(3)](https://man.freebsd.org/cgi/man.cgi?query=iconv&sektion=3&format=html) 缓冲区溢出 |
@@ -50,7 +50,7 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-SA-19:20.bsnmp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:20.bsnmp.asc) | 2019 年 8 月 6 日 | 消息长度验证不足 |
 | [FreeBSD-SA-19:21.bhyve](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:21.bhyve.asc) | 2019 年 8 月 6 日 | 对客体提供的数据验证不足 |
 | [FreeBSD-SA-19:22.mbuf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:22.mbuf.asc) | 2019 年 8 月 20 日 | IPv6 远程拒绝服务 |
-| [FreeBSD-SA-19:23.midi](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:23.midi.asc) | 2019 年 8 月 20 日 | 内核内存泄漏 |
+| [FreeBSD-SA-19:23.midi](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:23.midi.asc) | 2019 年 8 月 20 日 | 内核内存泄露 |
 | [FreeBSD-SA-19:24.mqueuefs](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:24.mqueuefs.asc) | 2019 年 8 月 20 日 | 引用计数溢出 |
 | [FreeBSD-SA-19:25.mcepsc](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:25.mcepce.asc) | 2019 年 11 月 12 日 | 页面大小变更时的机器检查异常 |
 | [FreeBSD-SA-19:26.mcu](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:26.mcu.asc) | 2019 年 11 月 12 日 | Intel CPU 微码更新 |

@@ -1,6 +1,6 @@
 # FreeBSD 4.1-RELEASE 勘误
 
-在安装此版本 FreeBSD 之前，如果你不打算阅读其他任何文档，至少无论如何都应该**阅读勘误**，以免遇到已经发现并修复的问题。这个 `ERRATA.TXT` 文件按定义显然已经过时，但其他副本会在网络上持续更新，应作为你所用发行版的“当前勘误”查阅。这些勘误副本位于：
+在安装此版本 FreeBSD 之前，如果你不打算阅读其他任何文档，至少无论如何都应该**阅读勘误**，以免遇到已经发现并修复的问题。顾名思义，这个 `ERRATA.TXT` 文件显然已经过时，但其他副本会在网络上持续更新，应作为你所用发行版的“当前勘误”查阅。这些勘误副本位于：
 
 1. <http://www.FreeBSD.org/releases/>
 2. **ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/<your-release>/ERRATA.TXT**（以及任何保持该位置最新镜像的站点）。
@@ -33,7 +33,7 @@ FreeBSD 引导管理器（boot0）有一个错误，会导致机器在引导时�
 /usr/sbin/boot0cfg -B -b /path/to/downloaded/boot0 ad0
 ```
 
-你也可以使用 cvsup 更新源代码树，然后从源代码构建新的 boot0 二进制文件。你需要 `src/sys/boot/i386/boot0/boot0.s` 的 1.14.2.3 版或更新版本。
+你也可以使用 cvsup 更新源代码树，然后从源代码构建新的 boot0 二进制文件。你需要 **src/sys/boot/i386/boot0/boot0.s** 的 1.14.2.3 版或更新版本。
 
 此文件的 MD5 校验和为：
 
@@ -49,4 +49,4 @@ MD5 (boot0) = 8770a386dba44f0aa06b15db72c1f624
 
 并与上面的值比较。
 
-[返回发行版首页](../../)
+[发行版首页](https://www.freebsd.org/releases/)

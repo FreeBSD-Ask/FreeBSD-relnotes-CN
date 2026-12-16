@@ -41,7 +41,7 @@
   - 3.7 [ISDN 接口](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#AEN3156)
   - 3.8 [多端口串行接口](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#AEN3220)
   - 3.9 [音频设备](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#AEN3352)
-  - 3.10 [摄像头和视频采集设备](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#AEN3455)
+  - 3.10 [摄像头与视频采集设备](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#AEN3455)
   - 3.11 [USB 设备](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#USB)
   - 3.12 [IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#FIREWIRE)
   - 3.13 [加密加速器](https://www.freebsd.org/releases/4.11R/hardware-alpha.html#AEN3716)
@@ -55,7 +55,9 @@
 
 ## 2 支持的处理器和主板
 
-*Maintained by Wilko Bulte.*欢迎补充、更正和建设性批评。特别是有关系统怪癖的信息，更是欢迎。
+*由 Wilko Bulte 维护。*
+
+欢迎补充、更正和建设性批评。特别是有关系统怪癖的信息，更是欢迎。
 
 ### 2.1 概述
 
@@ -113,7 +115,7 @@ Alpha 机器可以在图形控制台或串口控制台上运行 SRM。必要时 
 
 大多数基于 PCI 的 Alpha 可以使用普通 PC 型 VGA 卡。SRM 包含足够的智能来实现这一点。但这并不意味着市面上的每一块 PCI VGA 卡都能在 Alpha 机器上工作。S3 Trio64、Mach64 和 Matrox Millennium 之类的卡通常可用。旧的基于 ET4000 的 ISA 卡在我这里也能用。但购买前最好先打听一下。
 
-大多数来自 PC 世界的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥接芯片的 PCI 卡，请查看相应机型的讨论。某些情况下，PCI 卡未正确处理 PCI 奇偶校验可能带来问题。这可能导致 panic。可使用以下 SRM 命令禁用 PCI 奇偶校验检查：
+大多数来自 PC 世界的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥接芯片的 PCI 卡，请查看相应机型的讨论。某些情况下，PCI 卡未正确处理 PCI 奇偶校验可能带来问题。这可能导致内核 panic。可使用以下 SRM 命令禁用 PCI 奇偶校验检查：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -704,7 +706,7 @@ AS500 和 600 是高端 EV5 / PCI 工作站。此后基于 EV6 的机器已取�
 
 - 266、300、333、366、400、433、466 或 500 MHz 的 21164 EV5 CPU（AS500），或 266、300 或 333 MHz（AS600）
 - 21171（Alcor）或 21172（Alcor2）核心逻辑芯片组
-- Cache:
+- 缓存：
   - 2 或 4 Mb L3 / Bcache（AS600 在 266 MHz 时）
   - 4 Mb L3 / Bcache（AS600 在 300 MHz 时）
   - 2 或 8 Mb L3 / Bcache（仅 500 MHz 版本为 8 Mb）
@@ -807,7 +809,7 @@ AlphaServer 800 的迷你塔式机箱小得多，也没有 StorageWorks SCSI 热
   - AS800：使用 60ns 3.3 伏 EDO DIMM
 - 内嵌 VGA（某些主板型号）
 - 3 个 PCI、2 个 EISA、1 个 64 位 PCI/EISA 组合槽（AS800）
-- 7 PCI, 2 EISA (AS1000A)
+- 7 个 PCI、2 个 EISA（AS1000A）
 - 2 个 PCI、1 个 EISA/PCI、7 个 EISA（AS1000）
 - 基于 Symbios 810 [AS1000] 或 Qlogic 1020 [AS1000A] 的内嵌 SCSI
 
@@ -1454,11 +1456,11 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 感谢以下人士帮助我编写本节：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1793,8 +1795,9 @@ ESS
 
 - ES1868、ES1869、ES1879 和 ES1888（[sbc(4)](https://man.freebsd.org/cgi/man.cgi?query=sbc&sektion=4&format=html) 驱动）
 - Maestro-1, Maestro-2, and Maestro-2E
-- Maestro-3/Allegro > **注意：** 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动，请将以下行添加到 **/boot/loader.conf**：
->
+- Maestro-3/Allegro
+
+> **注意：** 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动，请将以下行添加到 **/boot/loader.conf**：
 >
 > ```sh
 > snd_maestro3_load="YES"
@@ -1811,7 +1814,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - SoundBlaster AWE-64 GOLD
 - SoundBlaster ViBRA-16
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
@@ -1914,6 +1917,6 @@ VGA 兼容显卡（[vga(4)](https://man.freebsd.org/cgi/man.cgi?query=vga&sektio
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

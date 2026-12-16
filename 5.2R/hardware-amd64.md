@@ -4,11 +4,32 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#PROC)
+- [3 支持的设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN35)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN756)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN766)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN785)
+  - [3.6 其他网络](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN811)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN834)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN898)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1071)
+  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1193)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1421)
+  - [3.15 其他](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#AEN1439)
+
 ## 1 引言
 
-本文档包含 FreeBSD 5.2-RELEASE 在 AMD64 硬件平台（也称为 FreeBSD/amd64 5.2-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 5.2-RELEASE 在 AMD64 硬件平台（也称为 FreeBSD/amd64 5.2-RELEASE）上的硬件兼容说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
-> **注意：** 本文档包含特定于 AMD64 硬件平台的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
+> **注意：** 本文档包含特定于 AMD64 硬件平台的信息。其他架构的硬件兼容说明在某些细节上会有所不同。
 
 ## 2 支持的处理器和主板
 
@@ -110,7 +131,7 @@ LSI Logic Fusion/MP 架构光纤通道控制器（[mpt(4)](https://man.freebsd.o
 
 使用 Tekram TRM-S1040 SCSI 芯片组的 PCI SCSI 主机适配器（[trm(4)](https://man.freebsd.org/cgi/man.cgi?query=trm&sektion=4&format=html) 驱动）
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -219,7 +240,7 @@ Cisco/Aironet 802.11b 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.
 
 基于 AMD Am79C930 和 Harris（Intersil）的 802.11b 卡（[awi(4)](https://man.freebsd.org/cgi/man.cgi?query=awi&sektion=4&format=html) 驱动）
 
-### 3.6 其他网络设备
+### 3.6 其他网络
 
 ### 3.7 ISDN 接口
 
@@ -324,15 +345,15 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
 支持一系列 USB 外设；已知可工作的设备列于本节。由于大多数 USB 设备的通用性，除少数例外，给定类别的任何设备都会受到支持，即使此处未明确列出。
 
-> **注意：** USB 以太网适配器可在列出[以太网接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#ETHERNET)的一节中找到。
+> **注意：** USB 以太网适配器见[以太网接口](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#ETHERNET)一节。
 
-> **注意：** USB 蓝牙适配器可在 [Bluetooth](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#BLUETOOTH) 一节中找到。
+> **注意：** USB 蓝牙适配器见 [Bluetooth](https://www.freebsd.org/releases/5.2R/hardware-amd64.html#BLUETOOTH) 一节。
 
 兼容 OHCI 1.0 的主机控制器（[ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动）
 
@@ -368,7 +389,7 @@ Yamaha
 - Canon BJ F850、S600
 - Canon LBP-1310、350
 - Entrega USB 转并行打印机适配器
-- Hewlett-Packard HP Deskjet 3420（P/N：C8947A #ABJ）
+- Hewlett-Packard HP Deskjet 3420（P/N: C8947A #ABJ）
 - Oki Data MICROLINE ML660PS
 - Seiko Epson PM-900C、880C、820C、730C
 
@@ -479,6 +500,6 @@ PC 兼容的游戏杆（[joy(4)](https://man.freebsd.org/cgi/man.cgi?query=joy&s
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -6,14 +6,14 @@
 
 任何安装失败或崩溃都应使用 send-pr 命令报告（偏好网页界面的人也可以访问 <http://www.FreeBSD.org/send-pr.html>）。
 
-有关 FreeBSD 以及 3.5-RELEASE 目录结构的信息（尤其是从软盘安装时！），请参见 ABOUT.TXT。安装说明请参见 INSTALL.TXT 和 HARDWARE.TXT 文件。
+有关 FreeBSD 以及 3.5-RELEASE 目录结构的信息（尤其是从软盘安装时！），请参见 `ABOUT.TXT`。安装说明请参见 `INSTALL.TXT` 和 `HARDWARE.TXT` 文件。
 
 目录：
 
 - 1. 自 3.4-RELEASE 以来的新变化
-  - 1.1 内核改动
+  - 1.1 内核变化
   - 1.2 安全修复
-  - 1.3 用户空间改动
+  - 1.3 用户空间变化
 - 2. 支持的配置
   - 2.1 磁盘控制器
   - 2.2 以太网卡
@@ -28,33 +28,33 @@
 
 ## 1. 自 3.4-RELEASE 以来的新变化
 
-### 1.1. 内核改动
+### 1.1. 内核变化
 
-loader 从 -current 做了大幅更新
+loader 已从 -current 大幅更新。
 
 修复了 CAM 驱动中的各种错误。
 
 更新了 oltr [Olicom NIC] 驱动。
 
-更新了 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) [Brooktree 采集卡] 驱动。
+更新了 **bktr(4)** [Brooktree 采集卡] 驱动。
 
-更新了 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) [Compaq Qlogic] 驱动。
+更新了 **isp(4)** [Compaq Qlogic] 驱动。
 
-更新了 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) [NCR/Symbios SCSI 控制器] 驱动。
+更新了 **sym(4)** [NCR/Symbios SCSI 控制器] 驱动。
 
-修复了 [syscons(4)](https://man.freebsd.org/cgi/man.cgi?query=syscons&sektion=4&format=html) 中的许多错误。
+修复了 **syscons(4)** 中的许多错误。
 
-修复了 [vinum(4)](https://man.freebsd.org/cgi/man.cgi?query=vinum&sektion=4&format=html) 中的许多错误。
+修复了 **vinum(4)** 中的许多错误。
 
-[wd(4)](https://man.freebsd.org/cgi/man.cgi?query=wd&sektion=4&format=html) 驱动中对 LBA 的支持更好。
+**wd(4)** 驱动中对 LBA 的支持更好。
 
-音频 [mixer(8)](https://man.freebsd.org/cgi/man.cgi?query=mixer&sektion=8&format=html) 支持做了大幅更新。
+音频 **mixer(8)** 支持做了大幅更新。
 
 支持 Microsoft Sound Source（MSS）音频设备。
 
 Linux 兼容代码中支持更多 Linux 系统调用。
 
-[netgraph(4)](https://man.freebsd.org/cgi/man.cgi?query=netgraph&sektion=4&format=html) 已更新：新增节点类型和文档。
+**netgraph(4)** 已更新：新增节点类型和文档。
 
 修复了 msdosfs 代码中的各种错误。
 
@@ -62,31 +62,31 @@ Linux 兼容代码中支持更多 Linux 系统调用。
 
 许多微小但有意义的改动，多到无法一一列举。详情请参见 CVS 仓库。从用户的角度说一句就够了：“各种东西都收紧了。”
 
-### 1.3. 用户空间改动
+### 1.3. 用户空间变化
 
-[vinum(8)](https://man.freebsd.org/cgi/man.cgi?query=vinum&sektion=8&format=html) 做了大幅更新。
+**vinum(8)** 做了大幅更新。
 
-[chmod(1)](https://man.freebsd.org/cgi/man.cgi?query=chmod&sektion=1&format=html) 新增了 -v 标志。详情请参见手册页。
+**chmod(1)** 新增了 `-v` 选项。详情请参见手册页。
 
-[df(1)](https://man.freebsd.org/cgi/man.cgi?query=df&sektion=1&format=html) 新增了单位类型。详情请参见手册页。
+**df(1)** 增加了新的单位类型。详情请参见手册页。
 
-修复了 [date(1)](https://man.freebsd.org/cgi/man.cgi?query=date&sektion=1&format=html)、[ed(1)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=1&format=html)、[ln(1)](https://man.freebsd.org/cgi/man.cgi?query=ln&sektion=1&format=html)、[sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)、[camcontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=camcontrol&sektion=8&format=html)、[vinum(8)](https://man.freebsd.org/cgi/man.cgi?query=vinum&sektion=8&format=html) 以及相当多其他用户命令中的各种错误（详情请参见 CVS :)）。
+修复了 **date(1)**、**ed(1)**、**ln(1)**、**sh(1)**、**camcontrol(8)**、**vinum(8)** 以及相当多其他用户命令中的各种错误（详情请参见 CVS :)）。
 
-[groff(1)](https://man.freebsd.org/cgi/man.cgi?query=groff&sektion=1&format=html)、[grep(1)](https://man.freebsd.org/cgi/man.cgi?query=grep&sektion=1&format=html) [texinfo(1)](https://man.freebsd.org/cgi/man.cgi?query=texinfo&sektion=1&format=html) 等工具已更新。
+**groff(1)**、**grep(1)**、**texinfo(1)** 等工具已更新。
 
 从 -current 合并了不少对 **/etc** 的增强。
 
 修复了手册页中的许多文档错误。
 
-动态链接器新增了线程锁函数（参见 [dllockinit(3)](https://man.freebsd.org/cgi/man.cgi?query=dllockinit&sektion=3&format=html)）。
+动态链接器新增了线程锁函数（参见 **dllockinit(3)**）。
 
-新增了 [pthread_cancel(3)](https://man.freebsd.org/cgi/man.cgi?query=pthread_cancel&sektion=3&format=html) 函数。
+新增了 **pthread_cancel(3)** 函数。
 
-[ppp(8)](https://man.freebsd.org/cgi/man.cgi?query=ppp&sektion=8&format=html) 做了一些改动和错误修复。其中一项改动可能会影响现有配置：# 字符现在被当作注释起始符，不论它是否是行首的第一个非空白字符。有些 ISP 分配的 authname 中带有 # 字符。现在必须对这些字符进行转义或加引号。
+**ppp(8)** 做了一些改动和错误修复。其中一项改动可能会影响现有配置：`#` 字符现在被当作注释起始符，不论它是否是行首的第一个非空白字符。有些 ISP 分配的 authname 中带有 `#` 字符。现在必须对这些字符进行转义或加引号。
 
 picobsd 支持（**/usr/src/release/picobsd**）做了大幅更新。
 
-系统安装程序（[sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html)）新增了 HTTP 安装选项。
+系统安装程序（**sysinstall(8)**）新增了 HTTP 安装选项。
 
 XFree86 从 3.3.5 更新到 3.3.6（XFree86 4.0 尚未完全成熟）。
 
@@ -108,7 +108,7 @@ FreeBSD 目前可运行在种类繁多的基于 ISA、VLB、EISA 和 PCI 总线�
 - Adaptec 174x 系列 EISA SCSI 控制器，标准模式和增强模式均可。
 - Adaptec 274X/284X/2920C/294x/2950/3940/3950（Narrow/Wide/Twin）系列 EISA/VLB/PCI SCSI 控制器。
 - 板载 Adaptec AIC7850、AIC7860、AIC7880、AIC789x SCSI 控制器。
-- Adaptec 1510 系列 ISA SCSI 控制器（不适用于可启动设备）
+- Adaptec 1510 系列 ISA SCSI 控制器（不适用于可引导设备）
 - Adaptec 152x 系列 ISA SCSI 控制器
 - 基于 Adaptec AIC-6260 和 AIC-6360 的板卡，包括 AHA-152x 和 SoundBlaster SCSI 卡。
 
@@ -116,7 +116,7 @@ FreeBSD 目前可运行在种类繁多的基于 ISA、VLB、EISA 和 PCI 总线�
 
 - BusLogic MultiMaster 控制器：
 
-[ 请注意，尚不支持 BusLogic/Mylex“Flashpoint”适配器 ]
+> **注意**：BusLogic/Mylex“Flashpoint”适配器尚未支持。
 
 - BusLogic MultiMaster“W”系列主机适配器：
   - BT-948、BT-958、BT-958D
@@ -127,7 +127,7 @@ FreeBSD 目前可运行在种类繁多的基于 ISA、VLB、EISA 和 PCI 总线�
 - BusLogic MultiMaster“A”系列主机适配器：
   - BT-742A、BT-542B
 
-- 真正的 BusLogic MultiMaster 克隆的 AMI FastDisk 控制器也受支持。
+- 作为 BusLogic MultiMaster 真正克隆产品的 AMI FastDisk 控制器也受支持。
 
 - 支持 DPT SmartCACHE Plus、SmartCACHE III、SmartRAID III、SmartCACHE IV 和 SmartRAID IV SCSI/RAID 控制器。尚不支持 DPT SmartRAID/CACHE V。
 
@@ -149,21 +149,10 @@ FreeBSD 目前可运行在种类繁多的基于 ISA、VLB、EISA 和 PCI 总线�
 
 目前支持以下 CD-ROM 类型系统：
 
-**cd**
-
-SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）
-
-**matcd**
-
-Matsushita/Panasonic（Creative SoundBlaster）专有接口（562/563 型号）
-
-**scd**
-
-Sony 专有接口（所有型号）
-
-**wcd**
-
-ATAPI IDE 接口
+- `(cd)` SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）
+- `(matcd)` Matsushita/Panasonic（Creative SoundBlaster）专有接口（562/563 型号）
+- `(scd)` Sony 专有接口（所有型号）
+- `(wcd)` ATAPI IDE 接口
 
 以下驱动在旧的 SCSI 子系统下受支持，但在新的 CAM SCSI 子系统下尚不支持：
 
@@ -177,13 +166,13 @@ ATAPI IDE 接口
 
 - WD7000 SCSI 控制器。
 
-[注意：目前正在进行把 UltraStor 驱动移植到新 CAM SCSI 框架的工作，但无法估计何时完成或能否完成。]
+> **注意**：目前正在进行把 UltraStor 驱动移植到新 CAM SCSI 框架的工作，但无法估计何时完成或能否完成。
 
-无人维护的驱动，它们对你的硬件也许能用，也许不能：
+以下驱动无人维护，可能适用于你的硬件，也可能不适用：
 
 - 软盘磁带接口（Colorado/Mountain/Insight）
 
-- （mcd）Mitsumi 专有 CD-ROM 接口（所有型号）
+- `(mcd)` Mitsumi 专有 CD-ROM 接口（所有型号）
 
 ### 2.2. 以太网卡
 
@@ -233,7 +222,7 @@ ATAPI IDE 接口
   - SVEC PN102TX（98713）
 
 - Macronix/Lite-On PNIC II LC82C115 快速以太网 NIC，包括以下几款：
-  - LinkSys EtherFast LNE100TX 第 2 版
+  - LinkSys EtherFast LNE100TX Version 2
 
 - Winbond W89C840F 快速以太网 NIC，包括以下几款：
   - Trendware TE100-PCIE
@@ -254,12 +243,12 @@ ATAPI IDE 接口
   - SK-9844 1000baseSX 多模光纤，双端口
 
 - Texas Instruments ThunderLAN PCI NIC，包括以下几款：
-  - Compaq Netelligent 10、10/100、10/100 Proliant、10/100 Dual-Port
-  - Compaq Netelligent 10/100 TX Embedded UTP、10 T PCI UTP/Coax、10/100 TX UTP
-  - Compaq NetFlex 3P、3P Integrated、3P w/ BNC
+  - Compaq Netelligent 10、10/100、10/100 Proliant、10/100 双端口
+  - Compaq Netelligent 10/100 TX 嵌入式 UTP、10 T PCI UTP/同轴、10/100 TX UTP
+  - Compaq NetFlex 3P、3P 集成、3P 带 BNC
   - Olicom OC-2135/2138、OC-2325、OC-2326 10/100 TX UTP
   - Racore 8165 10/100-BaseTX
-  - Racore 8148 10-BaseT/100-BaseTX/100-BaseFX 多用途
+  - Racore 8148 10-BaseT/100-BaseTX/100-BaseFX 多功能
 
 - 基于 ADMtek Inc. AL981 的 PCI 快速以太网 NIC
 - 基于 ADMtek Inc. AN985 的 PCI 快速以太网 NIC
@@ -315,19 +304,19 @@ IBM 和 National Semiconductor 的 PCMCIA Etherjet 卡也受支持。
   - FORE Systems, Inc. PCA-200E ATM PCI 适配器
   - Efficient Networks, Inc. ENI-155p ATM PCI 适配器
 - ATM 信令协议
-  - ATM Forum UNI 3.1 信令协议
-  - ATM Forum UNI 3.0 信令协议
-  - ATM Forum ILMI 地址注册
-  - FORE Systems 的专有 SPANS 信令协议
-  - 永久虚通道（PVC）
-- IETF“Classical IP and ARP over ATM”模型
-  - RFC 1483，“Multi-protocol Encapsulation over ATM Adaptation Layer 5”
-  - RFC 1577，“Classical IP and ARP over ATM”
-  - RFC 1626，“Default IP MTU for use over ATM AAL5”
-  - RFC 1755，“ATM Signaling Support for IP over ATM”
-  - RFC 2225，“Classical IP and ARP over ATM”
-  - RFC 2334，“Server Cache Synchronization Protocol (SCSP)”
-  - Internet Draft draft-ietf-ion-scsp-atmarp-00.txt，“A Distributed ATMARP Service Using SCSP”
+  - ATM 论坛 UNI 3.1 信令协议
+  - ATM 论坛 UNI 3.0 信令协议
+  - ATM 论坛 ILMI 地址注册
+  - FORE Systems 专有的 SPANS 信令协议
+  - 永久虚拟通道（PVC）
+- IETF“经典 IP 和 ARP over ATM”模型
+  - RFC 1483，“ATM 适配层 5 上的多协议封装”
+  - RFC 1577，“经典 IP 和 ARP over ATM”
+  - RFC 1626，“ATM AAL5 上使用的默认 IP MTU”
+  - RFC 1755，“IP over ATM 的 ATM 信令支持”
+  - RFC 2225，“经典 IP 和 ARP over ATM”
+  - RFC 2334，“服务器缓存同步协议（SCSP）”
+  - Internet Draft draft-ietf-ion-scsp-atmarp-00.txt，“使用 SCSP 的分布式 ATMARP 服务”
 - ATM 套接字接口
 
 ### 2.4. 其他
@@ -394,15 +383,15 @@ FreeBSD 目前不支持 IBM 的微通道（MCA）总线。
 
 ### 3.1. FTP/邮件
 
-你可以从 `ftp.FreeBSD.org`（FreeBSD 官方发行站点）ftp 获取 FreeBSD 及其任何或全部可选软件包。
+你可以从 ftp.FreeBSD.org（FreeBSD 官方发行站点）FTP 获取 FreeBSD 及其任意或全部可选软件包。
 
-镜像 FreeBSD 软件的其他站点请参见文件 MIRROR.SITES。请从网络上离你最近的站点 ftp 下载发行版。我们随时欢迎更多镜像站点！如果你想成为官方镜像站点，请联系 <freebsd-admin@FreeBSD.org> 了解详情。
+镜像 FreeBSD 软件的其他站点请参见 `MIRROR.SITES` 文件。请从离你最近（就网络而言）的站点 FTP 获取发行版。我们随时欢迎更多镜像站点！如果你想成为官方镜像站点，请联系 <freebsd-admin@FreeBSD.org> 了解详情。
 
-如果你无法访问互联网，只能依靠电子邮件，那么仍可以通过向 `ftpmail@ftpmail.vix.com` 发送邮件来获取文件——在消息中写上关键字“help”，即可获得如何通过这种机制获取文件的更多信息。但请务必注意，这最终会通过邮件传送*数十兆字节*的数据，只应作为绝对的最后手段！
+如果你无法访问互联网，只能依靠电子邮件，那么仍可以通过向 <ftpmail@ftpmail.vix.com> 发送邮件来获取文件——在消息中写上关键字“help”，即可获得如何通过这种机制获取文件的更多信息。但请务必注意，这最终会通过邮件传送**数十兆字节**的数据，只应作为绝对的最后手段！
 
 ### 3.2. CDROM
 
-FreeBSD 3.5-RELEASE 的 CD 可以通过 CDROM 订购，渠道为：
+可通过以下地址订购 FreeBSD 3.5-RELEASE 光盘：
 
 ```sh
         Walnut Creek CDROM
@@ -411,7 +400,7 @@ FreeBSD 3.5-RELEASE 的 CD 可以通过 CDROM 订购，渠道为：
         1-800-786-9907, +1-925-674-0783, +1-925-674-0821 (FAX)
 ```
 
-或通过互联网联系 <orders@cdrom.com> 或 <http://www.cdrom.com>。他们当前的目录可以通过 ftp 从以下地址获取：
+或通过互联网从 <orders@cdrom.com> 或 <http://www.cdrom.com> 订购。他们当前的目录可以通过 FTP 从以下地址获取：
 
 ```sh
         ftp://ftp.cdrom.com/cdrom/catalog
@@ -423,48 +412,48 @@ FreeBSD 3.5-RELEASE 的 CD 可以通过 CDROM 订购，渠道为：
 
 如果你因任何原因不满意，这张 CD 附带无条件退货政策。
 
-## 4. 从 FreeBSD 的先前版本升级
+## 4. 从旧版 FreeBSD 升级
 
 如果你是从 FreeBSD 的先前版本升级，最可能是 2.2.x 或 2.1.x（较少数情况下），下面一些问题可能会影响你，当然这取决于你选择的升级方式。升级 FreeBSD 发行版有两种常见方式：
 
 - 通过 **/usr/src** 使用源码
 - 使用 sysinstall 的（二进制）升级选项。
 
-如果使用源码，你只需了解两个目标：标准的“upgrade”目标，它会把 2.x 或 3.0 系统升级到 3.5；以及“world”目标，它会让已升级的系统与初次升级以来发生的所有变化保持同步。
+如果使用源码，你只需了解两个目标：标准的 `upgrade` 目标，它会把 2.x 或 3.0 系统升级到 3.5；以及 `world` 目标，它会让已升级的系统与初次升级以来发生的所有变化保持同步。
 
 如果使用二进制升级选项，系统会直接转为 3.5/ELF，同时也会填充 **/<basepath>/lib/aout** 目录，以兼容较老的二进制文件。
 
-无论哪种方式，转到 ELF 都意味着二进制文件会略小一些，并且能用上更多编译器好东西（这些早已移植到其他 ELF 环境；我们较老且略显粗糙的 a.out 格式大多不受其他软件项目支持）。希望保留对较老 a.out 动态可执行文件访问的人，务必安装 compat22 发行版。注意，在系统重启之前 a.out 库无法访问，这可能会给某些 a.out 软件包带来麻烦。
+无论哪种方式，转到 ELF 都意味着二进制文件会略小一些，并且能用上更多编译器好东西（这些早已移植到其他 ELF 环境；我们较老且略显粗糙的 a.out 格式大多不受其他软件项目支持）。希望保留对较老 a.out 动态可执行文件访问的人，务必安装 compat22 分发集。注意，在系统重启之前 a.out 库无法访问，这可能会给某些 a.out 软件包带来麻烦。
 
-另外，不要使用先前版本的安装盘或 sysinstall，因为 3.1 版引入了新的引导过程，要求安装新的 boot blocks（因为内核改为 ELF），而 3.2 版对引导过程又有进一步修改。
+另外，不要使用先前版本的安装盘或 sysinstall，因为 3.1 版引入了新的引导过程，要求安装新的引导块（因为内核改为 ELF），而 3.2 版对引导过程又有进一步修改。
 
 [其他重要的升级说明应放在这里]
 
 ## 5. 报告问题、提出建议、提交代码
 
-我们一向珍视你的建议、错误报告和代码贡献——发现了任何问题请不要犹豫，尽管报告（如果可以，最好附上修复！）。
+我们一向珍视你的建议、错误报告和代码贡献——发现了任何问题请随时报告（如果可以，最好附上修复！）。
 
-在有互联网邮件连接的机器上提交错误报告的首选方法是使用 send-pr 命令，或使用 <http://www.FreeBSD.org/send-pr.html> 上的 CGI 脚本。我们的忠实 bugfiler 程序会尽职地归档错误报告，你可以放心，我们会尽快尽力回复所有报告的错误。以这种方式归档的错误也会显示在我们网站的支持栏目中，因此它们既是有价值的错误报告，也是对其他用户可能遇到的问题的“路标”。
+在有互联网邮件连接的机器上提交错误报告的首选方法是使用 send-pr 命令，或使用 <http://www.FreeBSD.org/send-pr.html> 上的 CGI 脚本。我们的忠实 bugfiler 程序会尽职地归档错误报告，你可以放心，我们会尽力尽快回复所有报告的错误。以这种方式提交的错误也会显示在我们网站的支持栏目中，因此它们既是有价值的错误报告，也是对其他用户可能遇到的问题的“路标”。
 
 如果由于某种原因你无法使用 send-pr 命令提交错误报告，可以试着发送到：
 
-`freebsd-bugs@FreeBSD.org`
+<freebsd-bugs@FreeBSD.org>
 
-请注意，send-pr 本身是个 shell 脚本，即使搬到完全不同的系统上也应很容易。我们更希望你能使用这个接口，因为它便于跟踪问题报告。不过，在提交之前，请先尽量确认该问题是否已经修复。
+请注意，send-pr 本身是个 shell 脚本，很容易移植到其他系统，哪怕是完全不同的系统。我们更希望你能使用这个接口，因为它便于跟踪问题报告。不过，在提交之前，请尽量确认该问题是否已经在此后被修复。
 
 否则，任何问题或技术支持事宜，请发送邮件至：
 
-`freebsd-questions@FreeBSD.org`
+<freebsd-questions@FreeBSD.org>
 
-此外，作为一个志愿者项目，我们总是乐于有人愿意伸出援手——想要完成的改进早已远远超出我们自己力所能及的范围！如需就技术问题联系我们，或愿意提供帮助，请发送邮件至：
+此外，作为志愿者项目，我们总是乐于有人愿意伸出援手——我们期望的改进早已远远超出我们独自能处理的范围！如需就技术问题联系我们，或愿意提供帮助，请发送邮件至：
 
-`freebsd-hackers@FreeBSD.org`
+<freebsd-hackers@FreeBSD.org>
 
-请注意，这些邮件列表的流量可能*相当*大，如果你的邮件访问又慢又贵，而你只想跟进 FreeBSD 的重大事件，你可能会更愿意订阅：
+请注意，这些邮件列表的流量可能**相当**大，如果你的邮件访问较慢或费用较高，而你只想跟进 FreeBSD 的重大事件，你可能会更愿意订阅：
 
-`freebsd-announce@FreeBSD.org`
+<freebsd-announce@FreeBSD.org>
 
-所有邮件列表，任何愿意的人都可以自由加入。向 <MajorDomo@FreeBSD.org> 发送邮件，并在消息正文的某一行单独写上关键字 `help`。这会告诉你更多关于加入各种列表、访问归档等方面的信息。还有许多面向特殊兴趣小组的邮件列表未在此提及，请给 majordomo 发邮件询问它们！
+任何愿意的人都可以自由加入所有邮件列表。向 <MajorDomo@FreeBSD.org> 发送邮件，并在消息正文的某一行单独写上关键字 `help`。这会告诉你更多关于加入各种列表、访问归档等方面的信息。还有许多面向特殊兴趣小组的邮件列表未在此提及，请给 majordomo 发邮件询问它们！
 
 ## 6. 致谢
 
@@ -474,18 +463,16 @@ FreeBSD 是来自世界各地几十乃至数百位个人的集体劳动成果，
 
 或者，如果你装入了 doc 发行版：
 
-file:/usr/share/doc/handbook/staff.html
+`file:/usr/share/doc/handbook/staff.html`
 
 特别感谢：
 
 <http://www.FreeBSD.org/handbook/donors.html> 上列出的捐赠者。
 
-还要感谢全世界成千上万的 FreeBSD 用户和测试者，没有他们，这个发行版根本不可能存在。
+还要感谢全世界成千上万的 FreeBSD 用户和测试者，没有他们，这个发行版根本不可能问世。
 
 我们真诚地希望你喜欢这个 FreeBSD 发行版！
 
-```sh
-                        The FreeBSD Project
-```
+**FreeBSD 项目**
 
 [发行版首页](https://www.freebsd.org/releases/)

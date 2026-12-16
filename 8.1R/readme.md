@@ -12,7 +12,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
 
 Intel、Celeron、EtherExpress、i386、i486、Itanium、Pentium 和 Xeon 是 Intel Corporation 或其子公司在美国及其他国家的商标或注册商标。
 
-Motif、OSF/1 和 UNIX 是注册商标，IT DialTone 和 The Open Group 是 The Open Group 在美国及其他国家的商标。
+Motif、OSF/1 和 UNIX 是 The Open Group 的注册商标，IT DialTone 和 The Open Group 是 The Open Group 在美国及其他国家的商标。
 
 SPARC、SPARC64、SPARCengine 和 UltraSPARC 是 SPARC 国际公司在美国及其他国家的商标。SPARC 国际公司拥有所有 SPARC 商标，并根据许可协议允许其成员适当使用这些商标。
 

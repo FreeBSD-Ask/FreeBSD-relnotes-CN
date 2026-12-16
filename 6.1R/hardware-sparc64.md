@@ -6,7 +6,7 @@
 
 ## 1 引言
 
-本文档包含 FreeBSD 6.1-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 6.1-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
 > **注意**
 >
@@ -59,7 +59,7 @@
 
 ### 2.3 不支持的系统
 
-以下系统不受 FreeBSD 支持。原因可能是处理器不受支持（UltraSPARC III）、系统设计上的某种怪癖导致 FreeBSD 不稳定，或是板载设备支持不足，使 FreeBSD 无法普遍实用。
+以下系统不受 FreeBSD 支持。原因可能是处理器不受支持（UltraSPARC III）、系统设计上的某种怪癖导致 FreeBSD 不稳定，或是板载设备支持不足，使 FreeBSD 难以发挥一般用途。
 
 - 所有包含 UltraSPARC III 处理器的系统。
 - Ultra 1
@@ -72,7 +72,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.9.2
 
 本节描述当前已知 FreeBSD 在 UltraSPARC 平台上支持哪些设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备、控制器等型号的信息，可在手册页中找到。
+在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备、控制器等型号的信息，可在手册页中找到。
 
 > **注意**
 >
@@ -368,7 +368,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持的卡包括：
 
 - Sun PCI SunSwift Adapter
-- Sun SBus SunSwift Adapter “( hme”和“SUNW,hme”）
+- Sun SBus SunSwift Adapter “( hme”和“SUNW,hme”)
 - Sun PCI Sun100BaseT Adapter 2.0
 - Sun SBus Sun100BaseT 2.0
 - Sun PCI Quad FastEthernet Controller
@@ -487,7 +487,7 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 - Ensoniq AudioPCI ES1373-B
 - Ensoniq AudioPCI ES1373-8
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 

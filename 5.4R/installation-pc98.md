@@ -1,10 +1,10 @@
 # FreeBSD 5.4-RELEASE pc98 安装说明
 
-- 原文链接：[FreeBSD/pc98 5.4-RELEASE Installation Instructions](https://www.freebsd.org/releases/5.4R/installation-pc98/)
+原文链接：[FreeBSD/pc98 5.4-RELEASE Installation Instructions](https://www.freebsd.org/releases/5.4R/installation-pc98/)
 
-**The FreeBSD Project**
+**FreeBSD 项目**
 
-版权所有 © 2000, 2001, 2002, 2003, 2004 The FreeBSD Documentation Project
+版权所有 © 2000, 2001, 2002, 2003, 2004 FreeBSD 文档项目
 
 本文简要说明如何安装 FreeBSD/pc98 5.4-RELEASE，并着重介绍获取 FreeBSD 发行版的方法。同时提供了一些故障排除和常见问题解答。
 
@@ -378,6 +378,6 @@ CDROM 和软盘的 fixit 环境相似，但并不完全相同。两者都提供�
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

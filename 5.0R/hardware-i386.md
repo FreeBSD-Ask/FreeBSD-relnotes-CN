@@ -4,6 +4,27 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.0R/hardware-i386.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/5.0R/hardware-i386.html#PROC)
+- [3 支持的设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN33)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.0R/hardware-i386.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN1527)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN1537)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN1579)
+  - [3.6 其他网络设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN1707)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN1728)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN1792)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN1952)
+  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN2078)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN2377)
+  - [3.15 其他](https://www.freebsd.org/releases/5.0R/hardware-i386.html#AEN2402)
+
 ## 1 引言
 
 本文档包含 i386 硬件平台上 FreeBSD 5.0-RELEASE 的硬件兼容说明（也称为 FreeBSD/i386 5.0-RELEASE）。它列出了已知可在该平台上工作的设备，以及一些引导时内核定制的说明，这些说明在尝试为新设备配置支持时可能有用。
@@ -20,13 +41,13 @@ FreeBSD/i386 可在各种各样的“IBM PC 兼容”机器上运行。由于该
 
 该架构有种类繁多的主板可供选择。使用 ISA、VLB、EISA、AGP 和 PCI 扩展总线的主板得到良好支持。对 IBM PS/2 系列 PC 使用的 MCA（“MicroChannel”）扩展总线有有限的支持。
 
-FreeBSD 通常支持对称多处理器（SMP）系统，不过在某些情况下，BIOS 或主板的缺陷可能引发一些问题。翻阅 FreeBSD 对称多处理邮件列表 `<freebsd-smp@FreeBSD.org>` 的归档可能会找到一些线索。
+FreeBSD 通常支持对称多处理器（SMP）系统，不过在某些情况下，BIOS 或主板的缺陷可能引发一些问题。翻阅 FreeBSD 对称多处理邮件列表 [freebsd-smp@FreeBSD.org](mailto:freebsd-smp@FreeBSD.org) 的归档可能会找到一些线索。
 
-FreeBSD 通常可在基于 i386 的笔记本电脑上运行，但对声音、图形、电源管理和 PCCARD 扩展插槽等某些硬件特性的支持程度各不相同。这些特性在不同机器上的表现往往五花八门，常常需要在 FreeBSD 中提供特殊支持以绕过硬件缺陷或其他怪异行为。如有疑问，搜索 FreeBSD 笔记本电脑邮件列表 `<freebsd-mobile@FreeBSD.org>` 的归档可能会有帮助。
+FreeBSD 通常可在基于 i386 的笔记本电脑上运行，但对声音、图形、电源管理和 PCCARD 扩展插槽等某些硬件特性的支持程度各不相同。这些特性在不同机器上的表现往往五花八门，常常需要在 FreeBSD 中提供特殊支持以绕过硬件缺陷或其他怪异行为。如有疑问，搜索 FreeBSD 笔记本电脑邮件列表 [freebsd-mobile@FreeBSD.org](mailto:freebsd-mobile@FreeBSD.org) 的归档可能会有帮助。
 
 ## 3 支持的设备
 
-$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.119.2.3 2003/01/14 18:12:50 roam Exp $
+`$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.119.2.3 2003/01/14 18:12:50 roam Exp $`
 
 本节介绍目前已知在 i386 平台上受 FreeBSD 支持的设备。其他配置也可能正常工作，只是尚未测试。欢迎对本列表提供反馈、更新和更正。
 
@@ -306,7 +327,7 @@ LSI Logic Fusion/MP 架构光纤通道控制器（mpt 驱动）
 - Tekram DC395U/UW/F
 - Tekram DC315U
 
-对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -317,7 +338,11 @@ LSI Logic Fusion/MP 架构光纤通道控制器（mpt 驱动）
 以下驱动在旧 SCSI 子系统下受支持，但在 [cam(4)](https://man.freebsd.org/cgi/man.cgi?query=cam&sektion=4&format=html) SCSI 子系统下尚不受支持：
 
 - NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器
-- UltraStor 14F、24F 和 34F SCSI 控制器。**注意：** 正在将 UltraStor 驱动移植到新的 CAM SCSI 框架，但无法估计何时完成或能否完成。
+- UltraStor 14F、24F 和 34F SCSI 控制器。
+
+  > **注意**
+  >
+  > 目前正在将 UltraStor 驱动移植到新的 CAM SCSI 框架，但无法估计何时完成或能否完成。
 - Seagate ST01/02 SCSI 控制器
 - Future Domain 8xx/950 系列 SCSI 控制器
 - WD7000 SCSI 控制器
@@ -742,7 +767,7 @@ FreeBSD 中的 ATM 支持包含以下信令协议：
 - FORE Systems 专有的 SPANS 信令协议
 - 永久虚拟通道（PVC）
 
-提供了对 IETF“Classical IP and ARP over ATM”模型的支持，符合以下 RFC 和 Internet Draft：
+提供了对 IETF“Classical IP and ARP over ATM”模型的支持，符合以下 RFC 和 Internet Drafts：
 
 - RFC 1483，“Multiprotocol Encapsulation over ATM Adaptation Layer 5”
 - RFC 1577，“Classical IP and ARP over ATM”
@@ -880,7 +905,7 @@ ELSA
 - MicroLink ISDN/PCI
 - QuickStep 1000pro PCI
 
-ITK ix1 Micro（< V.3，非 PnP 版本）
+ITK ix1 Micro（低于 V.3，非 PnP 版本）
 
 Sedlbauer Win Speed
 
@@ -980,7 +1005,15 @@ ESS
 
 - ES1868、ES1869、ES1879 和 ES1888（[sbc(4)](https://man.freebsd.org/cgi/man.cgi?query=sbc&sektion=4&format=html) 驱动）
 - Maestro-1、Maestro-2 和 Maestro-2E
-- Maestro-3/Allegro **注意：** 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动，请将以下行添加到 **/boot/loader.conf**：`snd_maestro3_load="YES"`
+- Maestro-3/Allegro
+
+  > **注意**
+  >
+  > 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动，请将以下行添加到 **/boot/loader.conf**：
+  >
+  > ```sh
+  > snd_maestro3_load="YES"
+  > ```
 
 ForteMedia fm801
 
@@ -1017,7 +1050,7 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的图像采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -1053,9 +1086,9 @@ Matrox Meteor 视频采集卡（[meteor(4)](https://man.freebsd.org/cgi/man.cgi?
 
 - ALi Aladdin-V
 - AMD-756
-- CMD Tech 670 & 673
+- CMD Tech 670 和 673
 - Intel 82371SB (PIIX3)
-- Intel 82371AB and EB (PIIX4)
+- Intel 82371AB 和 EB (PIIX4)
 - Intel 82801AA (ICH)
 - Intel 82801AB (ICH0)
 - Intel 82801BA/BAM (ICH2)
@@ -1209,7 +1242,7 @@ GPB 和 Transputer 驱动
 
 键盘，包括：
 
-- AT 式键盘
+- AT 风格键盘
 - PS/2 键盘
 - USB 键盘（具体型号列在介绍 [USB 设备](https://www.freebsd.org/releases/5.0R/hardware-i386.html#USB) 的一节中）
 
@@ -1236,8 +1269,8 @@ X-10 电源控制器（[tw(4)](https://man.freebsd.org/cgi/man.cgi?query=tw&sekt
 
 基于 Xilinx XC6200 的可重构硬件卡，兼容 [Virtual Computers](http://www.vcc.com/) 的 HOT1（xrpu 驱动）。
 
-本文件及其他与发行相关的文档可从 ftp://ftp.FreeBSD.org/ 下载。
+本文件及其他与发行版相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

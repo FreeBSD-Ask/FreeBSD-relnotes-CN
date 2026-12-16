@@ -20,6 +20,8 @@ SPARC、SPARC64、SPARCengine 和 UltraSPARC 是 SPARC 国际公司在美国和�
 
 许多制造商和销售商用于区分其产品的标识被声明为商标。本文档中出现这些标识时，如果 FreeBSD 项目已知该商标声明，这些标识后面会加上“™”或“®”符号。
 
+## 摘要
+
 FreeBSD 8.1-RELEASE 的发行说明汇总了 8-STABLE 开发线上对 FreeBSD 基本系统所做的变更。本文档列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重大变更。此外还简要介绍了升级方面的注意事项。
 
 ## 1 引言
@@ -41,7 +43,7 @@ FreeBSD 8.1-RELEASE 的发行说明汇总了 8-STABLE 开发线上对 FreeBSD �
 以下安全公告中描述的问题已修复。更多信息，请参阅各个安全公告，可从 <http://security.FreeBSD.org/> 获取。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-09:15.ssl](http://security.freebsd.org/advisories/FreeBSD-SA-09:15.ssl.asc) | 2009 年 12 月 3 日 | SSL 协议漏洞 |
 | [SA-09:16.rtld](http://security.freebsd.org/advisories/FreeBSD-SA-09:16.rtld.asc) | 2009 年 12 月 3 日 | [rtld(1)](https://man.freebsd.org/cgi/man.cgi?query=rtld&sektion=1&format=html) 中的环境清理不当 |
 | [SA-09:17.freebsd-update](http://security.freebsd.org/advisories/FreeBSD-SA-09:17.freebsd-update.asc) | 2009 年 12 月 3 日 | [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 中的目录权限不当 |

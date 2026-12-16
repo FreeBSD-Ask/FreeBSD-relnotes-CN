@@ -4,6 +4,13 @@
 
 本文简要说明如何安装 FreeBSD 10.4-RELEASE，以及如何升级运行旧版本的系统。
 
+## 目录
+
+- [安装 FreeBSD](https://www.freebsd.org/releases/10.4R/installation.html#install)
+- [升级 FreeBSD](https://www.freebsd.org/releases/10.4R/installation.html#upgrade)
+  - [从源码升级](https://www.freebsd.org/releases/10.4R/installation.html#upgrade-source)
+  - [使用 FreeBSD Update 升级](https://www.freebsd.org/releases/10.4R/installation.html#upgrade-binary)
+
 ## 安装 FreeBSD
 
 FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的更详细信息，包括带截图的引导式演练。
@@ -14,7 +21,7 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 
 ## 从源码升级
 
-基于源代码的更新步骤请参阅“从源码更新 FreeBSD”。
+基于源代码的更新步骤请参阅“同步源码”和“重新构建 world”。
 
 使用 SVN 时请使用 `releng/10.4` 分支，后续的安全公告或勘误通知都将应用在该分支上。
 
@@ -48,7 +55,7 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 # shutdown -r now
 ```
 
-重启后，需要再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以安装新的用户态组件：
+重启后，需要再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以安装新的用户空间组件：
 
 ```sh
 # freebsd-update install

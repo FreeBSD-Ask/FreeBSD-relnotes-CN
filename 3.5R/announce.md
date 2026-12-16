@@ -6,9 +6,9 @@
 
 **主题：** FreeBSD 3.5 现已面向 x86 提供
 
-我高兴地宣布 FreeBSD 3.5-RELEASE 面世，这是 3.x-STABLE 分支技术的最后一个版本。继 1999 年 12 月 FreeBSD 3.4 发布之后，我们修复了许多错误，处理了重要的安全问题，甚至还新增了少数特性。更多信息请参见[发行说明](notes.md)。
+我高兴地宣布 FreeBSD 3.5-RELEASE 面世，这是 3.x-STABLE 分支技术的**最后**一个版本。继 1999 年 12 月 FreeBSD 3.4 发布之后，我们修复了许多错误，处理了重要的安全问题，甚至还新增了少数功能。更多信息请参见[发行说明](notes.md)。
 
-FreeBSD 3.5-RELEASE 可在 [ftp.FreeBSD.org](ftp://ftp.FreeBSD.org/pub/FreeBSD/) 以及全球各地的 [FTP 镜像站点](https://www.FreeBSD.org/handbook/mirrors.html)获取。也可以从 [The FreeBSD Mall](http://www.FreeBSDMall.com/) 订购 CD，不久后将作为 4 张 CD 的套装发货，其中包含 x86 架构的安装文件，以及大量程序员和最终用户都会感兴趣的其它资料
+FreeBSD 3.5-RELEASE 可在 [ftp.FreeBSD.org](ftp://ftp.FreeBSD.org/pub/FreeBSD/) 以及全球各地的 [FTP 镜像站点](https://www.FreeBSD.org/handbook/mirrors.html)获取。也可以从 [The FreeBSD Mall](http://www.FreeBSDMall.com/) 订购 CD，不久后将作为 4 张 CD 的套装发货，其中包含 x86 架构的安装文件，以及大量程序员和最终用户都会感兴趣的其它资料。
 
 我们无法保证所有镜像站点都会提供这个相当大的安装镜像（660MB），但至少可以从以下地址获取：
 
@@ -42,7 +42,7 @@ Concord CA, 94520 USA
 
 **网址**：<http://www.cdrom.com/>
 
-此外，FreeBSD 还可通过匿名 FTP 从以下国家的[镜像站点](https://www.FreeBSD.org/handbook/mirrors.html)获取：阿根廷、澳大利亚、巴西、保加利亚、加拿大、捷克、丹麦、Elbonia、爱沙尼亚、芬兰、法国、德国、香港、匈牙利、冰岛、爱尔兰、以色列、日本、韩国、拉脱维亚、马来西亚、荷兰、波兰、葡萄牙、罗马尼亚、俄罗斯、斯洛文尼亚、南非、西班牙、瑞典、中国台湾、泰国、乌克兰和英国（很可能还有几个我甚至从未听说过的国家 :)）。
+此外，FreeBSD 还可通过匿名 FTP 从以下国家的[镜像站点](https://www.FreeBSD.org/handbook/mirrors.html)获取：阿根廷、澳大利亚、巴西、保加利亚、加拿大、捷克共和国、丹麦、埃尔博尼亚、爱沙尼亚、芬兰、法国、德国、中国香港、匈牙利、冰岛、爱尔兰、以色列、日本、韩国、拉脱维亚、马来西亚、荷兰、波兰、葡萄牙、罗马尼亚、俄罗斯、斯洛文尼亚、南非、西班牙、瑞典、中国台湾、泰国、乌克兰和英国（很可能还有几个我甚至从未听说过的国家 :)）。
 
 在尝试中央 FTP 站点之前，请先访问以下地址查看你所在地区的镜像站点：
 
@@ -50,21 +50,21 @@ Concord CA, 94520 USA
 
 任何额外的镜像站点都将标记为 ftp2、ftp3，依此类推。
 
-FreeBSD 最新版本的出口受限代码（2.0C 或更高版本）（eBones 和 secure）也可在以下位置获取。既然 FreeBSD 已获得美国政府的加密出口许可，你可以从这些位置或 ftp.freebsd.org 获取。
+FreeBSD 受出口限制的代码（2.0C 或更高版本）（eBones 和 secure）的最新版本也可在以下位置获取。由于 FreeBSD 已获得美国政府的加密出口许可，你可以从这些位置或 ftp.freebsd.org 获取。
 
 **南非**
 
-[ftp://ftp.internat.FreeBSD.ORG/pub/FreeBSD](ftp://ftp.internat.FreeBSD.ORG/pub/FreeBSD)
+<ftp://ftp.internat.FreeBSD.ORG/pub/FreeBSD>
 
-[ftp://ftp2.internat.FreeBSD.ORG/pub/FreeBSD](ftp://ftp2.internat.FreeBSD.ORG/pub/FreeBSD)
+<ftp://ftp2.internat.FreeBSD.ORG/pub/FreeBSD>
 
 **巴西**
 
-[ftp://ftp.br.FreeBSD.ORG/pub/FreeBSD](ftp://ftp.br.FreeBSD.ORG/pub/FreeBSD)
+<ftp://ftp.br.FreeBSD.ORG/pub/FreeBSD>
 
 **芬兰**
 
-[ftp://nic.funet.fi/pub/unix/FreeBSD/eurocrypt](ftp://nic.funet.fi/pub/unix/FreeBSD/eurocrypt)
+<ftp://nic.funet.fi/pub/unix/FreeBSD/eurocrypt>
 
 谢谢！
 

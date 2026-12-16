@@ -1707,7 +1707,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - SoundBlaster AWE-64 GOLD
 - SoundBlaster ViBRA-16
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 

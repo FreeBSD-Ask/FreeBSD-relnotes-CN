@@ -467,7 +467,7 @@ FreeBSD 位于 BIOS 磁盘 1 上，类型为 `wd`，FreeBSD 磁盘号为 2，因
 
 ## 4.3 已知硬件问题问答
 
-> **注意：** 请将本节的硬件提示发送给 Jordan K. Hubbard `<[jkh@FreeBSD.org](mailto:jkh@FreeBSD.org)>`。
+> **注意：** 请将本节的硬件提示发送给 Jordan K. Hubbard [jkh@FreeBSD.org](mailto:jkh@FreeBSD.org)。
 
 - [4.3.1. mcd(4) 驱动一直认为它找到了设备，导致我的 Intel EtherExpress 卡无法工作。](https://www.freebsd.org/releases/4.7R/installation-alpha.html#Q4.3.1.)
 - [4.3.2. FreeBSD 声称支持 3Com PCMCIA 卡，但我的卡插到笔记本电脑上时却不被识别。](https://www.freebsd.org/releases/4.7R/installation-alpha.html#Q4.3.2.)
@@ -626,6 +626,6 @@ Mylex 驱动中存在错误，导致它忽略 BIOS 中的“8GB”几何参数�
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -2,13 +2,43 @@
 
 **FreeBSD 项目**
 
-版权所有 © 2000, 2001, 2002, 2003, FreeBSD 文档项目
+版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
 ```ini
 $FreeBSD: src/release/doc/en_US.ISO8859-1/relnotes/common/new.sgml,v 1.467.2.8 2003/01/14 18:12:51 roam Exp $
 ```
 
-FreeBSD 5.0-RELEASE 的发行说明包含了对 5-CURRENT 开发分支中 FreeBSD 基本系统的最近变更摘要。内容包括内核和用户空间的变更，以及自上一个版本发布以来发布的适用安全公告。同时，还提供了一些关于升级的简要说明。
+FreeBSD 5.0-RELEASE 的发行说明总结了 5-CURRENT 开发分支上 FreeBSD 基本系统的近期变更。文中列出了内核和用户空间的变更，以及自上次发行以来发布的适用安全公告。此外还简要说明了升级相关事项。
+
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#INTRO)
+- [2 新增内容](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#NEW)
+  - [2.1 内核变化](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#KERNEL)
+    - [2.1.1 处理器/主板支持](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN401)
+    - [2.1.2 引导加载程序变更](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN439)
+    - [2.1.3 网络接口支持](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN462)
+    - [2.1.4 网络协议](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN727)
+    - [2.1.5 磁盘与存储](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN908)
+    - [2.1.6 文件系统](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN1150)
+    - [2.1.7 PCCARD 支持](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN1247)
+    - [2.1.8 多媒体支持](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN1270)
+    - [2.1.9 第三方软件](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN1301)
+      - [2.1.9.1 IPFilter](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN1307)
+      - [2.1.9.3 KAME](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#KAME-KERNEL)
+  - [2.2 安全相关变更](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#SECURITY)
+  - [2.3 用户空间变化](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#USERLAND)
+    - [2.3.1 第三方软件](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN3866)
+      - [2.3.1.1 CVS](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4060)
+      - [2.3.1.2 CVSup](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4083)
+      - [2.3.1.3 KAME](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#KAME-USERLAND)
+      - [2.3.1.4 OpenSSH](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4126)
+      - [2.3.1.5 OpenSSL](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4213)
+      - [2.3.1.6 sendmail](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4222)
+    - [2.3.2 Ports/软件包集合基础设施](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4323)
+  - [2.4 发布工程与集成](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4441)
+  - [2.5 文档](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#AEN4466)
+- [3 从旧版本 FreeBSD 升级](https://www.freebsd.org/releases/5.0R/relnotes-alpha.html#UPGRADE)
 
 ## 1 引言
 
@@ -46,7 +76,7 @@ FreeBSD 5.0-RELEASE 的发行版本可以通过 [ftp://ftp.FreeBSD.org/](ftp://f
 
 内核环境现在是动态的，可以通过新的 [kenv(2)](https://man.freebsd.org/cgi/man.cgi?query=kenv&sektion=2&format=html) 系统调用变更。
 
-由于“位腐烂”，已移除驱动 [labpc(4)](https://man.freebsd.org/cgi/man.cgi?query=labpc&sektion=4&format=html)。
+由于“位腐烂”，已移除 **labpc(4)** 驱动。
 
 加载器和内核链接器现在在每个包含 KLD 的目录中寻找文件 `linker.hints`，用于将模块名称和版本映射到 KLD 文件名。新工具 [kldxref(8)](https://man.freebsd.org/cgi/man.cgi?query=kldxref&sektion=8&format=html) 用于生成这些文件。
 
@@ -64,7 +94,7 @@ FreeBSD 现支持可扩展的强制访问控制框架（TrustedBSD MAC Framework
 
 [random(4)](https://man.freebsd.org/cgi/man.cgi?query=random&sektion=4&format=html) 设备重写为使用 **Yarrow** 算法。它从多种中断源收集熵，包括控制台设备、以太网和点对点网络接口以及大容量存储设备。现在，设备 [random(4)](https://man.freebsd.org/cgi/man.cgi?query=random&sektion=4&format=html) 的熵会定期保存到 **/var/db/entropy** 文件中，也会在关机时保存。**/dev/random** 的语义发生了变化；它不再等待熵位，而是生成伪随机数据流，并且行为与 **/dev/urandom** 完全一致。
 
-新增内核选项 **REGRESSION**，用于启用正确性和回归测试所需的接口和功能。
+新增内核选项 `options REGRESSION`，用于启用正确性和回归测试所需的接口和功能。
 
 新增了 `RLIMIT_VMEM` 支持。此功能定义了覆盖进程整个虚拟内存空间（包括 [mmap(2)](https://man.freebsd.org/cgi/man.cgi?query=mmap&sektion=2&format=html) 空间）的新资源限制。此限制可通过 [login.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=login.conf&sektion=5&format=html) 中的新变量 `vmemoryuse` 配置。[已合并]
 
@@ -90,7 +120,7 @@ FreeBSD 现支持可扩展的强制访问控制框架（TrustedBSD MAC Framework
 
 新增了对 Linux 模拟环境下线程的支持。
 
-链接器集合（Linker Sets）现在是自包含的，移除了工具 **[gensetdefs(8)](https://man.freebsd.org/cgi/man.cgi?query=gensetdefs&sektion=8&format=html)**。
+链接器集合（Linker Sets）现在是自包含的，**gensetdefs(8)** 已不再需要，并已移除。
 
 现在可以使用 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 的 `ENV` 指令在编译时硬编码内核环境变量（如可调参数）。
 
@@ -154,6 +184,10 @@ Alpha 的 SMP 支持现已可用。
 
 > **注意**
 >
+> 选项 **FAST_IPSEC** 和 **IPSEC** 是互斥的。
+
+> **注意**
+>
 > 目前选项 **FAST_IPSEC** 与 IPv6 或 **INET6** 选项不兼容。
 
 新增驱动 [gre(4)](https://man.freebsd.org/cgi/man.cgi?query=gre&sektion=4&format=html)，它可以使用 GRE（RFC 1701）或用于移动 IP 的最小 IP 封装（RFC 2004）来封装 IP 数据包。[已合并]
@@ -206,7 +240,7 @@ IP 多播现在在 VLAN 设备上有效。VLAN 代码中的其他一些错误也
 >
 > 启用 GEOM 的内核不再支持“兼容切片”。此功能（仅支持 i386 和 pc98）允许用户在不指定 MBR 切片的情况下引用磁盘分区（例如：**/dev/ad0a**）；内核会自动查找第一个适用的 FreeBSD 切片并使用它。在启用 GEOM 的内核（默认内核）中，仅允许使用完整的分区名称（例如：**/dev/ad0s1a**）来引用 MBR 切片中的分区。此变更影响的用户非常少。
 
-新增了基于 GEOM 的磁盘加密模块。它提供了对“冷磁盘”的访问拒绝功能，具有四种不同的加密屏障和最多四个可变更的密码短语。更多信息请参见 [gbde(4)](https://man.freebsd.org/cgi/man.cgi?query=gbde&sektion=4&format=html) 手册页。[gbde(8)](https://man.freebsd.org/cgi/man.cgi?query=gbde&sektion=8&format=html) 用户空间工具提供了此模块的操作和管理接口。此功能默认未启用；需要在内核配置文件中新增 **GEOM_BDE** 选项。
+新增了基于 GEOM 的磁盘加密模块。它可拒绝访问“冷磁盘”，提供四种不同的加密屏障以及最多四个可变更的密码短语。更多信息请参阅 [gbde(4)](https://man.freebsd.org/cgi/man.cgi?query=gbde&sektion=4&format=html) 手册页。[gbde(8)](https://man.freebsd.org/cgi/man.cgi?query=gbde&sektion=8&format=html) 用户空间工具为该模块提供操作和管理接口。此功能默认未启用；需要在内核配置文件中添加 `options GEOM_BDE`。
 
 > **注意**
 >
@@ -308,7 +342,7 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 修复了一个可能导致使用 `libkvm` 的应用程序泄露敏感文件描述符的漏洞。更多信息请参阅安全公告 [FreeBSD-SA-02:39](ftp://ftp.freebsd.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-02:39.libkvm.asc)。[已合并]
 
-修复了 [kadmind(8)](https://man.freebsd.org/cgi/man.cgi?query=kadmind&sektion=8&format=html) 和 k5admin 中的缓冲区溢出漏洞。更多信息请参阅安全公告 [FreeBSD-SA-02:40](ftp://ftp.freebsd.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-02:40.kadmind.asc)。[已合并]
+修复了 **kadmind(8)** 和 **k5admin** 中的缓冲区溢出漏洞。更多信息请参阅安全公告 [FreeBSD-SA-02:40](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-02:40.kadmind.asc)。[已合并]
 
 修复了 [smrsh(8)](https://man.freebsd.org/cgi/man.cgi?query=smrsh&sektion=8&format=html) 中的错误，该错误可能允许用户绕过程序执行限制。更多信息请参见安全公告 [FreeBSD-SA-02:41](ftp://ftp.freebsd.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-02:41.smrsh.asc)。[已合并]
 
@@ -382,7 +416,7 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 新增了 [devinfo(8)](https://man.freebsd.org/cgi/man.cgi?query=devinfo&sektion=8&format=html) 工具，用于打印设备树和设备的资源使用情况。
 
-[diskpart(8)](https://man.freebsd.org/cgi/man.cgi?query=diskpart&sektion=8&format=html) 已被声明为过时，并已删除。
+**diskpart(8)** 已被声明为过时，并已移除。
 
 [dump(8)](https://man.freebsd.org/cgi/man.cgi?query=dump&sektion=8&format=html) 现在支持参数 `-L`，用于安全地转储活动的 UFS 和 UFS2 文件系统。为了获取一致的转储映像，[dump(8)](https://man.freebsd.org/cgi/man.cgi?query=dump&sektion=8&format=html) 会对文件系统进行快照，并在快照上执行转储操作。转储完成后删除快照。
 
@@ -422,19 +456,19 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 已新增工具 [getconf(1)](https://man.freebsd.org/cgi/man.cgi?query=getconf&sektion=1&format=html)。它打印 POSIX 或 X/Open 路径或系统配置变量的值。[已合并]
 
-已弃用并移除 [gifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=gifconfig&sektion=8&format=html)。其功能现在由 [ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 的命令 `tunnel` 和 `deletetunnel` 处理。
+**gifconfig(8)** 已废弃并已移除，其功能现在由 [ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 的 `tunnel` 和 `deletetunnel` 命令处理。
 
 [gprof(1)](https://man.freebsd.org/cgi/man.cgi?query=gprof&sektion=1&format=html) 现在有选项 `-K`，用于启用从当前运行的内核进行动态符号解析。通过这个变化，正确编译的 KLD 模块现在可以进行性能分析。
 
-已移除脚本 [ibcs(8)](https://man.freebsd.org/cgi/man.cgi?query=ibcs&sektion=8&format=html)、[linux(8)](https://man.freebsd.org/cgi/man.cgi?query=linux&sektion=8&format=html)、[osf1(8)](https://man.freebsd.org/cgi/man.cgi?query=osf1&sektion=8&format=html) 和 [svr4(8)](https://man.freebsd.org/cgi/man.cgi?query=svr4&sektion=8&format=html)（它们的唯一作用是加载仿真内核模块）。内核模块系统将自动按需加载它们以满足依赖。
+已移除脚本 **ibcs(8)**、**linux(8)**、**osf1(8)** 和 **svr4(8)**，它们的唯一作用是加载仿真内核模块。内核模块系统将按需自动加载它们以满足依赖。
 
 [ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 现在可以通过新的参数 `promisc` 设置接口的混杂模式。[已合并]
 
-[ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 现在支持一个监视接口参数，用于阻止该接口上传输数据包。此功能对于监控网络流量而不与网络交互非常有用。
+[ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 现在支持 `monitor` 接口标志，用于阻止在该接口上传输数据包。此功能适用于在不与被监控网络交互的情况下监控网络流量。
 
 默认情况下，[inetd(8)](https://man.freebsd.org/cgi/man.cgi?query=inetd&sektion=8&format=html) 不再由 [rc(8)](https://man.freebsd.org/cgi/man.cgi?query=rc&sektion=8&format=html) 在启动时运行，但 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 在二进制安装过程中提供了启用选项。通过将以下行新增到 **/etc/rc.conf**，可以启用 [inetd(8)](https://man.freebsd.org/cgi/man.cgi?query=inetd&sektion=8&format=html)：
 
-```sh
+```ini
     inetd_enable="YES"
 ```
 
@@ -446,7 +480,7 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 [kenv(1)](https://man.freebsd.org/cgi/man.cgi?query=kenv&sektion=1&format=html) 现在可以设置或删除内核环境变量。
 
-已移除工具 [kget(8)](https://man.freebsd.org/cgi/man.cgi?query=kget&sektion=8&format=html)（它仅对 UserConfig 有用，而 UserConfig 在 FreeBSD 5.0-RELEASE 中不可用）。
+已移除 **kget(8)** 工具（它仅对 UserConfig 有用，而 FreeBSD 5.0-RELEASE 中并不包含 UserConfig）。
 
 [killall(1)](https://man.freebsd.org/cgi/man.cgi?query=killall&sektion=1&format=html) 不再尝试杀死僵尸进程，除非指定了参数 `-z`。
 
@@ -470,7 +504,7 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 [makewhatis(1)](https://man.freebsd.org/cgi/man.cgi?query=makewhatis&sektion=1&format=html) 现在是 C 程序，而不是 Perl 脚本。
 
-[man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html) 不再安装 SUID man，以减少与生成“catpages”（预格式化的手册页面，便于重复查看）相关的漏洞。因此，普通用户不能为自己创建系统 catpages。如果用户对包含 catpages 的目录有写权限（例如，用户自己的手册页面）或当前用户是 root，则仍然可以创建。
+[man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html) 不再以 SUID 的 **man** 身份安装，以减少与生成“catpages”（预格式化并缓存以便重复查看的手册页）相关的漏洞。因此，[man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html) 不能再代表普通用户创建系统 catpages。若用户对存放 catpages 的目录有写权限（例如用户自己的手册页），或运行用户为 **root**，则仍可创建。
 
 已新增命令 [mdmfs(8)](https://man.freebsd.org/cgi/man.cgi?query=mdmfs&sektion=8&format=html) ；它是 [mdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=mdconfig&sektion=8&format=html)、[disklabel(8)](https://man.freebsd.org/cgi/man.cgi?query=disklabel&sektion=8&format=html)、[newfs(8)](https://man.freebsd.org/cgi/man.cgi?query=newfs&sektion=8&format=html) 和 [mount(8)](https://man.freebsd.org/cgi/man.cgi?query=mount&sektion=8&format=html) 的包装器，模拟已弃用的 [mount_mfs(8)](https://man.freebsd.org/cgi/man.cgi?query=mount_mfs&sektion=8&format=html) 的命令行选项集。
 
@@ -536,7 +570,7 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 [ping(8)](https://man.freebsd.org/cgi/man.cgi?query=ping&sektion=8&format=html) 现在支持参数 `-o`，收到回复后退出。
 
-已弃用并已移除 [prefix(8)](https://man.freebsd.org/cgi/man.cgi?query=prefix&sektion=8&format=html) ，其功能由 [ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 中的命令 `eui64` 提供。
+**prefix(8)** 已废弃并已移除，其功能由 [ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 的 `eui64` 命令提供。
 
 已加入 [pselect(3)](https://man.freebsd.org/cgi/man.cgi?query=pselect&sektion=3&format=html) 库函数（由 POSIX.1 引入，作为 [select(2)](https://man.freebsd.org/cgi/man.cgi?query=select&sektion=2&format=html) 的稍强版本）。
 
@@ -568,7 +602,7 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html) 现在支持 `-C` 选项，防止通过输出重定向覆盖现有的常规文件，支持 `-u` 选项，在展开未设置的变量时给出错误。[已合并]
 
-[sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html) 内建的命令 `cd` 现在支持参数 `-L` 和 `-P`，分别调用逻辑模式或物理模式操作。逻辑模式为默认模式，但可以通过物理选项来改变默认值。[已合并]
+[sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html) 内建命令 `cd` 现在支持 `-L` 和 `-P` 标志，分别启用逻辑模式或物理模式。逻辑模式为默认模式，但可通过 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html) 的 `physical` 选项更改默认值。[已合并]
 
 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html) 内建的命令 `jobs` 现在支持参数 `-s`，仅输出 PID，支持参数 `-l`，将 PID 新增到输出中。[已合并]
 
@@ -582,7 +616,7 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 [split(1)](https://man.freebsd.org/cgi/man.cgi?query=split&sektion=1&format=html) 现在支持 `-a` 选项，用于指定拆分文件的后缀字母数。[已合并]
 
-为符合 SUSv2/POSIX `<sys/select.h>` 要求，结构体 `selinfo` 和相关函数已移动至 `<sys/selinfo.h>`。
+为满足 SUSv2/POSIX 对 `<sys/select.h>` 的要求，`struct selinfo` 及相关函数已移至 `<sys/selinfo.h>`。
 
 [su(1)](https://man.freebsd.org/cgi/man.cgi?query=su&sektion=1&format=html) 现在使用 **PAM** 进行身份验证。
 
@@ -642,11 +676,11 @@ UFS1 仍然是默认的磁盘格式，尽管可以在 [newfs(8)](https://man.fre
 
 [which(1)](https://man.freebsd.org/cgi/man.cgi?query=which&sektion=1&format=html) 现在是一个用 C 编写的程序，而不再是 Perl 脚本。
 
-[who(1)](https://man.freebsd.org/cgi/man.cgi?query=who&sektion=1&format=html) 增加了多个新选项：
+[who(1)](https://man.freebsd.org/cgi/man.cgi?query=who&sektion=1&format=html) 新增了多个选项：`-H` 显示列标题；`-T` 显示 [mesg(1)](https://man.freebsd.org/cgi/man.cgi?query=mesg&sektion=1&format=html) 状态；`-m` 等同于 `am i`；`-u` 显示空闲时间；`-q` 按列列出名称。[已合并]
 
 [wicontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=wicontrol&sektion=8&format=html) 现在支持 `-l` 列出 hostap 模式下的已关联站点，以及 `-L` 列出可用的接入点。
 
-[xargs(1)](https://man.freebsd.org/cgi/man.cgi?query=xargs&sektion=1&format=html) 新增选项 `-I replstr`，允许用户在命令行参数的特定位置插入从标准输入读取的数据，而不是追加到命令行末尾。（一个 FreeBSD 特有的选项 `-J` 提供了类似功能。）[已合并]
+[xargs(1)](https://man.freebsd.org/cgi/man.cgi?query=xargs&sektion=1&format=html) 新增 `-I` *replstr* 选项，允许用户让 [xargs(1)](https://man.freebsd.org/cgi/man.cgi?query=xargs&sektion=1&format=html) 在命令行参数的特定位置插入从标准输入读取的数据，而不是追加到末尾。（FreeBSD 特有的 `-J` 选项提供了类似功能。）[已合并]
 
 [xargs(1)](https://man.freebsd.org/cgi/man.cgi?query=xargs&sektion=1&format=html) 现在支持选项 `-L`，强制在读取一定数量的行后调用指定的实用程序。[已合并]
 
@@ -654,9 +688,9 @@ C 库中的多个例程现在支持“宽字符”。包括字符类函数（如
 
 已增强多项实用程序和库功能，以提高对单一 UNIX 规范（SUSv3）和 IEEE 标准 1003.1-2001（“POSIX.1”）的符合性。每个实用程序的发行说明中列出了新增的具体功能。每个实用程序或库函数的手册页中通常会注明其标准符合性。
 
-一些传统的 BSD 游戏已从基本系统中移除。它们现在可通过 Port [games/freebsd-games](http://www.freebsd.org/cgi/url.cgi?ports/games/freebsd-games/pkg-descr) 安装，包括： [adventure(6)](https://man.freebsd.org/cgi/man.cgi?query=adventure&sektion=6&format=html)、[arithmetic(6)](https://man.freebsd.org/cgi/man.cgi?query=arithmetic&sektion=6&format=html)、[atc(6)](https://man.freebsd.org/cgi/man.cgi?query=atc&sektion=6&format=html)、[backgammon(6)](https://man.freebsd.org/cgi/man.cgi?query=backgammon&sektion=6&format=html)、[battlestar(6)](https://man.freebsd.org/cgi/man.cgi?query=battlestar&sektion=6&format=html)、[bs(6)](https://man.freebsd.org/cgi/man.cgi?query=bs&sektion=6&format=html)、[canfield(6)](https://man.freebsd.org/cgi/man.cgi?query=canfield&sektion=6&format=html)、[cribbage(6)](https://man.freebsd.org/cgi/man.cgi?query=cribbage&sektion=6&format=html)、[fish(6)](https://man.freebsd.org/cgi/man.cgi?query=fish&sektion=6&format=html)、[hack(6)](https://man.freebsd.org/cgi/man.cgi?query=hack&sektion=6&format=html)、[hangman(6)](https://man.freebsd.org/cgi/man.cgi?query=hangman&sektion=6&format=html)、[larn(6)](https://man.freebsd.org/cgi/man.cgi?query=larn&sektion=6&format=html)、[mille(6)](https://man.freebsd.org/cgi/man.cgi?query=mille&sektion=6&format=html)、[phantasia(6)](https://man.freebsd.org/cgi/man.cgi?query=phantasia&sektion=6&format=html)、[piano(6)](https://man.freebsd.org/cgi/man.cgi?query=piano&sektion=6&format=html)、[pig(6)](https://man.freebsd.org/cgi/man.cgi?query=pig&sektion=6&format=html)、[quiz(6)](https://man.freebsd.org/cgi/man.cgi?query=quiz&sektion=6&format=html)、[rain(6)](https://man.freebsd.org/cgi/man.cgi?query=rain&sektion=6&format=html)、[robots(6)](https://man.freebsd.org/cgi/man.cgi?query=robots&sektion=6&format=html)、[rogue(6)](https://man.freebsd.org/cgi/man.cgi?query=rogue&sektion=6&format=html)、[sail(6)](https://man.freebsd.org/cgi/man.cgi?query=sail&sektion=6&format=html)、[snake(6)](https://man.freebsd.org/cgi/man.cgi?query=snake&sektion=6&format=html)、[trek(6)](https://man.freebsd.org/cgi/man.cgi?query=trek&sektion=6&format=html)、[wargames(6)](https://man.freebsd.org/cgi/man.cgi?query=wargames&sektion=6&format=html)、[worm(6)](https://man.freebsd.org/cgi/man.cgi?query=worm&sektion=6&format=html)、[worms(6)](https://man.freebsd.org/cgi/man.cgi?query=worms&sektion=6&format=html) 和 [wump(6)](https://man.freebsd.org/cgi/man.cgi?query=wump&sektion=6&format=html)。用于控制游戏访问的工具 [dm(8)](https://man.freebsd.org/cgi/man.cgi?query=dm&sektion=8&format=html) 也被移除了，因为它已不再必要。一些具有“实用工具”功能的游戏，以及 [fortune(6)](https://man.freebsd.org/cgi/man.cgi?query=fortune&sektion=6&format=html)，仍然保留。
+一些传统的 BSD 游戏已从基本系统中移除，现在可通过 Port [games/freebsd-games](http://www.FreeBSD.org/cgi/url.cgi?ports/games/freebsd-games/pkg-descr) 安装。这些游戏包括：**adventure(6)**、**arithmetic(6)**、**atc(6)**、**backgammon(6)**、**battlestar(6)**、**bs(6)**、**canfield(6)**、**cribbage(6)**、**fish(6)**、**hack(6)**、**hangman(6)**、**larn(6)**、**mille(6)**、**phantasia(6)**、**piano(6)**、**pig(6)**、**quiz(6)**、**rain(6)**、**robots(6)**、**rogue(6)**、**sail(6)**、**snake(6)**、**trek(6)**、**wargames(6)**、**worm(6)**、**worms(6)** 和 **wump(6)**。用于控制游戏访问的 **dm(8)** 也已移除，因为不再需要。具有“实用工具”性质的游戏以及 **fortune(6)** 仍然保留。
 
-### 2.3.1 第三方软件
+#### 2.3.1 第三方软件
 
 **am-utils** 已更新至 6.0.7。
 
@@ -712,6 +746,10 @@ C 库中的多个例程现在支持“宽字符”。包括字符类函数（如
 
 > **注意**
 >
+> 移除 Perl 脚本的工作仍在进行中。
+
+> **注意**
+>
 > 大多数 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 分发集中包含了新的 Perl 分发。因此，这一变更对大多数用户是透明的，但需要单独更新 Perl。
 
 已从基本系统中移除 **GNU ptx** 。由于其未在基本系统中使用且未有近期更新或维护，需要该功能的用户可安装 Port [textproc/textutils](http://www.freebsd.org/cgi/url.cgi?ports/textproc/textutils/pkg-descr)。
@@ -738,15 +776,15 @@ C 库中的多个例程现在支持“宽字符”。包括字符类函数（如
 
 时区数据库已更新至 tzdata2002d 版本。[已合并]
 
-#### 2.3.1.1 CVS
+##### 2.3.1.1 CVS
 
 **CVS** 已更新为 2002 年 12 月 1 日的 1.11.2.1 版本快照。[已合并]
 
-#### 2.3.1.2 CVSup
+##### 2.3.1.2 CVSup
 
-#### 2.3.1.3 KAME
+##### 2.3.1.3 KAME
 
-#### 2.3.1.4 OpenSSH
+##### 2.3.1.4 OpenSSH
 
 **OpenSSH** 已更新至 3.4p1 版本。[已合并] 主要更新内容包括：
 
@@ -757,13 +795,13 @@ C 库中的多个例程现在支持“宽字符”。包括字符类函数（如
 - 新增“权限分离”功能，通过使用无特权进程限制未来的入侵或程序错误的影响范围。
 - 修复了多个错误，包括一个可能导致整数溢出和非预期权限升级的安全漏洞。
 
-#### 2.3.1.5 OpenSSL
+##### 2.3.1.5 OpenSSL
 
 **OpenSSL** 已更新至 0.9.6g 版本。[已合并]
 
-#### 2.3.1.6 sendmail
+##### 2.3.1.6 sendmail
 
-**sendmail** 从 8.9.3 版本升级至 8.12.6 版本。主要变化包括：
+**sendmail** 已从 8.9.3 版本升级至 8.12.6 版本。重要变化包括：[sendmail(8)](https://man.freebsd.org/cgi/man.cgi?query=sendmail&sektion=8&format=html) 不再作为 set-user-ID 的 **root** 二进制文件安装（现为 set-group-ID 的 **smmsp**）；默认文件位置发生变更（参见 **/usr/src/contrib/sendmail/cf/README**）；[newaliases(1)](https://man.freebsd.org/cgi/man.cgi?query=newaliases&sektion=1&format=html) 仅限于 **root** 和受信任用户使用；支持 STARTTLS 加密；默认启用 MSA 端口（587）。更多信息请参阅 **/usr/src/contrib/sendmail/RELEASE_NOTES**。[已合并]
 
 默认情况下，[rc(8)](https://man.freebsd.org/cgi/man.cgi?query=rc&sektion=8&format=html) 不再启用 **sendmail** 的 SMTP 入站连接功能。需要注意，[sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 可能会根据所选的安全配置覆盖此默认设置。可以通过在 **/etc/rc.conf** 中添加以下行手动启用此功能：
 
@@ -779,13 +817,13 @@ C 库中的多个例程现在支持“宽字符”。包括字符类函数（如
 
 新增了 **BSDPAN** 模块集，提供更紧密的 **Perl** 与 FreeBSD Ports 集成。
 
-在某段时间内，FreeBSD 5.0-CURRENT（以及某些 4.X 版本）中包含了用于更新已安装软件包和依赖项的工具 **[pkg_update(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_update&sektion=1&format=html)**。该工具现已移除；其功能的超集可在 Port [sysutils/portupgrade](http://www.freebsd.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr) 中找到。
+一段时间以来，FreeBSD 5.0-CURRENT（以及某些 4.X 发行版）包含了用于更新已安装软件包及其依赖项的 **pkg_update(1)** 工具。该工具已被移除；其功能的超集可在 Port [sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr) 中找到。
 
 [pkg_version(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_version&sektion=1&format=html) 从 Perl 脚本重写为 C 程序。其中经常被误用的选项 `-c` 已被移除。[sysutils/portupgrade](http://www.freebsd.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr) Port 提供了一个更安全、受支持的替代方案。
 
 Ports 基础设施现在使用 **XFree86** 4.2.1 作为 X 窗口系统的默认版本以满足依赖。如果需要恢复使用 **XFree86** 3.3.6，请在 **/etc/make.conf** 中新增以下行：[已合并]
 
-```sh
+```ini
     XFREE86_VERSION=3
 ```
 

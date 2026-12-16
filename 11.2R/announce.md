@@ -94,7 +94,7 @@ FreeBSD 11.2-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 务必确保目标（`of=`）正确。
 
-FreeBSD 11.2-RELEASE 也可从多家供应商处购买 CD-ROM 或 DVD 介质。提供基于 FreeBSD 11.2 产品的供应商之一是：
+FreeBSD 11.2-RELEASE 也可从多家供应商处购买 CD-ROM 或 DVD 介质。将提供基于 FreeBSD 11.2 的产品的供应商之一是：
 
 - FreeBSD Mall, Inc. <https://www.freebsdmall.com>
 

@@ -4,19 +4,41 @@
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#PROC-POWERPC)
+- [3 支持的设备](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#DISK)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#ETHERNET)
+  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#TOKENRING)
+  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#FDDI)
+  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#ATM)
+  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#WLAN)
+  - [3.7 其他网络接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#MISC-NETWORK)
+  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#ISDN)
+  - [3.9 串行接口](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#SERIAL)
+  - [3.10 声音设备](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#SOUND)
+  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#CAMERA)
+  - [3.12 USB 设备](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#USB)
+  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#FIREWIRE)
+  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#BLUETOOTH)
+  - [3.15 加密加速器](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#CRYPTO-ACCEL)
+  - [3.16 杂项](https://www.freebsd.org/releases/6.3R/hardware-powerpc.html#MISC)
+
 本文档为初步文档，尚不完整，仍需补充内容。
 
 ## 1 引言
 
-本文档包含 FreeBSD 6.3-RELEASE 在 PowerPC 硬件平台（也称为 FreeBSD/powerpc 6.3-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 6.3-RELEASE 在 PowerPC 硬件平台（也称为 FreeBSD/powerpc 6.3-RELEASE）上的硬件兼容性说明。文中列出了已知可在该平台上工作的设备，并附有一些引导时内核定制说明，这些说明在尝试为新设备配置支持时可能有用。
 
 > **注意**
 >
-> 本文档包含特定于 PowerPC 硬件平台的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
+> 本文档包含 PowerPC 硬件平台特有的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
 
 ## 2 支持的处理器和主板
 
-本段信息尚待汇编。
+本节所需的信息尚待汇编。
 
 ## 3 支持的设备
 
@@ -26,11 +48,11 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 
 本节描述目前已知 FreeBSD 在 PowerPC 平台上支持的设备。其他配置也可能工作，只是尚未经过测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，列出了适用于每个设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备型号、控制器等的详细信息，可在手册页中找到。
+文中尽可能列出适用于各设备或各类设备的驱动。如果该驱动在 FreeBSD 基本发行版中配有手册页（大多数应当如此），此处会给出引用。有关特定设备型号、控制器等的受支持情况，可查阅手册页。
 
 > **注意**
 >
-> 本文档中的设备列表是从 FreeBSD 手册页自动生成的。这意味着某些受多个驱动支持的设备可能会出现多次。
+> 本文档中的设备列表由 FreeBSD 手册页自动生成。因此，受多个驱动支持的设备可能会重复出现。
 
 ### 3.1 磁盘控制器
 
@@ -169,12 +191,12 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 - LSI Logic FC949X（双通道 4Gb/s 光纤通道）
 - LSI Logic FC949ES（双通道 4Gb/s 光纤通道 PCI-Express）
 
-[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动支持的 Ultra 320 SCSI 控制器芯片可见于许多系统的板载设备中，包括：
+[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动支持的 Ultra 320 SCSI 控制器芯片常见于许多系统的板载设备中，包括：
 
 - Dell PowerEdge 1750 至 2850
 - IBM eServer xSeries 335
 
-这些系统还包含 Integrated Raid Mirroring 和 Integrated Raid Mirroring Enhanced，此驱动也支持它们。SAS 控制器芯片也出现在许多基于 AMD/Opteron 的新系统中，例如 Sun 4100。请注意，此控制器可以同时驱动 SAS 和 SATA 磁盘，或两者的混合。这些控制器可用的 Integrated Raid Mirroring 至多只能算支持不佳。光纤通道控制器芯片组在多种速度和系统上受到支持。Apple Fibre Channel HBA 实际上就是 FC949ES 卡。此驱动还支持光纤通道卡的目标模式。可以通过 LSI Logic 固件工具设置核心所需角色来启用此支持，该工具确定卡可以承担的角色——不需要单独编译。
+这些系统还带有 Integrated Raid Mirroring 与 Integrated Raid Mirroring Enhanced，本驱动同样支持。SAS 控制器芯片也见于许多基于 AMD/Opteron 的新系统，例如 Sun 4100。注意，该控制器可同时驱动 SAS 与 SATA 磁盘，也可混用两者。这些控制器提供的 Integrated Raid Mirroring 支持至多只能算不完善。光纤通道控制器芯片组在多种速率和系统中均有支持。Apple Fibre Channel HBA 实际上就是 FC949ES 卡。本驱动还支持光纤通道卡的目标模式。启用该支持时，可通过 LSI Logic 固件工具设定核心所需的角色，该工具决定卡能承担哪些角色，无需单独编译。
 
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动为以下 Symbios/LSI Logic PCI SCSI 控制器提供支持：
 
@@ -196,7 +218,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 - 53C1010-66
 - 53C1510D
 
-[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器可以嵌入主板上，也可以位于以下附加卡之一：
+[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器可嵌入主板，也可位于下列附加卡上：
 
 - ASUS SC-200、SC-896
 - Data Technology DTC3130（所有变体）
@@ -209,9 +231,9 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 - Tekram DC390W、390U、390F、390U2B、390U2W、390U3D 和 390U3W
 - Tyan S1365
 
-对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外围设备，包括硬盘、光盘、磁带驱动器（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+所有受支持的 SCSI 控制器均完整支持 SCSI-I、SCSI-II 和 SCSI-III 外围设备，包括硬盘、光盘、磁带驱动器（含 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
-目前支持以下 CD-ROM 类型系统：
+目前支持以下类型的 CD-ROM 系统：
 
 - SCSI 接口（还包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
@@ -277,7 +299,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 - Accton EN2242 MiniPCI
 - Adico AE310TX（98715A）
 - Alfa Inc GFC2204（ASIX AX88140A）
-- Compaq Presario 7900 系列台式机上的内置仅 10Mbps 以太网（21143，非 MII）
+- Compaq Presario 7900 系列台式机上仅支持 10Mbps 的内置以太网（21143，非 MII）
 - DEC Alpha 工作站上的内置 DE500-BA（21143，非 MII）
 - Sun Netra X1 和 Sun Fire V100 上的内置 Sun DMFE 10/100 Mbps 以太网（DM9102A，MII）
 - LinkSys EtherFast 10/100 Instant GigaDrive 上的内置以太网（DM9102，MII）
@@ -373,7 +395,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 
 [rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) 驱动支持的适配器包括：
 
-- Accton“Cheetah”EN1207D（MPX 5030/5038；RealTek 8139 兼容）
+- Accton“Cheetah”EN1207D（MPX 5030/5038；RealTek 8139 克隆）
 - Allied Telesyn AT2550
 - Allied Telesyn AT2500TX
 - Belkin F5D5000
@@ -427,7 +449,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B 和 3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
-3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都带有内置的专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何驱动都不支持此调制解调器。
+3C656 系列 CardBus 卡与 3C556 系列 MiniPCI 卡均内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动及其他任何驱动都不支持该调制解调器。
 
 ### 3.3 令牌环接口
 
@@ -449,7 +471,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 
 ### 3.10 声音设备
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -495,7 +517,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 - Magic Control Technology USB-232
 - Sitecom USB-232
 
-由于 USB 扫描仪没有标准的设备类别，此驱动只能识别其 USB ID 在驱动自身表格中明确列出的设备。迄今为止支持以下设备：
+由于 USB 扫描仪没有标准设备类别，本驱动只能识别 USB ID 明确列于驱动自身表格中的设备。迄今支持以下设备：
 
 - Acer Acerscan：320U、620U、640U、640BT、1240U、C310U；
 - AGFA SnapScan：1212U、1236U、e20、e25、e26、e40、e50、e52、SnapScan Touch；
@@ -570,7 +592,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 - VAIO 软驱（包括 Y-E Data Flashbuster-U）
 - Y-E Data 软驱（720/1.44/2.88Mb）
 
-受支持的数字相机包括：
+支持的数字相机包括：
 
 - Asahi Optical（PENTAX）Optio 230 和 330
 

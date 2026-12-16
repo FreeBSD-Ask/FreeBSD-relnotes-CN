@@ -8,13 +8,13 @@
 
 **主题：** [FreeBSD-Announce] FreeBSD 6.3 发布
 
-FreeBSD 发布工程团队很高兴地宣布 FreeBSD 6.3-RELEASE 已可获取。此发行版延续了 6-STABLE 分支的开发，提供了性能和稳定性改进、许多错误修复和新功能。部分亮点如下：
+FreeBSD 发布工程团队很高兴地宣布 FreeBSD 6.3-RELEASE 现已发布。此发行版延续了 6-STABLE 分支的开发，带来了性能和稳定性改进、许多错误修复和新功能。部分亮点如下：
 
 - KDE 更新至 3.5.8，GNOME 更新至 2.20.1，Xorg 更新至 7.3
 - BIND 更新至 9.3.4
 - sendmail 更新至 8.14.2
-- [lagg(4)](https://man.freebsd.org/cgi/man.cgi?query=lagg&sektion=4&format=html) 驱动从 OpenBSD/NetBSD 移植
-- unionfs 文件系统重新实现
+- 从 OpenBSD/NetBSD 移植了 [lagg(4)](https://man.freebsd.org/cgi/man.cgi?query=lagg&sektion=4&format=html) 驱动
+- 重新实现 unionfs 文件系统
 - [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 现在支持 `upgrade` 命令
 
 有关新功能和已知问题的完整列表，请参阅在线发行说明和勘误列表，地址如下：
@@ -29,19 +29,19 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 6.3-RELEASE 已可获取。
 
 FreeBSD 安全团队计划支持 6.3-RELEASE 至 2010 年 1 月 31 日。
 
-## 献辞
+## 献词
 
 FreeBSD 6.3-RELEASE 谨献给 Jun-ichiro Hagino 博士以资纪念。他在整个互联网社区中以 itojun 之名著称，因其在 IPv6 协议上的远见卓识以及对互联网和 BSD 社区的许多其他贡献而闻名。
 
 ## 可用性
 
-FreeBSD 6.3-RELEASE 现已适用于 alpha、amd64、i386、pc98 和 sparc64 架构。它可以从可引导 ISO 镜像或通过网络安装；所需文件可通过 FTP 或 BitTorrent 下载，如下文各节所述。虽然一些较小的 FTP 镜像站点可能不包含所有架构，但它们通常都会包含较常见的架构，例如 i386 和 amd64。
+FreeBSD 6.3-RELEASE 现可用于 alpha、amd64、i386、pc98 和 sparc64 架构。它可以从可引导 ISO 镜像或通过网络安装；所需文件可通过 FTP 或 BitTorrent 下载，如下文各节所述。虽然一些较小的 FTP 镜像站点可能不包含所有架构，但它们通常都会包含较常见的架构，例如 i386 和 amd64。
 
 发行版 ISO 镜像的 MD5 和 SHA256 哈希值附在本消息末尾。
 
-发行版所提供的 ISO 镜像内容在大多数架构上发生了变化。以 i386 架构为例，有名为“bootonly”、“disc1”、“disc2”、“disc3”和“docs”的 ISO 镜像。“bootonly”镜像适合引导机器以通过 FTP 或 NFS 进行基于网络的安装。“disc1”、“disc2”和“disc3”镜像用于完整安装，其中包含一组基本软件包，安装过程中不需要访问 FTP 或 NFS 服务器。此外，“disc1”支持引导进入基于 Live CD 的文件系统和系统救援模式。“docs”镜像包含所有受支持语言的文档。大多数人会发现只需要“disc1”、“disc2”和“disc3”。如果你打算从源代码安装 Ports，而不是使用发行版中预构建的软件包，则只需要“disc1”。
+本次发行所提供的 ISO 镜像内容在大多数架构上都有所变化。以 i386 架构为例，有名为“bootonly”、“disc1”、“disc2”、“disc3”和“docs”的 ISO 镜像。“bootonly”镜像适合引导机器，以便通过 FTP 或 NFS 进行基于网络的安装。“disc1”、“disc2”和“disc3”镜像用于完整安装，其中包含一组基本软件包，安装过程中不需要访问 FTP 或 NFS 服务器。此外，“disc1”支持引导进入基于 Live CD 的文件系统和系统救援模式。“docs”镜像包含所有受支持语言的全部文档。大多数人会发现只需要“disc1”、“disc2”和“disc3”。如果你打算从源代码安装 Ports，而不是使用发行版中预构建的软件包，则只需要“disc1”。
 
-FreeBSD 6.3-RELEASE 也可以从若干供应商处购买 CD-ROM。将提供基于 FreeBSD 6.3 产品的供应商之一是：
+FreeBSD 6.3-RELEASE 也可以从若干供应商处购买 CD-ROM。提供基于 FreeBSD 6.3 产品的供应商之一是：
 
 - FreeBSD Mall, Inc. [http://www.freebsdmall.com/](http://www.freebsdmall.com/)
 
@@ -79,7 +79,7 @@ FreeBSD 6.3-RELEASE 也可以从若干供应商处购买 CD-ROM。将提供基�
 # fetch http://people.freebsd.org/~cperciva/freebsd-update-upgrade.tgz
 ```
 
-强烈建议下载并验证压缩包的数字化签名（由 FreeBSD 安全官的 PGP 密钥签名）。
+强烈建议下载并验证压缩包的数字签名（由 FreeBSD 安全官的 PGP 密钥签名）。
 
 ```sh
 # fetch http://people.freebsd.org/~cperciva/freebsd-update-upgrade.tgz.asc
@@ -129,7 +129,7 @@ FreeBSD 6.3-RELEASE 也可以从若干供应商处购买 CD-ROM。将提供基�
 
 6.3-RELEASE 的发布工程团队包括：
 
-| 姓名 | 职责 |
+| 成员 | 职责 |
 | :--- | :--- |
 | Ken Smith <kensmith@FreeBSD.org> | 发布工程，amd64、i386、sparc64 发行构建，镜像站点协调 |
 | Robert Watson <rwatson@FreeBSD.org> | 发布工程、安全 |

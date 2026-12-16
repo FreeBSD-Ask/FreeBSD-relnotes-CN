@@ -39,7 +39,7 @@ FreeBSD 6-STABLE 的源代码快照和二进制快照也包含本文档的最新
 以下安全公告与 FreeBSD 6.1-RELEASE 相关。更多信息请查阅 [http://security.FreeBSD.org/](http://security.FreeBSD.org/) 上提供的各个公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-06:15.ypserv](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:15.ypserv.asc) | 2006 年 5 月 31 日 | [ypserv(8)](https://man.freebsd.org/cgi/man.cgi?query=ypserv&sektion=8&format=html) 中失效的访问控制 |
 | [SA-06:16.smbfs](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:16.smbfs.asc) | 2006 年 5 月 31 日 | smbfs chroot 逃逸 |
 | [SA-06:17.sendmail](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:17.sendmail.asc) | 2006 年 6 月 14 日 | Sendmail 中错误的多部分消息处理 |
@@ -49,7 +49,7 @@ FreeBSD 6-STABLE 的源代码快照和二进制快照也包含本文档的最新
 | [SA-06:21.gzip](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:21.gzip.asc) | 2006 年 9 月 19 日 | [gzip(1)](https://man.freebsd.org/cgi/man.cgi?query=gzip&sektion=1&format=html) 中的多个漏洞 |
 | [SA-06:22.openssh](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:22.openssh.asc) | 2006 年 9 月 30 日 | OpenSSH 中的多个漏洞 |
 | [SA-06:23.openssl](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:23.openssl.asc) | 2006 年 9 月 28 日 | [crypto(3)](https://man.freebsd.org/cgi/man.cgi?query=crypto&sektion=3&format=html) 中的多个问题 |
-| [SA-06:25.kmem](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:25.kmem.asc) | 2006 年 12 月 6 日 | [firewire(4)](https://man.freebsd.org/cgi/man.cgi?query=firewire&sektion=4&format=html) 中的内核内存泄漏 |
+| [SA-06:25.kmem](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:25.kmem.asc) | 2006 年 12 月 6 日 | [firewire(4)](https://man.freebsd.org/cgi/man.cgi?query=firewire&sektion=4&format=html) 中的内核内存泄露 |
 | [SA-07:01.jail](http://security.FreeBSD.org/advisories/FreeBSD-SA-07:01.jail.asc) | 2007 年 1 月 11 日 | Jail rc.d 脚本特权提升 |
 
 ## 4 已知问题和解决方案

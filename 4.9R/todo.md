@@ -1,8 +1,8 @@
 # FreeBSD 4.9-RELEASE 待办事项
 
-## 未解决问题
+## 未决问题
 
-以下是 FreeBSD 4.9 需要解决的未问题列表。如果你对此列表有任何更新，请发送电子邮件至 [re@FreeBSD.org](mailto:re@FreeBSD.org)。
+以下是需要为 FreeBSD 4.9 解决的未决问题列表。如果你对此列表有任何更新，请发送电子邮件至 [re@FreeBSD.org](mailto:re@FreeBSD.org)。
 
 由于其中许多问题涉及从 -CURRENT 合并 bus_dma 驱动程序变更，[busdma](https://www.freebsd.org/projects/busdma/) 项目页面也很有用。
 
@@ -16,11 +16,11 @@
 
 | 问题 | 状态 | 负责人 | 描述 |
 | :--: | :--: | :----: | :--: |
-| if_dc 已测试/合并以在 4.x 中配合 PAE 工作 | -- | luoqi | |
+| if_dc 测试/合并完成，可在 4.x 中配合 PAE 工作 | -- | luoqi | |
 | busdma 基础设施合并 | -- | scottl | 尚不清楚是否还需要合并更多 bus_dma 基础设施变更？ |
 | if_xl | 完成 | silby | |
-| RAID 驱动程序已测试/合并以在 4.x 中配合 PAE 工作 | -- | scottl | |
-| ACPI 作为可选组件合并 | 进行中 | John Baldwin | ACPI 将作为可选组件提供，默认关闭。 |
+| RAID 驱动程序测试/合并完成，可在 4.x 中配合 PAE 工作 | -- | scottl | |
+| ACPI 作为可选组件并入 | 进行中 | John Baldwin | ACPI 将作为可选组件提供，默认关闭。 |
 
 ### 4.9-RELEASE 期望的功能
 

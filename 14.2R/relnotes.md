@@ -22,7 +22,7 @@ FreeBSD 14.2-RELEASE 的此发行版是一份正式发行版，可在 <https://w
 
 ## 从旧版 FreeBSD 升级
 
-使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。请参阅本发行版专用的升级步骤 [FreeBSD 14.2-RELEASE 升级信息](https://www.freebsd.org/releases/14.2R/installation/#upgrade-binary)，更多细节见 FreeBSD 手册的[二进制升级步骤](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。这会更新未经修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未经修改的 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机能够连接互联网。
+使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。请参阅本发行版专用的升级步骤 [FreeBSD 14.2-RELEASE 升级信息](https://www.freebsd.org/releases/14.2R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册的[二进制升级步骤](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。这会更新未经修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未经修改的 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机能够连接互联网。
 
 从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统）也是支持的，具体说明见 **/usr/src/UPDATING**。
 
@@ -48,7 +48,7 @@ FreeBSD 14.2-RELEASE 的此发行版是一份正式发行版，可在 <https://w
 | [FreeBSD-SA-24:11.ctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:11.ctl.asc) | 2024 年 9 月 4 日 | [ctl(4)](https://man.freebsd.org/cgi/man.cgi?query=ctl&sektion=4&format=html) CAM 目标层中的多个问题 |
 | [FreeBSD-SA-24:12.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:12.bhyve.asc) | 2024 年 9 月 4 日 | [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 通过 USB 控制器实现特权客户机逃逸 |
 | [FreeBSD-SA-24:13.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:13.openssl.asc) | 2024 年 9 月 4 日 | OpenSSL 中 X.509 名称检查可能的 DoS |
-| [FreeBSD-SA-24:14.umtx](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:14.umtx.asc) | 2024 年 9 月 4 日 | umtx 内核崩溃或释放后使用 |
+| [FreeBSD-SA-24:14.umtx](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:14.umtx.asc) | 2024 年 9 月 4 日 | umtx 内核 panic或释放后使用 |
 | [FreeBSD-SA-24:15.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:15.bhyve.asc) | 2024 年 9 月 19 日 | [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 通过 XHCI 仿真进行越界读取访问 |
 | [FreeBSD-SA-24:16.libnv](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:16.libnv.asc) | 2024 年 9 月 19 日 | libnv 中的整数溢出 |
 | [FreeBSD-SA-24:17.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:17.bhyve.asc) | 2024 年 10 月 29 日 | bhyve 虚拟机监控程序中的多个问题 |

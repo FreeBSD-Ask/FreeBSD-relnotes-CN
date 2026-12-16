@@ -34,7 +34,7 @@ FreeBSD 5-STABLE 的源代码和二进制快照也包含本文档的最新副本
 
 ## 2 安全公告
 
-（2004 年 12 月 1 日）修复了 [procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html) 中的一个 bug，该 bug 可能使恶意的本地用户造成系统恐慌，从而发起本地拒绝服务攻击，或读取部分内核内存。更多信息请参阅安全公告 [FreeBSD-SA-04:17](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:17.procfs.asc)。
+（2004 年 12 月 1 日）修复了 [procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html) 中的一个 bug，该 bug 可能使恶意的本地用户造成内核 panic，从而发起本地拒绝服务攻击，或读取部分内核内存。更多信息请参阅安全公告 [FreeBSD-SA-04:17](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:17.procfs.asc)。
 
 （2004 年 11 月 18 日）修复了 [fetch(1)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=1&format=html) 实用程序中的一个 bug，该 bug 允许恶意的 HTTP 服务器覆盖客户端内存的任意部分。更多信息请参阅安全公告 [FreeBSD-SA-04:16](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:16.fetch.asc)。
 
@@ -72,7 +72,7 @@ debug.mpsafenet=0
 
 更具体地说，[pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中的 `group` 和 `user` 过滤参数，以及 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 中的 `gid`、`jail` 和 `uid` 规则选项会受影响。如果 `debug.mpsafenet` 设置为 `1`，由于与套接字层的锁顺序反转，系统在评估规则时可能挂起。更多细节可在 [ipfw(8)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=8&format=html) 和 [pf.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=pf.conf&sektion=5&format=html) 手册页中找到。
 
-（2004 年 10 月 31 日，2004 年 11 月 12 日更新）[vinum(4)](https://man.freebsd.org/cgi/man.cgi?query=vinum&sektion=4&format=html) 子系统在 5.3 上可以工作，但可能在引导时导致系统恐慌。作为变通方法，你可以将 `vinum_load="YES"` 添加到 **/boot/loader.conf**。
+（2004 年 10 月 31 日，2004 年 11 月 12 日更新）[vinum(4)](https://man.freebsd.org/cgi/man.cgi?query=vinum&sektion=4&format=html) 子系统在 5.3 上可以工作，但可能在引导时导致内核 panic。作为变通方法，你可以将 `vinum_load="YES"` 添加到 **/boot/loader.conf**。
 
 作为替代方案，你也可以使用新的基于 [geom(4)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=4&format=html) 的 [vinum(4)](https://man.freebsd.org/cgi/man.cgi?query=vinum&sektion=4&format=html) 子系统。要在引导时激活能感知 [geom(4)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=4&format=html) 的 vinum，请将 `geom_vinum_load="YES"` 添加到 **/boot/loader.conf**，并移除 **/etc/rc.conf** 中的 `start_vinum="YES"`（如果存在）。
 

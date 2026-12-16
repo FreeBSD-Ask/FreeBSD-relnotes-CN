@@ -4,6 +4,14 @@
 
 本文档简要介绍 FreeBSD 15.1-RELEASE。内容包括如何获取 FreeBSD、联系 FreeBSD 项目的各种途径，以及其他信息来源的指引。
 
+## 目录
+
+* [引言](#引言)
+* [获取 FreeBSD](#获取-freebsd)
+* [联系 FreeBSD 项目](#联系-freebsd-项目)
+* [延伸阅读](#延伸阅读)
+* [致谢](#致谢)
+
 ## 引言
 
 本发行版是 FreeBSD 15.1-RELEASE，即 15-STABLE 分支上的最新版本。
@@ -16,7 +24,7 @@ FreeBSD 兼容多种外设和配置，可用于软件开发、游戏、互联网
 
 本版本 FreeBSD 包含运行此类系统所需的全部内容，包括内核和基本系统中所有实用程序的完整源代码。安装源代码发行版后，可通过一条命令从零开始重新编译整个系统，非常适合学生、研究人员或希望了解系统运作原理的用户。
 
-FreeBSD 还提供大量第三方移植软件（Ports），便于获取和安装各类经典 UNIX 实用程序。每个 Port 由一组脚本组成，通过一条命令即可获取、配置、编译并安装软件。超过 30,000 个 Port，涵盖编辑器、编程语言、图形应用等，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业 UNIX 版本所提供的内容。多数 Port 还提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 实用程序快速安装。
+FreeBSD 还提供大量第三方移植软件（Ports），便于获取和安装各类经典 UNIX 实用程序。每个 Port 由一组脚本组成，通过一条命令即可获取、配置、编译并安装软件。超过 37,000 个 Port，涵盖编辑器、编程语言、图形应用等，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业 UNIX 版本所提供的内容。多数 Port 还提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 实用程序快速安装。
 
 ## 目标受众
 

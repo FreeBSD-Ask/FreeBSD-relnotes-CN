@@ -8,9 +8,9 @@ FreeBSD 9.3-RELEASE 的发行说明概述了 9.3-STABLE 开发线上对 FreeBSD 
 
 目录
 
-- 引言
-- 新增内容
-- 从以前版本的 FreeBSD 升级
+- [引言](#引言)
+- [新增内容](#新增内容)
+- [从以前版本的 FreeBSD 升级](#从以前版本的-freebsd-升级)
 
 ## 引言
 
@@ -31,7 +31,7 @@ FreeBSD 9.3-RELEASE 的发行说明概述了 9.3-STABLE 开发线上对 FreeBSD 
 以下安全公告中描述的问题已修复。更多信息，请查阅可从 <http://security.FreeBSD.org/> 获取的各个公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [FreeBSD-SA-14:01.bsnmpd](http://security.freebsd.org/advisories/FreeBSD-SA-14:01.bsnmpd.asc) | 2014 年 1 月 14 日 | 修复 [bsnmpd(1)](https://man.freebsd.org/cgi/man.cgi?query=bsnmpd&sektion=1&format=html) 远程拒绝服务漏洞 |
 | [FreeBSD-SA-14:02.ntpd](http://security.freebsd.org/advisories/FreeBSD-SA-14:02.ntpd.asc) | 2014 年 1 月 14 日 | 默认禁用 [ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 中的“monitor”功能 |
 | [FreeBSD-SA-14:04.bind](http://security.freebsd.org/advisories/FreeBSD-SA-14:04.bind.asc) | 2014 年 1 月 14 日 | 远程拒绝服务漏洞 |
@@ -39,11 +39,11 @@ FreeBSD 9.3-RELEASE 的发行说明概述了 9.3-STABLE 开发线上对 FreeBSD 
 | [FreeBSD-SA-14:06.openssl](http://security.freebsd.org/advisories/FreeBSD-SA-14:06.openssl.asc) | 2014 年 4 月 8 日 | ECDSA 侧信道泄露 |
 | [FreeBSD-SA-14:08.tcp](http://security.freebsd.org/advisories/FreeBSD-SA-14:08.tcp.asc) | 2014 年 4 月 30 日 | TCP 重组漏洞 |
 | [FreeBSD-SA-14:11.sendmail](http://security.freebsd.org/advisories/FreeBSD-SA-14:11.sendmail.asc) | 2014 年 5 月 26 日 | Sendmail 对 close-on-exec 标志处理不当 |
-| [FreeBSD-SA-14:12.ktrace](http://security.freebsd.org/advisories/FreeBSD-SA-14:12.ktrace.asc) | 2014 年 6 月 3 日 | [ktrace(1)](https://man.freebsd.org/cgi/man.cgi?query=ktrace&sektion=1&format=html) 内核内存泄漏 |
+| [FreeBSD-SA-14:12.ktrace](http://security.freebsd.org/advisories/FreeBSD-SA-14:12.ktrace.asc) | 2014 年 6 月 3 日 | [ktrace(1)](https://man.freebsd.org/cgi/man.cgi?query=ktrace&sektion=1&format=html) 内核内存泄露 |
 | [FreeBSD-SA-14:13.pam](http://security.freebsd.org/advisories/FreeBSD-SA-14:13.pam.asc) | 2014 年 6 月 3 日 | PAM 策略解析器中的错误处理不当 |
 | [FreeBSD-SA-14:14.openssl](http://security.freebsd.org/advisories/FreeBSD-SA-14:14.openssl.asc) | 2014 年 6 月 5 日 | 多个漏洞 |
 | [FreeBSD-SA-14:16.file](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:16.file.asc) | 2014 年 6 月 24 日 | 多个漏洞 |
-| [FreeBSD-SA-14:17.kmem](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:17.kmem.asc) | 2014 年 7 月 8 日 | 控制消息和 SCTP 通知中的内核内存泄漏 |
+| [FreeBSD-SA-14:17.kmem](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:17.kmem.asc) | 2014 年 7 月 8 日 | 控制消息和 SCTP 通知中的内核内存泄露 |
 
 ## 内核更改
 
@@ -183,7 +183,7 @@ FreeBSD 9.3-RELEASE 的发行说明概述了 9.3-STABLE 开发线上对 FreeBSD 
 
 将 `nmbcluster` 的值设置为其当前值时，现在会被忽略，而不是报错失败。[r258183](http://svn.freebsd.org/viewvc/base?view=revision&revision=258183)
 
-**/var/cache** 目录现在以 `0755` 模式创建，而不是 `0750` 模式，因为许多第三方应用程序会使用该目录，这使得放弃组权限变得不可能。[r258763](http://svn.freebsd.org/viewvc/base?view=revision&revision=258763)
+**/var/cache** 目录现在以 `0755` 模式创建，而不是 `0750` 模式，因为许多第三方应用程序会使用该目录，从而无法放弃组权限。[r258763](http://svn.freebsd.org/viewvc/base?view=revision&revision=258763)
 
 [uname(1)](https://man.freebsd.org/cgi/man.cgi?query=uname&sektion=1&format=html) 工具已更新，新增 `-U` 和 `-K` 选项，分别打印正在运行的用户态和内核的 `__FreeBSD_version`。[r258818](http://svn.freebsd.org/viewvc/base?view=revision&revision=258818)
 
@@ -259,13 +259,13 @@ Blowfish [crypt(3)](https://man.freebsd.org/cgi/man.cgi?query=crypt&sektion=3&fo
 
 默认的 [newsyslog.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=newsyslog.conf&sektion=5&format=html) 现在默认包含 **/etc/newsyslog.conf.d/** 和 **/usr/local/etc/newsyslog.conf.d/** 目录中的文件，供 [newsyslog(8)](https://man.freebsd.org/cgi/man.cgi?query=newsyslog&sektion=8&format=html) 使用。[r267114](http://svn.freebsd.org/viewvc/base?view=revision&revision=267114)
 
-**/etc/ttys** 新增了标志“onifconsole”。如果设备是活动的内核控制台，这允许系统通过串行控制台提供登录提示，否则等同于 `off`。[r267243](http://svn.freebsd.org/viewvc/base?view=revision&revision=267243)
+**/etc/ttys** 新增了标志 `onifconsole`。如果设备是活动的内核控制台，这允许系统通过串行控制台提供登录提示，否则等同于 `off`。[r267243](http://svn.freebsd.org/viewvc/base?view=revision&revision=267243)
 
 [arc4random(3)](https://man.freebsd.org/cgi/man.cgi?query=arc4random&sektion=3&format=html) 库已更新，与 FreeBSD-CURRENT 中的版本一致。[r267379](http://svn.freebsd.org/viewvc/base?view=revision&revision=267379)
 
 [pmcstat(8)](https://man.freebsd.org/cgi/man.cgi?query=pmcstat&sektion=8&format=html) 工具已更新，新增 `-l` 选项，可在指定的秒数后结束事件收集。[r267411](http://svn.freebsd.org/viewvc/base?view=revision&revision=267411)
 
-FreeBSD 项目已从 GNATS 缺陷跟踪系统迁移到 Bugzilla。用于提交问题报告的 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 工具已被替换为一个存根 shell 脚本，该脚本指示使用 Bugzilla Web 界面。[r267911](http://svn.freebsd.org/viewvc/base?view=revision&revision=267911)
+FreeBSD 项目已从 GNATS 缺陷跟踪系统迁移到 Bugzilla。用于提交问题报告的 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 工具已被替换为一个占位 shell 脚本，该脚本指示使用 Bugzilla Web 界面。[r267911](http://svn.freebsd.org/viewvc/base?view=revision&revision=267911)
 
 ## [periodic(8)](https://man.freebsd.org/cgi/man.cgi?query=periodic&sektion=8&format=html) 脚本
 
@@ -325,9 +325,11 @@ OpenSSL 已更新至 0.9.8za 版。[r267285](http://svn.freebsd.org/viewvc/base?
 
 从以前版本进行的基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）可按照 **/usr/src/UPDATING** 中的说明进行。
 
-更具体的升级说明，请参阅 [FreeBSD 9.3-RELEASE 安装说明](https://www.freebsd.org/releases/9.3R/installation/)。
+更具体的升级说明，请参阅 [FreeBSD 9.3-RELEASE 安装说明](installation.md)。
 
-> **重要**：只有在备份**所有**数据和配置文件之后，才应尝试升级 FreeBSD。
+> **重要**：
+>
+> 只有在备份 **所有** 数据和配置文件之后，才应尝试升级 FreeBSD。
 
 ## 用户可见的不兼容性
 

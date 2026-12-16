@@ -11,8 +11,11 @@
 ### 64 位 x86（amd64）架构支持
 
 FreeBSD 支持 AMD64（“Hammer”）和 Intel EM64T 架构。
+
 AMD64（也称为 x86-64）是完全支持的一级（Tier 1）架构。
+
 AMD64 支持所有现代 x86 处理器。
+
 本发行版包含多项优化和增强，以充分发挥基于 FreeBSD/amd64 系统的全部能力，在各类工作负载下提供更佳性能。
 
 ### i386 架构支持
@@ -2585,11 +2588,11 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 > **注意**
 >
-> [amd64, i386] USB 以太网适配器见[以太网接口](#以太网接口)一节。
+> [amd64, i386] USB 以太网适配器见[以太网接口](https://www.freebsd.org/releases/14.1R/hardware.html#ethernet)一节。
 
 > **注意**
 >
-> [amd64, i386] USB 蓝牙适配器见[蓝牙](#蓝牙)一节。
+> [amd64, i386] USB 蓝牙适配器见[蓝牙](https://www.freebsd.org/releases/14.1R/hardware.html#bluetooth)一节。
 
 [atp(4)](https://man.freebsd.org/cgi/man.cgi?query=atp&sektion=4&format=html) 驱动为以下产品 ID 提供支持：
 

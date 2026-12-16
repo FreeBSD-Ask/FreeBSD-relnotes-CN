@@ -2,182 +2,145 @@
 
 **发行说明**
 
-**FreeBSD 2.1.5 RELEASE**
+**FreeBSD 2.1.5 发行版**
 
-## 0. 此版本是什么？
+## 0. 此次发布的是什么版本？
 
-FreeBSD 2.1.5R 是继 2.1R 之后的版本，主要专注于修复漏洞、解决安全问题并进行保守的功能增强。如需了解最前沿开发的信息，请访问：[FreeBSD Handbook: Current](http://www.FreeBSD.org/handbook/current.html)。
+FreeBSD 2.1.5R 是 2.1R 的后续版本，主要着眼于修复缺陷、封堵安全漏洞以及进行保守的增强。有关前沿开发的更多信息，请参见 <http://www.FreeBSD.org/handbook/current.html>。
 
-## 1. 自 2.1.0-RELEASE 以来有哪些更新？
+## 1. 自 2.1.0-RELEASE 以来的新变化？
 
-自上个主要版本发布以来，FreeBSD 进行了许多变更。为了方便标识具体变更，我们将它们分为以下主要类别：
+自 FreeBSD 上一次主要发行版以来，变化相当多。为便于识别具体改动，我们将其分为几个主要类别：
 
-### 驱动程序更新
+### 设备驱动程序
 
 - 支持 Adaptec AIC7850 板载 SCSI 适配器。
-- 支持 Specialix SI 和 XIO 串口卡。
-- 支持 Stallion EasyIO、EasyConnection 8/32 和 EasyConnection 8/64，以及旧款 Onboard 和 Brumby 串口卡。
+- 支持 Specialix SI 与 XIO 串行卡。
+- 支持 Stallion EasyIO、EasyConnection 8/32 与 EasyConnection 8/64，以及较早的 Onboard 与 Brumby 串行卡。
 - 支持 Intel EtherExpress Pro/100B PCI 以太网卡。
-- 新增真正的 PCI Buslogic 支持（新驱动和探测顺序）。
-- 支持 ARNET（现为 Digiboard）Sync 570i 高速串口卡。
-- 改进对 Matrox Meteor 帧采集卡的支持。
+- 对 Buslogic 的真正 PCI 支持（新驱动程序与探测顺序）。
+- 支持 ARNET（现为 Digiboard）Sync 570i 高速串行卡。
+- 更好地支持 Matrox Meteor 图像采集卡。
 - 支持 Connectix Quickcam（并口摄像头）。
-- 新增 Worm 驱动程序：现在可以使用 Plasmon 或 HP 4080i CDR 驱动器刻录 CD-ROM（参考 **wormcontrol(1)**）。
-  > **注意**：如果你的驱动器探测为 CD 而非 WORM，则可能需要从当前版本（`-current`）获取额外补丁以使其正常工作。由于这些改动涉及 SCSI 子系统的较大变更（虽然不是负面改动，但风险较高），我们决定默认不引入。
+- Worm 驱动程序——现在可以使用 Plasmon 或 HP 4080i CDR 驱动器刻录 CDROM（参见 **wormcontrol(1)**）。注意：如果你的驱动器探测为 CD 而不是 WORM，可能还需要从 -current 引入一些额外补丁才能正常工作。我们决定默认不引入这些改动，因为它们对 SCSI 子系统做了太多更改（未必是坏改动，但风险更大）。
 
-### 内核功能更新
+### 内核特性
 
-- 增强虚拟内存 (VM) 系统，并修复了多个漏洞。
-- 新增磁盘级联驱动程序，用于简单的 RAID 应用。请参阅 **ccd(4)** 手册页了解更多信息。
-- 改进 PCI 总线探测顺序（优先于 ISA），并支持各种 PCI 桥接器。
-- Linux 仿真功能的改进：现在可以运行 Linux 版本的 Netscape（支持 JAVA）以及其他多款 Linux 工具。
+- 虚拟内存系统有多项增强，并修复了相当多的缺陷。
+- 面向简单 RAID 应用的串联磁盘驱动程序。详情请参见 **ccd(4)** 手册页。
+- 真正的 PCI 总线探测（先于 ISA），以及对多种 PCI 桥的支持。
+- Linux 仿真现已足够完善，可以运行 Linux 版 Netscape，并支持 JAVA（以及若干其他 Linux 工具）。
 
-### 用户空间程序更新
+### 用户空间代码更新
 
-- 系统安装工具经过重新设计，菜单行为略有调整，修复了多个漏洞。希望此版本对新用户来说比之前的版本更加直观（当然，欢迎反馈），同时在安装后场景中更具实用性（我知道我总是这么说 :-)）。
-- 对 NIS（网络信息服务）代码进行了多项改进。
-- 默认系统中移除了 `ncftp`，取而代之的是一个库 **/usr/src/lib/libftpio** 和一个更强大的工具程序 `fetch`（路径：**/usr/src/usr.bin/fetch**）。
-  - 如果仍希望使用 `ncftp`，可以从 Ports 中找到它（路径：**/usr/ports/net/ncftp**）。
-  - 相比之下，`fetch` 的功能更强，可以从 FTP 和 HTTP 服务器抓取文件（支持 URL `ftp://...` 和 `http://...`）。详见其手册页。
+- 系统安装工具经过大幅改造，菜单行为略有不同，并修复了若干缺陷。我们希望这次安装对新用户来说比以往更直观（当然欢迎反馈），在安装后的使用场景中也更有用（我知道，我总这么说 :-)。
+- NIS 代码有多项改进。
+- `ncftp` 程序不再是默认系统的一部分，它已被一个库（**/usr/src/lib/libftpio**）和一个使用该库的更强大的程序 `fetch`（**/usr/src/usr.bin/fetch**）取代。如果你仍想使用 `ncftp`，可以在 Ports 中找到它（位于 **/usr/ports/net/ncftp**），不过 `fetch` 的能力略强一些，因为它既能从 FTP 服务器获取文件，也能从 HTTP 服务器获取文件（`ftp://...` 或 `http://...` URL）。详情请参见手册页。
 
 ## 2. 技术概述
 
-FreeBSD 是一款可免费获取的、基于 4.4 BSD Lite 的完整源码发行版，适用于 Intel i386/i486/Pentium（或兼容）PC 平台。它主要基于加州大学伯克利分校 CSRG 小组的软件，并结合了一些来自 NetBSD、386BSD 和自由软件基金会的增强功能。
+FreeBSD 是一个可自由获取、提供完整源码、基于 4.4 BSD Lite 的发行版，适用于基于 Intel i386/i486/Pentium（或兼容型号）的 PC。它主要基于加州大学伯克利分校 CSRG 小组的软件，并融合了来自 NetBSD、386BSD 和自由软件基金会的一些增强。
 
-自一年多前发布 FreeBSD 2.0 以来，FreeBSD 的性能、功能集和稳定性均得到了显著提升。其中最大的变化是改进了虚拟内存 (VM) 系统，引入了合并的 VM/文件缓冲区缓存，不仅提高了性能，还减少了内存占用，使得 5MB 的配置成为更为可接受的最低要求。
+自从一年多前发布 FreeBSD 2.0 以来，FreeBSD 的性能、功能集和稳定性都有了显著提升。最大的变化是重构的虚拟内存系统，它把虚拟内存与文件缓冲区缓存合并，不仅提高了性能，还减小了 FreeBSD 的内存占用，使 5MB 配置成为更可接受的最低要求。其他增强包括完整的 NIS 客户端与服务器支持、事务式 TCP 支持、按需拨号 PPP、改进的 SCSI 子系统、早期 ISDN 支持、对 FDDI 和快速以太网（100Mbit）适配器的支持、对 Adaptec 2940（宽型与窄型）和 3940 SCSI 适配器的改进支持，以及数百项缺陷修复。
 
-其他增强功能包括：
+我们认真对待许多用户的意见和建议，并努力提供一个我们希望更合理、更易懂的安装过程。对这个（不断演进的）过程，我们尤其欢迎你的反馈！
 
-- 完整的 NIS 客户端和服务器支持。
-- 事务 TCP 支持。
-- 按需拨号 PPP 功能。
-- 改进的 SCSI 子系统。
-- 初步的 ISDN 支持。
-- 支持 FDDI 和快速以太网 (100Mbit) 适配器。
-- 更好的 Adaptec 2940（WIDE 和窄版）以及 3940 SCSI 适配器支持。
-- 数百个漏洞修复。
+除基本发行版外，FreeBSD 还提供了一套新的移植软件集，包含 450 多个常用程序。Port 列表涵盖 HTTP（WWW）服务器、游戏、编程语言、编辑器，以及几乎介于其间的各类软件。整个 Ports 仅需 10MB 存储空间，所有 Port 都以相对于原始源码的“增量”形式表达。这使我们更新 Port 容易得多，也大大降低了 Ports 对磁盘空间的需求。要编译某个 Port，你只需进入想安装的程序目录，输入 `make`，剩下的交给系统完成。你构建的每个 Port 的完整原始发行版都会从 CDROM 或本地 FTP 站点动态获取，因此你只需要足够的磁盘空间来构建想要的 Port。每个 Port 还（几乎都）提供预编译的“软件包”，可用一条简单命令（`pkg_add`）安装。另请参见配置菜单中新增的 Packages 选项，它是访问软件包集合的特别便捷的界面。
 
-我们吸收了许多用户的反馈，努力提供更加合理且易于理解的安装流程。对于这个（不断发展的）过程，我们尤其欢迎你的反馈！
+在安装和使用 FreeBSD 的过程中，你还可以在 **/usr/share/doc** 目录中找到许多可能有帮助的附加文档。你可以用任何支持 HTML 的浏览器查看这些手册：
 
-### 软件移植集
+- 阅读手册：`<browser> file:/usr/share/doc/handbook/handbook.html`
+- 阅读常见问题解答：`<browser> file:/usr/share/doc/FAQ/freebsd-faq.html`
 
-除了基本系统，FreeBSD 还提供了一款新的移植软件集，包含了 450 多款常用程序。这些移植软件涉及从 HTTP（WWW）服务器到游戏、编程语言、编辑器等几乎所有内容。
+你也可以访问 <http://www.FreeBSD.org> 上的主副本（也是更新最频繁的副本）。
 
-- **轻量存储需求**：整个移植集仅需 10MB 存储空间，所有移植软件都以源码“差异”的形式存在。这种形式既便于更新，又极大地降低了磁盘存储需求。
-- **简单安装**：只需进入你想安装的程序目录，运行 `make`，系统会自动完成余下的工作。
-- **动态源码获取**：在编译移植软件时，原始分发文件会动态从 CD-ROM 或本地 FTP 站点获取，因此你只需为所需的移植软件预留构建所需的磁盘空间。
-- **预编译软件包支持**：几乎每个移植软件都提供了预编译的“软件包”，只需运行命令 `pkg_add` 即可安装。此外，配置菜单中的“软件包”选项为软件包提供了便捷的界面。
+FreeBSD 的出口版本不包含会妨碍其出口到美国境外的 DES 代码。核心发行版中有一个附加软件包，其中包含通常使用 DES 的程序和库。对于非美国用户，FreeBSD 还提供了一份可自由出口（从美国境外）的 DES 发行版，位于 `ftp://ftp.internat.FreeBSD.org/pub/FreeBSD`。
 
-### 文档资源
-
-在安装和使用 FreeBSD 的过程中，你可能会发现以下文档资源很有帮助，这些文档位于 **/usr/share/doc** 目录下。你可以使用任意支持 HTML 的浏览器查看：
-
-- 阅读手册：`<浏览器> file:/usr/share/doc/handbook/handbook.html`
-
-- 阅读常见问题解答 (FAQ)：`<浏览器> file:/usr/share/doc/FAQ/freebsd-faq.html`
-
-你还可以访问最新更新的文档资源：[FreeBSD 官方网站](http://www.FreeBSD.org)。
-
-### 出口版说明
-
-FreeBSD 的出口版不包含任何 DES 代码，因此不受出口限制。核心发行版有一个附加软件包，提供了通常使用 DES 的程序和库。此外，对于非美国用户，还提供了一个在法律上可自由出口的 DES 分发包，下载地址为：[ftp://ftp.internat.FreeBSD.org/pub/FreeBSD](ftp://ftp.internat.FreeBSD.org/pub/FreeBSD)。
-
-如果你只需 FreeBSD 提供的密码安全性，并且无需从其他主机（如 Sun、DEC 机器等）复制加密密码到 FreeBSD，那么 FreeBSD 基于 MD5 的安全机制可能完全满足你的需求。我们相信，默认的安全模型不仅可以媲美 DES，而且无需处理复杂的出口问题。
-
-此外，此版本还支持混合密码文件——即同时接受 DES 和 MD5 密码，这使得从一种密码加密机制向另一种过渡更加轻松。如果你在美国以外（或在美国境内），不妨试试看！
+如果你只需要 FreeBSD 的密码安全功能，并且不需要把加密密码从不同主机（Sun、DEC 机器等）复制到 FreeBSD 的密码条目中，那么 FreeBSD 基于 MD5 的安全机制可能就完全够用！我们认为，我们的默认安全模型毫不逊色于 DES，而且没有那些棘手的出口问题需要处理。如果你身处美国境外（甚至境内），不妨一试！此快照还支持混合密码文件——DES 或 MD5 密码都会被接受，从而更容易从一种方案过渡到另一种。
 
 ## 3. 支持的配置
 
-FreeBSD 目前可运行在各种基于 ISA、VLB、EISA 和 PCI 总线的 PC 上，涉及从 386sx 到 Pentium Pro 级别的机器（不推荐使用 386sx）。它支持通用的 IDE 或 ESDI 硬盘配置，以及多种 SCSI 控制器、网络和串口卡。
+FreeBSD 目前可运行在种类繁多的基于 ISA、VLB、EISA 和 PCI 总线的 PC 上，从 386sx 到 Pentium Pro 级机器均可（不过不推荐 386sx）。同时还支持通用 IDE 或 ESDI 驱动器配置、各种 SCSI 控制器、网卡和串行卡。
 
-以下是 FreeBSD 当前已知支持的磁盘控制器和以太网卡列表。其他配置也可能正常工作，但尚未收到相关确认信息。
+下面列出目前已知可与 FreeBSD 配合工作的所有磁盘控制器和以太网卡。其他配置也可能可用，只是我们尚未收到相关确认。
 
 ### 3.1. 磁盘控制器
 
-- **MFM/RLL 和 IDE/ESDI 控制器**
-  - WD1003（任何通用 MFM/RLL）
-  - WD1007（任何通用 IDE/ESDI）
-  - IDE
-  - ATA
+- WD1003（任何通用 MFM/RLL）
+- WD1007（任何通用 IDE/ESDI）
+- IDE
+- ATA
+- Adaptec 152x 系列 ISA SCSI 控制器
+- Adaptec 154x 系列 ISA SCSI 控制器
+- Adaptec 174x 系列 EISA SCSI 控制器（标准模式与增强模式）
+- Adaptec 274X/284X/2940/3940（窄型/宽型/双通道）系列 ISA/EISA/PCI SCSI 控制器
+- 基于 Adaptec AIC-6260 和 AIC-6360 的板卡，其中包括 Adaptec AIC7850 板载 SCSI 控制器
+- AHA-152x 和 SoundBlaster SCSI 卡
 
-- **Adaptec 系列 SCSI 控制器**
-  - Adaptec 152x 系列 ISA SCSI 控制器
-  - Adaptec 154x 系列 ISA SCSI 控制器
-  - Adaptec 174x 系列 EISA SCSI 控制器（标准和增强模式）
-  - Adaptec 274X/284X/2940/3940（窄版/宽版/双通道）系列 ISA/EISA/PCI SCSI 控制器
-  - Adaptec AIC-6260 和 AIC-6360 系列板卡，包括 Adaptec AIC7850 板载 SCSI 控制器、AHA-152x 和 SoundBlaster SCSI 卡
-    **注意**：由于 SoundBlaster 卡没有板载 BIOS，因此无法从中启动（这是将启动设备映射到系统 BIOS I/O 向量所必需的）。然而，这些卡完全适用于外部磁带机、CD-ROM 等设备。其他没有启动 ROM 的 AIC-6x60 系列卡也是如此。如果某些系统/主板带有启动 ROM（通常会在开机或重启时显示消息），则可以从这些卡启动，请参阅系统/主板文档以获取更多详细信息。
+**注意：** 你不能从 SoundBlaster 卡启动，因为它们没有板载 BIOS，而将启动设备映射到系统 BIOS I/O 向量正需要这种 BIOS。不过，它们完全可用于外置磁带机、CDROM 等设备。任何其他没有启动 ROM 的基于 AIC-6x60 的卡也是如此。有些系统确实配有启动 ROM，通常在系统首次开机或复位时会以某种信息提示，在这种情况下，你也*可以*从这些卡启动。更多细节请查阅你的系统或主板文档。
 
-- **Buslogic 系列 SCSI 控制器**
-  [注：Buslogic 曾用名为“Bustec”]
-  - Buslogic 545S & 545c
-  - Buslogic 445S/445c VLB SCSI 控制器
-  - Buslogic 742A、747S、747c EISA SCSI 控制器
-  - Buslogic 946c PCI SCSI 控制器
-  - Buslogic 956c PCI SCSI 控制器
+[请注意，Buslogic 以前称为“Bustec”]
 
-- **其他支持的控制器**
-  - NCR 53C810 和 53C825 PCI SCSI 控制器
-  - NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器
-  - DTC 3290 EISA SCSI 控制器（1542 模拟模式）
-  - UltraStor 14F、24F 和 34F SCSI 控制器
-  - Seagate ST01/02 SCSI 控制器
-  - Future Domain 8xx/950 系列 SCSI 控制器
-  - WD7000 SCSI 控制器
+- Buslogic 545S 与 545c
+- Buslogic 445S/445c VLB SCSI 控制器
+- Buslogic 742A、747S、747c EISA SCSI 控制器
+- Buslogic 946c PCI SCSI 控制器
+- Buslogic 956c PCI SCSI 控制器
+- NCR 53C810 和 53C825 PCI SCSI 控制器
+- NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器
+- 处于 1542 仿真模式的 DTC 3290 EISA SCSI 控制器
+- UltraStor 14F、24F 和 34F SCSI 控制器
+- Seagate ST01/02 SCSI 控制器
+- Future Domain 8xx/950 系列 SCSI 控制器
+- WD7000 SCSI 控制器
 
-对于所有支持的 SCSI 控制器，FreeBSD 提供对 SCSI-I 和 SCSI-II 外设的完全支持，包括磁盘、磁带机（包括 DAT）和 CD-ROM 驱动器。
+对于所有受支持的 SCSI 控制器，我们为 SCSI-I 与 SCSI-II 外设提供完整支持，包括磁盘、磁带机（含 DAT）和 CD-ROM 驱动器。
 
-- **支持的 CD-ROM 系统**
-  - (cd) SCSI 接口（包括 ProAudio Spectrum 和 SoundBlaster SCSI）
-  - (mcd) Mitsumi 专有接口（所有型号）
-  - (matcd) Matsushita/Panasonic（Creative SoundBlaster）专有接口（562/563 型号）
-  - (scd) Sony 专有接口（所有型号）
-  - (wcd) ATAPI IDE 接口（实验性，仍处于 ALPHA 质量阶段）
+目前支持以下类型的 CD-ROM 系统：
+
+- (cd)    SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）
+- (mcd)   Mitsumi 专有接口（所有型号）
+- (matcd) Matsushita/Panasonic（Creative SoundBlaster）专有接口（562/563 型号）
+- (scd)   Sony 专有接口（所有型号）
+- (wcd)   ATAPI IDE 接口（实验性，应视为 ALPHA 品质！）
 
 ### 3.2. 以太网卡
 
 - Allied-Telesis AT1700 和 RE2000 卡
-- SMC Elite 16 WD8013 以太网接口，以及大多数基于 WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 的克隆型号
-  - SMC Elite Ultra 同样支持
+- SMC Elite 16 WD8013 以太网接口，以及大多数其他基于 WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 的兼容卡。也支持 SMC Elite Ultra。
+- DEC EtherWORKS III 网卡（DE203、DE204 和 DE205）
+- DEC EtherWORKS II 网卡（DE200、DE201、DE202 和 DE422）
+- 基于 DEC DC21040、DC21041 或 DC21140 的网卡（SMC???? DE???）
+- DEC FDDI（DEFPA/DEFEA）网卡
+- Fujitsu MB86960A/MB86965A
+- Intel EtherExpress（因驱动程序不稳定，不推荐）
+- Intel EtherExpress Pro/100B PCI 快速以太网
+- Isolan AT 4141-0（16 位）
+- Isolink 4110（8 位）
+- Novell NE1000、NE2000 和 NE2100 以太网接口
+- 3Com 3C501 卡
+- 3Com 3C503 Etherlink II
+- 3Com 3c505 Etherlink/+
+- 3Com 3C507 Etherlink 16/TP
+- 3Com 3C509、3C579、3C589（PCMCIA）Etherlink III
+- 东芝以太网卡
 
-- **DEC 系列**
-  - DEC EtherWORKS III 网卡（DE203、DE204 和 DE205）
-  - DEC EtherWORKS II 网卡（DE200、DE201、DE202 和 DE422）
-  - 基于 DEC DC21040、DC21041 或 DC21140 的网卡（SMC???? DE???）
-  - DEC FDDI（DEFPA/DEFEA）网卡
+IBM 和 National Semiconductor 的 PCMCIA 以太网卡也受支持。
 
-- Fujitsu MB86960A/MB86965A 网卡
-
-- **Intel 系列**
-  - Intel EtherExpress（不推荐，因驱动程序不稳定）
-  - Intel EtherExpress Pro/100B PCI 快速以太网
-
-- **其他支持的网卡**
-  - Isolan AT 4141-0（16 位）
-  - Isolink 4110（8 位）
-  - Novell NE1000、NE2000 和 NE2100 以太网接口
-  - 3Com 3C501 卡
-  - 3Com 3C503 Etherlink II
-  - 3Com 3c505 Etherlink/+
-  - 3Com 3C507 Etherlink 16/TP
-  - 3Com 3C509、3C579 和 3C589（PCMCIA）Etherlink III
-  - Toshiba 以太网卡
-  - IBM 和 National Semiconductor 的 PCMCIA 以太网卡
-
-**注意**：目前尚不支持任何令牌环网卡，期待有人为此贡献驱动程序！有谁愿意吗？
+请注意，目前不支持任何令牌环网卡，因为我们仍在等待有人捐赠其中一种的驱动程序。有人愿意吗？
 
 ### 3.3. 其他设备
 
-- AST 4 端口串口卡（使用共享 IRQ）。
-- ARNET 8 端口串口卡（使用共享 IRQ）。
-- ARNET（现为 Digiboard）Sync 570/i 高速串口卡。
-- BOCA ATIO66 6 端口串口卡（使用共享 IRQ）。
-- Cyclades Cyclom-y 串口板。
-- STB 4 端口卡（使用共享 IRQ）。
-- SDL Communications Riscom/8 串口板。
-- Adlib、SoundBlaster、SoundBlaster Pro、ProAudioSpectrum、Gravis UltraSound 和 Roland MPU-401 声卡。
+- 使用共享 IRQ 的 AST 4 端口串行卡
+- 使用共享 IRQ 的 ARNET 8 端口串行卡
+- ARNET（现为 Digiboard）Sync 570/i 高速串行卡
+- 使用共享 IRQ 的 BOCA ATIO66 6 端口串行卡
+- Cyclades Cyclom-y 串行板
+- 使用共享 IRQ 的 STB 4 端口卡
+- SDL Communications Riscom/8 串行板
+- Adlib、SoundBlaster、SoundBlaster Pro、ProAudioSpectrum、Gravis UltraSound 和 Roland MPU-401 声卡
 
-FreeBSD 目前**不**支持 IBM 的微通道（MCA）总线。
+FreeBSD 目前*不*支持 IBM 的微通道（MCA）总线。
 
 ## 4. 获取 FreeBSD
 
@@ -185,166 +148,165 @@ FreeBSD 目前**不**支持 IBM 的微通道（MCA）总线。
 
 ### 4.1. FTP/邮件
 
-你可以从 `ftp.FreeBSD.org`——FreeBSD 官方发布站点——通过 FTP 下载 FreeBSD 以及部分或全部可选软件包。
+你可以从 `ftp.FreeBSD.org`（FreeBSD 官方发布站点）用 FTP 获取 FreeBSD 及其任意或全部可选软件包。
 
-关于镜像 FreeBSD 软件的其他站点，请参阅 **MIRROR.SITES** 文件。请从网络距离你最近的站点获取发行版。我们始终欢迎更多的镜像站点！如果你想成为官方镜像站点，请联系 <admin@FreeBSD.org> 获取更多详细信息。
+如需其他镜像 FreeBSD 软件的地点，请参阅 **MIRROR.SITES** 文件。请从网络意义上离你最近的站点下载发行版。我们随时欢迎新的镜像站点！如果你想成为官方镜像站点，请通过 `admin@FreeBSD.org` 联系我们了解详情。
 
-如果你无法访问互联网，电子邮件是你唯一的途径，那么你仍然可以通过向 `ftpmail@decwrl.dec.com` 发送邮件来获取文件——在邮件中包含关键字 `help` 以获取有关如何使用此机制获取文件的更多信息。但请注意，这将通过邮件发送数十兆字节的数据，仅应作为绝对最后的手段！
+如果你无法访问互联网，只能依靠电子邮件，那么你仍可通过向 `ftpmail@decwrl.dec.com` 发送邮件来获取文件——在邮件中写上关键词“help”，即可获得如何使用这一机制获取文件的更多信息。但请注意，这样做最终会通过邮件传送*数十兆字节*的数据，只应作为万不得已的最后手段！
 
 ### 4.2. CDROM
 
-FreeBSD 2.1-RELEASE 及这些 2.2 SNAPSHOT CD 可从以下地址订购 CDROM：
+FreeBSD 2.1-RELEASE 和这些 2.2 SNAPSHOT 光盘可从以下地址订购：
 
 ```sh
 Walnut Creek CDROM
 4041 Pike Lane, Suite D
-Concord CA  94520
-1-800-786-9907, +1-510-674-0783, +1-510-674-0821 (fax)
+Concord, CA 94520
+1-800-786-9907, +1-510-674-0783, +1-510-674-0821（传真）
 ```
 
-或通过互联网从 <orders@cdrom.com> 或 <http://www.cdrom.com> 订购。 其当前目录可通过 FTP 获取： `ftp://ftp.cdrom.com/cdrom/catalog`。
+也可通过互联网向 `orders@cdrom.com` 订购，或访问 <http://www.cdrom.com>。他们当前的目录可通过 FTP 获取：
 
-每张 `-RELEASE` CD 的价格为 39.95 美元，或随 FreeBSD 订阅为 24.95 美元。 FreeBSD 2.2-SNAP CD 为 29.95 美元，或随 FreeBSD-SNAP 订阅为 14.95 美元 （`-RELEASE` 和 `-SNAP` 订阅完全独立）。订阅后，你将在新版本发布时自动收到更新。 每张光盘发货时你的信用卡将被扣款，你可以随时取消订阅而无需承担进一步义务。
+```sh
+ftp://ftp.cdrom.com/cdrom/catalog
+```
 
-Walnut Creek CDROM 还销售一系列 FreeBSD 相关商品，如 T 恤（14.95 美元，有“儿童”、大号和加大号尺寸）、马克杯（9.95 美元）、纹身贴纸（每张 0.25 美元）和海报（3.00 美元）。
+每张 -RELEASE 光盘的价格为 $39.95，订阅 FreeBSD 则为 $24.95。FreeBSD 2.2-SNAP 光盘为 $29.95，订阅 FreeBSD-SNAP 则为 $14.95（-RELEASE 与 -SNAP 订阅完全独立）。订阅后，每当新版本发布，你都会自动收到更新。每张光盘发货时，我们会从你的信用卡扣款，你也可以随时取消订阅，无需承担进一步义务。
 
-运费（每订单而非每光盘）在美国、加拿大或墨西哥为 5 美元，海外为 9.00 美元。他们接受 Visa、Mastercard、Discover、American Express 或美元支票，并在美国境内提供货到付款服务。加利福尼亚州居民请加 8.25% 的销售税。
+Walnut Creek CDROM 还销售全系列 FreeBSD 相关商品，例如 T 恤（$14.95，提供“儿童”、Large 和 XL 尺码）、咖啡杯（$9.95）、纹身贴纸（每张 $0.25）和海报（$3.00）。
 
-如果你因任何原因不满意，CD 享有无条件退货政策。
+运费（按订单而非按光盘计算）为：美国、加拿大或墨西哥 $5，海外 $9.00。他们接受 Visa、Mastercard、Discover、American Express 或美元支票，并在美国境内提供货到付款（COD）配送。加利福尼亚州居民请另加 8.25% 的销售税。
 
-## 5. 报告问题、提出建议、提交代码
+如果你因任何原因不满意，光盘享有无条件退货政策。
 
-我们始终重视你的建议、错误报告和代码贡献——请随时报告你发现的任何问题（如果可以的话，最好附上修复方案！）。
+## 报告问题、提出建议与提交代码
 
-从具有互联网邮件连接的机器提交错误报告的首选方法是使用命令 `send-pr`。错误报告将由我们忠实的 bugfiler 程序认真归档，你可以放心，我们会尽快回复所有报告的错误。以这种方式归档的错误也会在我们网站的支持部分中可见，因此既作为错误报告，也作为其他用户注意潜在问题的“路标”，具有双重价值。
+我们始终珍视你的建议、缺陷报告和代码贡献——请不必犹豫，发现任何问题都可报告（如果可能，最好附上修复方案！）。
 
-如果由于某种原因，你无法使用命令 `send-pr` 提交错误报告，可以尝试发送至：
+在有互联网邮件连接的机器上，提交缺陷报告的首选方法是使用 `send-pr` 命令。缺陷报告会由我们尽职的 bugfiler 程序妥善归档，你可以确信我们会尽力尽快回应所有报告的缺陷。以这种方式提交的缺陷也会显示在我们网站的支持栏目中，因此它们既有缺陷报告的价值，也为其他用户充当“路标”，提示可能需要注意的问题。
+
+如果出于某种原因你无法使用 `send-pr` 命令提交缺陷报告，可以尝试发送到：
 
 ```sh
 bugs@FreeBSD.org
 ```
 
-对于任何问题或建议，请发送邮件至：
+否则，如有任何问题或建议，请发送邮件至：
 
 ```sh
 questions@FreeBSD.org
 ```
 
-此外，作为志愿者项目，我们始终欢迎有额外的人手愿意帮忙——我们想要的增强功能已经远超我们自己所能管理的范围！如需就技术事项联系我们或提供帮助，请发送邮件至：
+此外，作为一个志愿者项目，我们总是乐于有更多人伸出援手——理想的改进事项早已远超我们自身所能应付的范围！如需就技术问题联系我们，或表示愿意提供帮助，请发送邮件至：
 
 ```sh
 hackers@FreeBSD.org
 ```
 
-请注意，这些邮件列表可能会产生*大量*的流量，如果你邮件访问速度慢或费用高，且仅希望了解重要的 FreeBSD 事件，则订阅以下列表可能更为合适：
+请注意，这些邮件列表的流量可能*非常*大。如果你的邮件访问速度慢或费用高，而你只关心 FreeBSD 的重要事件，那么订阅下面这个列表可能更合适：
 
 ```sh
 announce@FreeBSD.org
 ```
 
-除 freebsd-bugs 组外，任何人都可以自由加入所有这些邮件列表。向 <MajorDomo@FreeBSD.org> 发送邮件，并在邮件正文的某一行单独包含关键字 `help`。这将为你提供有关加入各种列表、访问存档等的更多信息。还有许多针对此处未提及的特殊兴趣小组的邮件列表，请向 majordomo 发送邮件询问！
+除 freebsd-bugs 之外的所有列表，任何愿意加入的人都可以自由加入。请向 `MajorDomo@FreeBSD.org` 发送邮件，并在邮件正文中单独一行写上关键词 `help`。你将收到关于加入各列表、访问存档等的更多信息。还有许多面向特定兴趣群体、此处未提及的邮件列表，你可以发邮件给 majordomo 询问！
 
 ## 6. 致谢
 
-FreeBSD 是全球数十位甚至数百位贡献者共同努力的成果，他们为推出此版本付出了大量心血。尽管难以列出所有为 FreeBSD 贡献的人，但我们依然尽力尝试（按字母顺序排列）。如果你曾为 FreeBSD 贡献良多，但未在此提及，请相信这完全是无心之过。如需更新以下名单，请联系我们：<hackers@FreeBSD.org>。
+FreeBSD 凝聚了世界各地数十乃至数百人的心血，他们辛勤工作，才把这一发行版带到你面前。要一一列举所有为 FreeBSD 做出贡献的人即使并非不可能，也极为困难，但我们仍会尽力而为（当然按字母顺序）。如果你曾为我们做出实质性贡献，而你的名字未在此提及，请相信那完全是无意的疏漏。如需更新以下名单，请联系 `hackers@FreeBSD.org`：
 
-**计算机系统研究组（CSRG），加州大学伯克利分校**
+加州大学伯克利分校计算机系统研究组（CSRG）。
 
-**Bill Jolitz**，他在 386BSD 上做了初步工作。
+Bill Jolitz，感谢他在 386BSD 上的早期工作。
 
-### FreeBSD 核心团队
+FreeBSD 核心团队（按姓氏字母顺序排列）：
 
-按姓氏字母顺序排列：
+- Satoshi Asami <asami@FreeBSD.org>
+- Andrey A. Chernov <ache@FreeBSD.org>
+- John Dyson <dyson@FreeBSD.org>
+- Bruce Evans <bde@FreeBSD.org>
+- Justin Gibbs <gibbs@FreeBSD.org>
+- David Greenman <davidg@FreeBSD.org>
+- Jordan K. Hubbard <jkh@FreeBSD.org>
+- Poul-Henning Kamp <phk@FreeBSD.org>
+- Rich Murphey <rich@FreeBSD.org>
+- Gary Palmer <gpalmer@FreeBSD.org>
+- Søren Schmidt <sos@FreeBSD.org>
+- Peter Wemm <peter@FreeBSD.org>
+- Garrett A. Wollman <wollman@FreeBSD.org>
+- Jörg Wunsch <joerg@FreeBSD.org>
 
-```sh
-Satoshi Asami <asami@FreeBSD.org>
-Andrey A. Chernov <ache@FreeBSD.org>
-John Dyson <dyson@FreeBSD.org>
-Bruce Evans <bde@FreeBSD.org>
-Justin Gibbs <gibbs@FreeBSD.org>
-David Greenman <davidg@FreeBSD.org>
-Jordan K. Hubbard <jkh@FreeBSD.org>
-Poul-Henning Kamp <phk@FreeBSD.org>
-Rich Murphey <rich@FreeBSD.org>
-Gary Palmer <gpalmer@FreeBSD.org>
-Søren Schmidt <sos@FreeBSD.org>
-Peter Wemm <peter@FreeBSD.org>
-Garrett A. Wollman <wollman@FreeBSD.org>
-Jörg Wunsch <joerg@FreeBSD.org>
-```
+FreeBSD 开发团队，核心团队成员除外（按姓氏字母顺序排列）：
 
-### FreeBSD 开发团队
+- Ugen J.S. Antsilevich <ugen@FreeBSD.org>
+- Torsten Blum <torstenb@FreeBSD.org>
+- Gary Clark II <gclarkii@FreeBSD.org>
+- Adam David <adam@FreeBSD.org>
+- Peter Dufault <dufault@FreeBSD.org>
+- Frank Durda IV <uhclem@FreeBSD.org>
+- Julian Elischer <julian@FreeBSD.org>
+- Sean Eric Fagan <sef@FreeBSD.org>
+- Stefan Esser <se@FreeBSD.org>
+- Bill Fenner <fenner@FreeBSD.org>
+- John Fieber <jfieber@FreeBSD.org>
+- Marc G. Fournier <scrappy@FreeBSD.org>
+- Lars Fredriksen <lars@freeBSD.org>
+- Thomas Gellekum <tg@FreeBSD.org>
+- Thomas Graichen <graichen@FreeBSD.org>
+- Rod Grimes <rgrimes@FreeBSD.org>
+- John Hay <jhay@FreeBSD.org>
+- Eric L. Hernes <erich@FreeBSD.org>
+- Jeffrey Hsu <hsu@FreeBSD.org>
+- Gary Jennejohn <gj@FreeBSD.org>
+- Andreas Klemm <andreas@FreeBSD.org>
+- L Jonas Olsson <ljo@FreeBSD.org>
+- Scott Mace <smace@FreeBSD.org>
+- Atsushi Murai <amurai@FreeBSD.org>
+- Mark Murray <markm@FreeBSD.org>
+- Alex Nash <alex@FreeBSD.org>
+- Sujal Patel <smpatel@FreeBSD.org>
+- Bill Paul <wpaul@FreeBSD.org>
+- Joshua Peck Macdonald <jmacd@FreeBSD.org>
+- John Polstra <jdp@FreeBSD.org>
+- Mike Pritchard <mpp@FreeBSD.org>
+- Doug Rabson <dfr@FreeBSD.org>
+- James Raynard <jraynard@FreeBSD.org>
+- Geoff Rehmet <csgr@FreeBSD.org>
+- Martin Renters <martin@FreeBSD.org>
+- Paul Richards <paul@FreeBSD.org>
+- Ollivier Robert <roberto@FreeBSD.org>
+- Dima Ruban <dima@FreeBSD.org>
+- Wolfram Schneider <wosch@FreeBSD.org>
+- Andreas Schulz <ats@FreeBSD.org>
+- Karl Strickland <karl@FreeBSD.org>
+- Paul Traina <pst@FreeBSD.org>
+- Guido van Rooij <guido@FreeBSD.org>
+- Steven Wallace <swallace@FreeBSD.org>
+- Nate Williams <nate@FreeBSD.org>
+- Jean-Marc Zucconi <jmz@FreeBSD.org>
 
-核心团队以外的成员（按姓氏字母顺序排列）：
+其他 FreeBSD 助手与测试者：
 
-```sh
-Ugen J.S. Antsilevich <ugen@FreeBSD.org>
-Torsten Blum <torstenb@FreeBSD.org>
-Gary Clark II <gclarkii@FreeBSD.org>
-Adam David <adam@FreeBSD.org>
-Peter Dufault <dufault@FreeBSD.org>
-Frank Durda IV <uhclem@FreeBSD.org>
-Julian Elischer <julian@FreeBSD.org>
-Sean Eric Fagan <sef@FreeBSD.org>
-Stefan Esser <se@FreeBSD.org>
-Bill Fenner <fenner@FreeBSD.org>
-John Fieber <jfieber@FreeBSD.org>
-Marc G. Fournier <scrappy@FreeBSD.org>
-Lars Fredriksen <lars@freeBSD.org>
-Thomas Gellekum <tg@FreeBSD.org>
-Thomas Graichen <graichen@FreeBSD.org>
-Rod Grimes <rgrimes@FreeBSD.org>
-John Hay <jhay@FreeBSD.org>
-Eric L. Hernes <erich@FreeBSD.org>
-Jeffrey Hsu <hsu@FreeBSD.org>
-Gary Jennejohn <gj@FreeBSD.org>
-Andreas Klemm <andreas@FreeBSD.org>
-L Jonas Olsson <ljo@FreeBSD.org>
-Scott Mace <smace@FreeBSD.org>
-Atsushi Murai <amurai@FreeBSD.org>
-Mark Murray <markm@FreeBSD.org>
-Alex Nash <alex@FreeBSD.org>
-Sujal Patel <smpatel@FreeBSD.org>
-Bill Paul <wpaul@FreeBSD.org>
-Joshua Peck Macdonald <jmacd@FreeBSD.org>
-John Polstra <jdp@FreeBSD.org>
-Mike Pritchard <mpp@FreeBSD.org>
-Doug Rabson <dfr@FreeBSD.org>
-James Raynard <jraynard@FreeBSD.org>
-Geoff Rehmet <csgr@FreeBSD.org>
-Martin Renters <martin@FreeBSD.org>
-Paul Richards <paul@FreeBSD.org>
-Ollivier Robert <roberto@FreeBSD.org>
-Dima Ruban <dima@FreeBSD.org>
-Wolfram Schneider <wosch@FreeBSD.org>
-Andreas Schulz <ats@FreeBSD.org>
-Karl Strickland <karl@FreeBSD.org>
-Paul Traina <pst@FreeBSD.org>
-Guido van Rooij <guido@FreeBSD.org>
-Steven Wallace <swallace@FreeBSD.org>
-Nate Williams <nate@FreeBSD.org>
-Jean-Marc Zucconi <jmz@FreeBSD.org>
-```
+- Coranth Gryphon
+- Dave Rivers
+- Kaleb S. Keithley
+- Michael Smith
+- Terry Lambert
+- David Dawes
+- Troy Curtis
 
-### 其他 FreeBSD 协助者与测试者
+特别感谢：
 
-```sh
-Coranth Gryphon        Dave Rivers
-Kaleb S. Keithley      Michael Smith
-Terry Lambert          David Dawes
-Troy Curtis
-```
+- Walnut Creek CDROM，没有他们的帮助（以及持续支持），这次发布将永远无法实现。
+- Dermot McDonnell，捐赠了一台 Toshiba XM3401B CDROM 驱动器。
+- Chuck Robey，捐赠了一台软盘磁带机用于测试。
+- Larry Altneu 和 Wilko Bulte，为我们提供了 Wangtek 和 Archive QIC-02 磁带驱动器，用于测试和驱动程序开发。
+- CalWeb Internet Services，借给我们一台 P6/200 机器用于快速构建软件包。
+- 蒙大拿州立大学的每一位，感谢他们最初的支持。
+- 还有遍布世界各地的成千上万 FreeBSD 用户和测试者，没有他们，这次发布根本不可能实现。
 
-### 特别致谢
-
-- **Walnut Creek CDROM**：如果没有他们的帮助和持续支持，这个版本将无法实现。
-- **Dermot McDonnell**：捐赠 Toshiba XM3401B CD-ROM 驱动器。
-- **Chuck Robey**：捐赠软盘磁带流设备用于测试。
-- **Larry Altneu 和 Wilko Bulte**：提供 Wangtek 和 Archive QIC-02 磁带机用于测试和驱动开发。
-- **CalWeb Internet Services**：借用 P6/200 机器，用于快速构建软件包。
-- **Montana State University 的全体成员**：提供了初期支持。
-- **全球数以千计的 FreeBSD 用户与测试者**：没有你们的支持，这个版本根本不可能实现。
-
-我们衷心希望你喜欢此次发布的 FreeBSD！
+我们衷心希望你喜欢这个 FreeBSD 发行版！
 
 **FreeBSD 核心团队**
+
+[发行版首页](https://www.freebsd.org/releases/)

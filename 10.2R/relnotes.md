@@ -2,7 +2,7 @@
 
 ## 摘要
 
-FreeBSD 10.2-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重要变更。文中还简要说明了升级相关事项。
+FreeBSD 10.2-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重大变更。文中还简要说明了升级相关事项。
 
 ## 目录
 
@@ -29,7 +29,7 @@ FreeBSD 10.2-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBS
   - [存储驱动](#存储驱动)
   - [网络驱动](#网络驱动)
 - [硬件支持](#硬件支持)
-  - [硬件支持](#硬件支持)
+  - [硬件支持](#硬件支持-1)
   - [虚拟化支持](#虚拟化支持)
   - [ARM 支持](#arm-支持)
 - [存储](#存储)
@@ -50,7 +50,7 @@ FreeBSD 10.2-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBS
 
 本文档包含 FreeBSD 10.2-RELEASE 的发行说明。它介绍 FreeBSD 最近新增、更改或删除的功能，并提供一些从先前版本升级的说明。
 
-FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://www.FreeBSD.org/releases/> 或其任何镜像站点获取。有关获取 FreeBSD 本发行版（或其他发行版）的更多信息，请参阅[《FreeBSD Handbook》](https://docs.freebsd.org/en/books/handbook/)的[获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/#mirrors)。
+FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://www.FreeBSD.org/releases/> 或其任何镜像站点获取。有关获取 FreeBSD 本发行版（或其他发行版）的更多信息，请参阅 [FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/)的[获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/#mirrors)。
 
 建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会更新发行周期后期或发行之后才发现的“最新消息”，通常包括已知缺陷、安全公告和文档更正。FreeBSD 10.2-RELEASE 勘误的最新副本可在 FreeBSD 网站上找到。
 
@@ -64,9 +64,9 @@ FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://w
 
 根据 **/usr/src/UPDATING** 中的说明，也支持从先前版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
 
-> **重要**
+> **重要**：
 >
-> 只有在备份**全部**数据和配置文件之后，才应尝试升级 FreeBSD。
+> 只有在备份 **所有** 数据和配置文件之后，才应尝试升级 FreeBSD。
 
 ## 安全与勘误
 
@@ -75,7 +75,7 @@ FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://w
 ## 安全公告
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [FreeBSD-SA-14:27.stdio](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:27.stdio.asc) | 2014 年 12 月 10 日 | stdio 中的缓冲区溢出 |
 | [FreeBSD-SA-14:28.file](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:28.file.asc) | 2014 年 12 月 10 日 | [file(1)](https://man.freebsd.org/cgi/man.cgi?query=file&sektion=1&format=html) 和 [libmagic(3)](https://man.freebsd.org/cgi/man.cgi?query=libmagic&sektion=3&format=html) 中的多个漏洞 |
 | [FreeBSD-SA-14:30.unbound](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:30.unbound.asc) | 2014 年 12 月 17 日 | 远程拒绝服务漏洞 |
@@ -100,7 +100,7 @@ FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://w
 ## 勘误通知
 
 | 勘误 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [FreeBSD-EN-14:13.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-14:13.freebsd-update.asc) | 2014 年 12 月 23 日 | 修复 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 中的目录删除问题 |
 | [FreeBSD-EN-15:01.vt](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:01.vt.asc) | 2015 年 2 月 25 日 | [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 在 ioctl 参数不正确时崩溃 |
 | [FreeBSD-EN-15:02.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:02.openssl.asc) | 2015 年 2 月 25 日 | OpenSSL 更新 |
@@ -201,7 +201,7 @@ ntp 套件已更新至 4.2.8p3 版本。[(r285612)](http://svn.freebsd.org/viewv
 
 ## ABI 兼容性
 
-Linux 兼容层版本已更新至 `2.6.18`。在构建 `emulators/linux-c6` 及相关 Ports 时会读取 `compat.linux.osrelease` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html)。[(r275807)](http://svn.freebsd.org/viewvc/base?view=revision&revision=275807)
+Linux 兼容层版本已更新至 `2.6.18`。在构建 `emulators/linux-c6` 及相关 Port 时会读取 `compat.linux.osrelease` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html)。[(r275807)](http://svn.freebsd.org/viewvc/base?view=revision&revision=275807)
 
 ## 内核
 
@@ -227,17 +227,17 @@ Linux 兼容层版本已更新至 `2.6.18`。在构建 `emulators/linux-c6` 及�
 
 [arm] 对于 Raspberry Pi 系统，`rpi.dtb` 模块现在默认安装到 **/boot/dtb/**。[(r284094)](http://svn.freebsd.org/viewvc/base?view=revision&revision=284094)
 
-[arm] 新增了为 AM335x 系统生成 `dtb` 模块的模块。[(r284096)](http://svn.freebsd.org/viewvc/base?view=revision&revision=284096)
+[arm] 为 AM335x 系统新增了用于生成 `dtb` 模块的新模块。[(r284096)](http://svn.freebsd.org/viewvc/base?view=revision&revision=284096)
 
 新增内核配置选项 `EM_MULTIQUEUE`，可在 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动中启用多队列支持。[(r284522)](http://svn.freebsd.org/viewvc/base?view=revision&revision=284522)（由 Limelight Networks 赞助）
 
-> **注意**
+> **注意**：
 >
 > [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动中的多队列支持并未获得 Intel 官方支持。
 
 ## 系统调优与控制
 
-通过 [device.hints(5)](https://man.freebsd.org/cgi/man.cgi?query=device.hints&sektion=5&format=html) 进行的 ACPI 节流和 P4TCC 现在默认关闭。[(r276986)](http://svn.freebsd.org/viewvc/base?view=revision&revision=276986)
+通过 ACPI 进行的节流和通过 [device.hints(5)](https://man.freebsd.org/cgi/man.cgi?query=device.hints&sektion=5&format=html) 配置的 P4TCC 现在默认关闭。[(r276986)](http://svn.freebsd.org/viewvc/base?view=revision&revision=276986)
 
 [hwpmc(4)](https://man.freebsd.org/cgi/man.cgi?query=hwpmc&sektion=4&format=html) 的默认和最大调用链深度已增大。默认值从 16 增至 32，最大值从 32 增至 128。[(r278982)](http://svn.freebsd.org/viewvc/base?view=revision&revision=278982)（由 FreeBSD 基金会赞助）
 
@@ -249,7 +249,7 @@ Linux 兼容层版本已更新至 `2.6.18`。在构建 `emulators/linux-c6` 及�
 
 `GENERIC` 内核配置现在默认包含 `RACCT` 和 `RCTL`。[(r284665)](http://svn.freebsd.org/viewvc/base?view=revision&revision=284665)（由 FreeBSD 基金会赞助）
 
-> **注意**
+> **注意**：
 >
 > 要在使用 `GENERIC` 内核配置的系统上启用 `RACCT` 和 `RCTL`，请将 `kern.racct.enable=1` 添加到 [loader.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=loader.conf&sektion=5&format=html)，然后重启系统。
 
@@ -384,7 +384,7 @@ FreeBSD/amd64 平台上启动时运行的内存测试现已默认禁用。[(r283
 [tcp(4)](https://man.freebsd.org/cgi/man.cgi?query=tcp&sektion=4&format=html) 协议栈新增了对 PLPMTUD 黑洞检测（RFC 4821）的支持，默认禁用。新增了以下控制可调参数：[(r273838)](http://svn.freebsd.org/viewvc/base?view=revision&revision=273838)（由 Limelight Networks 赞助）
 
 | 可调参数 | 说明 |
-| :------- | :--- |
+| :------: | :--: |
 | `net.inet.tcp.pmtud_blackhole_detection` | 启用或禁用 PLPMTUD 黑洞检测 |
 | `net.inet.tcp.pmtud_blackhole_mss` | 尝试用于 IPv4 的 MSS |
 | `net.inet.tcp.v6pmtud_blackhole_mss` | 尝试用于 IPv6 的 MSS |
@@ -392,7 +392,7 @@ FreeBSD/amd64 平台上启动时运行的内存测试现已默认禁用。[(r283
 新增了以下监控 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html)：
 
 | 可调参数 | 说明 |
-| :------- | :--- |
+| :------: | :--: |
 | `net.inet.tcp.pmtud_blackhole_activated` | 该代码被激活以尝试下调 MSS 的次数 |
 | `net.inet.tcp.pmtud_blackhole_min_activated` | 尝试下调时使用黑洞 MSS 的次数 |
 | `net.inet.tcp.pmtud_blackhole_failed` | 下调 MSS 后黑洞连接失败的次数 |
@@ -419,8 +419,8 @@ FreeBSD 10.2-RELEASE 的 `x11/kde4` 软件包已更新至 4.14.3 版本。
 
 ## 集成变更
 
-发布工程构建工具已更新，对于 Ports 中存在相应 `u-boot` port 的受支持板卡，无需外部工具即可构建 FreeBSD/arm 镜像。[(r283161)](http://svn.freebsd.org/viewvc/base?view=revision&revision=283161)（由 FreeBSD 基金会赞助）
+发布工程构建工具已更新，对于 Ports 中存在相应 `u-boot` Port 的受支持板卡，无需外部工具即可构建 FreeBSD/arm 镜像。[(r283161)](http://svn.freebsd.org/viewvc/base?view=revision&revision=283161)（由 FreeBSD 基金会赞助）
 
-FreeBSD/i386 内存盘安装镜像现在使用 [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 工具创建，与 FreeBSD/amd64 镜像的创建方式一致。[(r283548)](http://svn.freebsd.org/viewvc/base?view=revision&revision=283548)（由 FreeBSD 基金会赞助）
+FreeBSD/i386 的 USB 闪存盘安装镜像现在使用 [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 工具创建，与 FreeBSD/amd64 镜像的创建方式一致。[(r283548)](http://svn.freebsd.org/viewvc/base?view=revision&revision=283548)（由 FreeBSD 基金会赞助）
 
 **/etc/pkg/FreeBSD.conf** 中设置的默认 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 仓库现在默认为 `quarterly` 软件包集。要使用 `latest` 分支（即此前的默认值），**/etc/pkg/FreeBSD.conf** 顶部的注释说明了如何禁用默认仓库并指定其他仓库。[(r285830)](http://svn.freebsd.org/viewvc/base?view=revision&revision=285830)（由 FreeBSD 基金会赞助）

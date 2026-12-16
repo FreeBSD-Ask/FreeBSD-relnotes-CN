@@ -303,7 +303,7 @@ AMD PCnet 网卡（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektio
 SMC 以太网卡（[ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html) 驱动程序）
 
 - Elite 16 WD8013 Ethernet interface
-- Most WD8003E, WD8003EBT, WD8003W, WD8013W, WD8003S, WD8003SBT and WD8013EBT based clones
+- 大多数基于 WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 的兼容卡
 - SMC Elite Ultra
 
 RealTek RTL 8002 Pocket Ethernet（[rdp(4)](https://man.freebsd.org/cgi/man.cgi?query=rdp&sektion=4&format=html) 驱动程序）
@@ -532,7 +532,7 @@ Novell NE2000 兼容卡（[ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&s
 - Elecom Laneed LD-CDL/TX
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Linksys EC2T/PCMPC100,EtherFast 10/100 PC Card (PCMPC100 V2)
 - Melco LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
 - NDC Ethernet Instant-Link
@@ -587,7 +587,7 @@ Efficient Networks, Inc. ENI-155p ATM PCI 适配器（hea 驱动程序）
 
 FORE Systems, Inc. PCA-200E ATM PCI 适配器（hfa 驱动程序）
 
-FreeBSD 中的 ATM 支持支持以下信令协议：
+FreeBSD 中的 ATM 支持涵盖以下信令协议：
 
 - ATM Forum UNI 3.1 信令协议
 - ATM Forum UNI 3.0 信令协议
@@ -600,10 +600,9 @@ FreeBSD 中的 ATM 支持支持以下信令协议：
 - RFC 1483，“Multiprotocol Encapsulation over ATM Adaptation Layer 5”
 - RFC 1577，“Classical IP and ARP over ATM”
 - RFC 1626，“Default IP MTU for use over ATM AAL5”
-
-- RFC 1755, “ATM Signaling Support for IP over ATM”
-- RFC 2225, “Classical IP and ARP over ATM”
-- RFC 2334, “Server Cache Synchronization Protocol (SCSP)”
+- RFC 1755，“ATM Signaling Support for IP over ATM”
+- RFC 2225，“Classical IP and ARP over ATM”
+- RFC 2334，“Server Cache Synchronization Protocol (SCSP)”
 - Internet Draft `draft-ietf-ion-scsp-atmarp-00.txt`，“A Distributed ATMARP Service Using SCSP”
 
 还提供了对 ATM 套接字接口的支持。
@@ -777,7 +776,7 @@ ESS
 
 - ES1868、ES1869、ES1879 和 ES1888（[sbc(4)](https://man.freebsd.org/cgi/man.cgi?query=sbc&sektion=4&format=html) 驱动程序）
 - Maestro-1、Maestro-2 和 Maestro-2E
-- Maestro-3/Allegro **注意：** 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动程序，请将以下行添加到 `/boot/loader.conf`：`maestro3_load="YES"`
+- Maestro-3/Allegro **注意：** 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动程序，请将以下行添加到 **/boot/loader.conf**：`maestro3_load="YES"`
 
 ForteMedia fm801
 
@@ -814,12 +813,12 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.9 摄像头和视频采集设备
+### 3.9 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的帧采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动程序）
 
 - AverMedia cards
-- Hauppauge Wincast TV and WinTV boards (PCI)
+- Hauppauge Wincast TV 与 WinTV 卡（PCI）
 - Intel Smart Video Recorder III
 - Miro PC TV
 - STB TV PCI
@@ -855,7 +854,7 @@ Matrox Meteor Video 帧采集卡（[meteor(4)](https://man.freebsd.org/cgi/man.c
 - OPTi 82C861 (FireLink)
 - SiS 5571
 - VIA 83C572 USB
-- 符合 UHCI 或 OHCI 的主板芯片组（未发现例外）
+- 兼容 UHCI 或 OHCI 的主板芯片组（已知无例外）
 
 USB 主机控制器（PCI）
 
@@ -965,7 +964,7 @@ PHS 数据通信卡/PCCARD
 
 X-10 电源控制器（[tw(4)](https://man.freebsd.org/cgi/man.cgi?query=tw&sektion=4&format=html) 驱动程序）
 
-兼容 HOT1 的基于 Xilinx XC6200 的可重配置硬件卡，来自 [Virtual Computers](http://www.vcc.com/)（xrpu 驱动程序）。
+基于 Xilinx XC6200 的可重配置硬件卡，兼容 [Virtual Computers](http://www.vcc.com/) 的 HOT1（xrpu 驱动程序）。
 
 ## 4 引导时内核配置
 
@@ -980,7 +979,7 @@ X-10 电源控制器（[tw(4)](https://man.freebsd.org/cgi/man.cgi?query=tw&sekt
 | Port | 设备使用的起始 I/O 端口，以十六进制显示。 |
 | :--: | :---------------------------------------: |
 | IRQ | 设备用于向驱动程序通知事件的中断号，以十进制给出。 |
-| DRQ | 设备用于在主内存之间传输数据的 DMA（直接内存访问）通道，同样以十进制给出。 |
+| DRQ | 设备用于在主内存与设备之间移动数据的 DMA（直接内存访问）通道，同样以十进制给出。 |
 | IOMem | 设备使用的最低（或起始）内存地址，同样以十六进制显示。 |
 
 如果表中的某项值为 `n/a`，则表示该参数不适用于该设备。值为 `dyn` 表示正确值应由内核在系统引导时自动确定，你无需操心。
@@ -1117,9 +1116,9 @@ UserConfig 提供命令行界面（适合使用串行控制台或需要键入命
 
 要配置某个驱动程序，请进入活动列表，展开它所在的组，高亮该驱动程序并按 Enter。光标将移动到参数编辑区，此时可以编辑设备的参数。
 
-编辑参数时，可以使用 TAB 和光标键在字段之间移动。大多数数值（IRQ 除外）以十六进制输入，字段开头的 '0x' 表明了这一点。字段处于活动状态时，按键帮助区会显示该字段的允许值。
+编辑参数时，可以使用 TAB 和光标键在字段之间移动。大多数数值（IRQ 除外）以十六进制输入，字段开头的 ‘0x’ 表明了这一点。字段处于活动状态时，按键帮助区会显示该字段的允许值。
 
-要完成驱动程序的配置，请按 'Q'。
+要完成驱动程序的配置，请按 ‘Q’。
 
 请注意，PCI、微通道和 EISA 设备可以被可靠地探测，因此它们不会显示在上表中，其设置也无法通过 UserConfig 更改。
 

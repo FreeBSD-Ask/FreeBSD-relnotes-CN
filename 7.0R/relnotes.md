@@ -74,7 +74,7 @@ OpenSSL 中的缓冲区溢出（在此前的安全补丁中修复有误）已更
 
 内核配置选项 `options COMPAT_43` 被认为已无必要，已从 `GENERIC` 及相关内核配置中移除。此变更可能使某些工作负载的性能略有提升。
 
-简易控制台驱动程序（[dcons(4)](https://man.freebsd.org/cgi/man.cgi?query=dcons&sektion=4&format=html)）现已在 `GENERIC` 内核中启用。
+哑控制台驱动程序（[dcons(4)](https://man.freebsd.org/cgi/man.cgi?query=dcons&sektion=4&format=html)）现已在 `GENERIC` 内核中启用。
 
 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 调试器现在提供 `show sleepq` 命令。该命令以一个等待通道为参数，查找与该等待通道关联的睡眠队列。
 
@@ -258,7 +258,7 @@ UNIX 域套接字的锁定策略经过修订以提高并发性；此变更在各
 
 [ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) 驱动程序现在支持 sparc64 等大端架构。
 
-新增 [ufoma(4)](https://man.freebsd.org/cgi/man.cgi?query=ufoma&sektion=4&format=html) 驱动程序，用于 FOMA（日本 NTT DoCoMo, Inc. 的第三代移动电话系统）。由于该驱动程序基于日本 MCPC（Mobile Computing Promotion Consortium）的 USB 实现指南，因此应也支持其他第三代移动电话。
+新增 [ufoma(4)](https://man.freebsd.org/cgi/man.cgi?query=ufoma&sektion=4&format=html) 驱动程序，用于 FOMA（日本 NTT DoCoMo, Inc. 的第三代移动电话系统）。由于该驱动程序基于日本 MCPC（Mobile Computing Promotion Consortium）的 USB 实现指南，因此也应支持其他第三代移动电话。
 
 新增 [vgapci(4)](https://man.freebsd.org/cgi/man.cgi?query=vgapci&sektion=4&format=html) 驱动程序。它是 VGA PCI 设备的存根设备驱动程序，充当总线，使 [drm(4)](https://man.freebsd.org/cgi/man.cgi?query=drm&sektion=4&format=html)、[acpi_video(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi_video&sektion=4&format=html) 和 [agp(4)](https://man.freebsd.org/cgi/man.cgi?query=agp&sektion=4&format=html) 等其他驱动程序可以挂接到它上面，从而允许同一设备使用多个驱动程序。
 
@@ -416,11 +416,11 @@ unionfs 文件系统已重新实现。与旧实现相比，此版本解决了许
 
 `struct addrinfo` 中 `ai_addrlen` 的填充已被移除，该填充最初是为了 ABI 兼容性。例如，此变更破坏了 [getaddrinfo(3)](https://man.freebsd.org/cgi/man.cgi?query=getaddrinfo&sektion=3&format=html) 函数在 64 位架构（包括 FreeBSD/amd64、FreeBSD/ia64 和 FreeBSD/sparc64）上的 ABI 兼容性。
 
-[atrun(8)](https://man.freebsd.org/cgi/man.cgi?query=atrun&sektion=8&format=html) 工具新增了 PAM 支持。在为某用户账户运行作业之前，它会通过 PAM 检查账户状态；如果账户不可用，则拒绝运行该作业。默认的不可用账户定义包括已过期以及被 [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 管理员锁定账户的用户。
+[atrun(8)](https://man.freebsd.org/cgi/man.cgi?query=atrun&sektion=8&format=html) 工具新增了 PAM 支持。在为某用户账户运行作业之前，它会通过 PAM 检查账户状态；如果账户不可用，则拒绝运行该作业。默认的不可用账户定义包括已过期的账户，以及被管理员用 [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 锁定的账户。
 
 [camcontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=camcontrol&sektion=8&format=html) 工具现在支持 `readcap` 命令以显示设备大小。[已合并]
 
-[cron(8)](https://man.freebsd.org/cgi/man.cgi?query=cron&sektion=8&format=html) 守护进程新增了 PAM 支持。在运行账户私有 [crontab(5)](https://man.freebsd.org/cgi/man.cgi?query=crontab&sektion=5&format=html) 文件中的命令之前，它会通过 PAM 检查账户状态；如果账户不可用，则跳过该命令。默认的不可用账户定义包括已过期以及被 [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 管理员锁定账户的用户。此外，如果存在 [nologin(5)](https://man.freebsd.org/cgi/man.cgi?query=nologin&sektion=5&format=html) 文件，[cron(8)](https://man.freebsd.org/cgi/man.cgi?query=cron&sektion=8&format=html) 将跳过私有 [crontab(5)](https://man.freebsd.org/cgi/man.cgi?query=crontab&sektion=5&format=html) 文件中的命令，除非 [crontab(5)](https://man.freebsd.org/cgi/man.cgi?query=crontab&sektion=5&format=html) 所有者的登录类不受 [nologin(5)](https://man.freebsd.org/cgi/man.cgi?query=nologin&sektion=5&format=html) 限制。来自系统文件 **/etc/crontab** 的命令不受 PAM 检查。
+[cron(8)](https://man.freebsd.org/cgi/man.cgi?query=cron&sektion=8&format=html) 守护进程新增了 PAM 支持。在运行账户私有 [crontab(5)](https://man.freebsd.org/cgi/man.cgi?query=crontab&sektion=5&format=html) 文件中的命令之前，它会通过 PAM 检查账户状态；如果账户不可用，则跳过该命令。默认的不可用账户定义包括已过期的账户，以及被管理员用 [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 锁定的账户。此外，如果存在 [nologin(5)](https://man.freebsd.org/cgi/man.cgi?query=nologin&sektion=5&format=html) 文件，[cron(8)](https://man.freebsd.org/cgi/man.cgi?query=cron&sektion=8&format=html) 将跳过私有 [crontab(5)](https://man.freebsd.org/cgi/man.cgi?query=crontab&sektion=5&format=html) 文件中的命令，除非 [crontab(5)](https://man.freebsd.org/cgi/man.cgi?query=crontab&sektion=5&format=html) 所有者的登录类不受 [nologin(5)](https://man.freebsd.org/cgi/man.cgi?query=nologin&sektion=5&format=html) 限制。来自系统文件 **/etc/crontab** 的命令不受 PAM 检查。
 
 [dhclient(8)](https://man.freebsd.org/cgi/man.cgi?query=dhclient&sektion=8&format=html) 程序现在支持 RFC 3442 中描述的无类静态路由选项。
 

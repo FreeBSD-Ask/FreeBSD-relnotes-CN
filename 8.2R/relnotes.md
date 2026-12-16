@@ -4,7 +4,7 @@
 
 8.2-RELEASE 的亮点如下：
 
-- [amd64] FreeBSD/amd64 现在始终将 KVA 空间设置为等于或大于物理内存大小。此更改有助于防止使用 ZFS 时经常出现的“kmem_map too small”内核恐慌（panic）。[r214620](http://svn.freebsd.org/viewvc/base?view=revision&revision=214620)
+- [amd64] FreeBSD/amd64 现在始终将 KVA 空间设置为等于或大于物理内存大小。此更改有助于防止使用 ZFS 时经常出现的“kmem_map too small”内核panic（panic）。[r214620](http://svn.freebsd.org/viewvc/base?view=revision&revision=214620)
 - FreeBSD `GENERIC` 内核现在使用 `KDB` 和 `KDB_TRACE` 选项编译。从 8.2-RELEASE 起，内核支持在 panic 时通过 [stack(9)](https://man.freebsd.org/cgi/man.cgi?query=stack&sektion=9&format=html) 设施显示栈回溯，而无需 [ddb(8)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=8&format=html) 之类的调试器后端。请注意，这不会改变 `GENERIC` 内核在 panic 时的默认行为。[r214326](http://svn.freebsd.org/viewvc/base?view=revision&revision=214326)
 - FreeBSD [crypto(4)](https://man.freebsd.org/cgi/man.cgi?query=crypto&sektion=4&format=html) 框架（opencrypto）现在支持 XTS-AES（XEX-TCB-CTS，即基于 XEX 的带密文窃取的调整密码本模式），该模式定义于 IEEE Std. 1619-2007。[r214254](http://svn.freebsd.org/viewvc/base?view=revision&revision=214254)
 - [amd64] FreeBSD/amd64 内核中的 Xen HVM 支持得到改进。更多细节请参阅 [xen(4)](https://man.freebsd.org/cgi/man.cgi?query=xen&sektion=4&format=html) 手册页。[r215788](http://svn.freebsd.org/viewvc/base?view=revision&revision=215788)
@@ -41,6 +41,6 @@
 - 受支持的 **GNOME** 桌面环境（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）版本已更新至 2.32.1。
 - 受支持的 **KDE** 桌面环境（[x11/kde4](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/kde4/pkg-descr)）版本已更新至 4.5.5。
 
-更多细节请参阅[详细发行说明](https://www.freebsd.org/releases/8.2R/relnotes-detailed/)。
+更多细节请参阅[详细发行说明](relnotes-detailed.md)。
 
 当前正在开发的所有平台列表可以在[支持的平台](https://www.freebsd.org/platforms/)页面找到。

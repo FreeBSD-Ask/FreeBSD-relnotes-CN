@@ -37,7 +37,7 @@ FreeBSD 8-STABLE 的源代码和二进制快照也包含本文档的最新副本
 以下安全公告适用于 FreeBSD 8.0-RELEASE。更多信息请参阅 <http://security.FreeBSD.org/> 提供的各个公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-09:17.freebsd-update](http://security.freebsd.org/advisories/FreeBSD-SA-09:17.freebsd-update.asc) | 2009 年 12 月 3 日 | **freebsd-update(8)** 中的目录权限不当 |
 | [SA-09:16.rtld](http://security.freebsd.org/advisories/FreeBSD-SA-09:16.rtld.asc) | 2009 年 12 月 3 日 | **rtld(1)** 中的环境清理不当 |
 | [SA-09:15.ssl](http://security.freebsd.org/advisories/FreeBSD-SA-09:15.ssl.asc) | 2009 年 12 月 3 日 | SSL 协议缺陷 |

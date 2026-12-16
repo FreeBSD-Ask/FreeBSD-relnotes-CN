@@ -1,6 +1,6 @@
 # FreeBSD 4.1.1-RELEASE 发行说明（2000 年 9 月 27 日）
 
-**i386 平台具体说明**
+**i386 平台特定说明**
 
 **发行说明**
 
@@ -40,13 +40,13 @@
 
 新增了 accept_filters，这是一项内核特性，用于降低在监听套接字上接受和读取新连接时的开销。
 
-现在支持 POSIX.1b 共享内存对象。其实现使用普通文件，但在对其执行 [mmap(2)](https://man.freebsd.org/cgi/man.cgi?query=mmap&sektion=2&format=html) 时自动启用 `MAP_NOSYNC` 标志。
+现在支持 POSIX.1b 共享内存对象。其实现使用普通文件，但在对其执行 **mmap(2)** 时自动启用 `MAP_NOSYNC` 标志。
 
-[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动现在支持 ATA100 控制器。
+**ata(4)** 驱动现在支持 ATA100 控制器。
 
-[ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) 驱动现在支持 Alteon AceNIC 1000baseT 千兆以太网和 Netgear GA620T 1000baseT 千兆以太网卡。
+**ti(4)** 驱动现在支持 Alteon AceNIC 1000baseT 千兆以太网和 Netgear GA620T 1000baseT 千兆以太网卡。
 
-netgraph 子系统新增了 [ng_bridge(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_bridge&sektion=4&format=html) 节点类型。同时还进行了其他错误修复和改进。
+netgraph 子系统新增了 **ng_bridge(4)** 节点类型。同时还进行了其他错误修复和改进。
 
 ### 1.2. 安全修复
 
@@ -54,41 +54,41 @@ netgraph 子系统新增了 [ng_bridge(4)](https://man.freebsd.org/cgi/man.cgi?q
 
 GDB 现在支持硬件观察点。
 
-sendmail 已从 8.9.3 版升级到 8.11.0 版。重要变化包括：新的默认文件位置（见 **/usr/src/contrib/sendmail/cf/README**）；newaliases 仅限 root 和受信任用户使用；MSA 端口（587）默认开启。更多信息请参阅 **/usr/src/contrib/sendmail/RELEASE_NOTES**。
+sendmail 从 8.9.3 版升级到 8.11.0 版。重要变化包括：新的默认文件位置（见 **/usr/src/contrib/sendmail/cf/README**）；newaliases 仅限 root 和受信任用户使用；MSA 端口（587）默认开启。更多信息请参阅 **/usr/src/contrib/sendmail/RELEASE_NOTES**。
 
-[routed(8)](https://man.freebsd.org/cgi/man.cgi?query=routed&sektion=8&format=html) 已更新到 2.22 版。
+**routed(8)** 已更新到 2.22 版。
 
-新增了 [truncate(1)](https://man.freebsd.org/cgi/man.cgi?query=truncate&sektion=1&format=html) 工具，用于截断或扩展文件长度。
+新增了 **truncate(1)** 工具，用于截断或扩展文件长度。
 
-[syslogd(8)](https://man.freebsd.org/cgi/man.cgi?query=syslogd&sektion=8&format=html) 可以使用 `-n` 选项，禁用每个请求的 DNS 查询。
+**syslogd(8)** 可以使用 `-n` 选项，禁用每个请求的 DNS 查询。
 
-新增了 [kenv(1)](https://man.freebsd.org/cgi/man.cgi?query=kenv&sektion=1&format=html)，这是一个转储内核环境的命令。
+新增了 **kenv(1)**，这是一个转储内核环境的命令。
 
-[periodic(8)](https://man.freebsd.org/cgi/man.cgi?query=periodic&sektion=8&format=html) 的行为现在由 **/etc/defaults/periodic.conf** 和 **/etc/periodic.conf** 控制。
+**periodic(8)** 的行为现在由 **/etc/defaults/periodic.conf** 和 **/etc/periodic.conf** 控制。
 
-[logger(1)](https://man.freebsd.org/cgi/man.cgi?query=logger&sektion=1&format=html) 现在可以直接将消息发送到远程 syslog。
+**logger(1)** 现在可以直接将消息发送到远程 syslog。
 
 OpenSSL 已升级到 0.9.5a，包含大量错误修复和改进。
 
-[finger(1)](https://man.freebsd.org/cgi/man.cgi?query=finger&sektion=1&format=html) 现在可以通过 `finger.conf(5)` 文件支持 finger 别名。
+**finger(1)** 现在可以通过 **finger.conf(5)** 文件支持 finger 别名。
 
 RSA Security 已放弃对 RSA 算法的所有专利权（在专利即将到期的两周前）。因此，OpenSSL 对 RSA 算法的原生实现现在默认启用，美国居民不再需要 rsaref Port 和 librsaUSA。
 
 新安装中 sshd 现在默认启用。
 
-[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动现在支持某些笔记本电脑上使用的 3Com 3C556 和 3C556B MiniPCI 适配器。
+**xl(4)** 驱动现在支持某些笔记本电脑上使用的 3Com 3C556 和 3C556B MiniPCI 适配器。
 
-[killall(1)](https://man.freebsd.org/cgi/man.cgi?query=killall&sektion=1&format=html) 现在是 C 程序，而不是 Perl 脚本。因此，killall 的 `-m` 选项现在使用 [regex(3)](https://man.freebsd.org/cgi/man.cgi?query=regex&sektion=3&format=html) 的正则表达式语法，而不是 [perl(1)](https://man.freebsd.org/cgi/man.cgi?query=perl&sektion=1&format=html) 的。
+**killall(1)** 现在是 C 程序，而不是 Perl 脚本。因此，killall 的 `-m` 选项现在使用 **regex(3)** 的正则表达式语法，而不是 **perl(1)** 的。
 
-新增了 [boot98cfg(8)](https://man.freebsd.org/cgi/man.cgi?query=boot98cfg&sektion=8&format=html)，这是一个 PC-98 引导管理器安装和配置工具。
+新增了 **boot98cfg(8)**，这是一个 PC-98 引导管理器安装和配置工具。
 
 Binutils 已升级到 2.10.0。
 
 libreadline 已升级到 4.1。
 
-[ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 命令可以设置接口的链路层地址。
+**ifconfig(8)** 命令可以设置接口的链路层地址。
 
-[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动已更新到 2.1.5。新增了新的调谐器类型，并改进了 KLD 模块和内存分配。
+**bktr(4)** 驱动已更新到 2.1.5。新增了新的调谐器类型，并改进了 KLD 模块和内存分配。
 
 ## 2. 支持的配置
 
@@ -117,7 +117,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 
 - BusLogic MultiMaster 控制器：
 
-> **注意**：BusLogic/Mylex“Flashpoint”适配器尚不受支持。
+> **注意**：BusLogic/Mylex“Flashpoint”适配器尚未支持。
 
 - BusLogic MultiMaster“W”系列主机适配器：
   - BT-948、BT-958、BT-958D
@@ -128,7 +128,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 - BusLogic MultiMaster“A”系列主机适配器：
   - BT-742A、BT-542B
 
-- 真正的 BusLogic MultiMaster 克隆的 AMI FastDisk 控制器也受支持。
+- 作为 BusLogic MultiMaster 真正克隆产品的 AMI FastDisk 控制器也受支持。
 
 - Buslogic/Bustek BT-640 以及 Storage Dimensions SDC3211B 和 SDC3211F Microchannel（MCA）总线适配器也受支持。
 
@@ -189,7 +189,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 - `(scd)` Sony 专有接口（所有型号）
 - `(acd)` ATAPI IDE 接口
 
-以下驱动在旧 SCSI 子系统下受支持，但在新的 CAM SCSI 子系统下尚不受支持：
+以下驱动在旧 SCSI 子系统下受支持，但在新的 CAM SCSI 子系统下尚未支持：
 
 - NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器。
 - UltraStor 14F、24F 和 34F SCSI 控制器。
@@ -199,7 +199,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 
 > **注意**：目前正在将 UltraStor 驱动移植到新的 CAM SCSI 框架，但尚无法估计何时或是否能完成。
 
-不受维护的驱动，它们可能适用于你的硬件，也可能不适用：
+以下驱动无人维护，可能适用于你的硬件，也可能不适用：
 
 - `(mcd)` Mitsumi 专有 CD-ROM 接口（所有型号）
 
@@ -542,3 +542,5 @@ FreeBSD 凝聚了来自世界各地的数十人乃至数百人的累积工作，
 我们真诚希望你喜爱这个 FreeBSD 发行版！
 
 **FreeBSD 项目**
+
+[发行版首页](https://www.freebsd.org/releases/)

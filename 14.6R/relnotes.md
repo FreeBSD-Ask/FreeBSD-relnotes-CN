@@ -4,35 +4,35 @@
 
 ## 摘要
 
-FreeBSD 14.6-RELEASE 的发行说明汇总了 14-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的适用安全公告，以及 FreeBSD 内核与用户空间的重大变更。本文还包含关于升级的简要说明。
+FreeBSD 14.6-RELEASE 的发行说明汇总了 14-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的适用安全公告，以及 FreeBSD 内核与用户空间的重要变更。文中还给出了关于升级的简要说明。
 
 ## 引言
 
-本文包含 FreeBSD 14.6-RELEASE 的发行说明。它描述了 FreeBSD 近期新增、变更或删除的功能。本文还提供一些从早期版本 FreeBSD 升级的说明。
+本文包含 FreeBSD 14.6-RELEASE 的发行说明，描述了 FreeBSD 近期新增、变更或删除的功能，并就如何从旧版 FreeBSD 升级提供了一些说明。
 
-本发行说明所适用的发行版代表了 14-STABLE 开发分支自该分支创建以来的最新节点。关于此分支上预构建的二进制发行版的信息，可参阅 <https://www.FreeBSD.org/releases/>。
+本发行说明所适用的发行版，是 14-STABLE 开发分支自创建以来的最新节点。关于该分支上预构建的二进制发行版的信息，可在 <https://www.FreeBSD.org/releases/> 找到。
 
-本发行说明所适用的发行版代表了 14-STABLE 开发分支上介于 14.6-RELEASE 与未来的 14.6-RELEASE 之间的一个点。关于此分支上预构建的二进制发行版的信息，可参阅 <https://www.FreeBSD.org/releases/>。
+本发行说明所适用的发行版，代表 14-STABLE 开发分支上介于 14.6-RELEASE 与未来的 14.6-RELEASE 之间的一个节点。关于该分支上预构建的二进制发行版的信息，可在 <https://www.FreeBSD.org/releases/> 找到。
 
-FreeBSD 14.6-RELEASE 的此发行版是一份正式发行版。它可在 <https://www.FreeBSD.org/releases/> 或其任一镜像找到。关于获取本（或其他）发行版 FreeBSD 的更多信息，请参阅 FreeBSD 手册的 [获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/mirrors/)。
+FreeBSD 14.6-RELEASE 的这个发行版是正式发行版，可在 <https://www.FreeBSD.org/releases/> 或其任一镜像获取。有关获取本发行版或其他发行版 FreeBSD 的更多信息，请参阅 FreeBSD 手册的[获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/mirrors/)。
 
-建议所有用户在安装 FreeBSD 前查阅发行勘误。勘误文档会补充在发布周期后期或发行后发现的“最新”信息。通常，它包含已知缺陷、安全公告以及对文档的更正。FreeBSD 14.6-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
+建议所有用户在安装 FreeBSD 前查阅发行勘误。勘误文档会更新在发行周期后期或发行之后发现的“最新”信息，通常包括已知缺陷、安全公告以及文档更正。FreeBSD 14.6-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
 
-本文档描述了自 14.6-RELEASE 以来 FreeBSD 最显著的新功能或变更。一般来说，此处描述的变更均为 14-STABLE 分支所独有，除非特别标注为 MERGED 功能。
+本文档描述了自 14.6-RELEASE 以来 FreeBSD 中对用户最可见的新增或变更特性。一般来说，除非特别标注为 MERGED 特性，此处描述的变更均为 14-STABLE 分支所独有。
 
-典型的发行说明条目记录 14.6-RELEASE 之后发布的安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复，或贡献软件升级。它们还可能列出对主要 Ports/软件包或发布工程实践的变更。显然，发行说明无法列出每次发行之间对 FreeBSD 所做的所有变更；本文档主要聚焦于安全公告、用户可见的变更和重大架构改进。
+典型的发行说明条目记录 14.6-RELEASE 之后发布的近期安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复，或贡献软件的升级。它们还可能列出主要 Ports 与软件包或发布工程实践的变更。显然，发行说明无法列出 FreeBSD 在两次发行之间的每一项变更；本文档主要聚焦于安全公告、用户可见的变更和重大架构改进。
 
 ## 从旧版 FreeBSD 升级
 
-RELEASE 版本之间（以及各个安全分支的快照之间）的二进制升级由 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持。请参阅针对特定发行版的升级流程——[FreeBSD 14.6-RELEASE 升级信息](https://www.freebsd.org/releases/14.6R/installation/#upgrade-binary)，以及 FreeBSD 手册中关于[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)的更多细节。
+RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级由 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序支持。请参阅针对特定发行版的升级流程，即 [FreeBSD 14.6-RELEASE 升级信息](https://www.freebsd.org/releases/14.6R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。
 
-这将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有 Internet 连接。
+该过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序要求待升级的主机具备 Internet 连接。
 
-支持从先前版本基于源码的升级（即基于从源代码重新编译 FreeBSD 基本系统），按照 **/usr/src/UPDATING** 中的说明进行。
+从先前版本基于源码的升级（即基于从源代码重新编译 FreeBSD 基本系统）按 **/usr/src/UPDATING** 中的说明受支持。
 
 > **重要**
 >
-> 升级 FreeBSD 应仅在备份 **全部** 数据和配置文件后尝试。
+> 只有在备份*全部*数据和配置文件之后，才应尝试升级 FreeBSD。
 
 ## 安全与勘误
 
@@ -41,13 +41,13 @@ RELEASE 版本之间（以及各个安全分支的快照之间）的二进制升
 ### 安全公告
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | 无安全公告。 | | |
 
 ### 勘误通知
 
 | 勘误 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | 无勘误通知。 | | |
 
 ## 用户空间
@@ -104,7 +104,7 @@ RELEASE 版本之间（以及各个安全分支的快照之间）的二进制升
 
 本节介绍物理机、虚拟机监控器和虚拟化环境的一般硬件支持，以及未归入本文其他章节的硬件变更和更新。
 
-请参阅 [受 14.6-RELEASE 支持的硬件列表](https://www.freebsd.org/releases/14.6R/hardware)，以及[平台页面](https://www.freebsd.org/platforms/)以获取受支持 CPU 架构的完整列表。
+请参阅[受 14.6-RELEASE 支持的硬件列表](https://www.freebsd.org/releases/14.6R/hardware)，以及[平台页面](https://www.freebsd.org/platforms/)以获取受支持 CPU 架构的完整列表。
 
 ### 虚拟化支持
 

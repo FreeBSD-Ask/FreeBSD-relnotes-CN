@@ -9,7 +9,7 @@
 ## 计划
 
 | 操作 | 预期 | 实际 | 描述 |
-| :--- | :--- | :--- | :--- |
+| :--: | :--: | :--: | :--: |
 | 提醒公告 | 2005 年 6 月 3 日 | 2005 年 6 月 3 日 | 发布工程师向开发者发送公告邮件，说明 FreeBSD 6.0 发布的大致时间表。 |
 | 宣布 Ports 冻结 | 2005 年 7 月 22 日 | 2005 年 7 月 22 日 | `portmgr@` 的某位成员应向 `freebsd-ports@` 发送邮件，确定为期一周的 Ports 冻结以及 Ports 树打标签的日期。 |
 | 代码冻结开始 | 2005 年 6 月 10 日 | 2005 年 6 月 10 日 | 此日期之后，所有对 HEAD 的提交都必须经 [re@FreeBSD.org](mailto:re@FreeBSD.org) 批准。某些非常活跃的文档提交者在例行的手册页/发行说明更新上不受此规则限制。应向开发者以及 `stable@` 和 `qa@` 列表发送提醒邮件。 |
@@ -45,6 +45,6 @@
 
 ## 更多信息
 
-- [FreeBSD 6.0 开发者待办事项清单。](https://www.freebsd.org/releases/6.0R/todo/)
-- [FreeBSD 6.0 代码冻结提交批准清单。](https://www.freebsd.org/releases/6.0R/approvals/)
+- [FreeBSD 6.0 开发者待办事项清单。](todo.md)
+- [FreeBSD 6.0 代码冻结提交批准清单。](approvals.md)
 - [FreeBSD 发布工程网站。](https://www.freebsd.org/releng/)

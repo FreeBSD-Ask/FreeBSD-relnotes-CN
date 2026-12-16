@@ -6,6 +6,14 @@
 
 FreeBSD 11.1-RELEASE 的勘误文档将维护至 FreeBSD 11.1-RELEASE 发布为止。
 
+### 目录
+
+- [引言](https://www.freebsd.org/releases/11.1R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/11.1R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/11.1R/errata.html#errata)
+- [未解决问题](https://www.freebsd.org/releases/11.1R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/11.1R/errata.html#late-news)
+
 ## 引言
 
 本勘误文档包含关于 FreeBSD 11.1-RELEASE 的“最新消息”。在安装本版本之前，务必查阅本文档，以了解发布后可能已经发现并修复的问题。
@@ -29,7 +37,7 @@ FreeBSD 11.1-STABLE 的源代码和二进制快照也包含本文档的最新副
 | [FreeBSD-SA-18:01.ipsec](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:01.ipsec.asc) | 2018 年 3 月 7 日 | 修复 IPSEC 校验及释放后使用（use-after-free） |
 | [FreeBSD-SA-18:02.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:02.ntp.asc) | 2018 年 3 月 7 日 | 多个漏洞 |
 | [FreeBSD-SA-18:03.speculative_execution](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:03.speculative_execution.asc) | 2018 年 3 月 14 日 | 推测执行漏洞 |
-| [FreeBSD-SA-18:04.vt](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:04.vt.asc) | 2018 年 4 月 4 日 | 修复 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台内存泄漏 |
+| [FreeBSD-SA-18:04.vt](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:04.vt.asc) | 2018 年 4 月 4 日 | 修复 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台内存泄露 |
 | [FreeBSD-SA-18:05.ipsec](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:05.ipsec.asc) | 2018 年 4 月 4 日 | 修复拒绝服务 |
 | [FreeBSD-SA-18:06.debugreg](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:06.debugreg.asc) | 2018 年 5 月 8 日 | x86 调试异常处理不当 |
 | [FreeBSD-SA-18:07.lazyfpu](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:07.lazyfpu.asc) | 2018 年 6 月 21 日 | 修复 Lazy FPU 信息泄露 |
@@ -42,14 +50,14 @@ FreeBSD 11.1-STABLE 的源代码和二进制快照也包含本文档的最新副
 
 | 勘误 | 日期 | 主题 |
 | :--- | :--- | :--- |
-| [FreeBSD-EN-17:07.vnet](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:07.vnet.asc) | 2017 年 8 月 10 日 | 异步 I/O 导致 VNET 内核恐慌 |
-| [FreeBSD-EN-17:08.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:08.pf.asc) | 2017 年 8 月 10 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 清理线程导致内核恐慌 |
+| [FreeBSD-EN-17:07.vnet](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:07.vnet.asc) | 2017 年 8 月 10 日 | 异步 I/O 导致的 VNET 内核 panic |
+| [FreeBSD-EN-17:08.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:08.pf.asc) | 2017 年 8 月 10 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 清理线程导致内核 panic |
 | [FreeBSD-EN-17:09.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:09.tzdata.asc) | 2017 年 11 月 2 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-18:01.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:01.tzdata.asc) | 2018 年 3 月 7 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-18:02.file](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:02.file.asc) | 2018 年 3 月 7 日 | 基于栈的缓冲区溢出 |
 | [FreeBSD-EN-18:03.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:03.tzdata.asc) | 2018 年 4 月 4 日 | 更新时区数据库信息 |
-| [FreeBSD-EN-18:04.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:04.mem.asc) | 2018 年 4 月 4 日 | 多个小型内核内存泄漏 |
-| [FreeBSD-EN-18:05.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:05.mem.asc) | 2018 年 5 月 8 日 | 多个小型内核内存泄漏 |
+| [FreeBSD-EN-18:04.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:04.mem.asc) | 2018 年 4 月 4 日 | 多处小型内核内存泄露 |
+| [FreeBSD-EN-18:05.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:05.mem.asc) | 2018 年 5 月 8 日 | 多处小型内核内存泄露 |
 | [FreeBSD-EN-18:06.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:06.tzdata.asc) | 2018 年 5 月 8 日 | 更新时区数据库信息 |
 | [FreeBSD-EN-18:07.pmap](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:07.pmap.asc) | 2018 年 6 月 21 日 | 修复 Xen 客户机的 TLB |
 
@@ -74,7 +82,7 @@ FreeBSD 11.1-STABLE 的源代码和二进制快照也包含本文档的最新副
 
 - [2017-07-25] 在 FreeBSD/arm64 和“root on ZFS”安装中发现了一个晚期问题：无法定位根 ZFS 池。目前没有变通方法。
 
-- [2017-07-26] 给在 VirtualBox 中从 11.1-RC2 升级的用户的说明：如果从 11.1-RC1 升级到 11.1-RC2 时遇到系统恐慌，并因此在本机构建了 `emulators/virtualbox-ose-additions{,-nox11}` Port 作为解决方案，那么在从 11.1-RC2 升级到 11.1-RELEASE 时，需要重新构建该 Port，或使用以下任一命令从 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 镜像重新安装软件包：
+- [2017-07-26] 给在 VirtualBox 中从 11.1-RC2 升级的用户的说明：如果从 11.1-RC1 升级到 11.1-RC2 时遇到系统 panic，并因此在本机构建了 `emulators/virtualbox-ose-additions{,-nox11}` Port 作为解决方案，那么在从 11.1-RC2 升级到 11.1-RELEASE 时，需要重新构建该 Port，或使用以下任一命令从 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 镜像重新安装软件包：
 
   ```sh
    # pkg install -f virtualbox-ose-additions
@@ -86,7 +94,7 @@ FreeBSD 11.1-STABLE 的源代码和二进制快照也包含本文档的最新副
    # pkg install -f virtualbox-ose-additions-nox11
   ```
 
-  为确保系统在重启进入更新后的内核后不会恐慌，建议在可能的情况下于重启前在 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 中禁用 `vboxguest` 服务，或使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 强制重新安装该软件包。从 11.1-RC1 及更早版本以及从 11.1-RC3 升级到 11.1-RELEASE 的系统应不受影响。
+  为确保系统在重启进入更新后的内核后不会 panic，建议在可能的情况下于重启前在 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 中禁用 `vboxguest` 服务，或使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 强制重新安装该软件包。从 11.1-RC1 及更早版本以及从 11.1-RC3 升级到 11.1-RELEASE 的系统应不受影响。
 
 - [2017-07-27] 发行说明错误地声称修订版本 `r315330` 由 Rubicon Communications, LLC（Netgate）赞助，而实际上这项工作是由 Hiroki Mori 独立完成的。
 

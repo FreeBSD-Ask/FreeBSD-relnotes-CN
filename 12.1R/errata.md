@@ -2,7 +2,7 @@
 
 ## 摘要
 
-本文列出 FreeBSD 12.1-RELEASE 的勘误条目，包含发行后或发行周期后期才发现、无法纳入发行文档的重要信息。这些信息包括安全公告，以及可能影响软件或文档运行与可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
+本文列出 FreeBSD 12.1-RELEASE 的勘误条目，包含发行后或发行周期后期才发现、无法纳入发行文档的重要信息。这些信息包括安全公告，以及与软件或文档相关、可能影响其运行或可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
 
 FreeBSD 12.1-RELEASE 的勘误文档将维护至 FreeBSD 12.2-RELEASE 发布为止。
 
@@ -36,18 +36,18 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-SA-20:05.if_oce_ioctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:05.if_oce_ioctl.asc) | 2020 年 3 月 18 日 | [ioctl(2)](https://man.freebsd.org/cgi/man.cgi?query=ioctl&sektion=2&format=html) 权限检查不足 |
 | [FreeBSD-SA-20:06.if_ixl_ioctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:06.if_ixl_ioctl.asc) | 2020 年 3 月 18 日 | [ioctl(2)](https://man.freebsd.org/cgi/man.cgi?query=ioctl&sektion=2&format=html) 权限检查不足 |
 | [FreeBSD-SA-20:07.epair](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:07.epair.asc) | 2020 年 3 月 18 日 | 用户可控指针使用不当 |
-| [FreeBSD-SA-20:08.jail](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:08.jail.asc) | 2020 年 3 月 18 日 | 嵌套 Jail 导致的内核内存泄漏 |
+| [FreeBSD-SA-20:08.jail](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:08.jail.asc) | 2020 年 3 月 18 日 | 嵌套 Jail 导致的内核内存泄露 |
 | [FreeBSD-SA-20:09.ntp](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:09.ntp.asc) | 2020 年 3 月 18 日 | 多种拒绝服务 |
 | [FreeBSD-SA-20:10.ipfw](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:10.ipfw.asc) | 2020 年 4 月 21 日 | 无效的 [mbuf(9)](https://man.freebsd.org/cgi/man.cgi?query=mbuf&sektion=9&format=html) 处理 |
 | [FreeBSD-SA-20:11.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:11.openssl.asc) | 2020 年 4 月 21 日 | 远程拒绝服务 |
 | [FreeBSD-SA-20:12.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:12.libalias.asc) | 2020 年 5 月 12 日 | 数据包长度验证不足 |
-| [FreeBSD-SA-20:13.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:13.libalias.asc) | 2020 年 5 月 12 日 | 内存泄漏漏洞 |
+| [FreeBSD-SA-20:13.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:13.libalias.asc) | 2020 年 5 月 12 日 | 内存泄露漏洞 |
 | [FreeBSD-SA-20:15.cryptodev](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:15.cryptodev.asc) | 2020 年 5 月 12 日 | 释放后使用问题 |
 | [FreeBSD-SA-20:16.cryptodev](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:16.cryptodev.asc) | 2020 年 5 月 12 日 | MAC 密钥长度检查不足 |
 | [FreeBSD-SA-20:17.usb](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:17.usb.asc) | 2020 年 6 月 9 日 | HID 描述符解析错误 |
 | [FreeBSD-SA-20:19.unbound](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:19.unbound.asc) | 2020 年 7 月 8 日 | 多个漏洞 |
 | [FreeBSD-SA-20:20.ipv6](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:20.ipv6.asc) | 2020 年 7 月 8 日 | 竞争条件与释放后使用 |
-| [FreeBSD-SA-20:21.usb_net](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:21.usb_net.asc) | 2020 年 8 月 5 日 | 内存破坏 |
+| [FreeBSD-SA-20:21.usb_net](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:21.usb_net.asc) | 2020 年 8 月 5 日 | 内存损坏 |
 | [FreeBSD-SA-20:22.sqlite](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:22.sqlite.asc) | 2020 年 8 月 5 日 | 多个漏洞 |
 | [FreeBSD-SA-20:23.sendmsg](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:23.sendmsg.asc) | 2020 年 8 月 5 日 | 权限提升 |
 | [FreeBSD-SA-20:25.sctp](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:25.sctp.asc) | 2020 年 9 月 2 日 | 释放后使用缺陷 |
@@ -56,9 +56,11 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-SA-20:28.bhyve_vmcs](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:28.bhyve_vmcs.asc) | 2020 年 9 月 15 日 | 通过 VMCS 实现权限提升 |
 | [FreeBSD-SA-20:29.bhyve_svm](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:29.bhyve_svm.asc) | 2020 年 9 月 15 日 | SVM 客户机逃逸 |
 | [FreeBSD-SA-20:30.ftpd](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:30.ftpd.asc) | 2020 年 9 月 15 日 | 权限提升 |
-| [FreeBSD-SA-20:31.icmp6](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:31.icmp6.asc) | 2019 年 12 月 1 日 | 错误消息处理中的释放后使用 |
-| [FreeBSD-SA-20:32.rtsold](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:32.rtsold.asc) | 2019 年 12 月 1 日 | 多个漏洞 |
-| [FreeBSD-SA-20:33.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:33.openssl.asc) | 2019 年 12 月 8 日 | 空指针解引用 |
+| [FreeBSD-SA-20:31.icmp6](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:31.icmp6.asc) | 2020 年 12 月 1 日 | 错误消息处理中的释放后使用 |
+| [FreeBSD-SA-20:32.rtsold](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:32.rtsold.asc) | 2020 年 12 月 1 日 | 多个漏洞 |
+| [FreeBSD-SA-20:33.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:33.openssl.asc) | 2020 年 12 月 8 日 | 空指针解引用 |
+
+> **译者注：** 英文原版将 SA-20:31、SA-20:32、SA-20:33 的日期写为 2019 年 12 月；经核对 FreeBSD 官方安全公告，三者分别于 2020-12-01、2020-12-01、2020-12-08 发布，此处按官方公告采用 2020 年。
 
 ## 勘误通知
 
@@ -76,10 +78,10 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-EN-20:11.ena](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:11.ena.asc) | 2020 年 6 月 9 日 | [ena(4)](https://man.freebsd.org/cgi/man.cgi?query=ena&sektion=4&format=html) 的稳定性问题 |
 | [FreeBSD-EN-20:12.iflib](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:12.iflib.asc) | 2020 年 6 月 9 日 | 看门狗超时重置空闲队列 |
 | [FreeBSD-EN-20:13.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:13.bhyve.asc) | 2020 年 7 月 8 日 | PCI 设备直通时崩溃 |
-| [FreeBSD-EN-20:14.linuxkpi](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:14.linuxkpi.asc) | 2020 年 7 月 8 日 | 内核崩溃 |
-| [FreeBSD-EN-20:15.mps](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:15.mps.asc) | 2020 年 7 月 8 日 | 内核崩溃 |
+| [FreeBSD-EN-20:14.linuxkpi](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:14.linuxkpi.asc) | 2020 年 7 月 8 日 | 内核 panic |
+| [FreeBSD-EN-20:15.mps](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:15.mps.asc) | 2020 年 7 月 8 日 | 内核 panic |
 | [FreeBSD-EN-20:16.vmx](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:16.vmx.asc) | 2020 年 8 月 5 日 | 丢包与性能下降 |
-| [FreeBSD-EN-20:17.linuxthread](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:17.linuxthread.asc) | 2020 年 9 月 2 日 | 内核崩溃 |
+| [FreeBSD-EN-20:17.linuxthread](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:17.linuxthread.asc) | 2020 年 9 月 2 日 | 内核 panic |
 | [FreeBSD-EN-20:19.audit](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:19.audit.asc) | 2020 年 12 月 1 日 | execve/fexecve 系统调用审计 |
 | [FreeBSD-EN-20:20.tzdata](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:20.tzdata.asc) | 2020 年 12 月 1 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-20:22.callout](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:22.callout.asc) | 2020 年 12 月 1 日 | callout CPU 迁移中的竞争条件 |

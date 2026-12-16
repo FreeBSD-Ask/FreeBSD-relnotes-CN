@@ -68,7 +68,7 @@ FreeBSD 镜像位置的列表见手册的 [FTP 站点](http://www.FreeBSD.org/do
 
 FreeBSD 项目在很大程度上是一个志愿者项目，始终欢迎愿意伸出援手的人——人们期望的改进远多于有时间实现它们的人。如需就技术问题联系开发者，或提供帮助，请发送邮件至 [FreeBSD 技术讨论邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-hackers)。
 
-请注意，这些邮件列表的流量可能*非常*大。如果你的邮件访问速度慢或费用高，或者你只关心 FreeBSD 的重大事件，那么订阅 [FreeBSD 公告邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-announce)可能更适合你。
+请注意，这些邮件列表的流量可能*相当*大。如果你的邮件访问速度慢或费用高，或者你只关心 FreeBSD 的重大事件，那么订阅 [FreeBSD 公告邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-announce)可能更适合你。
 
 所有邮件列表均可由任何有意愿的人自由加入。请访问 [FreeBSD Mailman 信息页面](http://www.FreeBSD.org/mailman/listinfo)。该页面提供关于加入各个列表、访问归档等更多信息。还有许多面向此处未提及的特殊兴趣小组的邮件列表；更多信息可从 Mailman 页面或 FreeBSD 网站的[邮件列表部分](http://www.FreeBSD.org/support.html#mailing-list)获取。
 
@@ -90,12 +90,12 @@ FreeBSD 项目在很大程度上是一个志愿者项目，始终欢迎愿意伸
 
 ### 发行文档
 
-还有一些其他文件提供关于本发行版的更具体信息。这些文件以多种格式提供。大多数发行版将同时包含 ASCII 文本（`.TXT`）和 HTML（`.HTM`）版本。某些发行版还可能包含其他格式，如便携式文档格式（`.PDF`）。
+还有一些其他文件提供关于本发行版的更具体信息。这些文件以多种格式提供。大多数发行版将同时包含 ASCII 文本（`.TXT`）和 HTML（`.HTM`）版本。某些发行版还可能包含其他格式，如便携文档格式（`.PDF`）。
 
 - `README.TXT`：本文件，提供关于 FreeBSD 的一些一般性信息以及关于获取发行版的一些初步说明。
 - `RELNOTES.TXT`：发行说明，展示 FreeBSD 9.0-RELEASE 与前一版本（FreeBSD 8.2-RELEASE）相比有哪些新内容和不同之处。
 - `HARDWARE.TXT`：硬件兼容列表，列出已经测试并已知可与 FreeBSD 配合工作的设备。
-- `ERRATA.TXT`：发行勘误。发行后的最新信息可在此文件中找到，它主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前查阅此文件很重要，因为它包含自发行版创建以来发现并修复的问题的最新信息。
+- `ERRATA.TXT`：发行勘误。发布后的最新突发信息可在此文件中找到，它主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前查阅此文件很重要，因为它包含自发行版创建以来发现并修复的问题的最新信息。
 
 > **注意**：在安装任何发行版之前阅读其勘误极为重要，以了解任何“最新消息”或发行后问题。随每个发行版附带的勘误文件（很可能就在本文件旁边）按定义已经过时，但其他副本在互联网上保持更新，应作为本发行版的“当前勘误”查阅。这些其他勘误副本位于 <http://www.FreeBSD.org/releases/>（以及任何保持该位置最新镜像的站点）。
 

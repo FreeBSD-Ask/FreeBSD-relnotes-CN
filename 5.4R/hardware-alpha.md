@@ -33,8 +33,8 @@
 信息的组织方式如下：
 
 - general hardware requirements to run FreeBSD on alpha;
-- system specific information for each of the systems/boards supported by FreeBSD;
-- information on expansion boards for FreeBSD, including things that differ from what is in the generic supported hardware list.
+- FreeBSD 所支持的每种系统/主板的机型特定信息；
+- FreeBSD 扩展板的信息，包括与通用支持硬件列表不同的地方。
 
 > **注意**
 >
@@ -86,7 +86,7 @@ Alpha 机器可以在图形控制台或串口控制台上运行 SRM。如有需�
 
 大多数基于 PCI 的 Alpha 可以使用普通 PC 型 VGA 卡。SRM 足够聪明，能让它工作。但这并不意味着市面上每一块 PCI VGA 卡都能在 Alpha 机器上工作。S3 Trio64、Mach64 和 Matrox Millennium 之类的卡通常可以工作。我这里的旧 ET4000 系列 ISA 卡也能工作。但购买前请先多方打听。
 
-来自 PC 世界的大多数 PCI 设备也能在基于 FreeBSD 的 PCI 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥芯片的 PCI 卡，请查阅相应机型的讨论。在某些情况下，你可能会遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题。这可能导致恐慌。可以使用以下 SRM 命令禁用 PCI 奇偶校验：
+来自 PC 世界的大多数 PCI 设备也能在基于 FreeBSD 的 PCI 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥芯片的 PCI 卡，请查阅相应机型的讨论。在某些情况下，你可能会遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题。这可能导致panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -118,8 +118,8 @@ NoName 是一块基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板�
 
 特性：
 
-- 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz. 21068 CPUs are also possible, but are even slower.
-- on-board Bcache / L2 cache: 0, 256k or 1 Mbyte (uses DIL chips)
+- 21066 Alpha CPU，166 MHz；或 21066A CPU，233 MHz。也可以使用 21068 CPU，但速度更慢。
+- 板载 Bcache / L2 缓存：0、256 KB 或 1 MB（使用 DIL 芯片）
 - PS/2 mouse & keyboard port OR 5pin DIN keyboard (2 mainboard models)
 - memory:
   - 总线宽度：64 位
@@ -128,7 +128,7 @@ NoName 是一块基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板�
   - 每 2 条成对安装
   - 4 个 SIMM 插槽
   - 使用 ECC
-- 512kB Flash ROM for the console code.
+- 512 KB 控制台代码用 Flash ROM。
 - 2 16550A serial ports
 - 1 parallel port
 - floppy interface
@@ -136,7 +136,7 @@ NoName 是一块基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板�
 - expansion:
   - 3 个 32 位 PCI 插槽（1 个与 ISA 共享）
   - 5 个 ISA 插槽（1 个与 PCI 共享）
-- embedded Fast SCSI using a Symbios 53C810 chip
+- 使用 Symbios 53C810 芯片的嵌入式 Fast SCSI
 
 NoName 的 Flash ROM 中要么有 SRM，*要么* 有 ARC 控制台固件。Flash ROM 不够大，无法同时容纳 ARC 和 SRM 并允许软件选择备用控制台代码。不过你只需要 SRM。
 
@@ -194,7 +194,7 @@ Multia 是一个小型台式机箱，定位为某种个人工作站。它有相�
 特性：
 
 - 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz
-- on-board Bcache / L2 cache: COAST-like 256 kByte cache module; 233MHz models have 512kByte of cache; 166MHz models have soldered-on 256kB caches
+- 板载 Bcache / L2 缓存：COAST 式 256 KB 缓存模块；233 MHz 型号有 512 KB 缓存；166 MHz 型号的 256 KB 缓存为焊接式
 - PS/2 mouse & keyboard port
 - memory:
   - 总线宽度：64 位
@@ -207,12 +207,12 @@ Multia 是一个小型台式机箱，定位为某种个人工作站。它有相�
 - 1 parallel port
 - floppy interface
 - Intel 82378ZB PCI to ISA bridge
-- 1 embedded 21040 based 10Mbit Ethernet, AUI and 10base2 connector
+- 1 个嵌入式基于 21040 的 10 Mbit 以太网，AUI 与 10base2 接口
 - expansion:
   - 1 个 32 位 PCI 插槽
   - 2 个 PCMCIA 插槽
-- on-board Crystal CS4231 or AD1848 sound chip
-- embedded Fast SCSI, using a Symbios 53C810[A] chip on the PCI riser card
+- 板载 Crystal CS4231 或 AD1848 声卡芯片
+- 嵌入式 Fast SCSI，在 PCI 转接卡上使用 Symbios 53C810[A] 芯片
 
 Multia 的 Flash ROM 足以同时存放 SRM 和 ARC 代码，并允许软件选择其中之一。
 
@@ -295,16 +295,16 @@ Miata 是一台打算放在桌下的小型塔式机器。Miata 有多种变体�
   - MX5 使用 21142 或 21143 以太网芯片，取决于 PCI 转接卡的版本
   - MiataGL 使用 21143 芯片
   - 接口板可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
-- 2 on-board [E]IDE disk interfaces, based on the CMD646 (MX5) or the Cypress 82C693 (MiataGL)
+- 2 个板载 [E]IDE 磁盘接口，基于 CMD646（MX5）或 Cypress 82C693（MiataGL）
 - 1 Ultra-Wide SCSI Qlogic 1040 [MiataGL only]
 - 2 64-bit PCI slots
 - 3 32-bit PCI slots (behind a DEC PCI-PCI bridge chip)
-- 3 ISA slots (physically shared with the 32 bit PCI slots, via an Intel 82378IB PCI to ISA bridge chip)
+- 3 个 ISA 插槽（通过 Intel 82378IB PCI 转 ISA 桥芯片与 32 位 PCI 插槽物理共用）
 - 2 16550A serial port
 - 1 parallel port
 - PS/2 keyboard & mouse port
 - USB interface [MiataGL only]
-- embedded sound based on an ESS1888 chip
+- 基于 ESS1888 芯片的嵌入式声卡
 
 Miata 的逻辑分布在两块印刷电路板上。机箱底部的下板有 PCI 和 ISA 插槽以及声卡芯片之类的东西。上板有 CPU、Pyxis 芯片、内存等。请注意，MX5 和 MiataGL 使用不同的 PCI 转接板。这意味着你不能只升级到 MiataGL 的 CPU 板（配有较新的 Pyxis 芯片），还需要不同的转接板。据说 MX5 的转接板配 MiataGL 的 CPU 板也能工作，但这绝对不是受支持或经过测试的配置。其他一切（机箱、布线等）在 MX5 和 MiataGL 上都相同。
 
@@ -414,7 +414,7 @@ cpu EV5
   - 使用奇偶校验内存
 - Bcache / L2 cache: 0, 512 kByte, 1 Mbyte or 2 Mbytes
 - 21072 (“APECS”) chip set
-- Intel 82378ZB PCI to ISA bridge chip (“Saturn”)
+- Intel 82378ZB PCI 转 ISA 桥芯片（“Saturn”）
 - dual 16550A serial ports
 - parallel printer port
 - Symbios 53C810 Fast-SCSI (not on AlphaPC64)
@@ -472,7 +472,7 @@ EB164 是较新的评估板设计，基于 21164A CPU。此设计被“衍生”
 - parallel port
 - 32 bits PCI
 - 64 bits PCI [some models]
-- ISA slots via an Intel 82378ZB PCI to ISA bridge chip
+- 经 Intel 82378ZB PCI 转 ISA 桥芯片的 ISA 插槽
 
 用 8 条 SIMM 组成 256 位宽的内存，相比 4 条 SIMM/128 位宽的内存可能带来可观的提速。显然，8 条 SIMM 必须是同一类型才能生效。系统必须显式设置为使用 8 条 SIMM 的内存布局。你必须凑齐 8 条 SIMM，分布在 2 个 bank 中的 4 条不行。对于 AlphaPC164，使用 8 条 128Mbyte SIMM 最大可有 1Gbyte 的 RAM。手册标明最大为 512 Mbyte。
 
@@ -486,7 +486,7 @@ SRM 固件版本 5.8 或更高的 164LX 和 164SX 可以从 Adaptec 2940 系列�
 
 164SX 最大可有 1 Gbyte 的 RAM。据报道 4 条普通（PC100 或 PC133）256MB DIMM 工作良好。512MB DIMM 是否也能工作目前未知。你可以使用 ECC 或非 ECC DIMM。非 ECC 的就是 PC 中常见的那些。遗憾的是 164SX 对 DIMM 相当挑剔，请做好测试和试验的准备。
 
-164SX 有时不待见 PCI 桥芯片，在这种情况下会导致 SRM 错误和内核恐慌。这似乎取决于 SRM 控制台是否识别并因此正确初始化该卡。164SX 的板载 IDE 接口相当慢，Promise 卡可带来 3-4 倍的速度提升。
+164SX 有时不待见 PCI 桥芯片，在这种情况下会导致 SRM 错误和内核panic。这似乎取决于 SRM 控制台是否识别并因此正确初始化该卡。164SX 的板载 IDE 接口相当慢，Promise 卡可带来 3-4 倍的速度提升。
 
 在 PC164 上，SRM 有时似乎会丢失变量设置。“对 PC164，目前流行的迷信说法是：为避免丢失设置，应先降级到 SRM 4.x，再升级到 5.x。”曾观察到的一个错误示例如下：
 
@@ -529,7 +529,7 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端基于 PCI 的工
 
 特性：
 
-- 21064 or 21064A CPU at speeds of 166 up to 333 MHz
+- 21064 或 21064A CPU，速度 166 至 333 MHz
 - DECchip 21071-AA core logic chip set
 - Bcache / L2 cache: 512 Kbytes (200 and 400 series) or 2048KBytes (250 series)
 - memory:
@@ -543,8 +543,8 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端基于 PCI 的工
 - two 16550 serial ports
 - parallel port
 - floppy disk interface
-- 32 bit PCI expansion slots (3 for the AS400-series, 2 for the AS200 & 250-series)
-- ISA expansion slots (4 for the AS400-series, 2 for the AS200 & 250-series) (some ISA/PCI slots are physically shared)
+- 32 位 PCI 扩展插槽（AS400 系列 3 个，AS200 与 250 系列 2 个）
+- ISA 扩展插槽（AS400 系列 4 个，AS200 与 250 系列 2 个）（部分 ISA/PCI 插槽物理共用）
 - embedded 21040-based Ethernet (200 & 250 series)
 - embedded Symbios 53c810 Fast SCSI-2 chip
 - Intel 82378IB (“Saturn”) PCI-ISA bridge chip
@@ -608,8 +608,8 @@ AS500 和 600 曾是高端的基于 EV5/PCI 的工作站。在此期间，基于
   - 每 8 条一组安装
   - 最大内存 1 GB
   - 使用 ECC
-- Qlogic 1020 based wide SCSI bus (1 bus/chip for AS500, 2 buses/chip for AS600)
-- 21040 based 10 Mbit Ethernet adapter, both Thinwire and UTP connectors
+- 基于 Qlogic 1020 的宽 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
+- 基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 与 UTP 两种接头
 - expansion:
   - AS500:
     - 3 个 32 位 PCI 插槽
@@ -620,11 +620,11 @@ AS500 和 600 曾是高端的基于 EV5/PCI 的工作站。在此期间，基于
     - 1 个 PCI/EISA 物理共享插槽
     - 3 个 EISA 插槽
     - 默认占用 1 个 PCI 和 1 个 EISA 插槽
-- 21050 PCI-to-PCI bridge chip
+- 21050 PCI 转 PCI 桥芯片
 - Intel 82375EB PCI-EISA bridge (AS600 only)
 - 2 16550A serial ports
 - 1 parallel port
-- 16 bit audio Windows Sound System, in a dedicated slot (AS500) in EISA slot (AS600, this is an ISA card)
+- 16 位音频 Windows Sound System，位于专用插槽（AS500）或 EISA 插槽（AS600，此为 ISA 卡）
 - PS/2 keyboard and mouse port
 
 早期机器有 Fast SCSI 接口，后期的则能支持 Ultra SCSI。AS500 的单一 SCSI 总线由内部和外部设备共享。对于 Fast SCSI 总线，机箱外的总线长度限于 1.8 米。AS500 的 Qlogic ISP1020A 芯片可以通过设置 SRM 变量来运行于 Ultra 模式。不过 FreeBSD 遵循 Qlogic 芯片的勘误，将总线速度限制为 Fast。
@@ -747,7 +747,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
 - embedded dual EIDE
-- expansion: 3 64-bit PCI slots and 1 32-bit PCI slot. DS10L has a single 64bit PCI slot
+- 扩展：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有单个 64 位 PCI 插槽
 - 2 16550A serial ports
 - 1 parallel port
 - 2 USB
@@ -784,7 +784,7 @@ cpu EV5
 
 ##### 2.3.9.2 “Monet”
 
-- 21264 EV6 at 500 MHz 21264 EV67 at 500 or 667 MHz (XP1000G, codenamed Brisbane) CPU is mounted on a daughter-card which is field-upgradable
+- 21264 EV6，500 MHz；21264 EV67，500 或 667 MHz（XP1000G，代号 Brisbane）。CPU 安装在可现场升级的子卡上
 - L2 / Bcache: 4MB, ECC protected
 - memory bus: 256 bit
 - memory: 128 or 256 Mbytes 100 MHz (PC100) 168 pin JEDEC standard, registered ECC SDRAM DIMMs
@@ -800,7 +800,7 @@ cpu EV5
   - 所有 32 位 PCI 插槽都用于短卡
   - 其中 1 个 32 位 PCI 插槽与一个 ISA 插槽物理共享
   - 所有 PCI 插槽均以 33MHz 运行
-- 1 Ultra-Wide SCSI port based on a Qlogic 1040 chip
+- 1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
 - 2 16550A serial port
 - 1 parallel port
 - PS/2 keyboard & mouse port
@@ -915,7 +915,7 @@ UP2000 由 Alpha Processor Inc. 制造。
 - memory: SDRAM DIMMs installed in sets of 4, uses ECC, 16 DIMM slots, max. 4GB
 - 21272 core logic chip set (“Tsunami”)
 - 2 embedded Adaptec AIC7890/91 Wide Ultra2 SCSI chips
-- 2 embedded IDE based on Cypress 82C693 chips
+- 2 个基于 Cypress 82C693 芯片的嵌入式 IDE
 - embedded USB via Cypress 82C693
 - expansion:
   - 2 条独立的 PCI 总线，由称为“hose”的高速 I/O 通道驱动
@@ -944,7 +944,7 @@ cpu EV5
 AlphaServer 2[01]00 机器定位为部门级服务器。这属于中等规模的机器。它们是多 CPU 机器，最多可装 2 个 CPU（AS2000）或 4 个 CPU（2100[A]）。既有落地式机箱，也有 19 英寸机架式机箱。机架式变体的 I/O 扩展槽数量、最大 CPU 数和最大内存容量各不相同。有些机箱自带 StorageWorks 盘架，用于安装热插拔 SCSI 磁盘。曾有升级计划，通过更换 I/O 背板（C-bus 背板保留）将 Sable 机器转换为 Lynx。CPU 升级也曾提供。
 
 - 21064 EV4[5] CPU[s] at 200, 233, 275 MHz or 21164 EV5[6] CPU[s]s at 250, 300, 375, 400 MHz
-- cache: varies in size with the CPU model; 1, 4 or 8Mbyte per CPU
+- 缓存：大小随 CPU 型号而异；每个 CPU 1、4 或 8 MB
 - embedded floppy controller driving a 2.88 Mbytes drive
 - embedded 10Mbit 21040 Ethernet [AS2100 only]
 - 2 serial ports
@@ -1084,7 +1084,7 @@ AlphaServer 1200 机器是 AlphaServer 1000A 的后继产品。它沿用 1000A �
 
 - 21164A EV56 CPUs at 400 or 533 Mhz
 - cache: 4 Mbytes per CPU
-- memory bus: 128 bit with ECC, DIMM memory on two memory daughter boards
+- 内存总线：128 位带 ECC，DIMM 内存分布在两块内存子板上
 - embedded floppy controller
 - 2 serial ports
 - 1 parallel port
@@ -1117,12 +1117,12 @@ AlphaServer 8200 和 8400 机器是企业级服务器。预计是高大的 19 �
 
 特性：
 
-- 21164 EV5/EV56 CPUs at up to 467 MHz or 21264 EV67 CPUs at up to 625 MHz
+- 21164 EV5/EV56 CPU，最高 467 MHz；或 21264 EV67 CPU，最高 625 MHz
 - one or two CPUs per CPU module
 - cache: 4Mbytes B-cache per CPU
 - memory bus: 256 bit with ECC
-- memory: big memory modules that plug into the TLSB, which in turn hold special SIMM modules. Memory modules come in varying sizes, up to 4 GBytes a piece. Uses ECC (8 bits per 64 bits of data) 7 memory modules max for AS8400, 3 modules max for AS8200. Maximum memory is 28 GBytes.
-- expansion: 3 system “I/O ports” that allow up to 12 I/O channels each I/O channel can connect to XMI, Futurebus+ or PCI boxes
+- 内存：插入 TLSB 的大型内存模块，TLSB 再容纳专用 SIMM 模块。内存模块大小各异，单块最大 4 GB。使用 ECC（每 64 位数据 8 位）。AS8400 最多 7 个内存模块，AS8200 最多 3 个。最大内存 28 GB。
+- 扩展：3 个系统“I/O 端口”，最多支持 12 个 I/O 通道；每个 I/O 通道可连接 XMI、Futurebus+ 或 PCI 机箱
 
 FreeBSD 在 TurboLaser 上支持（并已测试过）最多 2 GBytes 内存。在占用 TLSB 插槽的内存模块和 CPU 模块之间需要权衡。例如你可以同时拥有 28GBytes 内存但只有 2 个 CPU（1 个模块）。
 
@@ -1168,12 +1168,12 @@ UP1000 是一块基于 21264a CPU 的 ATX 主板，CPU 位于 Slot B 模块中�
 特性：
 
 - 21264a Alpha CPU at 600 or 700 MHz in a Slot B module (includes cooling fans)
-- memory bus: 128 bits to the L2 cache, 64 bits from Slot B to the AMD-751
+- 内存总线：到 L2 缓存 128 位，从 Slot B 到 AMD-751 为 64 位
 - on-board Bcache / L2 cache: 2MB (600Mhz) or 4MB (700Mhz)
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1543C PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1217,7 +1217,7 @@ UP1100 是一块基于运行频率 600 MHz 的 21264a CPU 的 ATX 主板。它�
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1535D PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1357,11 +1357,11 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 热心地帮助我编写本节的人们：
 
-- Andrew Gallatin `<[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>`
-- Chuck Robey `<[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>`
-- Matthew Jacob `<[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>`
-- Michael Smith `<[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>`
-- David O'Brien `<[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>`
+- Andrew Gallatin `[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)`
+- Chuck Robey `[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)`
+- Matthew Jacob `[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)`
+- Michael Smith `[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)`
+- David O'Brien `[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)`
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1443,7 +1443,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - NEC RvII26 (PC-98)
 - NEC PC-9821X-B02L/B09 (PC-98)
 - NEC SV-98/2-B03 (PC-98)
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动程序支持的控制器包括：
 
@@ -1770,7 +1770,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1837,7 +1837,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
@@ -1939,7 +1939,7 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 兼容 MSS/WSS 的 DSP（[pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&sektion=4&format=html) 驱动程序）
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -2079,6 +2079,6 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

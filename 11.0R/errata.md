@@ -8,11 +8,11 @@
 
 ### 目录
 
-- [引言](https://www.freebsd.org/releases/11.0R/errata/#intro)
-- [安全公告](https://www.freebsd.org/releases/11.0R/errata/#security)
-- [勘误通知](https://www.freebsd.org/releases/11.0R/errata/#errata)
-- [未解决问题](https://www.freebsd.org/releases/11.0R/errata/#open-issues)
-- [最新消息](https://www.freebsd.org/releases/11.0R/errata/#late-news)
+- [引言](https://www.freebsd.org/releases/11.0R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/11.0R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/11.0R/errata.html#errata)
+- [未解决问题](https://www.freebsd.org/releases/11.0R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/11.0R/errata.html#late-news)
 
 ## 引言
 
@@ -37,7 +37,7 @@ FreeBSD 11.0-STABLE 的源码和二进制快照也包含本文档的最新副本
 | [FreeBSD-SA-17:01.openssh](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:01.openssh.asc) | 2017 年 1 月 10 日 | 多个漏洞 |
 | [FreeBSD-SA-17:02.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:02.openssl.asc) | 2017 年 2 月 23 日 | 多个漏洞 |
 | [FreeBSD-SA-17:03.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:03.ntp.asc) | 2017 年 4 月 12 日 | 多个漏洞 |
-| [FreeBSD-SA-17:04.ipfilter](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:04.ipfilter.asc) | 2017 年 4 月 27 日 | 修复分片处理导致的内核崩溃 |
+| [FreeBSD-SA-17:04.ipfilter](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:04.ipfilter.asc) | 2017 年 4 月 27 日 | 修复分片处理导致的内核 panic |
 | [FreeBSD-SA-17:05.heimdal](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:05.heimdal.asc) | 2017 年 7 月 12 日 | 修复 KDC-REP 服务名称验证漏洞 |
 
 ## 勘误通知

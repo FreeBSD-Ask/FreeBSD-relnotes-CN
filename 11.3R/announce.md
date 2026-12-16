@@ -15,7 +15,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 11.3-RELEASE 现已发布�
 - KDE 桌面环境已更新至版本 5.15.3。
 - GNOME 桌面环境已更新至版本 3.28。
 - 内核在记录进程退出时，现在会记录 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) ID。
-- 用户态应用程序的多项功能新增和更新。
+- 用户空间应用程序的多项功能新增和更新。
 - 多个网络驱动程序固件更新。
 - 对于未来版本中将弃用的功能，现在会在所有 FreeBSD 版本上打印警告。
 - 新增针对 RFC 8221 中弃用的 IPSec 算法的警告。
@@ -99,7 +99,7 @@ FreeBSD 11.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 务必确保目标（`of=`）正确。
 
-FreeBSD 11.3-RELEASE 也可从多家供应商处购买 CD-ROM 或 DVD。提供基于 FreeBSD 11.3 的产品的一家供应商是：
+FreeBSD 11.3-RELEASE 也可从多家供应商处购买 CD-ROM 或 DVD。将提供基于 FreeBSD 11.3 的产品的供应商之一是：
 
 - FreeBSD Mall, Inc. <https://www.freebsdmall.com>
 

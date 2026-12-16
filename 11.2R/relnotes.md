@@ -8,34 +8,34 @@ FreeBSD 11.2-RELEASE 的发行说明概要介绍了 11.2-STABLE 开发分支上�
 
 ## 目录
 
-- [引言](https://www.freebsd.org/releases/11.2R/relnotes/#intro)
-- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.2R/relnotes/#upgrade)
-- [安全与勘误](https://www.freebsd.org/releases/11.2R/relnotes/#security-errata)
-  - [安全公告](https://www.freebsd.org/releases/11.2R/relnotes/#security)
-  - [勘误通知](https://www.freebsd.org/releases/11.2R/relnotes/#errata)
-- [用户空间](https://www.freebsd.org/releases/11.2R/relnotes/#userland)
-  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.2R/relnotes/#userland-programs)
-  - [第三方软件](https://www.freebsd.org/releases/11.2R/relnotes/#userland-contrib)
-  - [安装和配置工具](https://www.freebsd.org/releases/11.2R/relnotes/#userland-installer)
-- [内核](https://www.freebsd.org/releases/11.2R/relnotes/#kernel)
-  - [内核通用变更](https://www.freebsd.org/releases/11.2R/relnotes/#kernel-general)
-  - [内核缺陷修复](https://www.freebsd.org/releases/11.2R/relnotes/#kernel-bugfix)
-  - [内核配置](https://www.freebsd.org/releases/11.2R/relnotes/#kernel-config)
-  - [系统调优与控制](https://www.freebsd.org/releases/11.2R/relnotes/#kernel-sysctl)
-- [设备和驱动](https://www.freebsd.org/releases/11.2R/relnotes/#drivers)
-  - [设备驱动](https://www.freebsd.org/releases/11.2R/relnotes/#drivers-device)
-- [硬件支持](https://www.freebsd.org/releases/11.2R/relnotes/#hardware)
-  - [虚拟化支持](https://www.freebsd.org/releases/11.2R/relnotes/#hardware-virtualization)
-- [存储](https://www.freebsd.org/releases/11.2R/relnotes/#storage)
-  - [geom(4)](https://www.freebsd.org/releases/11.2R/relnotes/#storage-geom)
-- [引导相关变更](https://www.freebsd.org/releases/11.2R/relnotes/#boot)
-  - [引导加载器变更](https://www.freebsd.org/releases/11.2R/relnotes/#boot-loader)
-- [网络](https://www.freebsd.org/releases/11.2R/relnotes/#network)
-  - [通用网络变更](https://www.freebsd.org/releases/11.2R/relnotes/#network-general)
-- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/11.2R/relnotes/#ports)
-  - [软件包管理变更](https://www.freebsd.org/releases/11.2R/relnotes/#ports-packages)
-- [发布工程与集成](https://www.freebsd.org/releases/11.2R/relnotes/#releng)
-  - [集成变更](https://www.freebsd.org/releases/11.2R/relnotes/#releng-changes)
+- [引言](https://www.freebsd.org/releases/11.2R/relnotes.html#intro)
+- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.2R/relnotes.html#upgrade)
+- [安全与勘误](https://www.freebsd.org/releases/11.2R/relnotes.html#security-errata)
+  - [安全公告](https://www.freebsd.org/releases/11.2R/relnotes.html#security)
+  - [勘误通知](https://www.freebsd.org/releases/11.2R/relnotes.html#errata)
+- [用户空间](https://www.freebsd.org/releases/11.2R/relnotes.html#userland)
+  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.2R/relnotes.html#userland-programs)
+  - [第三方软件](https://www.freebsd.org/releases/11.2R/relnotes.html#userland-contrib)
+  - [安装和配置工具](https://www.freebsd.org/releases/11.2R/relnotes.html#userland-installer)
+- [内核](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel)
+  - [内核通用变更](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-general)
+  - [内核缺陷修复](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-bugfix)
+  - [内核配置](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-config)
+  - [系统调优与控制](https://www.freebsd.org/releases/11.2R/relnotes.html#kernel-sysctl)
+- [设备和驱动](https://www.freebsd.org/releases/11.2R/relnotes.html#drivers)
+  - [设备驱动](https://www.freebsd.org/releases/11.2R/relnotes.html#drivers-device)
+- [硬件支持](https://www.freebsd.org/releases/11.2R/relnotes.html#hardware)
+  - [虚拟化支持](https://www.freebsd.org/releases/11.2R/relnotes.html#hardware-virtualization)
+- [存储](https://www.freebsd.org/releases/11.2R/relnotes.html#storage)
+  - [geom(4)](https://www.freebsd.org/releases/11.2R/relnotes.html#storage-geom)
+- [引导相关变更](https://www.freebsd.org/releases/11.2R/relnotes.html#boot)
+  - [引导加载器变更](https://www.freebsd.org/releases/11.2R/relnotes.html#boot-loader)
+- [网络](https://www.freebsd.org/releases/11.2R/relnotes.html#network)
+  - [通用网络变更](https://www.freebsd.org/releases/11.2R/relnotes.html#network-general)
+- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/11.2R/relnotes.html#ports)
+  - [软件包管理变更](https://www.freebsd.org/releases/11.2R/relnotes.html#ports-packages)
+- [发布工程与集成](https://www.freebsd.org/releases/11.2R/relnotes.html#releng)
+  - [集成变更](https://www.freebsd.org/releases/11.2R/relnotes.html#releng-changes)
 
 ## 引言
 
@@ -76,7 +76,7 @@ FreeBSD 11.2-RELEASE 的发行说明概要介绍了 11.2-STABLE 开发分支上�
 | [FreeBSD-SA-18:01.ipsec](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:01.ipsec.asc) | 2018 年 3 月 7 日 | 修复 IPSEC 验证与释放后使用 |
 | [FreeBSD-SA-18:02.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:02.ntp.asc) | 2018 年 3 月 7 日 | 多个漏洞 |
 | [FreeBSD-SA-18:03.speculative_execution](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:03.speculative_execution.asc) | 2018 年 3 月 14 日 | 推测执行漏洞（注意：本公告针对 amd64 CPU 上 FreeBSD 11.x 中最重大的问题。我们预计将更新本公告，以涵盖 i386 和其他 CPU。） |
-| [FreeBSD-SA-18:04.vt](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:04.vt.asc) | 2018 年 4 月 4 日 | 修复 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台内存泄漏 |
+| [FreeBSD-SA-18:04.vt](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:04.vt.asc) | 2018 年 4 月 4 日 | 修复 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台内存泄露 |
 | [FreeBSD-SA-18:05.ipsec](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:05.ipsec.asc) | 2018 年 4 月 4 日 | 修复拒绝服务 |
 | [FreeBSD-SA-18:06.debugreg](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:06.debugreg.asc) | 2018 年 5 月 8 日 | x86 调试异常处理不当 |
 | [FreeBSD-SA-18:07.lazyfpu](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-18:07.lazyfpu.asc) | 2018 年 6 月 21 日 | 修复 Lazy FPU 信息泄露 |
@@ -91,8 +91,8 @@ FreeBSD 11.2-RELEASE 的发行说明概要介绍了 11.2-STABLE 开发分支上�
 | [FreeBSD-EN-18:01.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:01.tzdata.asc) | 2018 年 3 月 7 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-18:02.file](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:02.file.asc) | 2018 年 3 月 7 日 | 基于栈的缓冲区溢出 |
 | [FreeBSD-EN-18:03.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:03.tzdata.asc) | 2018 年 4 月 4 日 | 更新时区数据库信息 |
-| [FreeBSD-EN-18:04.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:04.mem.asc) | 2018 年 4 月 4 日 | 多个小型内核内存泄漏 |
-| [FreeBSD-EN-18:05.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:05.mem.asc) | 2018 年 5 月 8 日 | 多个小型内核内存泄漏 |
+| [FreeBSD-EN-18:04.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:04.mem.asc) | 2018 年 4 月 4 日 | 多处小型内核内存泄露 |
+| [FreeBSD-EN-18:05.mem](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:05.mem.asc) | 2018 年 5 月 8 日 | 多处小型内核内存泄露 |
 | [FreeBSD-EN-18:06.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:06.tzdata.asc) | 2018 年 5 月 8 日 | 更新时区数据库信息 |
 
 ## 用户空间
@@ -145,7 +145,7 @@ FreeBSD 11.2-RELEASE 的发行说明概要介绍了 11.2-STABLE 开发分支上�
 
 [mdmfs(8)](https://man.freebsd.org/cgi/man.cgi?query=mdmfs&sektion=8&format=html) 工具已更新，支持 [tmpfs(5)](https://man.freebsd.org/cgi/man.cgi?query=tmpfs&sektion=5&format=html)。[r327592](http://svn.freebsd.org/viewvc/base?view=revision&revision=327592)
 
-[lint(1)](https://man.freebsd.org/cgi/man.cgi?query=lint&sektion=1&format=html) 工具不再默认构建。已新增 `WITH_LINT` [src.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=src.conf&sektion=5&format=html) 选项，用于启用构建和安装该工具。[r327837](http://svn.freebsd.org/viewvc/base?view=revision&revision=327837)
+[lint(1)](https://man.freebsd.org/cgi/man.cgi?query=lint&sektion=1&format=html) 工具不再默认构建。新增了 `WITH_LINT` [src.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=src.conf&sektion=5&format=html) 选项，用于启用构建和安装该工具。[r327837](http://svn.freebsd.org/viewvc/base?view=revision&revision=327837)
 
 [cpucontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=cpucontrol&sektion=8&format=html) 工具已更新，新增 `-e` 标志，用于在应用固件更新后重新评估报告的 CPU 特性。[r327871](http://svn.freebsd.org/viewvc/base?view=revision&revision=327871)
 
@@ -175,15 +175,15 @@ FreeBSD 11.2-RELEASE 的发行说明概要介绍了 11.2-STABLE 开发分支上�
 
 [ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 工具已更新，新增 `jail` 关键字，使用时将列出 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 的名称而非数字 ID。[r331471](http://svn.freebsd.org/viewvc/base?view=revision&revision=331471)
 
-[mlx5tool(8)](https://man.freebsd.org/cgi/man.cgi?query=mlx5tool&sektion=8&format=html) 工具已新增，用于管理 [mlx5io(4)](https://man.freebsd.org/cgi/man.cgi?query=mlx5io&sektion=4&format=html) 支持的 Connect-X 4 和 Connect-X 5 设备。[r331586](http://svn.freebsd.org/viewvc/base?view=revision&revision=331586)（由 Mellanox Technologies 赞助）
+新增了 [mlx5tool(8)](https://man.freebsd.org/cgi/man.cgi?query=mlx5tool&sektion=8&format=html) 工具，用于管理 [mlx5io(4)](https://man.freebsd.org/cgi/man.cgi?query=mlx5io&sektion=4&format=html) 支持的 Connect-X 4 和 Connect-X 5 设备。[r331586](http://svn.freebsd.org/viewvc/base?view=revision&revision=331586)（由 Mellanox Technologies 赞助）
 
 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 工具已更新，支持向节点设置值数组。在此变更之前，[sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 对于查询时可能返回多个值的节点只能设置一个值。[r331603](http://svn.freebsd.org/viewvc/base?view=revision&revision=331603)（由 Chelsio Communications 赞助）
 
 [ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 工具已更新，新增 `random` 选项，与 `ether` 选项一起使用时为接口生成随机 MAC 地址。[r331729](http://svn.freebsd.org/viewvc/base?view=revision&revision=331729)
 
-[efibootmgr(8)](https://man.freebsd.org/cgi/man.cgi?query=efibootmgr&sektion=8&format=html) 工具已新增，用于操作 EFI 启动管理器。[r332126](http://svn.freebsd.org/viewvc/base?view=revision&revision=332126)（由 Netflix 赞助）
+新增了 [efibootmgr(8)](https://man.freebsd.org/cgi/man.cgi?query=efibootmgr&sektion=8&format=html) 工具，用于操作 EFI 启动管理器。[r332126](http://svn.freebsd.org/viewvc/base?view=revision&revision=332126)（由 Netflix 赞助）
 
-[etdump(1)](https://man.freebsd.org/cgi/man.cgi?query=etdump&sektion=1&format=html) 工具已新增，用于查看 El Torito 启动目录信息。[r332947](http://svn.freebsd.org/viewvc/base?view=revision&revision=332947)
+新增了 [etdump(1)](https://man.freebsd.org/cgi/man.cgi?query=etdump&sektion=1&format=html) 工具，用于查看 El Torito 启动目录信息。[r332947](http://svn.freebsd.org/viewvc/base?view=revision&revision=332947)
 
 [mount(8)](https://man.freebsd.org/cgi/man.cgi?query=mount&sektion=8&format=html) 工具已更新，若以读写方式挂载写保护介质失败，则允许回退为只读挂载。此行为默认禁用，可通过新的 `autoro` 选项请求。[r322753](http://svn.freebsd.org/viewvc/base?view=revision&revision=322753)
 
@@ -269,11 +269,11 @@ clang、llvm、lld、lldb 和 `compiler-rt` 工具以及 `libc++` 已更新至�
 
 新增对 TAIO USB 多协议适配器（TUMPA）的支持。[r331500](http://svn.freebsd.org/viewvc/base?view=revision&revision=331500)
 
-[mlx5io(4)](https://man.freebsd.org/cgi/man.cgi?query=mlx5io&sektion=4&format=html) 驱动已新增，提供用于管理受支持 Connect-X 4 和 Connect-X 5 网络适配器的接口。[r331586](http://svn.freebsd.org/viewvc/base?view=revision&revision=331586)（由 Mellanox Technologies 赞助）
+新增了 [mlx5io(4)](https://man.freebsd.org/cgi/man.cgi?query=mlx5io&sektion=4&format=html) 驱动，提供用于管理受支持 Connect-X 4 和 Connect-X 5 网络适配器的接口。[r331586](http://svn.freebsd.org/viewvc/base?view=revision&revision=331586)（由 Mellanox Technologies 赞助）
 
 [cm(4)](https://man.freebsd.org/cgi/man.cgi?query=cm&sektion=4&format=html) 和 [fpa(4)](https://man.freebsd.org/cgi/man.cgi?query=fpa&sektion=4&format=html) 驱动已标记为弃用，将于 FreeBSD 12 中移除。[r331882](http://svn.freebsd.org/viewvc/base?view=revision&revision=331882)（由 DARPA、AFRL 赞助）
 
-[ocs_fc(4)](https://man.freebsd.org/cgi/man.cgi?query=ocs_fc&sektion=4&format=html) 驱动已新增，支持 Emulex 16/8G FC GEN 5 HBA LPe15004 和 LPe160XX，以及 Emulex 32/16G FC GEN 6 HBA LPe3100X 和 LPe3200X。[r332040](http://svn.freebsd.org/viewvc/base?view=revision&revision=332040)（由 Broadcom Limited 赞助）
+新增了 [ocs_fc(4)](https://man.freebsd.org/cgi/man.cgi?query=ocs_fc&sektion=4&format=html) 驱动，支持 Emulex 16/8G FC GEN 5 HBA LPe15004 和 LPe160XX，以及 Emulex 32/16G FC GEN 6 HBA LPe3100X 和 LPe3200X。[r332040](http://svn.freebsd.org/viewvc/base?view=revision&revision=332040)（由 Broadcom Limited 赞助）
 
 [ixgb(4)](https://man.freebsd.org/cgi/man.cgi?query=ixgb&sektion=4&format=html) 驱动已标记为弃用，将于 FreeBSD 12 中移除。[r333171](http://svn.freebsd.org/viewvc/base?view=revision&revision=333171)
 
@@ -283,7 +283,7 @@ clang、llvm、lld、lldb 和 `compiler-rt` 工具以及 `libc++` 已更新至�
 
 [lmc(4)](https://man.freebsd.org/cgi/man.cgi?query=lmc&sektion=4&format=html) 驱动已标记为弃用，将于 FreeBSD 12 中移除。[r333412](http://svn.freebsd.org/viewvc/base?view=revision&revision=333412)（由 FreeBSD 基金会赞助）
 
-[smartpqi(4)](https://man.freebsd.org/cgi/man.cgi?query=smartpqi&sektion=4&format=html) 驱动已新增，提供对 Microsemi SCSI 控制器的支持。[r333417](http://svn.freebsd.org/viewvc/base?view=revision&revision=333417)
+新增了 [smartpqi(4)](https://man.freebsd.org/cgi/man.cgi?query=smartpqi&sektion=4&format=html) 驱动，提供对 Microsemi SCSI 控制器的支持。[r333417](http://svn.freebsd.org/viewvc/base?view=revision&revision=333417)
 
 [vxge(4)](https://man.freebsd.org/cgi/man.cgi?query=vxge&sektion=4&format=html) 驱动已标记为弃用，将于 FreeBSD 12 中移除。[r333738](http://svn.freebsd.org/viewvc/base?view=revision&revision=333738)
 
@@ -293,7 +293,7 @@ clang、llvm、lld、lldb 和 `compiler-rt` 工具以及 `libc++` 已更新至�
 
 ## 虚拟化支持
 
-[bhyve(4)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=4&format=html) 已新增对 [virtio_console(4)](https://man.freebsd.org/cgi/man.cgi?query=virtio_console&sektion=4&format=html) 的支持。[r321413](http://svn.freebsd.org/viewvc/base?view=revision&revision=321413)
+[bhyve(4)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=4&format=html) 新增了对 [virtio_console(4)](https://man.freebsd.org/cgi/man.cgi?query=virtio_console&sektion=4&format=html) 的支持。[r321413](http://svn.freebsd.org/viewvc/base?view=revision&revision=321413)
 
 ## 存储
 

@@ -4,242 +4,228 @@
 
 **FreeBSD 2.2.2-RELEASE**
 
-**o 发布目录布局请参阅 ABOUT.TXT 文件。**
+- 有关发行目录布局的信息，请参见文件 **ABOUT.TXT**。
 
-**o 有关安装说明，请参阅 INSTALL.TXT 和 HARDWARE.TXT 文件。**
+- 有关安装说明，请参见文件 **INSTALL.TXT** 和 **HARDWARE.TXT**。
 
-要获取 RELENG_2_2 分支（现在正继续朝 2.2.5 版本发展）的最新发布版本，请从以下地址安装：`ftp://releng22.FreeBSD.org/pub/FreeBSD/`
+有关 RELENG_2_2 分支（目前正朝 2.2.5 版本推进）的最新发行版，请从以下位置安装：
 
-## 0. 自 2.2.1 以来的新变化
+```sh
+ftp://releng22.FreeBSD.org/pub/FreeBSD/
+```
 
-- 修复了驱动程序 Adaptec 294x/394x (AHC) 中的多个错误，这些错误可能会导致系统在高负载下不稳定。
+## 0. 自 2.2.1 以来的新内容
 
-- NFSv3 现已成为默认版本，并在必要时回退到 NFSv2。
+- 修复了 Adaptec 294x/394x（AHC）驱动程序中的多个错误，这些错误可能导致高负载系统不稳定。
 
-- 新增系统调用 `lchown()`，用于变更符号链接的所有权。
+- NFSv3 现在是默认版本，必要时会回退到 NFSv2。
 
-- 新增登录类功能，用于设置用户的默认限制（请参阅 **login.conf(5)**）。
+- 新增 `lchown()` 系统调用，用于更改符号链接的所有权。
 
-- `ftpd` 现在支持虚拟 FTP 托管功能。
+- 新增登录类，用于设置默认用户限制（请参见 **login.conf(5)**）。
 
-- 修复了多个安全问题（包括缓冲区溢出和其他潜在漏洞）。
+- `ftpd` 现在支持虚拟 FTP 托管。
 
-- 增强了对 C++ 库构建的支持。
+- 修复了大量安全问题（包括缓冲区溢出和其他潜在漏洞）。
 
-- 新增对 GLOBAL 文本/HTML 源标记系统的支持（请参阅 `man global`）。
+- 增强了对 C++ 库的构建支持。
 
-- **/etc/rc.conf** 替代了 **/etc/sysconfig**，这是一个更简洁的自定义文件，并增加了更多的可调选项。同时，**/etc** 中的其他内容也得到了优化，例如 **/etc/netstart** 被替换为 **/etc/rc.network**。
+- 新增对 GLOBAL 文本/HTML 源标记系统的支持（请参见 `man global`）。
 
-- 用户模式的 PPP 从 3.0-current 更新，包含各种修复和增强功能。
+- **/etc/sysconfig** 现由 **/etc/rc.conf** 取代；后者是更简洁的自定义文件，并增加了更多可调项。**/etc** 中的其他内容也得到了整理，**/etc/netstart** 由 **/etc/rc.network** 取代。
 
-- 源代码树中的 Texinfo 文档机制得到了清理。
+- 用户模式 `ppp` 从 3.0-current 引入了多项修复和增强。
 
-## 1. 自 2.1.7 以来的新变化
+- 清理了源码树中的 Texinfo 文档机制。
 
-- 修复了许多安装中的错误，并同步了更多 pc98 的变更，还有什么其他变化呢？
+## 1. 自 2.1.7 以来的新内容
 
-- 从 `-current` 分支合并了 **gdb 4.16**，大部分第三方源码现在位于 **/usr/src/contrib**。
+- 修复了大量安装错误，同步了更多 pc98 变更，哎呀，还有什么呢？
+
+- 从 -current 合并了 gdb 4.16，大部分第三方源码现在位于 **/usr/src/contrib**。
 
 - 更新了对 DEC DEFPA/DEFEA FDDI 硬件的支持。
 
-- 旧的 **“HAVE_FPU”** Makefile 选项终于被移除，现在浮点运算模拟器与协处理器之间的数学库选择完全自动化。这将加快运行浮点计算程序的速度，尤其是那些之前不愿重新编译 `libm` 的站点。
+- 终于移除了旧的 `HAVE_FPU` Makefile 选项；现在会在使用浮点模拟器的数学库与使用协处理器的版本之间自动选择。这会加快那些此前不愿重新编译 `libm` 的站点上使用浮点运算的程序。
 
-- 合并了 Javier Martin Rueda 的驱动程序 `ex`，增加了对 Intel EtherExpress Pro/10 网卡的支持。
+- 合并了 Javier Martin Rueda 的 `ex` 驱动程序，从而支持 Intel EtherExpress Pro/10 网卡。
 
-- Intel EtherExpress Pro/100B 现在可以在全双工模式下工作。
+- Intel EtherExpress Pro/100B 现在可在全双工模式下工作。
 
-- `de` 驱动程序现在可以识别使用 DE21140A 芯片的网卡，例如流行的 SMC9332BDT（10/100 Mbit/s）。
+- `de` 驱动程序现在可以识别使用 DE21140A 芯片的卡，例如流行的 SMC9332BDT（10/100 Mbit/s）。
 
-- 针对常用 CMD640 PCI IDE 芯片的问题提供了一个变通方案，不过在 2.2 中默认仍未启用。
+- 源码中为常用的 CMD640 PCI IDE 芯片的缺陷提供了变通方案，不过在 2.2 中仍默认禁用。
 
-- EISA 插槽的探测数量现在成为一个完全支持的选项，包括通过 UserConfig 会话使用 **dset(8)** 保存值的能力。这对 HP NetServer LC 用户在其硬件上安装系统非常有帮助。
+- 要探测的 EISA 插槽数量现在是一个完全受支持的选项，包括通过 UserConfig 会话并使用 **dset(8)** 保存该值。这有助于 HP NetServer LC 的用户在自己的硬件上安装系统。
 
-- 增加了对 SDL RISCom N2pci 同步串行卡的支持。
+- 支持 SDL RISCom N2pci 同步串行卡。
 
-- 支持 Cyclades Cyclom-Y（多端口异步串行）PCI 适配器及多个控制器，还支持 32-Y（当前使用 Cyclades 串行适配器的用户需要重新创建 **/dev** 条目并移除旧条目）。
+- 支持 Cyclades Cyclom-Y（多端口异步串行）PCI 适配器、多个控制器以及 32-Y（如果你当前正在使用 Cyclades 串行适配器，应重新生成 **/dev** 条目并删除旧条目）。
 
-- 更新了对使用 DEC DC21X4X 芯片的以太网适配器的支持。
+- 更新了对使用 DEC DC21X4X 芯片组的以太网适配器的支持。
 
-- 升级至 **gcc 2.7.2.1**，并增加了对弱符号的支持。
+- 升级到 gcc 2.7.2.1，并新增对弱符号的支持。
 
-- 大量内容被迁移到 **/usr/src/contrib**，同时对源码树进行了更新和清理。
+- 许多内容迁入 **/usr/src/contrib**，源码树也相应更新和清理。
 
-- 支持编译时内置的共享库 `ld` 路径。
+- 支持将共享库的 `ld` 路径编译进程序。
 
-- 将 `sgmlfmt` 工具更新为 `instant`。
+- 将 `sgmlfmt` 更新为 `instant`。
 
-- 支持 SNMP 风格的接口 MIB，包括对 `de`（DEC 21x4x）和 `ed`（SMC/WD/Novell）驱动的完整 RFC 1650 兼容 MIB。
+- 支持 SNMP 风格的接口 MIB，包括为 `de`（DEC 21x4x）和 `ed`（SMC/WD/Novell）驱动程序提供的完整 RFC 1650 兼容 MIB。
 
-- **/stand/sysinstall** 进一步发展为通用的系统管理工具。现在，它可以从头开始添加新磁盘，包括分区标签和文件系统创建（尽管仍未修改 **/etc/fstab** 文件以使变更永久化）。
+- **/stand/sysinstall** 进一步发展为更通用的系统管理工具。现在你甚至可以用它添加一块全新格式化的磁盘，从分区标签一直到创建文件系统（不过它仍不会修改你的 **/etc/fstab** 文件来使更改永久生效）。
 
-- **syscons** 和 **psm** 驱动程序现在拥有新的底层共享键盘驱动程序，解决了它们之间之前存在的许多交互问题。
+- `syscons` 和 `psm` 驱动程序现在共用新的底层键盘驱动程序，消除了二者相互交互时先前存在的许多问题。
 
-- **syscons** 现在通过工具 **moused(8)** 支持在文本模式下进行剪切和粘贴操作。
+- `syscons` 现在支持在文本模式下使用 **moused(8)** 工具进行剪切和粘贴。
 
-2.2 是首个完全支持以下 CD-R 驱动器的版本：Plasmon RF41xx、HP4020i、HP6020i 和 Philips CDD2000。虽然驱动程序仍在开发中（特别是为了扩展其对其他设备的适用性），但目前已证明是稳定的。
+2.2 是首个为 Plasmon RF41xx、HP4020i、HP6020i 和 Philips CDD2000 驱动器提供完整 CD-R 支持的发行版。该驱动程序仍在开发中（特别是为了扩展其对其他设备的适用性），但目前已证明是稳定的。
 
-在从 2.0.5/2.1.X 分支分离后不久，2.2 源代码中加入了对 NFSv3 客户端和服务器的支持。此外，NFS 还提供了一些其他选项，例如将 NFSv2 服务器切换到异步写入模式（尽管这违反了规范，但在 SGI Irix 等系统中已有先例）。
+在从 2.0.5/2.1.X 源码树分支出来后不久，2.2 源码中加入了对 NFSv3 客户端和服务器的支持。NFS 还提供其他选项，例如可将 NFSv2 服务器切换到异步写入模式（这违反了规范，但在 SGI Irix 等系统中有先例）。
 
-Poul-Henning Kamp 开发的 **phkmalloc** 替代了旧的、拙劣的 BSD malloc 实现。新实现通常可以为客户端节省大量虚拟内存，并提供一些新功能，比如在检测到 malloc 滥用时中止程序，或者用垃圾数据填充已分配和/或已释放的区域，以检测使用 malloc 的程序中的语义问题。
+Poul-Henning Kamp 的 phkmalloc 取代了旧而拙劣的 BSD malloc 实现。这通常能为客户端节省大量虚拟内存，并提供一些不错的功能，例如在检测到 malloc 滥用时中止程序，或者用垃圾数据填充已分配和/或已释放的区域，以检测使用 malloc 的程序中的语义问题。
 
-`netatalk` 的 AppleTalk 实现集成到源码中，多亏了 Whistle Communications Corp 的大部分整合工作。
+AppleTalk 的 `netatalk` 实现已集成到源码中，大部分集成工作由 Whistle Communications Corp. 完成。
 
-挂载选项 `async` 支持在 UFS 文件系统上异步更新元数据，这类似于 Linux 的 ext2fs 默认行为。这可以显著加快许多 i-node 密集型文件系统操作（如 `rm -r`），但代价是在系统崩溃时增加了数据丢失的风险。安装过程本身也使用了此功能，从而显著加快了速度。（在快速机器上，从 SCSI CD-ROM 进行仅二进制分发版安装的过程现在可以在不到 5 分钟内完成！）
+挂载选项 `async` 允许在 UFS 文件系统上异步更新元数据，这也是 Linux ext2fs 等的默认行为。这会加快许多 i-node 密集型文件系统操作（例如 `rm -r`），代价是系统崩溃时的风险增加。安装过程本身就使用了这一特性，因此可以大幅加速。（在快速机器上，从 SCSI CD-ROM 进行仅二进制分发版安装现在可以在不到 5 分钟内完成！）
 
-现在，ATAPI CD-ROM 支持据称可以兼容相当多的驱动器。换句话说，基本上符合 ATAPI 标准的所有驱动器都可能正常工作。
+据报告，ATAPI CD-ROM 支持现在可用于相当多的驱动器。换句话说，基本上符合 ATAPI 标准的所有驱动器都可能正常工作。
 
-内核中有许多新的驱动程序可用，数量之多令人难以一一记住。Tekram 为其 DC390 和 DC390T 控制器提供了驱动程序。这些控制器基于 AMD 53c974 芯片，该驱动程序也能够处理其他基于该芯片的 SCSI 控制器。当然，由于 Tekram 慷慨支持 FreeBSD 项目，我们也鼓励大家购买其产品。`ed` 和 `lnc` 驱动程序现在支持各自 PCI 以太网卡的自动配置，包括许多 NE2000 克隆卡和 AMD PCnet 芯片。此外，SDL RISCom N2 和 PCI 版本的 Cyclades 驱动程序也是新增支持的内容。
+内核中新增了许多驱动程序，数量之多难以一一记住。Tekram 为其 DC390 和 DC390T 控制器提供了驱动程序。这些控制器基于 AMD 53c974，该驱动程序也能处理其他基于该芯片的 SCSI 控制器。当然，既然 Tekram 慷慨地以驱动程序支持 FreeBSD 项目，我们也鼓励你购买他们的产品。`ed` 和 `lnc` 驱动程序现在支持相应 PCI 以太网卡的自动配置，包括许多 NE2000 兼容卡和 AMD PCnet 芯片。SDL RISCom N2 支持以及 Cyclades 驱动程序的 PCI 版本也是新增的。
 
-Linux 仿真现在完全可用，包括对 ELF 的支持。为了让其更易于使用，还提供了所需共享库和 Slackware 开发环境的 Ports。
+Linux 仿真现在完全可用，包括对 ELF 的支持。为便于使用，甚至还为所需的共享库和 Slackware 开发环境提供了 Ports。
 
-类似地，SysV COFF 仿真（即 SCO 仿真）现在也被报告运行良好。
+同样，据报告 SysV COFF 仿真（又称 SCO 仿真）现在运行良好。
 
-FreeBSD 还支持原生 ELF 二进制文件，但尚未决定是否、何时以及如何将其作为默认二进制格式使用。
+FreeBSD 也支持原生 ELF 二进制文件，但尚未决定是否、何时以及如何将其作为默认二进制格式。
 
-新增了实用程序 `brandelf`，能对非共享链接的 ELF 二进制文件进行“标记”，以便在内核无法确定应使用何种映像激活器（FreeBSD、Linux 或将来的 SysV）时起作用。这规避了 ELF 对象格式中一个主要缺陷：缺少标记其所属 ABI 的字段。
+新增了 `brandelf` 实用程序，用于对非共享链接的 ELF 二进制文件进行“标记”，因为内核无法猜测应使用哪个映像激活器（FreeBSD、Linux，将来也许还有 SysV）。这规避了 ELF 对象格式的主要缺陷：缺少标记其所属 ABI 的字段。
 
-对 APM BIOS 的支持现在更加完善。
+对 APM BIOS 的支持现在大为改善。
 
-手册第 9 节开始编写，描述“官方”的内核编程接口。我们仍在寻找志愿者为这些接口编写文档！
+手册第 9 节已经开始编写，用于描述“官方”内核编程接口。我们仍在寻找志愿者为这些接口编写文档！
 
-内核配置选项的处理方式大幅从旧的 `-D` Makefile 权宜方法转向使用 **“opt_foo.h”** 内核包含文件的系统，这样 Makefile 的依赖关系可以正常工作。预计每次运行 **config(8)** 时清空整个编译目录的旧方法很快就会弃用。除非你变更了奇怪的选项，现在可以考虑以选项 `-n` 运行 **config(8)**，或者设置环境变量 **NO_CONFIG_CLOBBER**，以节省 CPU 时间。有关其工作原理的更多说明，请参阅手册中的相关注释。
+内核配置选项的处理方式已大幅从旧的 `-D` Makefile 权宜做法转向使用 `opt_foo.h` 内核包含文件的系统，使 Makefile 依赖关系重新生效。我们预计，每次运行 **config(8)** 时都清空整个编译目录的旧做法很快就会消失。除非你要修改奇怪的选项，否则如果 CPU 时间对你来说很宝贵，现在可以考虑对 **config(8)** 使用 `-n` 选项，或设置环境变量 `NO_CONFIG_CLOBBER`。有关其工作原理的说明，另请参见手册中的注释。
 
 ## 2. 支持的配置
 
-FreeBSD 目前可以运行在多种基于 ISA、VLB、EISA 和 PCI 总线的 PC 上，支持从 386sx 到 Pentium 级别的机器（尽管不推荐使用 386sx）。系统支持通用 IDE 或 ESDI 驱动器配置，以及各种 SCSI 控制器、网络卡和串行卡。
+FreeBSD 当前可在多种基于 ISA、VLB、EISA 和 PCI 总线的 PC 上运行，范围从 386sx 到 Pentium 级机器（不过不推荐 386sx）。同时支持通用 IDE 或 ESDI 驱动器配置、各种 SCSI 控制器、网络卡和串行卡。
 
-以下是当前已知可以在 FreeBSD 上正常工作的所有外设清单。其他配置可能也能正常运行，只是尚未收到相关确认。
+以下列出当前已知可与 FreeBSD 配合工作的所有外设。其他配置也可能正常工作，只是我们尚未收到相关确认。
 
 ### 2.1. 磁盘控制器
 
-- **WD1003**（任意通用 MFM/RLL）
-- **WD1007**（任意通用 IDE/ESDI）
-- **IDE**
-- **ATA**
+- WD1003（任何通用 MFM/RLL）
+- WD1007（任何通用 IDE/ESDI）
+- IDE
+- ATA
 
-#### **Adaptec 系列**
-
-- Adaptec 1510 系列 ISA SCSI 控制器（不可用于可启动设备）
+- Adaptec 1510 系列 ISA SCSI 控制器（不能用于可引导设备）
 - Adaptec 152x 系列 ISA SCSI 控制器
 - Adaptec 1535 ISA SCSI 控制器
 - Adaptec 154x 系列 ISA SCSI 控制器
-- Adaptec 174x 系列 EISA SCSI 控制器，支持标准和增强模式
-- Adaptec 274X/284X/2940/3940 系列 ISA/EISA/PCI SCSI 控制器（窄型/宽型/双通道）
+- Adaptec 174x 系列 EISA SCSI 控制器（标准模式和增强模式）
+- Adaptec 274X/284X/2940/3940（Narrow/Wide/Twin）系列 ISA/EISA/PCI SCSI 控制器
 - Adaptec AIC7850 板载 SCSI 控制器
-- 基于 Adaptec AIC-6260 和 AIC-6360 的板卡，包括 AHA-152x 和 SoundBlaster SCSI 卡
 
->**注意**
->
-> 你**不**能从 SoundBlaster 卡启动，因为它们没有板载 BIOS，而启动设备映射到系统 BIOS I/O 向量中需要此功能。不过，这些卡完全可用于外接磁带机、CD-ROM 等设备。同样，任何没有启动 ROM 的 AIC-6x60 卡也**不**能启动。有些系统确实带有启动 ROM，这通常会在系统首次开机或重置时显示相关信息。在这种情况下，你**将**能够使用这些卡启动。具体详情请查阅你的系统/板卡文档。
+- 基于 Adaptec AIC-6260 和 AIC-6360 的板卡，包括 AHA-152x 和 SoundBlaster SCSI 卡。
 
-#### **Buslogic 系列**
+**注意：**你不能从 SoundBlaster 卡引导，因为它们没有板载 BIOS，而板载 BIOS 是将引导设备映射到系统 BIOS I/O 向量所必需的。不过，这些卡完全可以用于外部磁带、CD-ROM 等设备。对于任何没有引导 ROM 的基于 AIC-6x60 的卡也是如此。有些系统确实带有引导 ROM，通常会在系统首次开机或重置时显示某种信息；在这种情况下，你也*可以*从这些卡引导。详情请查阅你的系统或板卡文档。
 
-- Buslogic 545S & 545c
+- Buslogic 545S 和 545c
 - Buslogic 445S/445c VLB SCSI 控制器
 - Buslogic 742A、747S、747c EISA SCSI 控制器
 - Buslogic 946c PCI SCSI 控制器
 - Buslogic 956c PCI SCSI 控制器
 
-#### **SymBios（前身为 NCR）系列**
+- SymBios（原 NCR）53C810、53C825、53c860 和 53c875 PCI SCSI 控制器：
 
-支持 SymBios 53C810、53C825、53c860 和 53c875 PCI SCSI 控制器：
+  - ASUS SC-200
+  - Data Technology DTC3130（所有变体）
+  - NCR 卡（所有）
+  - Symbios 卡（所有）
+  - Tekram DC390W、390U 和 390F
+  - Tyan S1365
 
-- ASUS SC-200
-- Data Technology DTC3130（所有变种）
-- NCR 卡（全部）
-- Symbios 卡（全部）
-- Tekram DC390W、390U 和 390F
-- Tyan S1365
+- Tekram DC390 和 DC390T 控制器（可能还包括其他基于 AMD 53c974 的卡）。
 
-#### Tekram 系列
+- NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器。
 
-- Tekram DC390 和 DC390T 控制器（可能也支持其他基于 AMD 53c974 的卡）
+- DTC 3290 EISA SCSI 控制器（1542 模拟模式）。
 
-#### 其他控制器
+- UltraStor 14F、24F 和 34F SCSI 控制器。
 
-- NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器
-- DTC 3290 EISA SCSI 控制器（1542 仿真模式）
-- UltraStor 14F、24F 和 34F SCSI 控制器
-- Seagate ST01/02 SCSI 控制器
-- Future Domain 8xx/950 系列 SCSI 控制器
-- WD7000 SCSI 控制器
+- Seagate ST01/02 SCSI 控制器。
 
-对于所有支持的 SCSI 控制器，FreeBSD 提供对 SCSI-I 和 SCSI-II 外设的全面支持，包括磁盘、磁带驱动器（包括 DAT 和 8mm Exabyte）和 CD-ROM 驱动器。
+- Future Domain 8xx/950 系列 SCSI 控制器。
 
-### 支持的 CD-ROM 系统
+- WD7000 SCSI 控制器。
 
-- **(cd)** SCSI 接口（包括 ProAudio Spectrum 和 SoundBlaster SCSI）
-- **(mcd)** Mitsumi 专用接口（所有型号）
-- **(matcd)** Matsushita/Panasonic（Creative SoundBlaster）专用接口（562/563 型号）
-- **(scd)** Sony 专用接口（所有型号）
-- **(wcd)** ATAPI IDE 接口（实验性，质量仍处于 ALPHA 阶段！）
+对于所有受支持的 SCSI 控制器，均提供对 SCSI-I 和 SCSI-II 外设的完整支持，包括磁盘、磁带驱动器（包括 DAT 和 8mm Exabyte）以及 CD-ROM 驱动器。
 
-### 2.2. 网卡
+目前支持以下 CD-ROM 类型：
 
-- Allied-Telesis AT1700 和 RE2000 网卡
+- `(cd)`：SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）
+- `(mcd)`：Mitsumi 专有接口（所有型号）
+- `(matcd)`：Matsushita/Panasonic（Creative SoundBlaster）专有接口（562/563 型号）
+- `(scd)`：Sony 专有接口（所有型号）
+- `(wcd)`：ATAPI IDE 接口（实验性，应视为 ALPHA 质量！）。
+
+### 2.2. 以太网卡
+
+- Allied-Telesis AT1700 和 RE2000 卡
 - AMD PCnet/PCI（79c970 和 53c974 或 79c974）
-- SMC Elite 16 WD8013 网卡，以及大多数基于 WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 的克隆网卡。支持 SMC Elite Ultra。
+- SMC Elite 16 WD8013 以太网接口，以及大多数其他基于 WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 的兼容卡。SMC Elite Ultra 也受支持。
 - DEC EtherWORKS III 网卡（DE203、DE204 和 DE205）
 - DEC EtherWORKS II 网卡（DE200、DE201、DE202 和 DE422）
-- 基于 DEC DC21040、DC21041 或 DC21140 的网卡（如 SMC Etherpower 8432T、DE245 等）
-- DEC FDDI 网卡（DEFPA/DEFEA）
-- 富士通 MB86960A/MB86965A
-- HP PC Lan+ 网卡（型号：27247B 和 27252A）
-- Intel EtherExpress（由于驱动程序不稳定，不推荐）
+- 基于 DEC DC21040、DC21041 或 DC21140 的网卡（SMC Etherpower 8432T、DE245 等）
+- DEC FDDI（DEFPA/DEFEA）网卡
+- Fujitsu MB86960A/MB86965A
+- HP PC Lan+ 卡（型号：27247B 和 27252A）。
+- Intel EtherExpress（由于驱动程序不稳定，不推荐使用）
 - Intel EtherExpress Pro/10
-- Intel EtherExpress Pro/100B PCI 快速以太网网卡
+- Intel EtherExpress Pro/100B PCI 快速以太网
 - Isolan AT 4141-0（16 位）
 - Isolink 4110（8 位）
-- Novell NE1000、NE2000 和 NE2100 网卡
-- 3Com 3C501 网卡
+- Novell NE1000、NE2000 和 NE2100 以太网接口。
+- 3Com 3C501 卡
 - 3Com 3C503 Etherlink II
 - 3Com 3c505 Etherlink/+
 - 3Com 3C507 Etherlink 16/TP
-- 3Com 3C509、3C579、3C589（PCMCIA）、3C590/592/595/900/905 PCI 和 EISA（(Fast) Etherlink III / (Fast) Etherlink XL）
-- Toshiba 网卡
-- IBM 和 National Semiconductor 的 PCMCIA 网卡
+- 3Com 3C509、3C579、3C589（PCMCIA）、3C590/592/595/900/905 PCI 和 EISA（Fast）Etherlink III /（Fast）Etherlink XL
+- Toshiba 以太网卡
+- IBM 和 National Semiconductor 的 PCMCIA 以太网卡也受支持。
 
-**注意**：目前**不**支持任何令牌环网卡（Token Ring Card），我们仍在等待有人为这些卡捐赠驱动程序。有感兴趣的人吗？
+请注意，目前**不**支持任何令牌环卡，因为我们仍在等待有人捐赠其中某款卡的驱动程序。有人愿意吗？
 
-### 2.3. 其他设备
+### 2.3. 其他硬件
 
-- 使用共享 IRQ 的 AST 4 端口串口卡
-- 使用共享 IRQ 的 ARNET 8 端口串口卡
-- ARNET（现为 Digiboard）Sync 570/i 高速串口卡
-- Boca BB1004 4 端口串口卡（不支持调制解调器）
-- Boca IOAT66 6 端口串口卡（支持调制解调器）
-- Boca BB1008 8 端口串口卡（不支持调制解调器）
-- Boca BB2016 16 端口串口卡（支持调制解调器）
-- Cyclades Cyclom-y 串口卡
-- 使用共享 IRQ 的 STB 4 端口串口卡
-- SDL Communications Riscom/8 串口卡
-- SDL Communications RISCom/N2 和 N2pci 高速同步串口卡
-- Stallion 多端口串口卡：EasyIO、EasyConnection 8/32 和 8/64、ONboard 4/16 和 Brumby
-
-#### 声卡
-
-- Adlib、SoundBlaster、SoundBlaster Pro、ProAudioSpectrum、Gravis UltraSound 和 Roland MPU-401
-
-#### 视频捕获设备
-
+- 使用共享 IRQ 的 AST 4 端口串行卡。
+- 使用共享 IRQ 的 ARNET 8 端口串行卡。
+- ARNET（现为 Digiboard）Sync 570/i 高速串行卡。
+- Boca BB1004 4 端口串行卡（不支持调制解调器）
+- Boca IOAT66 6 端口串行卡（支持调制解调器）
+- Boca BB1008 8 端口串行卡（不支持调制解调器）
+- Boca BB2016 16 端口串行卡（支持调制解调器）
+- Cyclades Cyclom-y 串行板。
+- 使用共享 IRQ 的 STB 4 端口卡。
+- SDL Communications Riscom/8 串行板。
+- SDL Communications RISCom/N2 和 N2pci 高速同步串行板。
+- Stallion 多端口串行板：EasyIO、EasyConnection 8/32 和 8/64、ONboard 4/16 以及 Brumby。
+- Adlib、SoundBlaster、SoundBlaster Pro、ProAudioSpectrum、Gravis UltraSound 和 Roland MPU-401 声卡。
 - Connectix QuickCam
-- Matrox Meteor 视频帧捕捉器
-- Creative Labs Video Spigot 视频帧捕捉器
-- Cortex1 视频帧捕捉器
-
-#### CD-R 驱动器
-
-- HP4020i、Philips CDD2000 和 PLASMON WORM（CDR）驱动器
-
-#### 其他设备
-
+- Matrox Meteor 视频帧采集卡
+- Creative Labs Video Spigot 帧采集卡
+- Cortex1 帧采集卡
+- HP4020i、Philips CDD2000 和 PLASMON WORM（CDR）驱动器。
 - PS/2 鼠标
 - 标准 PC 游戏杆
 - X-10 电源控制器
-- GPIB 和 Transputer 驱动程序
-- Genius 和 Mustek 手持扫描仪
+- GPIB 和 Transputer 驱动程序。
+- Genius 和 Mustek 手持扫描仪。
 
-FreeBSD 当前**不**支持 IBM 的 MicroChannel (MCA) 总线。
+FreeBSD 当前**不**支持 IBM 的微通道（MCA）总线。
 
 ## 3. 获取 FreeBSD
 
@@ -247,85 +233,103 @@ FreeBSD 当前**不**支持 IBM 的 MicroChannel (MCA) 总线。
 
 ### 3.1. FTP/邮件
 
-你可以从官方 FreeBSD 发布站点 `ftp.FreeBSD.org` 下载 FreeBSD 及其任何或所有可选软件包。
+你可以从官方 FreeBSD 发行站点 `ftp.FreeBSD.org` 通过 FTP 获取 FreeBSD 及其任意或全部可选软件包。
 
-其他镜像站点信息请查看文件 **MIRROR.SITES**。请从（在网络术语中）最接近你的站点下载分发包。如果你有兴趣成为官方镜像站点，请通过邮件联系 **<freebsd-admin@FreeBSD.org>** 获取更多详情。
+有关镜像 FreeBSD 软件的其他位置，请参见文件 **MIRROR.SITES**。请从（从网络角度）距离你最近的站点通过 FTP 下载发行版。我们始终欢迎更多镜像站点！如果你希望成为官方镜像站点，请联系 [freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org) 了解详情。
 
-如果你无法访问互联网，且电子邮件是你唯一的求助途径，你可以向 **<ftpmail@ftpmail.vix.com>** 发送邮件。在邮件中包含关键字 **“help”**，以获取有关如何通过这种方式下载文件的更多信息。但请注意，此方法会通过邮件传输许多 **几十兆字节** 的数据，应作为绝对的**最后**手段。
+如果你无法访问互联网，只能依靠电子邮件，仍可通过向 `ftpmail@ftpmail.vix.com` 发送邮件来获取文件：在邮件中写入关键字“help”，即可获得有关如何使用此机制获取文件的更多信息。但请注意，这样做会通过邮件传送多达*数十 MB* 的数据，只应作为绝对的最后手段使用！
 
-### 3.2. 光盘
+### 3.2. CD-ROM
 
-可通过以下方式订购 FreeBSD 2.1.7-RELEASE 和 2.2-RELEASE 的光盘：
-
-**Walnut Creek CDROM**
-
-地址：
+可通过 CD-ROM 向以下地址订购 FreeBSD 2.1.7-RELEASE 和 2.2-RELEASE CD：
 
 ```sh
+Walnut Creek CDROM
 4041 Pike Lane, Suite D
 Concord CA  94520
-电话：1-800-786-9907, +1-510-674-0783, +1-510-674-0821 (传真)
+1-800-786-9907, +1-510-674-0783, +1-510-674-0821 (fax)
 ```
 
-或通过互联网联系：
+也可通过互联网从 [orders@cdrom.com](mailto:orders@cdrom.com) 或 [http://www.cdrom.com](http://www.cdrom.com) 订购。当前目录可通过 FTP 从以下地址获取：
 
-电子邮件：**<orders@cdrom.com>**
+```sh
+ftp://ftp.cdrom.com/cdrom/catalog
+```
 
-网站：**<http://www.cdrom.com>**
+每张 `-RELEASE` CD 的价格为 39.95 美元，若订阅 FreeBSD 则为 24.95 美元。FreeBSD 3.0-SNAP CD 的价格为 29.95 美元，若订阅 FreeBSD-SNAP 则为 14.95 美元（`-RELEASE` 与 `-SNAP` 订阅完全独立）。订阅后，你会在更新发布时自动收到。每张光盘发货时将从你的信用卡扣款，你可以随时取消订阅，无需承担进一步义务。
 
-可通过 FTP 获取他们的最新产品目录：**ftp://ftp.cdrom.com/cdrom/catalog**
+运费（按订单而非按光盘计）在美国、加拿大或墨西哥为 5 美元，海外为 9 美元。他们接受 Visa、Mastercard、Discover、American Express 或美元支票，并在美国境内货到付款。加利福尼亚州居民请另加 8.25% 的销售税。
 
-每张 `-RELEASE` 光盘的价格为 $39.95，或 $24.95（附带 FreeBSD 订阅）。FreeBSD 3.0-SNAP 光盘的价格为 $29.95，或 $14.95（附带 FreeBSD-SNAP 订阅）（`-RELEASE` 和 `-SNAP` 订阅是完全独立的）。订阅后，你将自动收到发布的更新。每次光盘寄送时将扣款，且可随时取消订阅，无需其他费用。
-
-每次订单的运费（而非每张光盘）：美国、加拿大和墨西哥地区为 $5.00，其他海外地区为 $9.00。支持的付款方式包括 Visa、Mastercard、Discover、American Express 或美元支票，并在美国境内支持货到付款 (COD)。加州居民需额外支付 8.25% 的销售税。
-
-如果你因任何原因不满意，可无条件退货。
+如果你因任何原因不满意，CD 享有无条件退货政策。
 
 ## 4. 报告问题、提出建议、提交代码
 
-我们非常重视你的建议、错误报告和代码贡献。如发现任何问题，请及时报告（最好附上修复方案，如果可能的话）。
+我们始终重视你的建议、错误报告和代码贡献。请随时报告你发现的任何问题（如果可以，最好附带修复）！
 
-如果你的设备可以通过互联网邮件连接，推荐使用命令 `send-pr` 或访问 [http://www.FreeBSD.org/send-pr.html](http://www.FreeBSD.org/send-pr.html) 提交问题报告。这些报告将由我们忠实的 bugfiler 程序尽职归档，你可以放心，我们会尽最大努力尽快响应所有报告的错误。通过这种方式提交的错误报告也将在我们官网的支持部分中显示，因此，它们不仅作为错误报告有价值，还为其他用户提供了潜在问题的“指示标记”。
+在具备互联网邮件连接的机器上，提交错误报告的首选方法是使用 `send-pr` 命令，或使用 [http://www.FreeBSD.org/send-pr.html](http://www.FreeBSD.org/send-pr.html) 处的 CGI 脚本。我们忠实的 bugfiler 程序会认真归档错误报告，你可以放心，我们会尽最大努力尽快响应所有报告的错误。以这种方式提交的错误也会显示在我们网站的支持部分，因此它们既是错误报告，也是提醒其他用户留意潜在问题的“路标”。
 
-如果因某些原因无法使用命令 `send-pr`，可以将问题报告发送至：
+如果由于某种原因你无法使用 `send-pr` 命令提交错误报告，可以尝试将其发送至：
 
-**<freebsd-bugs@FreeBSD.org>**
+```sh
+freebsd-bugs@FreeBSD.org
+```
 
-注意，`send-pr` 本质上是个 shell 脚本，应该很容易将其移到完全不同的系统上。我们更倾向于你使用这一接口，因为它能更高效地管理问题报告。但在提交前，请尽量确认问题是否已经修复。
+请注意，`send-pr` 本身是一个 shell 脚本，即使迁移到完全不同的系统也应当很容易。我们更希望你使用此接口，因为它便于跟踪问题报告。不过，在提交之前，请尽量确认该问题是否可能已经修复。
 
-否则，对于任何问题或建议，请发送邮件至：**<freebsd-questions@FreeBSD.org>**
+否则，如有任何问题或建议，请发送邮件至：
 
-此外，作为志愿者项目，我们始终欢迎额外的帮助。目前期望的增强功能远远超出了我们自己能够处理的范围。如有技术问题或希望提供帮助，请发送邮件至：**<freebsd-hackers@FreeBSD.org>**
+```sh
+freebsd-questions@FreeBSD.org
+```
 
-请注意，这些邮件列表可能会产生 *大量* 的邮件流量。如果你的网络速度较慢，或邮件访问成本较高，仅希望关注 FreeBSD 的重要事件，你可能会发现订阅以下邮件列表更为方便：**<freebsd-announce@FreeBSD.org>**
+此外，作为一个志愿者项目，我们始终欢迎愿意帮忙的额外人手。我们期望的增强功能远远超过我们自身能够管理的数量！如需就技术问题联系我们，或愿意提供帮助，请发送邮件至：
 
-除 **freebsd-bugs** 组外，所有邮件列表均可自由加入。如需加入，请向 **<MajorDomo@FreeBSD.org>** 发送邮件，在正文中包含 `help`，以获取加入列表、访问存档等的更多信息。还有许多针对特定兴趣小组的邮件列表未在此提及，欢迎通过发送邮件至 **majordomo** 了解更多信息！
+```sh
+freebsd-hackers@FreeBSD.org
+```
+
+请注意，这些邮件列表的流量可能*相当大*。如果你的邮件访问较慢或费用较高，并且只想跟进重要的 FreeBSD 事件，订阅以下列表可能更合适：
+
+```sh
+freebsd-announce@FreeBSD.org
+```
+
+除 freebsd-bugs 组外，任何有意加入的人都可以自由加入其他各组。请向 [MajorDomo@FreeBSD.org](mailto:MajorDomo@FreeBSD.org) 发送邮件，并在邮件正文中单独一行写入关键字 `help`。你将会收到有关加入各种列表、访问存档等更多信息。还有一些面向特殊兴趣小组的邮件列表未在此提及，你可以向 majordomo 发送邮件询问它们！
 
 ## 5. 致谢
 
-FreeBSD 是全球数十甚至数百名人士辛勤劳动的结晶，他们为你带来了本次发布版本。如需完整的 FreeBSD 项目团队成员名单，请访问：[http://www.FreeBSD.org/handbook/staff.html](http://www.FreeBSD.org/handbook/staff.html)
+FreeBSD 凝聚了世界各地数十甚至数百人的累积工作，他们为给你带来这个版本付出了艰辛努力。完整的 FreeBSD 项目工作人员名单请参见：
 
-或者，如果你安装了文档分发包：**file:/usr/share/doc/handbook/staff.html**
+```sh
+http://www.FreeBSD.org/handbook/staff.html
+```
 
-### 其他 FreeBSD 协作者及测试人员
+或者，如果你加载了文档分发包：
 
-- **Coranth Gryphon**
-- **Dave Rivers**
-- **Kaleb S. Keithley**
-- **Terry Lambert**
-- **David Dawes**
-- **Don Lewis**
+```sh
+file:/usr/share/doc/handbook/staff.html
+```
 
-### 特别感谢
+其他 FreeBSD 帮助者和 Beta 测试人员：
 
-- **Walnut Creek CDROM**：没有他们的帮助（以及持续支持），本次发布将无法实现。
-- **Dermot McDonnell**：捐赠 Toshiba XM3401B CDROM 驱动器。
-- **Chuck Robey**：捐赠软盘磁带流设备供测试使用。
-- **Larry Altneu 和 Wilko Bulte**：提供 Wangtek 和 Archive QIC-02 磁带驱动器供测试和驱动开发使用。
-- **CalWeb Internet Services**：借用 P6/200 机器以加速软件包构建。
-- **蒙大拿州立大学 (Montana State University)** 的所有人：感谢你们的早期支持。
-- **全世界成千上万的 FreeBSD 用户和测试人员**：没有你们，这次发布是不可能实现的。
+```sh
+Coranth Gryphon            Dave Rivers
+Kaleb S. Keithley          Terry Lambert
+David Dawes                Don Lewis
+```
 
-我们衷心希望你喜欢本次的 FreeBSD 版本！
+特别感谢：
 
-**FreeBSD 项目团队**
+- Walnut Creek CDROM：没有他们的帮助（以及持续支持），这个版本根本无法发布。
+- Dermot McDonnell：捐赠 Toshiba XM3401B CD-ROM 驱动器。
+- Chuck Robey：捐赠软盘磁带流设备用于测试。
+- Larry Altneu 和 Wilko Bulte：提供 Wangtek 和 Archive QIC-02 磁带驱动器，用于测试和驱动程序开发。
+- CalWeb Internet Services：借用一台 P6/200 机器，以加快软件包构建。
+- 蒙大拿州立大学的每一位成员：感谢他们最初的支持。
+- 以及遍布全球的成千上万 FreeBSD 用户和测试人员：没有他们，这个版本根本不可能发布。
+
+我们真诚希望你喜爱这个 FreeBSD 版本！
+
+**FreeBSD 项目**
+
+[发行版主页](https://www.freebsd.org/releases/)

@@ -230,7 +230,7 @@ LSI/SymBios (formerly NCR) 53C810, 53C810a, 53C815, 53C825, 53C825a, 53C860, 53C
 - Tekram DC390W, 390U, 390F, 390U2B, 390U2W, 390U3D, and 390U3W
 - Tyan S1365
 
-NCR 53C500 based PC-Card SCSI host adapters (ncv driver)
+基于 NCR 53C500 的 PC 卡 SCSI 主机适配器（ncv 驱动）
 
 - IO DATA PCSC-DV
 - KME KXLC002 (TAXAN ICD-400PN, etc.), KXLC004
@@ -241,7 +241,7 @@ NCR 53C500 based PC-Card SCSI host adapters (ncv driver)
 - Qlogic Fast SCSI
 - RATOC REX-9530, REX-5572 (as SCSI only)
 
-TMC 18C30, 18C50 based ISA/PC-Card SCSI host adapters (stg driver)
+基于 TMC 18C30、18C50 的 ISA/PC 卡 SCSI 主机适配器（stg 驱动）
 
 - Future Domain SCSI2GO
 - IBM SCSI PCMCIA Card
@@ -266,7 +266,7 @@ DTC 3290 EISA SCSI controller in 1542 emulation mode.
 
 Tekram DC390 and DC390T controllers, maybe other cards based on the AMD 53c974 as well ([amd(4)](https://man.freebsd.org/cgi/man.cgi?query=amd&sektion=4&format=html) driver)
 
-Workbit Ninja SCSI-3 based PC-Card SCSI host adapters (nsp driver)
+基于 Workbit Ninja SCSI-3 的 PC 卡 SCSI 主机适配器（nsp 驱动）
 
 - Alpha-Data AD-PCS201
 - IO DATA CBSC16
@@ -395,7 +395,7 @@ National Semiconductor DS8390-based Ethernet NICs, including Novell NE2000 and c
 - RealTek 8029
 - SMC Elite 16 WD8013 Ethernet interface
 - SMC Elite Ultra
-- SMC WD8003E, WD8003EBT, WD8003W, WD8013W, WD8003S, WD8003SBT and WD8013EBT and clones
+- SMC WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 及其兼容卡
 - Surecom NE-34
 - VIA VT86C926
 - Winbond W89C940
@@ -416,9 +416,9 @@ NE2000 compatible PC-Card (PCMCIA) Ethernet and FastEthernet cards ([ed(4)](http
 - Elecom Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A), MACNICA Ethernet ME1 for JEIDA
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
-- Linksys EC2T/PCMPC100/PCM100, PCMLM56, EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - MELCO LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
 - NDC Ethernet Instant-Link
 - National Semiconductor InfoMover NE4100
@@ -688,15 +688,15 @@ Crystal Semiconductor CS89x0-based NICs ([cs(4)](https://man.freebsd.org/cgi/man
 
 Megahertz X-Jack Ethernet PC-Card CC-10BT ([sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html) driver)
 
-Xircom X3201 (Cardbus) based Ethernet cards, including the following:
+基于 Xircom X3201（Cardbus）的以太网卡，包括以下型号：
 
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Xircom Cardbus Realport
 - Xircom Cardbus Ethernet 10/100
 - Xircom Cardbus Ethernet II 10/100
 
-Xircom CreditCard adapters (16 bit) and workalikes (xe driver)
+Xircom CreditCard 适配器（16 位）及同类产品（xe 驱动）
 
 - Accton EN2226/Fast EtherCard (16-bit version)
 - Compaq Netelligent 10/100 PC Card
@@ -737,8 +737,8 @@ Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4
 
 Myson Ethernet NICs (my driver)
 
-- Myson MTD80X Based Fast Ethernet Card
-- Myson MTD89X Based Gigabit Ethernet Card
+- 基于 Myson MTD80X 的快速以太网卡
+- 基于 Myson MTD89X 的千兆以太网卡
 
 ### 3.3 FDDI 接口
 
@@ -824,8 +824,8 @@ Lucent Technologies WaveLAN/IEEE 802.11 PCMCIA and ISA standard speed (2Mbps) an
 
 Aironet 802.11 wireless adapters ([an(4)](https://man.freebsd.org/cgi/man.cgi?query=an&sektion=4&format=html) driver)
 
-- Aironet 4500/4800 series (PCMCIA, PCI, and ISA adapters are all supported)
-- Cisco Systems Aironet 340 and 350 series (PCMCIA, PCI, Mini-PCI, and ISA adapters are all supported)
+- Aironet 4500/4800 系列（PCMCIA、PCI 和 ISA 适配器均受支持）
+- Cisco Systems Aironet 340 与 350 系列（PCMCIA、PCI、Mini-PCI 和 ISA 适配器均受支持）
 - Xircom Wireless Ethernet adapter (rebadged Aironet)
 
 Raytheon Raylink 2.4GHz wireless adapters ([ray(4)](https://man.freebsd.org/cgi/man.cgi?query=ray&sektion=4&format=html) driver)
@@ -848,7 +848,7 @@ AMD Am79C930 and Harris (Intersil) based 802.11 cards ([awi(4)](https://man.free
 
 Granch SBNI12 point-to-point communications adapters ([sbni(4)](https://man.freebsd.org/cgi/man.cgi?query=sbni&sektion=4&format=html) driver)
 
-- SBNI12-XX and SBNI12D-XX ISA and PCI
+- SBNI12-XX 和 SBNI12D-XX ISA 与 PCI
 
 Granch SBNI16 SHDSL modems ([sbsh(4)](https://man.freebsd.org/cgi/man.cgi?query=sbsh&sektion=4&format=html) driver)
 
@@ -869,7 +869,7 @@ AcerISDN P10 ISA PnP (experimental)
 
 Asuscom ISDNlink 128K ISA
 
-ASUSCOM P-IN100-ST-D (and other Winbond W6692-based cards)
+ASUSCOM P-IN100-ST-D（以及其他基于 Winbond W6692 的卡）
 
 AVM
 
@@ -923,31 +923,31 @@ Traverse Technologies NETjet-S PCI
 
 USRobotics Sportster ISDN TA intern
 
-Winbond W6692 based PCI cards
+基于 Winbond W6692 的 PCI 卡
 
 ### 3.8 串行接口
 
 “PC standard” 8250, 16450, and 16550-based serial ports ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
 
-AST 4 port serial card using shared IRQ
+AST 4 端口串行卡，使用共享 IRQ
 
 ARNET serial cards ([ar(4)](https://man.freebsd.org/cgi/man.cgi?query=ar&sektion=4&format=html) driver)
 
-- ARNET 8 port serial card using shared IRQ
+- 使用共享 IRQ 的 ARNET 8 端口串行卡
 - ARNET (now Digiboard) Sync 570/i high-speed serial
 
 Boca multi-port serial cards
 
-- Boca BB1004 4-Port serial card (Modems *not* supported)
-- Boca IOAT66 6-Port serial card (Modems supported)
-- Boca BB1008 8-Port serial card (Modems *not* supported)
-- Boca BB2016 16-Port serial card (Modems supported)
+- Boca BB1004 4 端口串行卡（*不*支持调制解调器）
+- Boca IOAT66 6 端口串行卡（支持调制解调器）
+- Boca BB1008 8 端口串行卡（*不*支持调制解调器）
+- Boca BB2016 16 端口串行卡（支持调制解调器）
 
 Comtrol Rocketport card ([rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&sektion=4&format=html) driver)
 
 Cyclades Cyclom-Y serial board ([cy(4)](https://man.freebsd.org/cgi/man.cgi?query=cy&sektion=4&format=html) driver)
 
-STB 4 port card using shared IRQ
+STB 4 端口卡，使用共享 IRQ
 
 DigiBoard intelligent serial cards ([dgb(4)](https://man.freebsd.org/cgi/man.cgi?query=dgb&sektion=4&format=html) driver)
 
@@ -981,7 +981,7 @@ PCI-Based multi-port serial boards ([puc(4)](https://man.freebsd.org/cgi/man.cgi
 
 SDL Communication serial boards
 
-- SDL Communications Riscom/8 Serial Board (rc driver)
+- SDL Communications Riscom/8 串行板（rc 驱动）
 - SDL Communications RISCom/N2 and N2pci high-speed sync serial boards ([sr(4)](https://man.freebsd.org/cgi/man.cgi?query=sr&sektion=4&format=html) driver)
 
 Stallion Technologies multiport serial boards
@@ -1068,7 +1068,7 @@ Yamaha
 Brooktree Bt848/849/878/879-based frame grabbers ([bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) driver)
 
 - AverMedia cards
-- Hauppauge Wincast TV and WinTV boards (PCI)
+- Hauppauge Wincast TV 与 WinTV 卡（PCI）
 - Intel Smart Video Recorder III
 - Miro PC TV
 - STB TV PCI
@@ -1167,7 +1167,7 @@ USB 主机控制器（PCI）
 
 串行设备
 
-- Belkin F5U103 and F5U120 (ubsa driver)
+- Belkin F5U103 和 F5U120（ubsa 驱动）
 - e-Tek Labs Kwik232 (ubsa driver)
 - GoHubs GoCOM232 (ubsa driver)
 - HP USB-Serial adapter ([uftdi(4)](https://man.freebsd.org/cgi/man.cgi?query=uftdi&sektion=4&format=html) driver)
@@ -1287,7 +1287,7 @@ FAX-Modem/PCCARD
 
 Genius and Mustek hand scanners
 
-GPB and Transputer drivers
+GPB 与 Transputer 驱动
 
 兼容 VGA 的视频卡（[vga(4)](https://man.freebsd.org/cgi/man.cgi?query=vga&sektion=4&format=html) 驱动）
 
@@ -1324,8 +1324,8 @@ Xilinx XC6200-based reconfigurable hardware cards compatible with the HOT1 from 
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 5-CURRENT 用户都应订阅 <[current@FreeBSD.org](mailto:current@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 5-CURRENT 用户都应订阅 [current@FreeBSD.org](mailto:current@FreeBSD.org) 邮件列表。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

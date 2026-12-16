@@ -26,7 +26,7 @@ FreeBSD 10.0-STABLE 的源码和二进制快照也包含本文档的最新副本
 ## 安全公告
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-13:14.openssh](http://www.freebsd.org/security/advisories/FreeBSD-SA-13:14.openssh.asc) | 2013 年 11 月 19 日 | OpenSSH AES-GCM 内存破坏漏洞 |
 | [SA-14:01.bsnmpd](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:01.bsnmpd.asc) | 2014 年 1 月 14 日 | bsnmpd 远程拒绝服务漏洞 |
 | [SA-14:02.ntpd](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:02.ntpd.asc) | 2014 年 1 月 14 日 | ntpd 分布式反射拒绝服务漏洞 |
@@ -43,7 +43,7 @@ FreeBSD 10.0-STABLE 的源码和二进制快照也包含本文档的最新副本
 | [SA-14:14.openssl](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:14.openssl.asc) | 2014 年 6 月 5 日 | 多个漏洞 |
 | [SA-14:15.iconv](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:15.iconv.asc) | 2014 年 6 月 24 日 | 空指针解引用和数组越界访问 |
 | [SA-14:16.file](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:16.file.asc) | 2014 年 6 月 24 日 | 多个漏洞 |
-| [SA-14:17.kmem](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:17.kmem.asc) | 2014 年 7 月 8 日 | 控制消息和 SCTP 通知中的内核内存泄漏 |
+| [SA-14:17.kmem](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:17.kmem.asc) | 2014 年 7 月 8 日 | 控制消息和 SCTP 通知中的内核内存泄露 |
 | [SA-14:18.openssl](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:18.openssl.asc) | 2014 年 9 月 9 日 | 多个漏洞 |
 | [SA-14:19.tcp](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:19.tcp.asc) | 2014 年 9 月 16 日 | TCP 数据包处理中的拒绝服务。 |
 
@@ -51,14 +51,14 @@ FreeBSD 10.0-STABLE 的源码和二进制快照也包含本文档的最新副本
 
 - 在 VirtualBox 上作为客户机操作系统运行的 FreeBSD/i386 10.0-RELEASE 可能在磁盘 I/O 访问方面出现问题。这取决于某些特定的硬件配置，而与 VirtualBox 或宿主操作系统的具体版本无关。
 
-  这会导致各种错误，并使 FreeBSD 相当不稳定。虽然原因仍不明确，但禁用非映射 I/O 可作为变通方法。要禁用它，请在引导菜单中选择 `Escape to loader prompt`，并在 `OK` 之后从 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 提示符输入以下各行：
+  这会导致各种错误，并使 FreeBSD 相当不稳定。虽然原因仍不明确，但禁用未映射 I/O 可作为变通方法。要禁用它，请在引导菜单中选择 `Escape to loader prompt`，并在 `OK` 之后从 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 提示符输入以下各行：
 
   ```sh
   set vfs.unmapped_buf_allowed=0
   boot
   ```
 
-  请注意，启动后必须将以下行添加到 **/boot/loader.conf**。它会在每次启动时禁用非映射 I/O：
+  请注意，启动后必须将以下行添加到 **/boot/loader.conf**。它会在每次启动时禁用未映射 I/O：
 
   ```ini
   vfs.unmapped_buf_allowed=0
@@ -77,7 +77,7 @@ FreeBSD 10.0-STABLE 的源码和二进制快照也包含本文档的最新副本
 
 - 由于与 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 版本 `1.2.x` 存在轻微不兼容，[bsdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdconfig&sektion=8&format=html) 会重复列出可安装的软件包。这是因为为了向后兼容旧版 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 而设置了 `PACKAGESITE` 环境变量。这仅影响可用软件包列表的生成，不影响处理软件包进行安装时的行为。
 
-- [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 中的一处回归会在使用 `-G` 标志时，不从所提供组列表未指定的组中移除用户。预计将在 FreeBSD-CURRENT 和 FreeBSD 10.0-STABLE 中修正。
+- [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 中的一处回归导致使用 `-G` 标志时，用户无法从所提供组列表之外的组中移除。预计将在 FreeBSD-CURRENT 和 FreeBSD 10.0-STABLE 中修正。
 
 - [ipfw(8)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=8&format=html) 的 `fwd` 动作在路由更新时，可能把数据包发往正确的接口，但链路层地址却是错误的。此缺陷已在 FreeBSD-CURRENT 上修复，并将在 FreeBSD 10.0-STABLE 中修复。
 
@@ -87,4 +87,4 @@ FreeBSD 10.0-STABLE 的源码和二进制快照也包含本文档的最新副本
 
 ## 最新消息
 
-无消息。
+暂无消息。

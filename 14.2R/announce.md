@@ -737,4 +737,4 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
 
 ---
 
-喜爱 FreeBSD？请通过向 FreeBSD 基金会[捐赠](https://www.freebsdfoundation.org/donate/)来支持本版本及未来版本！
+喜爱 FreeBSD？请通过向 FreeBSD 基金会[捐赠](https://freebsdfoundation.org/donate/)来支持本版本及未来版本！

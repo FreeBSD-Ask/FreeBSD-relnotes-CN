@@ -49,9 +49,9 @@ RELEASE 版本（以及各安全分支的快照）之间的二进制升级，可
 | [FreeBSD-SA-21:05.jail_chdir](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:05.jail_chdir.asc) | 2021 年 2 月 24 日 | [jail_attach(2)](https://man.freebsd.org/cgi/man.cgi?query=jail_attach&sektion=2&format=html) 依赖调用者更改当前工作目录 |
 | [FreeBSD-SA-21:06.xen](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:06.xen.asc) | 2021 年 2 月 24 日 | Xen grant 映射错误处理问题 |
 | [FreeBSD-SA-21:07.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:07.openssl.asc) | 2021 年 3 月 25 日 | OpenSSL 中的多个漏洞 |
-| [FreeBSD-SA-21:08.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:08.vm.asc) | 2021 年 4 月 6 日 | 陈旧虚拟内存映射导致的内存泄漏 |
+| [FreeBSD-SA-21:08.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:08.vm.asc) | 2021 年 4 月 6 日 | 陈旧虚拟内存映射导致的内存泄露 |
 | [FreeBSD-SA-21:09.accept_filter](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:09.accept_filter.asc) | 2021 年 4 月 6 日 | [accept_filter(9)](https://man.freebsd.org/cgi/man.cgi?query=accept_filter&sektion=9&format=html) 套接字配置接口中的双重释放 |
-| [FreeBSD-SA-21:10.jail_mount](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:10.jail_mount.asc) | 2021 年 4 月 6 日 | 通过挂载到 Jail 根目录可能实现 Jail 逃逸 |
+| [FreeBSD-SA-21:10.jail_mount](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:10.jail_mount.asc) | 2021 年 4 月 6 日 | 通过在 Jail 根目录上挂载实现 Jail 逃逸 |
 
 ### 勘误通知
 
@@ -429,7 +429,7 @@ powerpc64 和 powerpc64le 支持超级页（实验性，默认禁用）。[e2d6c
 
 将 pmap 驱动转换为 ifunc，性能提升约 20%。[45b69dd63](https://cgit.freebsd.org/src/commit/?id=45b69dd63)
 
-大量稳定性修复，解决了许多内核恐慌。
+大量稳定性修复，解决了众多内核 panic。
 
 大量其他性能改进——批量 `-a` 构建软件包时的性能至少提升 60%。
 

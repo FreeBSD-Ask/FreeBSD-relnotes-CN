@@ -10,10 +10,10 @@
 
 目录
 
-- 引言
-- 安全公告
-- 勘误通知
-- 最新消息
+- [引言](#引言)
+- [安全公告](#安全公告)
+- [勘误通知](#勘误通知)
+- [最新消息](#最新消息)
 
 ## 引言
 
@@ -23,14 +23,14 @@
 
 FreeBSD 9.3-STABLE 的源代码和二进制快照也包含本文档的最新副本（截至快照生成时）。
 
-所有 FreeBSD CERT 安全公告的列表，请参阅 <https://www.FreeBSD.org/security/>。
+所有 FreeBSD CERT 安全公告的完整列表，请参阅 <https://www.FreeBSD.org/security/>。
 
 ## 安全公告
 
 以下安全公告中描述的问题已在 9.3-RELEASE 中修复。更多信息，请查阅可从 <http://security.FreeBSD.org/> 获取的各个公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [FreeBSD-SA-14:18.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:18.openssl.asc) | 2014 年 9 月 9 日 | 多个漏洞 |
 | [FreeBSD-SA-14:19.tcp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:19.tcp.asc) | 2014 年 9 月 16 日 | TCP 数据包处理中的拒绝服务。 |
 | [FreeBSD-SA-14:20.rtsold](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-14:20.rtsold.asc) | 2014 年 10 月 21 日 | 远程缓冲区溢出漏洞。 |
@@ -104,14 +104,14 @@ FreeBSD 9.3-STABLE 的源代码和二进制快照也包含本文档的最新副�
 ## 勘误通知
 
 | 勘误 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [FreeBSD-EN-14:10.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-14:10.tzdata.asc) | 2014 年 10 月 21 日 | 时区数据文件更新 |
 | [FreeBSD-EN-14:11.crypt](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-14:11.crypt.asc) | 2014 年 10 月 21 日 | 将 [crypt(3)](https://man.freebsd.org/cgi/man.cgi?query=crypt&sektion=3&format=html) 默认哈希算法改回 DES |
 | [FreeBSD-EN-14:12.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-14:12.zfs.asc) | 2014 年 11 月 11 日 | 修复 NFSv4 与 ZFS 缓存一致性问题 |
 | [FreeBSD-EN-14:13.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-14:13.freebsd-update.asc) | 2014 年 12 月 23 日 | 修复 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 中的目录删除问题 |
 | [FreeBSD-EN-15:01.vt](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:01.vt.asc) | 2015 年 2 月 25 日 | [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 在 ioctl 参数不当的情况下崩溃 |
 | [FreeBSD-EN-15:02.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:02.openssl.asc) | 2015 年 2 月 25 日 | OpenSSL 更新 |
-| [FreeBSD-EN-15:03.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:03.freebsd-update.asc) | 2015 年 2 月 25 日 | [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以次优顺序更新库 |
+| [FreeBSD-EN-15:03.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:03.freebsd-update.asc) | 2015 年 2 月 25 日 | [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以非最优顺序更新库 |
 | [FreeBSD-EN-15:04.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:04.freebsd-update.asc) | 2015 年 5 月 13 日 | [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 未确保先前的升级已完成 |
 | [FreeBSD-EN-15:06.file](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:06.file.asc) | 2015 年 6 月 9 日 | 多个拒绝服务问题 |
 | [FreeBSD-EN-15:08.sendmail](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:08.sendmail.asc) | 2015 年 6 月 30 日（修订） | 改进 Sendmail TLS/DH 互操作性 |
@@ -119,7 +119,7 @@ FreeBSD 9.3-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | [FreeBSD-EN-15:15.pkg](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:15.pkg.asc) | 2015 年 8 月 25 日 | 对支持的 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 签名方法检查不足。 |
 | [FreeBSD-EN-15:18.pkg](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:18.pkg.asc) | 2015 年 9 月 16 日 | 为 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 引导实现 `pubkey` 支持。 |
 | [FreeBSD-EN-15:19.kqueue](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:19.kqueue.asc) | 2015 年 11 月 4 日 | 对于大于 2GB 的文件，[kqueue(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2&format=html) 写事件从不触发。 |
-| [FreeBSD-EN-15:20.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:20.vm.asc) | 2015 年 11 月 4 日 | 应用程序因在正确的内存地址上发生段错误而退出。 |
+| [FreeBSD-EN-15:20.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-15:20.vm.asc) | 2015 年 11 月 4 日 | 应用程序在访问正确内存地址时因段错误退出。 |
 | [FreeBSD-EN-16:02.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-16:02.pf.asc) | 2016 年 1 月 14 日 | 无效 TCP 校验和问题。 |
 | [FreeBSD-EN-16:03.yplib](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-16:03.yplib.asc) | 2016 年 1 月 14 日 | YP/NIS 库缺陷。 |
 | [FreeBSD-EN-16:08.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-16:08.zfs.asc) | 2016 年 5 月 4 日 | ZFS 中的内存泄漏 |
@@ -129,4 +129,4 @@ FreeBSD 9.3-STABLE 的源代码和二进制快照也包含本文档的最新副�
 
 ## 最新消息
 
-无最新消息。
+暂无最新消息。

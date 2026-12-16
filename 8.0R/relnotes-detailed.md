@@ -1,7 +1,5 @@
 # FreeBSD 8.0-RELEASE 详细发行说明（2009 年 11 月 25 日）
 
-原文链接：[FreeBSD 8.0-RELEASE Release Notes](https://www.freebsd.org/releases/8.0R/relnotes-detailed/)
-
 **FreeBSD 项目**
 
 版权 © 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009 FreeBSD 文档项目
@@ -21,6 +19,8 @@ Intel、Celeron、EtherExpress、i386、i486、Itanium、Pentium 和 Xeon 是 In
 Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc 在美国及其他国家的商标。带有 SPARC 商标的产品基于 Sun Microsystems, Inc. 开发的架构。
 
 许多制造商和销售商用于区分其产品的标识被声明为商标。本文档中出现这些标识时，如果 FreeBSD 项目已知该商标声明，这些标识后面会加上“™”或“®”符号。
+
+## 摘要
 
 FreeBSD 8.0-RELEASE 的发行说明概述了 8-STABLE 开发线上对 FreeBSD 基本系统所做的更改。本文档列出了自上一版本以来发布的相关安全公告，以及 FreeBSD 内核和用户空间的重大更改。文档还简要说明了升级注意事项。
 
@@ -43,7 +43,7 @@ FreeBSD 8.0-RELEASE 的发行说明概述了 8-STABLE 开发线上对 FreeBSD �
 以下安全公告中描述的问题已修复。更多信息请参阅 <http://security.FreeBSD.org/> 提供的各个公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-08:05.openssh](http://security.freebsd.org/advisories/FreeBSD-SA-08:05.openssh.asc) | 2008 年 4 月 17 日 | OpenSSH X11 转发权限提升 |
 | [SA-08:06.bind](http://security.freebsd.org/advisories/FreeBSD-SA-08:06.bind.asc) | 2008 年 7 月 13 日 | DNS 缓存投毒 |
 | [SA-08:07.amd64](http://security.freebsd.org/advisories/FreeBSD-SA-08:07.amd64.asc) | 2008 年 9 月 3 日 | amd64 swapgs 本地权限提升 |

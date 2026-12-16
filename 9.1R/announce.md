@@ -16,7 +16,7 @@ FreeBSD 发行工程团队很高兴地宣布 FreeBSD 9.1-RELEASE 现已可用。
 - Xen 半虚拟化后端以太网驱动程序（netback）改进
 - 用于基于 HighPoint RocketRAID 27xx 的 SAS 6Gb/s HBA 的 [hpt27xx(4)](https://man.freebsd.org/cgi/man.cgi?query=hpt27xx&sektion=4&format=html) 驱动程序
 - GEOM 多路径类改进
-- GEOM raid 类默认启用，支持由已弃用的 [ataraid(8)](https://man.freebsd.org/cgi/man.cgi?query=ataraid&sektion=8&format=html) 实现的软件 RAID
+- GEOM raid 类默认启用，支持由弃用的 [ataraid(8)](https://man.freebsd.org/cgi/man.cgi?query=ataraid&sektion=8&format=html) 实现的软件 RAID
 - 内核对 AVX FPU 扩展的支持
 - IPv6 硬件卸载支持的众多改进
 
@@ -63,7 +63,7 @@ FreeBSD 9.1 可以从可引导 ISO 镜像或通过网络安装。某些架构还
 # dd if=FreeBSD-9.1-RELEASE-amd64-memstick.img of=/dev/da0 bs=10240 conv=sync
 ```
 
-务必确保目标（of=）正确。
+务必确保目标（`of=`）正确。
 
 由于此处报告的安全事件：
 

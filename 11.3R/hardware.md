@@ -1,5 +1,30 @@
 # FreeBSD 11.3-RELEASE 硬件兼容列表
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/11.3R/hardware.html#intro)
+- [支持的处理器和系统板](https://www.freebsd.org/releases/11.3R/hardware.html#proc)
+  - [amd64](https://www.freebsd.org/releases/11.3R/hardware.html#proc-amd64)
+  - [i386](https://www.freebsd.org/releases/11.3R/hardware.html#proc-i386)
+  - [pc98](https://www.freebsd.org/releases/11.3R/hardware.html#proc-pc98)
+  - [powerpc](https://www.freebsd.org/releases/11.3R/hardware.html#proc-powerpc)
+  - [sparc64](https://www.freebsd.org/releases/11.3R/hardware.html#proc-sparc64)
+- [支持的设备](https://www.freebsd.org/releases/11.3R/hardware.html#support)
+  - [磁盘控制器](https://www.freebsd.org/releases/11.3R/hardware.html#disk)
+  - [以太网接口](https://www.freebsd.org/releases/11.3R/hardware.html#ethernet)
+  - [FDDI 接口](https://www.freebsd.org/releases/11.3R/hardware.html#fddi)
+  - [ATM 接口](https://www.freebsd.org/releases/11.3R/hardware.html#atm)
+  - [无线网络接口](https://www.freebsd.org/releases/11.3R/hardware.html#wlan)
+  - [杂项网络](https://www.freebsd.org/releases/11.3R/hardware.html#misc-network)
+  - [串行接口](https://www.freebsd.org/releases/11.3R/hardware.html#serial)
+  - [声音设备](https://www.freebsd.org/releases/11.3R/hardware.html#sound)
+  - [摄像头与视频采集设备](https://www.freebsd.org/releases/11.3R/hardware.html#camera)
+  - [USB 设备](https://www.freebsd.org/releases/11.3R/hardware.html#usb)
+  - [IEEE 1394 (Firewire) 设备](https://www.freebsd.org/releases/11.3R/hardware.html#firewire)
+  - [蓝牙设备](https://www.freebsd.org/releases/11.3R/hardware.html#bluetooth)
+  - [加密加速器](https://www.freebsd.org/releases/11.3R/hardware.html#crypto-accel)
+  - [杂项](https://www.freebsd.org/releases/11.3R/hardware.html#misc)
+
 ## 引言
 
 本文档包含 FreeBSD 11.3-RELEASE 的硬件兼容性说明。其中列出了 FreeBSD 支持的硬件平台，以及各类硬件设备（存储控制器、网络接口等），并给出已知可正常工作的设备实例。
@@ -1066,7 +1091,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 
 [i386] [vpo(4)](https://man.freebsd.org/cgi/man.cgi?query=vpo&sektion=4&format=html) 驱动支持以下并行转 SCSI 接口：
 
-- Adaptec AIC-7110 Parallel to SCSI interface (built-in to Iomega ZIP drives)
+- Adaptec AIC-7110 并行转 SCSI 接口（内置于 Iomega ZIP 驱动器）
 - Iomega Jaz Traveller interface
 - Iomega MatchMaker SCSI interface (built-in to Iomega ZIP+ drives)
 
@@ -1481,7 +1506,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Allied Telesis LA-98 (flags 0x000000) (PC-98)
 - Allied Telesis SIC-98, SIC-98NOTE (110pin), SIU-98 (flags 0x600000) (PC-98)
 - Allied Telesis SIU-98-D (flags 0x610000) (PC-98)
-- AmbiCom 10BaseT card (8002, 8002T, 8010 and 8610)
+- AmbiCom 10BaseT 卡（8002、8002T、8010 和 8610）
 - Bay Networks NETGEAR FA410TXC Fast Ethernet
 - Belkin F5D5020 PC Card Fast Ethernet
 - Billionton LM5LT-10B Ethernet/Modem PC Card
@@ -1503,7 +1528,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Danpex EN-6200P2
 - D-Link DE-298, DE-298P (flags 0x500000) (PC-98)
 - D-Link DE-660, DE-660+
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P (flags 0x500000) (PC-98)
 - ELECOM LD-BDN, LD-NW801G (flags 0x200000) (PC-98)
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -1518,7 +1543,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - KTI ET32P2 PCI
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T (flags 0xb00000) (PC-98)
 - MACNICA Ethernet ME1 for JEIDA
 - MACNICA ME98 (flags 0x900000) (PC-98)
@@ -1733,9 +1758,9 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 [jme(4)](https://man.freebsd.org/cgi/man.cgi?query=jme&sektion=4&format=html) 驱动支持以下以太网控制器：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
 - 带读卡器主机控制器的 JMicron JMC251 PCI Express 千兆以太网
-- JMicron JMC260 PCI Express Fast Ethernet controller
+- JMicron JMC260 PCI Express 快速以太网控制器
 - 带读卡器主机控制器的 JMicron JMC261 PCI Express 千兆以太网
 
 [i386, pc98, amd64, powerpc] [kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
@@ -2016,11 +2041,11 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - 3Com Megahertz XJEM 和 CCEM 系列：CCEM3288C、CCEM3288T、CCEM3336、CEM3336C、CCEM3336T、XJEM1144C、XJEM1144T、XJEM3288C、XJEM3288T、XJEM3336
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -3069,7 +3094,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 - Q-Vision WaveStar
 
-### 摄像头和视频捕获设备
+### 摄像头与视频采集设备
 
 [i386, pc98] [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频捕获卡，以及 Pinnacle PCTV 卡，包括：
 

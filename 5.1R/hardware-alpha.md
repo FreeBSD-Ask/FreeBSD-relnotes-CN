@@ -22,8 +22,8 @@
 信息组织如下：
 
 - general hardware requirements to run FreeBSD on alpha;
-- system specific information for each of the systems/boards supported by FreeBSD;
-- information on expansion boards for FreeBSD, including things that differ from what is in the generic supported hardware list.
+- FreeBSD 所支持的每种系统/主板的机型特定信息；
+- FreeBSD 扩展板的信息，包括与通用支持硬件列表不同的地方。
 
 > **注意：** 你会看到 DEC、Digital Equipment Corporation 和 Compaq 这几个名称或多或少交替使用。既然 Compaq 已经收购了 Digital Equipment，仅引用 Compaq 会更准确。考虑到 Hewlett Packard 又收购了 Compaq，完全“政治正确”的话我大概到处都该用 HP。鉴于你会在各处看到这些名称混用，我也就不费这个劲了。
 
@@ -107,8 +107,8 @@ NoName 是一块基于 21066 LCA（低成本 Alpha）处理器的 baby-AT 主板
 
 特性：
 
-- 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz. 21068 CPUs are also possible, but are even slower.
-- on-board Bcache / L2 cache: 0, 256k or 1 Mbyte (uses DIL chips)
+- 21066 Alpha CPU，166 MHz；或 21066A CPU，233 MHz。也可以使用 21068 CPU，但速度更慢。
+- 板载 Bcache / L2 缓存：0、256 KB 或 1 MB（使用 DIL 芯片）
 - PS/2 mouse & keyboard port OR 5pin DIN keyboard (2 mainboard models)
 - memory:
 - bus width: 64 bits
@@ -117,7 +117,7 @@ NoName 是一块基于 21066 LCA（低成本 Alpha）处理器的 baby-AT 主板
 - installed in pairs of 2
 - 4 SIMM sockets
 - uses ECC
-- 512kB Flash ROM for the console code.
+- 512 KB 控制台代码用 Flash ROM。
 - 2 16550A serial ports
 - 1 parallel port
 - floppy interface
@@ -125,7 +125,7 @@ NoName 是一块基于 21066 LCA（低成本 Alpha）处理器的 baby-AT 主板
 - expansion:
 - 3 32 bit PCI slots (1 shared with ISA)
 - 5 ISA slots (1 shared with PCI)
-- embedded Fast SCSI using a Symbios 53C810 chip
+- 使用 Symbios 53C810 芯片的嵌入式 Fast SCSI
 
 NoName 的 Flash ROM 中可以存放 SRM *或* ARC 控制台固件。Flash ROM 不够大，无法同时容纳 ARC 和 SRM 并允许通过软件选择备用控制台代码。不过你只需要 SRM。
 
@@ -181,25 +181,25 @@ Multia 是一个小型台式机箱，旨在充当某种个人工作站。它们�
 特性：
 
 - 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz
-- on-board Bcache / L2 cache: COAST-like 256 kByte cache module; 233MHz models have 512kByte of cache; 166MHz models have soldered-on 256kB caches
+- 板载 Bcache / L2 缓存：COAST 式 256 KB 缓存模块；233 MHz 型号有 512 KB 缓存；166 MHz 型号的 256 KB 缓存为焊接式
 - PS/2 mouse & keyboard port
 - memory:
 - bus width: 64 bits
 - PS/2 style 72 pin 36 bit Fast Page Mode SIMMs
 - 70ns or better
-- SIMMs are installed in pairs of 2
+- SIMM 成对安装（2 条一组）
 - 4 SIMM sockets
 - uses ECC
 - 2 16550A serial ports
 - 1 parallel port
 - floppy interface
 - Intel 82378ZB PCI to ISA bridge
-- 1 embedded 21040 based 10Mbit Ethernet, AUI and 10base2 connector
+- 1 个嵌入式基于 21040 的 10 Mbit 以太网，AUI 与 10base2 接口
 - expansion:
 - 1 32 bit PCI slot
 - 2 PCMCIA slots
-- on-board Crystal CS4231 or AD1848 sound chip
-- embedded Fast SCSI, using a Symbios 53C810[A] chip on the PCI riser card
+- 板载 Crystal CS4231 或 AD1848 声卡芯片
+- 嵌入式 Fast SCSI，在 PCI 转接卡上使用 Symbios 53C810[A] 芯片
 
 Multia 有足够的 Flash ROM 同时存放 SRM 和 ARC 代码，并允许通过软件选择其中之一。
 
@@ -279,19 +279,19 @@ Miata 是一台小巧的塔式机器，旨在放在桌子下面。Miata 有多�
 - 6 DIMM sockets
 - maximum memory 1.5 GBytes
 - on-board Fast Ethernet:
-- MX5 uses a 21142 or 21143 Ethernet chip, dependent on the version of the PCI riser card
-- MiataGL has a 21143 chip
-- the bulkhead can be 10/100 Mbit UTP, or 10 Mbit UTP/BNC
-- 2 on-board [E]IDE disk interfaces, based on the CMD646 (MX5) or the Cypress 82C693 (MiataGL)
+- MX5 使用 21142 或 21143 以太网芯片，具体取决于 PCI 转接卡的版本
+- MiataGL 使用 21143 芯片
+- 挡板接口可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
+- 2 个板载 [E]IDE 磁盘接口，基于 CMD646（MX5）或 Cypress 82C693（MiataGL）
 - 1 Ultra-Wide SCSI Qlogic 1040 [MiataGL only]
 - 2 64-bit PCI slots
 - 3 32-bit PCI slots (behind a DEC PCI-PCI bridge chip)
-- 3 ISA slots (physically shared with the 32 bit PCI slots, via an Intel 82378IB PCI to ISA bridge chip)
+- 3 个 ISA 插槽（通过 Intel 82378IB PCI 转 ISA 桥芯片与 32 位 PCI 插槽物理共用）
 - 2 16550A serial port
 - 1 parallel port
 - PS/2 keyboard & mouse port
 - USB interface [MiataGL only]
-- embedded sound based on an ESS1888 chip
+- 基于 ESS1888 芯片的嵌入式声卡
 
 Miata 的逻辑电路分成两块印刷电路板。机器底部那块板上有 PCI 和 ISA 插槽以及声音芯片之类的东西。顶部那块板上有 CPU、Pyxis 芯片、内存等。请注意，MX5 和 MiataGL 使用不同的 PCI 竖板。这意味着你不能只升级到 MiataGL 的 CPU 板（带有更新的 Pyxis 芯片），还需要不同的竖板。显然，MX5 竖板配上 MiataGL CPU 板可以工作，但这绝对不是受支持或经过测试的配置。其他一切（机箱、布线等）在 MX5 和 MiataGL 上都是相同的。
 
@@ -399,7 +399,7 @@ DEC 为了推广 Alpha CPU，生产了许多所谓的评估板。该家族的成
 - uses parity memory
 - Bcache / L2 cache: 0, 512 kByte, 1 Mbyte or 2 Mbytes
 - 21072 (“APECS”) chip set
-- Intel 82378ZB PCI to ISA bridge chip (“Saturn”)
+- Intel 82378ZB PCI 转 ISA 桥芯片（“Saturn”）
 - dual 16550A serial ports
 - parallel printer port
 - Symbios 53C810 Fast-SCSI (not on AlphaPC64)
@@ -457,7 +457,7 @@ EB164 是较新的评估板设计，基于 21164A CPU。此设计衍生出了多
 - parallel port
 - 32 bits PCI
 - 64 bits PCI [some models]
-- ISA slots via an Intel 82378ZB PCI to ISA bridge chip
+- 经 Intel 82378ZB PCI 转 ISA 桥芯片的 ISA 插槽
 
 使用 8 条 SIMM 构成 256 位宽内存，相比 4 条 SIMM/128 位宽内存可以带来有趣的性能提升。显然所有 8 条 SIMM 必须是同一类型才能奏效。系统必须显式设置为使用 8 SIMM 内存布局。你必须有 8 条 SIMM，分布在 2 个 bank 中的 4 条 SIMM 不行。对于 AlphaPC164，使用 8 条 128MB SIMM 最多可有 1GB 内存。手册指出最大为 512MB。
 
@@ -514,7 +514,7 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端 PCI 工作站。
 
 特性：
 
-- 21064 or 21064A CPU at speeds of 166 up to 333 MHz
+- 21064 或 21064A CPU，速度 166 至 333 MHz
 - DECchip 21071-AA core logic chip set
 - Bcache / L2 cache: 512 Kbytes (200 and 400 series) or 2048KBytes (250 series)
 - memory:
@@ -528,8 +528,8 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端 PCI 工作站。
 - two 16550 serial ports
 - parallel port
 - floppy disk interface
-- 32 bit PCI expansion slots (3 for the AS400-series, 2 for the AS200 & 250-series)
-- ISA expansion slots (4 for the AS400-series, 2 for the AS200 & 250-series) (some ISA/PCI slots are physically shared)
+- 32 位 PCI 扩展插槽（AS400 系列 3 个，AS200 与 250 系列 2 个）
+- ISA 扩展插槽（AS400 系列 4 个，AS200 与 250 系列 2 个）（部分 ISA/PCI 插槽物理共用）
 - embedded 21040-based Ethernet (200 & 250 series)
 - embedded Symbios 53c810 Fast SCSI-2 chip
 - Intel 82378IB (“Saturn”) PCI-ISA bridge chip
@@ -593,8 +593,8 @@ AS500 和 AS600 是基于 EV5/PCI 的高端工作站。与此同时，基于 EV6
 - installed in sets of 8
 - maximum memory is 1 GB
 - uses ECC
-- Qlogic 1020 based wide SCSI bus (1 bus/chip for AS500, 2 buses/chip for AS600)
-- 21040 based 10 Mbit Ethernet adapter, both Thinwire and UTP connectors
+- 基于 Qlogic 1020 的宽 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
+- 基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 与 UTP 两种接头
 - expansion:
 - AS500:
 - 3 32-bit PCI slots
@@ -604,12 +604,12 @@ AS500 和 AS600 是基于 EV5/PCI 的高端工作站。与此同时，基于 EV6
 - 3 64-bit PCI slots
 - 1 PCI/EISA physically shared slot
 - 3 EISA slots
-- 1 PCI and 1 EISA slot are occupied by default
-- 21050 PCI-to-PCI bridge chip
+- 默认占用 1 个 PCI 与 1 个 EISA 插槽
+- 21050 PCI 转 PCI 桥芯片
 - Intel 82375EB PCI-EISA bridge (AS600 only)
 - 2 16550A serial ports
 - 1 parallel port
-- 16 bit audio Windows Sound System, in a dedicated slot (AS500) in EISA slot (AS600, this is an ISA card)
+- 16 位音频 Windows Sound System，位于专用插槽（AS500）或 EISA 插槽（AS600，此为 ISA 卡）
 - PS/2 keyboard and mouse port
 
 早期机器使用 Fast SCSI 接口，后来的机器支持 Ultra SCSI。AS500 的内部和外部设备共用同一条 SCSI 总线。对于 Fast SCSI 总线，机箱外部总线长度限于 1.8 米。AS500 的 Qlogic ISP1020A 芯片可通过设置 SRM 变量运行在 Ultra 模式。但 FreeBSD 遵循 Qlogic 芯片的勘误，将总线速度限制为 Fast。
@@ -725,14 +725,14 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - industry standard 200 pin 83 MHz buffered ECC SDRAM DIMMs
 - 4 DIMM slots for DS10; 2GB max memory
 - 2 DIMM slots for DS10L; 1GB max memory
-- DIMMs are installed in pairs of 2
+- DIMM 成对安装（2 条一组）
 - 21271 Core Logic chipset (“Tsunami”)
 - 2 on-board 21143 Fast Ethernet controllers
 - AcerLabs M5237 (Aladdin-V) USB controller (disabled)
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
 - embedded dual EIDE
-- expansion: 3 64-bit PCI slots and 1 32-bit PCI slot. DS10L has a single 64bit PCI slot
+- 扩展：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有单个 64 位 PCI 插槽
 - 2 16550A serial ports
 - 1 parallel port
 - 2 USB
@@ -767,7 +767,7 @@ cpu EV5
 
 ##### 2.3.9.2 “Monet”
 
-- 21264 EV6 at 500 MHz 21264 EV67 at 500 or 667 MHz (XP1000G, codenamed Brisbane) CPU is mounted on a daughter-card which is field-upgradable
+- 21264 EV6，500 MHz；21264 EV67，500 或 667 MHz（XP1000G，代号 Brisbane）。CPU 安装在可现场升级的子卡上
 - L2 / Bcache: 4MB, ECC protected
 - memory bus: 256 bit
 - memory: 128 or 256 Mbytes 100 MHz (PC100) 168 pin JEDEC standard, registered ECC SDRAM DIMMs
@@ -779,11 +779,11 @@ cpu EV5
 - expansion: 2 independent PCI buses, driven by high-speed I/O channels called “hoses”:
 - hose 0: (the upper 3 slots) 2 64-bit PCI slots 1 32-bit PCI slot
 - hose 1: (the bottom 2 slots) 2 32-bit PCI slots (behind a 21154 PCI-PCI bridge)
-- 2 of the 64-bit PCI slots are for full-length cards
-- all of the 32-bit PCI slots are for short cards
-- 1 of the 32-bit PCI slots is physically shared with an ISA slot
+- 其中 2 个 64 位 PCI 插槽用于全长卡
+- 所有 32 位 PCI 插槽均用于短卡
+- 其中 1 个 32 位 PCI 插槽与一个 ISA 插槽物理共用
 - all PCI slots run at 33MHz
-- 1 Ultra-Wide SCSI port based on a Qlogic 1040 chip
+- 1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
 - 2 16550A serial port
 - 1 parallel port
 - PS/2 keyboard & mouse port
@@ -890,7 +890,7 @@ UP2000 由 Alpha Processor Inc. 制造。
 - memory: SDRAM DIMMs installed in sets of 4, uses ECC, 16 DIMM slots, max. 4GB
 - 21272 core logic chip set (“Tsunami”)
 - embedded Adaptec AIC7890/91 Wide Ultra SCSI
-- 2 embedded IDE based on Cypress 82C693 chips
+- 2 个基于 Cypress 82C693 芯片的嵌入式 IDE
 - embedded USB via Cypress 82C693
 - expansion:
 - 2 independent PCI buses, driven by high-speed I/O channels called “hoses”
@@ -917,7 +917,7 @@ cpu EV5
 AlphaServer 2[01]00 机器旨在作为部门级服务器。这是中档机器。它们是多 CPU 机器，最多可安装 2 个 CPU（AS2000）或 4 个 CPU（2100[A]）。有落地式和 19 英寸机架式两种机箱。机架式变体有不同的 I/O 扩展槽数量、不同的最大 CPU 数和不同的最大内存容量。有些机箱配有集成的 StorageWorks 架来放置热插拔 SCSI 磁盘。曾有一个升级计划，通过更换 I/O 背板（C-bus 背板保留）把你的 Sable 机器变成 Lynx。也有 CPU 升级服务。
 
 - 21064 EV4[5] CPU[s] at 200, 233, 275 MHz or 21164 EV5[6] CPU[s]s at 250, 300, 375, 400 MHz
-- cache: varies in size with the CPU model; 1, 4 or 8Mbyte per CPU
+- 缓存：大小随 CPU 型号而异；每个 CPU 1、4 或 8 MB
 - embedded floppy controller driving a 2.88 Mbytes drive
 - embedded 10Mbit 21040 Ethernet [AS2100 only]
 - 2 serial ports
@@ -1054,7 +1054,7 @@ AlphaServer 1200 机器是 AlphaServer 1000A 的后继者。它使用与 1000A �
 
 - 21164A EV56 CPUs at 400 or 533 Mhz
 - cache: 4 Mbytes per CPU
-- memory bus: 128 bit with ECC, DIMM memory on two memory daughter boards
+- 内存总线：128 位带 ECC，DIMM 内存分布在两块内存子板上
 - embedded floppy controller
 - 2 serial ports
 - 1 parallel port
@@ -1085,12 +1085,12 @@ AlphaServer 8200 和 8400 机器是企业级服务器。预期是高大的 19 �
 
 特性：
 
-- 21164 EV5/EV56 CPUs at up to 467 MHz or 21264 EV67 CPUs at up to 625 MHz
+- 21164 EV5/EV56 CPU，最高 467 MHz；或 21264 EV67 CPU，最高 625 MHz
 - one or two CPUs per CPU module
 - cache: 4Mbytes B-cache per CPU
 - memory bus: 256 bit with ECC
-- memory: big memory modules that plug into the TLSB, which in turn hold special SIMM modules. Memory modules come in varying sizes, up to 4 GBytes a piece. Uses ECC (8 bits per 64 bits of data) 7 memory modules max for AS8400, 3 modules max for AS8200. Maximum memory is 28 GBytes.
-- expansion: 3 system “I/O ports” that allow up to 12 I/O channels each I/O channel can connect to XMI, Futurebus+ or PCI boxes
+- 内存：插入 TLSB 的大型内存模块，TLSB 再容纳专用 SIMM 模块。内存模块大小各异，单块最大 4 GB。使用 ECC（每 64 位数据 8 位）。AS8400 最多 7 个内存模块，AS8200 最多 3 个。最大内存 28 GB。
+- 扩展：3 个系统“I/O 端口”，最多支持 12 个 I/O 通道；每个 I/O 通道可连接 XMI、Futurebus+ 或 PCI 机箱
 
 FreeBSD 在 TurboLaser 上最多支持（并已测试）2GB 内存。在由内存模块占用的 TLSB 槽和由 CPU 模块占用的 TLSB 槽之间需要权衡。例如，你可以有 28GB 内存但同时只有 2 个 CPU（1 个模块）。
 
@@ -1136,12 +1136,12 @@ UP1000 是一块基于 21264a CPU 的 ATX 主板，CPU 本身位于 Slot B 模�
 特性：
 
 - 21264a Alpha CPU at 600 or 700 MHz in a Slot B module (includes cooling fans)
-- memory bus: 128 bits to the L2 cache, 64 bits from Slot B to the AMD-751
+- 内存总线：到 L2 缓存 128 位，从 Slot B 到 AMD-751 为 64 位
 - on-board Bcache / L2 cache: 2MB (600Mhz) or 4MB (700Mhz)
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1543C PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1185,7 +1185,7 @@ UP1100 是一块基于运行在 600MHz 的 21264a CPU 的 ATX 主板。它通常
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1535D PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1325,11 +1325,11 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 热心帮助我完成本节的人：
 
-- Andrew Gallatin `<[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>`
-- Chuck Robey `<[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>`
-- Matthew Jacob `<[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>`
-- Michael Smith `<[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>`
-- David O'Brien `<[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>`
+- Andrew Gallatin `[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)`
+- Chuck Robey `[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)`
+- Matthew Jacob `[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)`
+- Michael Smith `[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)`
+- David O'Brien `[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)`
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1634,7 +1634,7 @@ DEC DEFPA PCI ([fpa(4)](https://man.freebsd.org/cgi/man.cgi?query=fpa&sektion=4&
 
 “PC standard” 8250, 16450, and 16550-based serial ports ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) driver)
 
-AST 4 port serial card using shared IRQ
+AST 4 端口串行卡，使用共享 IRQ
 
 Comtrol Rocketport card ([rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&sektion=4&format=html) driver)
 
@@ -1792,8 +1792,8 @@ Creative Technologies SoundBlaster series ([sbc(4)](https://man.freebsd.org/cgi/
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 5-CURRENT 用户都应订阅 <[current@FreeBSD.org](mailto:current@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 5-CURRENT 用户都应订阅 [current@FreeBSD.org](mailto:current@FreeBSD.org) 邮件列表。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

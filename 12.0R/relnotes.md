@@ -6,46 +6,46 @@ FreeBSD 12.0-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 
 ## 目录
 
-- [引言](#引言)
-- [从旧版 FreeBSD 升级](#从旧版-freebsd-升级)
-- [安全与勘误](#安全与勘误)
-  - [安全公告](#安全公告)
-  - [勘误通知](#勘误通知)
-- [用户空间](#用户空间)
-  - [用户空间配置变更](#用户空间配置变更)
-  - [用户空间应用程序变更](#用户空间应用程序变更)
-  - [贡献软件](#贡献软件)
-  - [安装与配置工具](#安装与配置工具)
-  - [/etc/rc.d 脚本](#etcrcd-脚本)
-  - [运行时库与 API](#运行时库与-api)
-  - [ABI 兼容性](#abi-兼容性)
-- [内核](#内核)
-  - [内核错误修复](#内核错误修复)
-  - [内核配置](#内核配置)
-- [设备与驱动](#设备与驱动)
-  - [设备驱动](#设备驱动)
-  - [网络驱动](#网络驱动)
-  - [弃用的驱动](#弃用的驱动)
-- [硬件支持](#硬件支持)
-  - [硬件支持](#硬件支持-1)
-  - [图形支持](#图形支持)
-  - [虚拟化支持](#虚拟化支持)
-  - [ARM 支持](#arm-支持)
-- [存储](#存储)
-  - [常规存储](#常规存储)
-  - [网络存储](#网络存储)
-  - [ZFS](#zfs)
-- [引导加载器变更](#引导加载器变更)
-  - [引导加载器变更](#引导加载器变更-1)
-- [网络](#网络)
-  - [常规网络](#常规网络)
-  - [网络协议](#网络协议)
-- [Ports 集合与软件包基础设施](#ports-集合与软件包基础设施)
-  - [打包变更](#打包变更)
-- [文档](#文档)
-  - [文档源变更](#文档源变更)
-- [发布工程与集成](#发布工程与集成)
-  - [集成变更](#集成变更)
+- [引言](https://www.freebsd.org/releases/12.0R/relnotes.html#intro)
+- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/12.0R/relnotes.html#upgrade)
+- [安全与勘误](https://www.freebsd.org/releases/12.0R/relnotes.html#security-errata)
+  - [安全公告](https://www.freebsd.org/releases/12.0R/relnotes.html#security)
+  - [勘误通知](https://www.freebsd.org/releases/12.0R/relnotes.html#errata)
+- [用户空间](https://www.freebsd.org/releases/12.0R/relnotes.html#userland)
+  - [用户空间配置变更](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-config)
+  - [用户空间应用程序变更](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-programs)
+  - [贡献软件](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-contrib)
+  - [安装与配置工具](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-installer)
+  - [/etc/rc.d 脚本](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-rc)
+  - [运行时库与 API](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-libraries)
+  - [ABI 兼容性](https://www.freebsd.org/releases/12.0R/relnotes.html#userland-abi)
+- [内核](https://www.freebsd.org/releases/12.0R/relnotes.html#kernel)
+  - [内核错误修复](https://www.freebsd.org/releases/12.0R/relnotes.html#kernel-bugfix)
+  - [内核配置](https://www.freebsd.org/releases/12.0R/relnotes.html#kernel-config)
+- [设备与驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers)
+  - [设备驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers-device)
+  - [网络驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers-network)
+  - [弃用的驱动](https://www.freebsd.org/releases/12.0R/relnotes.html#drivers-deprecated)
+- [硬件支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware)
+  - [硬件支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-support)
+  - [图形支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-graphics)
+  - [虚拟化支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-virtualization)
+  - [ARM 支持](https://www.freebsd.org/releases/12.0R/relnotes.html#hardware-arm)
+- [存储](https://www.freebsd.org/releases/12.0R/relnotes.html#storage)
+  - [常规存储](https://www.freebsd.org/releases/12.0R/relnotes.html#storage-general)
+  - [网络存储](https://www.freebsd.org/releases/12.0R/relnotes.html#storage-net)
+  - [ZFS](https://www.freebsd.org/releases/12.0R/relnotes.html#storage-zfs)
+- [引导加载器变更](https://www.freebsd.org/releases/12.0R/relnotes.html#boot)
+  - [引导加载器变更](https://www.freebsd.org/releases/12.0R/relnotes.html#boot-loader)
+- [网络](https://www.freebsd.org/releases/12.0R/relnotes.html#network)
+  - [常规网络](https://www.freebsd.org/releases/12.0R/relnotes.html#network-general)
+  - [网络协议](https://www.freebsd.org/releases/12.0R/relnotes.html#network-protocols)
+- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/12.0R/relnotes.html#ports)
+  - [打包变更](https://www.freebsd.org/releases/12.0R/relnotes.html#ports-packages)
+- [文档](https://www.freebsd.org/releases/12.0R/relnotes.html#doc)
+  - [文档源变更](https://www.freebsd.org/releases/12.0R/relnotes.html#doc-sources)
+- [发布工程与集成](https://www.freebsd.org/releases/12.0R/relnotes.html#releng)
+  - [集成变更](https://www.freebsd.org/releases/12.0R/relnotes.html#releng-changes)
 
 ## 引言
 
@@ -57,9 +57,9 @@ FreeBSD 12.0-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 
 FreeBSD 12.0-RELEASE 的这一发行版本属于正式发布版本，可在 <https://www.FreeBSD.org/releases/> 或其任一镜像站点找到。有关获取此版本（或其他版本）FreeBSD 发行版本的更多信息，请参阅 [FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/) 的 [获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/#mirrors)。
 
-建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会更新在发行周期后期或发行后发现的“最新”信息，通常包含已知错误、安全公告及文档更正。FreeBSD 12.0-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
+建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会收录在发行周期后期或发行后发现的“最新”信息，通常包含已知缺陷、安全公告及文档更正。FreeBSD 12.0-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
 
-本文介绍自 11.2-RELEASE 以来 FreeBSD 中最显著的用户可见新功能或变更。一般而言，此处所述的变更仅属于 12-STABLE 分支，除非特别标注为已合并（MERGED）的功能。
+本文介绍自 11.2-RELEASE 以来 FreeBSD 中最值得用户注意的新增或变更功能。一般而言，此处所述的变更仅属于 12-STABLE 分支，除非特别标注为已合并（MERGED）的功能。
 
 典型的发行说明条目记录 11.2-RELEASE 之后发布的最新安全公告、新驱动或硬件支持、新命令或选项、重大错误修复或贡献软件升级，也可能列出主要 Ports/软件包的变更或发布工程实践。显然，发行说明无法列出两次发行之间对 FreeBSD 的每一处变更；本文主要关注安全公告、用户可见的变更和重大架构改进。
 
@@ -67,7 +67,7 @@ FreeBSD 12.0-RELEASE 的这一发行版本属于正式发布版本，可在 <htt
 
 [amd64, i386] RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-支持从旧版本进行基于源码的升级（即通过重新编译 FreeBSD 基本系统源码），请遵循 **/usr/src/UPDATING** 中的说明。
+从旧版本进行基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）是受支持的，具体请遵循 **/usr/src/UPDATING** 中的说明。
 
 > **重要**
 >
@@ -99,7 +99,7 @@ FreeBSD 12.0-RELEASE 的这一发行版本属于正式发布版本，可在 <htt
 
 默认 [devfs.rules(5)](https://man.freebsd.org/cgi/man.cgi?query=devfs.rules&sektion=5&format=html) 配置已更新，允许在 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 中使用 [mount_fusefs(8)](https://man.freebsd.org/cgi/man.cgi?query=mount_fusefs&sektion=8&format=html)。[r336565](http://svn.freebsd.org/viewvc/base?view=revision&revision=336565)
 
-默认 `PAGER` 现在对大多数命令默认为 [less(1)](https://man.freebsd.org/cgi/man.cgi?query=less&sektion=1&format=html)。[r337497](http://svn.freebsd.org/viewvc/base?view=revision&revision=337497)
+`PAGER` 的默认值现在对大多数命令为 [less(1)](https://man.freebsd.org/cgi/man.cgi?query=less&sektion=1&format=html)。[r337497](http://svn.freebsd.org/viewvc/base?view=revision&revision=337497)
 
 [newsyslog(8)](https://man.freebsd.org/cgi/man.cgi?query=newsyslog&sektion=8&format=html) 工具已更新，会拒绝指定 [setuid(2)](https://man.freebsd.org/cgi/man.cgi?query=setuid&sektion=2&format=html) 或可执行日志文件的配置条目。[r338165](http://svn.freebsd.org/viewvc/base?view=revision&revision=338165)（由 Dell EMC Isilon 赞助）
 
@@ -209,7 +209,7 @@ OpenSSL 已更新至 1.1.1a 版本。[r340711](http://svn.freebsd.org/viewvc/bas
 
 ### /etc/rc.d 脚本
 
-新增了一个 [rc(8)](https://man.freebsd.org/cgi/man.cgi?query=rc&sektion=8&format=html) 脚本，用于创建 [cfumass(4)](https://man.freebsd.org/cgi/man.cgi?query=cfumass&sektion=4&format=html) LUN。[r332857](http://svn.freebsd.org/viewvc/base?view=revision&revision=332857)（由 FreeBSD 基金会赞助）
+新增 [rc(8)](https://man.freebsd.org/cgi/man.cgi?query=rc&sektion=8&format=html) 脚本，用于创建 [cfumass(4)](https://man.freebsd.org/cgi/man.cgi?query=cfumass&sektion=4&format=html) LUN。[r332857](http://svn.freebsd.org/viewvc/base?view=revision&revision=332857)（由 FreeBSD 基金会赞助）
 
 [geli(8)](https://man.freebsd.org/cgi/man.cgi?query=geli&sektion=8&format=html) 的 [rc(8)](https://man.freebsd.org/cgi/man.cgi?query=rc&sektion=8&format=html) 脚本已更新，新增变量 `geli_groups`，在 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 中设置后可支持挂接多个提供者。[r335673](http://svn.freebsd.org/viewvc/base?view=revision&revision=335673)
 
@@ -279,7 +279,7 @@ ACPI 子系统已更新，为支持 ACPI 6.0 实现了 `Device` 对象类型，�
 
 [random(4)](https://man.freebsd.org/cgi/man.cgi?query=random&sektion=4&format=html) 驱动已更新，移除了 Yarrow 算法。Fortuna 算法仍是默认且现在唯一可用的算法。[r338324](http://svn.freebsd.org/viewvc/base?view=revision&revision=338324)
 
-新增 [netdump(4)](https://man.freebsd.org/cgi/man.cgi?query=netdump&sektion=4&format=html) 驱动，提供一种在系统 panic 后将内核崩溃转储传输到远程主机的机制。更多信息和配置细节请参阅 [netdump(4)](https://man.freebsd.org/cgi/man.cgi?query=netdump&sektion=4&format=html) 和 [dumpon(8)](https://man.freebsd.org/cgi/man.cgi?query=dumpon&sektion=8&format=html)。[r333283](http://svn.freebsd.org/viewvc/base?view=revision&revision=333283)（由 Dell EMC Isilon 赞助）
+新增 [netdump(4)](https://man.freebsd.org/cgi/man.cgi?query=netdump&sektion=4&format=html) 驱动，提供一种在系统发生 panic后将内核崩溃转储传输到远程主机的机制。更多信息和配置细节请参阅 [netdump(4)](https://man.freebsd.org/cgi/man.cgi?query=netdump&sektion=4&format=html) 和 [dumpon(8)](https://man.freebsd.org/cgi/man.cgi?query=dumpon&sektion=8&format=html)。[r333283](http://svn.freebsd.org/viewvc/base?view=revision&revision=333283)（由 Dell EMC Isilon 赞助）
 
 [random(4)](https://man.freebsd.org/cgi/man.cgi?query=random&sektion=4&format=html) 驱动已更新，修复了伪随机数生成期间过度活动的问题。[r338292](http://svn.freebsd.org/viewvc/base?view=revision&revision=338292)
 
@@ -309,7 +309,7 @@ ACPI 子系统已更新，为支持 ACPI 6.0 实现了 `Device` 对象类型，�
 
 现代图形芯片组的 DRM 驱动已标记为弃用，并计划在 FreeBSD 13 中移除。DRM 内核模块可从 Ports 集合中的 **graphics/drm-stable-kmod** 或 **graphics/drm-legacy-kmod** 获取，也可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 获取。此外，这些内核模块已被加入 lua [loader.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=loader.conf&sektion=5&format=html) 的 `module_blacklist`，因为强烈建议从 Ports 集合或 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 安装。[r339218](http://svn.freebsd.org/viewvc/base?view=revision&revision=339218)
 
-下列驱动已在 FreeBSD 12.0 中弃用，并已从 FreeBSD 13.0 中移除：[ae(4)](https://man.freebsd.org/cgi/man.cgi?query=ae&sektion=4&format=html)、[de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html)、[ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html)、[ep(4)](https://man.freebsd.org/cgi/man.cgi?query=ep&sektion=4&format=html)、[ex(4)](https://man.freebsd.org/cgi/man.cgi?query=ex&sektion=4&format=html)、[fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html)、[pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html)、[sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html)、[sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html)、[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html)、[tx(4)](https://man.freebsd.org/cgi/man.cgi?query=tx&sektion=4&format=html)、[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html)、[vx(4)](https://man.freebsd.org/cgi/man.cgi?query=vx&sektion=4&format=html)、[wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html)、[xe(4)](https://man.freebsd.org/cgi/man.cgi?query=xe&sektion=4&format=html)。[r339735](http://svn.freebsd.org/viewvc/base?view=revision&revision=339735)
+下列驱动已在 FreeBSD 12.0 中弃用，在 FreeBSD 13.0 中已不再存在：[ae(4)](https://man.freebsd.org/cgi/man.cgi?query=ae&sektion=4&format=html)、[de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html)、[ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html)、[ep(4)](https://man.freebsd.org/cgi/man.cgi?query=ep&sektion=4&format=html)、[ex(4)](https://man.freebsd.org/cgi/man.cgi?query=ex&sektion=4&format=html)、[fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html)、[pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html)、[sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html)、[sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html)、[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html)、[tx(4)](https://man.freebsd.org/cgi/man.cgi?query=tx&sektion=4&format=html)、[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html)、[vx(4)](https://man.freebsd.org/cgi/man.cgi?query=vx&sektion=4&format=html)、[wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html)、[xe(4)](https://man.freebsd.org/cgi/man.cgi?query=xe&sektion=4&format=html)。[r339735](http://svn.freebsd.org/viewvc/base?view=revision&revision=339735)
 
 ## 硬件支持
 
@@ -452,7 +452,7 @@ lua [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&forma
 
 网络栈新增 `SO_REUSEPORT_LB` 选项，允许多个程序或线程绑定到同一端口，传入连接通过哈希函数进行负载均衡。[r334719](http://svn.freebsd.org/viewvc/base?view=revision&revision=334719)（由 Limelight Networks 赞助）
 
-[pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) ioctl 接口和 [pfctl(8)](https://man.freebsd.org/cgi/man.cgi?query=pfctl&sektion=8&format=html) 现支持 `2^32` bps 或更高的 [altq(4)](https://man.freebsd.org/cgi/man.cgi?query=altq&sektion=4&format=html) 带宽参数。HFSC 规则已升级，可在高达 100 Gbps 的带宽参数下正确运行；传给未升级规则的带宽参数现会被截断在先前的 32 位上限。[r338253](http://svn.freebsd.org/viewvc/base?view=revision&revision=338253)
+[pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) ioctl 接口和 [pfctl(8)](https://man.freebsd.org/cgi/man.cgi?query=pfctl&sektion=8&format=html) 现支持 `2^32` bps 或更高的 [altq(4)](https://man.freebsd.org/cgi/man.cgi?query=altq&sektion=4&format=html) 带宽参数。HFSC 调度规则已升级，可在高达 100 Gbps 的带宽参数下正确运行；传给未升级规则的带宽参数现会被截断在先前的 32 位上限。[r338253](http://svn.freebsd.org/viewvc/base?view=revision&revision=338253)
 
 ### 网络协议
 

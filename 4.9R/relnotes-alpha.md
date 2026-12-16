@@ -26,7 +26,7 @@ FreeBSD 4.9-RELEASE 的发行说明汇总了自 4.8-RELEASE 以来对 FreeBSD �
 
 修复了 [realpath(3)](https://man.freebsd.org/cgi/man.cgi?query=realpath&sektion=3&format=html) 中的一个单字节缓冲区溢出。请参见安全公告 [FreeBSD-SA-03:08](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:08.realpath.asc)。
 
-修复了一个可能使内核尝试投递无效信号的 bug。该 bug 可能导致内核恐慌。更多信息请参见安全公告 [FreeBSD-SA-03:09](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:09.signal.asc)。
+修复了一个可能使内核尝试投递无效信号的 bug。该 bug 可能导致内核 panic。更多信息请参见安全公告 [FreeBSD-SA-03:09](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:09.signal.asc)。
 
 修复了 iBCS2 仿真模块中的一个 bug，该 bug 可能泄露内核内存的内容。此模块在 FreeBSD 中默认未启用。更多信息请参见安全公告 [FreeBSD-SA-03:10](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:10.ibcs2.asc)。
 
@@ -36,7 +36,7 @@ FreeBSD 4.9-RELEASE 的发行说明汇总了自 4.8-RELEASE 以来对 FreeBSD �
 
 修复了 **sendmail** 中的一个缓冲区溢出。更多信息可参见安全公告 [FreeBSD-SA-03:13](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:13.sendmail.asc)。
 
-修复了一个 bug，该 bug 可能使内核在 ARP 缓存代码中造成资源耗尽，最终导致系统恐慌。更多信息可参见安全公告 [FreeBSD-SA-03:14](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:14.arp.asc)。
+修复了一个 bug，该 bug 可能使内核在 ARP 缓存代码中造成资源耗尽，最终导致系统 panic。更多信息可参见安全公告 [FreeBSD-SA-03:14](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:14.arp.asc)。
 
 修复了 **OpenSSH** PAM 挑战/认证子系统中的若干错误。这些 bug 的影响各不相同，详情请参见安全公告 [FreeBSD-SA-03:15](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:15.openssh.asc)。
 
@@ -66,7 +66,7 @@ FreeBSD 4.9-RELEASE 的发行说明汇总了自 4.8-RELEASE 以来对 FreeBSD �
 
 #### 2.2.4 网络协议
 
-修复了 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) limit 规则处理中的一个 bug，该 bug 可能导致各种内核恐慌。
+修复了 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) limit 规则处理中的一个 bug，该 bug 可能导致各种内核 panic。
 
 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 规则现在支持逗号分隔的地址列表（例如 **1.2.3.4, 5.6.7.8/30, 9.10.11.12/22**），并允许在逗号后加空格，使地址列表更易读。
 
@@ -146,6 +146,6 @@ FreeBSD 4.9-RELEASE 的发行说明汇总了自 4.8-RELEASE 以来对 FreeBSD �
 
 本文档及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

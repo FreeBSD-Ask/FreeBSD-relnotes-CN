@@ -24,7 +24,7 @@ FreeBSD 13.4-RELEASE 的此发行版是一个 RELEASE 发行版。可在 <https:
 
 ## 从旧版 FreeBSD 升级
 
-可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。请参阅特定于此发行版的升级流程：[FreeBSD 13.4-RELEASE 升级信息](https://www.freebsd.org/releases/13.4R/installation/#upgrade-binary)，并在 FreeBSD 手册的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)中了解更多详情。该过程将更新未经修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分提供的未经修改的 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
+可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。请参阅特定于此发行版的升级流程：[FreeBSD 13.4-RELEASE 升级信息](https://www.freebsd.org/releases/13.4R/installation.html#upgrade-binary)，并在 FreeBSD 手册的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)中了解更多详情。该过程将更新未经修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分提供的未经修改的 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
 
 从旧版本进行基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统）同样受支持，具体方法请参阅 **/usr/src/UPDATING** 中的说明。
 
@@ -49,13 +49,13 @@ FreeBSD 13.4-RELEASE 的此发行版是一个 RELEASE 发行版。可在 <https:
 | [FreeBSD-SA-24:11.ctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:11.ctl.asc) | 2024 年 9 月 4 日 | [ctl(4)](https://man.freebsd.org/cgi/man.cgi?query=ctl&sektion=4&format=html) CAM 目标层存在多个问题 |
 | [FreeBSD-SA-24:12.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:12.bhyve.asc) | 2024 年 9 月 4 日 | [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 通过 USB 控制器实现特权级虚拟机逃逸 |
 | [FreeBSD-SA-24:13.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:13.openssl.asc) | 2024 年 9 月 4 日 | OpenSSL 的 X.509 名称检查可能导致拒绝服务 |
-| [FreeBSD-SA-24:14.umtx](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:14.umtx.asc) | 2024 年 9 月 4 日 | umtx 内核崩溃或释放后使用（UAF） |
+| [FreeBSD-SA-24:14.umtx](https://www.freebsd.org/security/advisories/FreeBSD-SA-24:14.umtx.asc) | 2024 年 9 月 4 日 | umtx 内核 panic或释放后使用（UAF） |
 
 ### 勘误通知
 
 | 勘误 | 日期 | 主题 |
 | :--- | :--- | :--- |
-| [FreeBSD-EN-24:05.tty](https://www.freebsd.org/security/advisories/FreeBSD-EN-24:05.tty.asc) | 2024 年 3 月 28 日 | TTY 内核崩溃 |
+| [FreeBSD-EN-24:05.tty](https://www.freebsd.org/security/advisories/FreeBSD-EN-24:05.tty.asc) | 2024 年 3 月 28 日 | TTY 内核 panic |
 | [FreeBSD-EN-24:06.wireguard](https://www.freebsd.org/security/advisories/FreeBSD-EN-24:06.wireguard.asc) | 2024 年 3 月 28 日 | WireGuard [if_wg(4)](https://man.freebsd.org/cgi/man.cgi?query=if_wg&sektion=4&format=html) 屏障不足 |
 | [FreeBSD-EN-24:07.clang](https://www.freebsd.org/security/advisories/FreeBSD-EN-24:07.clang.asc) | 2024 年 3 月 28 日 | 启用某些优化时 Clang 崩溃 |
 | [FreeBSD-EN-24:08.kerberos](https://www.freebsd.org/security/advisories/FreeBSD-EN-24:08.kerberos.asc) | 2024 年 3 月 28 日 | 使用弱加密时 Kerberos 发生段错误 |

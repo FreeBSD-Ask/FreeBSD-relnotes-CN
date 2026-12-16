@@ -22,23 +22,23 @@ FreeBSD 6.0-RELEASE 的发行说明概述了 6-STABLE 开发线上对 FreeBSD �
 
 **目录**
 
-- [1 引言](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#INTRO)
-- [2 新功能](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#NEW)
-  - [2.1 安全公告](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#SECURITY)
-  - [2.2 内核变更](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#KERNEL)
-    - [2.2.1 引导加载程序变更](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#BOOT)
-    - [2.2.2 硬件支持](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#PROC)
-    - [2.2.3 网络协议](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#NET-PROTO)
-    - [2.2.4 磁盘与存储](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#DISKS)
-    - [2.2.5 文件系统](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#FS)
-    - [2.2.6 第三方软件](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#AEN874)
-  - [2.3 用户空间变更](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#USERLAND)
-    - [2.3.1 **/etc/rc.d** 脚本](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#RC-SCRIPTS)
-  - [2.4 第三方软件](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#CONTRIB)
-  - [2.5 Ports/软件包集合基础设施](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#PORTS)
-  - [2.6 发布工程与集成](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#RELENG)
-  - [2.7 文档](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#DOC)
-- [3 从旧版本 FreeBSD 升级](https://www.freebsd.org/releases/6.0R/relnotes-sparc64/#UPGRADE)
+- [1 引言](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#INTRO)
+- [2 新功能](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#NEW)
+  - [2.1 安全公告](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#SECURITY)
+  - [2.2 内核变更](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#KERNEL)
+    - [2.2.1 引导加载程序变更](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#BOOT)
+    - [2.2.2 硬件支持](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#PROC)
+    - [2.2.3 网络协议](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#NET-PROTO)
+    - [2.2.4 磁盘与存储](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#DISKS)
+    - [2.2.5 文件系统](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#FS)
+    - [2.2.6 第三方软件](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#AEN874)
+  - [2.3 用户空间变更](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#USERLAND)
+    - [2.3.1 **/etc/rc.d** 脚本](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#RC-SCRIPTS)
+  - [2.4 第三方软件](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#CONTRIB)
+  - [2.5 Ports/软件包集合基础设施](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#PORTS)
+  - [2.6 发布工程与集成](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#RELENG)
+  - [2.7 文档](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#DOC)
+- [3 从旧版本 FreeBSD 升级](https://www.freebsd.org/releases/6.0R/relnotes-sparc64.html#UPGRADE)
 
 ## 1 引言
 
@@ -70,7 +70,7 @@ TELNET 客户端程序中的两个缓冲区溢出已更正。它们可能允许�
 
 **/dev/iir** 设备节点默认权限中的错误已修复，该错误允许无特权的本地用户向 [iir(4)](https://man.freebsd.org/cgi/man.cgi?query=iir&sektion=4&format=html) 驱动程序支持的硬件发送命令。更多信息见安全公告 [FreeBSD-SA-05:06.iir](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-05:06.iir.asc)。[MERGED]
 
-[i386_get_ldt(2)](https://man.freebsd.org/cgi/man.cgi?query=i386_get_ldt&sektion=2&format=html) 系统调用输入参数验证中的一个缺陷已修复，该缺陷可能允许内核内存泄漏给用户进程。更多信息见安全公告 [FreeBSD-SA-05:07.ldt](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-05:07.ldt.asc)。[MERGED]
+[i386_get_ldt(2)](https://man.freebsd.org/cgi/man.cgi?query=i386_get_ldt&sektion=2&format=html) 系统调用输入参数验证中的一个缺陷已修复，该缺陷可能使内核内存泄露给用户进程。更多信息见安全公告 [FreeBSD-SA-05:07.ldt](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-05:07.ldt.asc)。[MERGED]
 
 内核各部分的多个信息泄露漏洞已修复。更多信息见安全公告 [FreeBSD-SA-05:08.kmem](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-05:08.kmem.asc)。[MERGED]
 
@@ -97,7 +97,7 @@ FreeBSD TCP 协议栈中的两个问题已修复。它们可能允许攻击者�
 sysctl `security.jail.getfsstatroot_only` 已重命名为 `security.jail.enforce_statfs`，现在支持以下策略：
 
 | 数值 | 策略 |
-| :--- | :--- |
+| :--: | :--: |
 | 0 | 显示所有挂载点，无任何限制。 |
 | 1 | 仅显示 jail chroot 之下的挂载点，并仅显示挂载点路径的一部分（例如，如果 jail 的 chroot 目录是 **/jails/foo**，挂载点是 **/jails/foo/usr/home**，则只显示 **/usr/home**）。 |
 | 2 | 仅显示 jail 的 chroot 目录所在的挂载点。 |
@@ -627,6 +627,6 @@ moused_ums0_port="/dev/ums0"
 
 本文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

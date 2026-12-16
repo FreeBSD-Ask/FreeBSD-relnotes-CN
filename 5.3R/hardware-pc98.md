@@ -458,7 +458,7 @@ NEC PC-9801-55、92 及其兼容 C-Bus SCSI 接口（bs 驱动程序）
 - Danpex EN-6200P2
 - D-Link DE-298、DE-298P（flags 0x500000）(PC-98)
 - D-Link DE-650/660
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P（flags 0x500000）(PC-98)
 - ELECOM LD-BDN、LD-NW801G（flags 0x200000）(PC-98)
 - ELECOM Laneed LD-CDL/TX、LD-CDF、LD-CDS、LD-10/100CD、LD-CDWA (DP83902A)
@@ -471,7 +471,7 @@ NEC PC-9801-55、92 及其兼容 C-Bus SCSI 接口（bs 驱动程序）
 - Kansai KLA-98C/T（flags 0x900000）(PC-98)
 - Kingston KNE-PC2、KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100、PCMLM56
-- Linksys EtherFast 10/100 PC Card、Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T（flags 0xb00000）(PC-98)
 - MACNICA Ethernet ME1 for JEIDA
 - MACNICA ME98（flags 0x900000）(PC-98)
@@ -1042,7 +1042,7 @@ MPU-401 及兼容接口（mpu 驱动程序）
 
 - Q-Vision WaveStar
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的视频采集卡（[bktr(4)](http://www.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&manpath=FreeBSD+5.3-RELEASE) 驱动程序）
 
@@ -1391,6 +1391,6 @@ NEC PC-98 Note 的电源管理控制器（pmc 驱动程序）
 
 此文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读 [文档](http://www.freebsd.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读 [文档](http://www.freebsd.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

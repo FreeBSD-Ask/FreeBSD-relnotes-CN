@@ -2,9 +2,9 @@
 
 ## 目录
 
-- [引言](#引言)
-- [支持的处理器和系统板](#支持的处理器和系统板)
-- [支持的设备](#支持的设备)
+- [引言](https://www.freebsd.org/releases/12.0R/hardware.html#intro)
+- [支持的处理器和系统板](https://www.freebsd.org/releases/12.0R/hardware.html#proc)
+- [支持的设备](https://www.freebsd.org/releases/12.0R/hardware.html#support)
 
 ## 引言
 
@@ -348,7 +348,7 @@ ACPI 依赖每台机器 BIOS 提供的差异化系统描述表（DSDT）。部�
 - Adaptec 39160
 - Adaptec 3985
 - Adaptec 4944UW
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持符合 AHCI 的控制器，即 PCI 类别 1（大容量存储）、子类 6（SATA）和编程接口 1（AHCI）的控制器。
 
@@ -361,7 +361,7 @@ ACPI 依赖每台机器 BIOS 提供的差异化系统描述表（DSDT）。部�
 - Adaptec AIC7902 host adapter chip
 - Adaptec 29320 host adapter
 - Adaptec 39320 host adapter
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [aic(4)](https://man.freebsd.org/cgi/man.cgi?query=aic&sektion=4&format=html) 驱动支持的适配器包括：
 
@@ -939,7 +939,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 
 - Tekram DC-315 PCI Ultra SCSI adapter without BIOS and internal SCSI connector
 - Tekram DC-315U PCI Ultra SCSI adapter without BIOS
-- Tekram DC-395F PCI Ultra-Wide SCSI adapter with flash BIOS and 68-pin external SCSI connector
+- Tekram DC-395F PCI Ultra-Wide SCSI 适配器，带 Flash BIOS 与 68 针外置 SCSI 接头
 - Tekram DC-395U PCI Ultra SCSI adapter with flash BIOS
 - Tekram DC-395UW PCI Ultra-Wide SCSI adapter with flash BIOS
 - Tekram DC-395U2W PCI Ultra2-Wide SCSI adapter with flash BIOS
@@ -998,7 +998,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 
 [vpo(4)](https://man.freebsd.org/cgi/man.cgi?query=vpo&sektion=4&format=html) 驱动支持以下并行转 SCSI 接口：
 
-- Adaptec AIC-7110 Parallel to SCSI interface (built-in to Iomega ZIP drives)
+- Adaptec AIC-7110 并行转 SCSI 接口（内置于 Iomega ZIP 驱动器）
 - Iomega Jaz Traveller interface
 - Iomega MatchMaker SCSI interface (built-in to Iomega ZIP+ drives)
 
@@ -1057,7 +1057,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 - HP hn210e
 - I-O Data USB ETTX
 - Kingston KNU101TX
-- LinkSys USB10T adapters that contain the AN986 Pegasus chipset, USB10TA, USB10TX, USB100TX, USB100H1
+- 包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，以及 USB10TA、USB10TX、USB100TX、USB100H1
 - MELCO LUA-TX, LUA2-TX
 - Netgear FA101
 - Planex UE-200TX
@@ -1310,7 +1310,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1351,7 +1351,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Accton EN1644 (old model), EN1646 (old model), EN2203 (old model) (110pin) (flags 0xd00000)
 - Accton EN2212/EN2216/UE2216
 - Allied Telesis CentreCOM LA100-PCM_V2
-- AmbiCom 10BaseT card (8002, 8002T, 8010 and 8610)
+- AmbiCom 10BaseT 卡（8002、8002T、8010 和 8610）
 - Bay Networks NETGEAR FA410TXC Fast Ethernet
 - Belkin F5D5020 PC Card Fast Ethernet
 - Billionton LM5LT-10B Ethernet/Modem PC Card
@@ -1369,7 +1369,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - DEC EtherWorks DE305
 - Danpex EN-6200P2
 - D-Link DE-660, DE-660+
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
 - Hawking PN652TX PC Card (AX88790)
 - HP PC Lan+ 27247B and 27252A
@@ -1379,7 +1379,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - KTI ET32P2 PCI
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - MACNICA Ethernet ME1 for JEIDA
 - MELCO LGY-PCI-TR
 - MELCO LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
@@ -1462,7 +1462,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - 3Com 3CXE589EC, 3CCE589EC, 3CXE589ET, 3CCE589ET PCMCIA
 - 3Com Megahertz 3CCEM556, 3CXEM556, 3CCEM556B, 3CXEM556B, 3C3FEM556C PCMCIA
 - 3Com OfficeConnect 3CXSH572BT, 3CCSH572BT PCMCIA
-- Farallon EtherWave and EtherMac PC Card (P/n 595/895 with BLUE arrow)
+- Farallon EtherWave 与 EtherMac PC 卡（P/n 595/895，带 BLUE 箭头）
 
 Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.cgi?query=et&sektion=4&format=html) 驱动）
 
@@ -1568,10 +1568,10 @@ Intel Ethernet 700 系列中大多数带 SFP+/SFP28/QSFP+ 插槽的适配器，�
 
 [jme(4)](https://man.freebsd.org/cgi/man.cgi?query=jme&sektion=4&format=html) 设备驱动为以下以太网控制器提供支持：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
-- JMicron JMC251 PCI Express Gigabit Ethernet with Card Read Host controller
-- JMicron JMC260 PCI Express Fast Ethernet controller
-- JMicron JMC261 PCI Express Gigabit Ethernet with Card Read Host controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
+- JMicron JMC251 PCI Express 千兆以太网，带读卡主机控制器
+- JMicron JMC260 PCI Express 快速以太网控制器
+- JMicron JMC261 PCI Express 千兆以太网，带读卡主机控制器
 
 [kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1829,9 +1829,9 @@ Intel Ethernet 700 系列中大多数带 SFP+/SFP28/QSFP+ 插槽的适配器，�
 
 [smsc(4)](https://man.freebsd.org/cgi/man.cgi?query=smsc&sektion=4&format=html) 驱动支持以下设备：
 
-- SMSC LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
-- SMSC LAN89530, LAN9530 and LAN9730 based Ethernet adapters
-- SMSC LAN951x Ethernet adapters with integrated USB hub
+- 基于 SMSC LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+- 基于 SMSC LAN89530、LAN9530 和 LAN9730 的以太网适配器
+- 带集成 USB 集线器的 SMSC LAN951x 以太网适配器
 
 [sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html) 驱动支持基于 SMC91Cxx 的 ISA 和 PCMCIA 卡，包括：
 
@@ -1839,11 +1839,11 @@ Intel Ethernet 700 系列中大多数带 SFP+/SFP28/QSFP+ 插槽的适配器，�
 - 3Com Megahertz XJEM and CCEM series: CCEM3288C, CCEM3288T, CCEM3336, CEM3336C, CCEM3336T, XJEM1144C, XJEM1144T, XJEM3288C, XJEM3288T, XJEM3336
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -1988,7 +1988,7 @@ Farallon EtherWave 和 EtherMac 卡有两种版本。[ep(4)](https://man.freebsd
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和任何其他 FreeBSD 驱动都不支持此调制解调器。
@@ -2770,7 +2770,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 - S3 SonicVibes
 
-### 摄像头和视频采集设备
+### 摄像头与视频采集设备
 
 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 
@@ -2942,7 +2942,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Sony QN3 Phone Cable
 - Sony Ericsson Datapilot
 - Sony Ericsson DCU-10 and DCU-11 (Susteen) USB Cables
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Speed Dragon USB-Serial Cable
 - Syntech CPT-8001C Barcode Scanner
 - TDK UHA6400 and UPA9664 USB-PHS Adapters

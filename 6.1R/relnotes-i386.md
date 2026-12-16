@@ -48,7 +48,7 @@ FreeBSD 6.1-RELEASE 的发行说明概述了 6.1-STABLE 开发线上对 FreeBSD 
 
 IEEE 802.11 扫描代码中的一个潜在缓冲区溢出已更正。更多细节请参阅安全公告 [FreeBSD-SA-06:05.80211](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:05.80211.asc)。
 
-可能导致部分内核内存泄漏给用户的两处问题已修复。更多细节请参阅安全公告 [FreeBSD-SA-06:06.kmem](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:06.kmem.asc)。
+两处可能向用户泄露部分内核内存的问题已修复。更多细节请参阅安全公告 [FreeBSD-SA-06:06.kmem](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:06.kmem.asc)。
 
 [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中 IP 分片处理的一个逻辑错误在某些情况下可能导致崩溃，此问题已修复。更多细节请参阅安全公告 [FreeBSD-SA-06:07.pf](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:07.pf.asc)。
 

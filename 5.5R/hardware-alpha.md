@@ -1357,11 +1357,11 @@ ISDN（i4b）在 FreeBSD/alpha 上不受支持。
 
 热心帮助我创建此部分的人员：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O’Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O’Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco

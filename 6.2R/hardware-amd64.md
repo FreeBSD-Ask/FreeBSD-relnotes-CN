@@ -1,7 +1,5 @@
 # FreeBSD 6.2-RELEASE amd64 硬件兼容列表
 
-- 原文链接：[FreeBSD/amd64 6.2-RELEASE Hardware Notes](https://www.freebsd.org/releases/6.2R/hardware-amd64/)
-
 **FreeBSD 文档项目**
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006 FreeBSD 文档项目
@@ -932,9 +930,9 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Motorola Mariner Ethernet/Modem PC Card
 - Ositech Seven of Diamonds 以太网 PC Card
 - Ositech Jack of Hearts 以太网/调制解调器 PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -1727,8 +1725,8 @@ PC 兼容游戏杆（[joy(4)](https://man.freebsd.org/cgi/man.cgi?query=joy&sekt
 
 此文件及其他与发行相关的文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-FreeBSD 6.2-STABLE 的所有用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+FreeBSD 6.2-STABLE 的所有用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

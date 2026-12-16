@@ -82,18 +82,18 @@ FreeBSD 还可通过匿名 FTP 从以下国家的镜像站点获取：阿根廷�
 
 | 姓名 | 职责 |
 | :--- | :--- |
-| Scott Long <[scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)> | 发布工程，IA32 和 Alpha 发行构建 |
-| Bruce A. Mah <[bmah@FreeBSD.org](mailto:bmah@FreeBSD.org)> | 发布工程，文档 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发布工程，安全 |
-| John Baldwin <[jhb@FreeBSD.org](mailto:jhb@FreeBSD.org)> | 发布工程 |
-| Murray Stokely <[murray@FreeBSD.org](mailto:murray@FreeBSD.org)> | 发布工程 |
-| Ken Smith <[kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org)> | Sparc64 发行构建，镜像站点协调 |
-| Marcel Moolenaar <[marcel@FreeBSD.org](mailto:marcel@FreeBSD.org)> | IA64 发行构建 |
-| David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)> | AMD64 发行构建 |
-| Takahashi Yoshihiro <[nyan@FreeBSD.org](mailto:nyan@FreeBSD.org)> | PC98 发行构建 |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
-| Joe Marcus Clarke <[marcus@FreeBSD.org](mailto:marcus@FreeBSD.org)> | 软件包构建 |
-| Jacques A. Vidrine <[nectar@FreeBSD.org](mailto:nectar@FreeBSD.org)> | 安全官 |
+| Scott Long [scottl@FreeBSD.org](mailto:scottl@FreeBSD.org) | 发布工程，IA32 和 Alpha 发行构建 |
+| Bruce A. Mah [bmah@FreeBSD.org](mailto:bmah@FreeBSD.org) | 发布工程，文档 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发布工程，安全 |
+| John Baldwin [jhb@FreeBSD.org](mailto:jhb@FreeBSD.org) | 发布工程 |
+| Murray Stokely [murray@FreeBSD.org](mailto:murray@FreeBSD.org) | 发布工程 |
+| Ken Smith [kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org) | Sparc64 发行构建，镜像站点协调 |
+| Marcel Moolenaar [marcel@FreeBSD.org](mailto:marcel@FreeBSD.org) | IA64 发行构建 |
+| David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org) | AMD64 发行构建 |
+| Takahashi Yoshihiro [nyan@FreeBSD.org](mailto:nyan@FreeBSD.org) | PC98 发行构建 |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
+| Joe Marcus Clarke [marcus@FreeBSD.org](mailto:marcus@FreeBSD.org) | 软件包构建 |
+| Jacques A. Vidrine [nectar@FreeBSD.org](mailto:nectar@FreeBSD.org) | 安全官 |
 
 ## CD 镜像校验和
 

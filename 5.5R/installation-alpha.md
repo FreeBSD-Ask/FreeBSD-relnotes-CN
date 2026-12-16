@@ -12,7 +12,7 @@
 
 本节介绍安装全新 FreeBSD 发行版的过程。这些说明着重于获取 FreeBSD 5.5-RELEASE 发行版以及开始安装过程。《FreeBSD 手册》中的[“安装 FreeBSD”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/install.html)章节提供了关于安装程序本身的更深入信息，包括带截图的引导式操作演示。
 
-如果你是从早期版本的 FreeBSD 升级，请参阅[第 3 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#UPGRADING)获取升级说明。
+如果你是从早期版本的 FreeBSD 升级，请参阅[第 3 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#UPGRADING)获取升级说明。
 
 ### 1.1 准备工作
 
@@ -22,7 +22,7 @@
 
 这套文档看起来可能令人生畏，但花时间阅读它们将以数倍的方式节省你的时间。熟悉可用的资源在安装过程中遇到问题时也会有所帮助。
 
-即使最周密的计划有时也会出错，因此如果遇到问题，请参阅[第 4 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#TROUBLE)，其中包含有价值的故障排除信息。你还应该在安装前阅读最新的 `ERRATA.TXT` 副本，因为它会提醒你注意特定发行版在发布后报告的任何问题。
+即使最周密的计划有时也会出错，因此如果遇到问题，请参阅[第 4 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#TROUBLE)，其中包含有价值的故障排除信息。你还应该在安装前阅读最新的 `ERRATA.TXT` 副本，因为它会提醒你注意特定发行版在发布后报告的任何问题。
 
 > **重要**
 >
@@ -86,7 +86,7 @@ C> fdimage boot.flp a:
 >>>boot dka0
 ```
 
-另外，你也可以从软盘引导安装。应按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#FLOPPIES)中的说明，用 `floppies/boot.flp` 和 `floppies/kernX.flp` 文件制作一套 FreeBSD 引导软盘，然后开始安装。在 SRM 控制台提示符（`>>>`）下，插入 `boot.flp` 软盘并输入以下命令开始安装：
+另外，你也可以从软盘引导安装。应按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#FLOPPIES)中的说明，用 `floppies/boot.flp` 和 `floppies/kernX.flp` 文件制作一套 FreeBSD 引导软盘，然后开始安装。在 SRM 控制台提示符（`>>>`）下，插入 `boot.flp` 软盘并输入以下命令开始安装：
 
 ```sh
 >>>boot dva0
@@ -144,7 +144,7 @@ pqb0.0.1.4.0               PQB0                       PCI EIDE
 
 #### 1.5.1 从网络 CDROM 安装
 
-如果你只是想从本地 CDROM 驱动器安装，请参阅[第 1.4 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台与你网络连通的机器上的 FreeBSD 发行光盘，也有几种做法：
+如果你只是想从本地 CDROM 驱动器安装，请参阅[第 1.4 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台与你网络连通的机器上的 FreeBSD 发行光盘，也有几种做法：
 
 - 如果你能直接从某台 FreeBSD 机器的 CDROM 驱动器 FTP 安装 FreeBSD，那就很简单：确保 FTP 服务器正在运行，然后（使用 [vipw(8)](https://man.freebsd.org/cgi/man.cgi?query=vipw&sektion=8&format=html) 命令）只需在口令文件中加入以下行：
 
@@ -170,9 +170,9 @@ pqb0.0.1.4.0               PQB0                       PCI EIDE
 
 如果你必须从软盘安装（可能是因为硬件不受支持，也可能只是喜欢折腾），首先需要准备一些软盘。
 
-首先，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#FLOPPIES)所述制作引导软盘。
+首先，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#FLOPPIES)所述制作引导软盘。
 
-其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#LAYOUT)，特别留意“发行版格式”一节，因为它说明了需要放到软盘上哪些文件，以及可以安全跳过哪些文件。
+其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#LAYOUT)，特别留意“发行版格式”一节，因为它说明了需要放到软盘上哪些文件，以及可以安全跳过哪些文件。
 
 接下来，你至少需要足够多的 1.44MB 软盘来容纳 `bin`（二进制发行版）目录中的所有文件。如果你是在 DOS 下准备这些软盘，则**必须**使用 MS-DOS 的 `FORMAT` 命令格式化。如果你使用 Windows，请使用 Windows 文件管理器的格式化命令。
 
@@ -211,7 +211,7 @@ pqb0.0.1.4.0               PQB0                       PCI EIDE
 >
 > 进行安装时，磁带必须**在**从引导软盘引导**之前**就放入驱动器。否则安装程序的“探测”可能找不到它。
 
-现在，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#FLOPPIES)所述制作引导软盘，然后继续安装。
+现在，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#FLOPPIES)所述制作引导软盘，然后继续安装。
 
 #### 1.5.5 通过 FTP 或 NFS 从网络安装
 
@@ -285,7 +285,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/alpha/4.2-RELEASE
 
 1. 将某种 ANSI（vt100）兼容终端或终端模拟程序连接到正在安装 FreeBSD 的 PC 的 `COM1` 端口。
 2. 拔下键盘（是的，没错！），然后在拔下键盘的状态下，根据你拥有的安装介质类型，尝试从软盘或安装光盘引导。
-3. 如果串口控制台上没有任何输出，请重新插上键盘。如果你是从 CDROM 引导，在听到蜂鸣声后立即转到[第 5 步](https://www.freebsd.org/releases/5.5R/installation-alpha/#HITSPACE)。
+3. 如果串口控制台上没有任何输出，请重新插上键盘。如果你是从 CDROM 引导，在听到蜂鸣声后立即转到[第 5 步](https://www.freebsd.org/releases/5.5R/installation-alpha.html#HITSPACE)。
 4. 如果从软盘引导，当磁盘访问停止时，插入第一张 `kernX.flp` 磁盘并按 `Enter`。当该磁盘访问结束后，插入下一张 `kernX.flp` 磁盘并按 `Enter`，重复此操作直至所有 `kernX.flp` 磁盘都已插入。磁盘活动结束后，重新插入 `boot.flp` 软盘并按 `Enter`。
 5. 听到蜂鸣声后，输入数字 `6`，然后输入
 
@@ -311,11 +311,11 @@ ftp://216.66.64.162/pub/FreeBSD/releases/alpha/4.2-RELEASE
 
 **1.6.4** 对 Compaq Tru64（OSF/1）二进制程序的支持如何？
 
-使用 `emulators/osf1_base` port/软件包，FreeBSD 可以很好地运行 Tru64 应用程序。
+使用 `emulators/osf1_base` Port/软件包，FreeBSD 可以很好地运行 Tru64 应用程序。
 
 **1.6.5** 对 Linux 二进制程序的支持如何？
 
-借助 `emulators/linux_base` port/软件包，FreeBSD 可以运行 AlphaLinux 二进制程序。
+借助 `emulators/linux_base` Port/软件包，FreeBSD 可以运行 AlphaLinux 二进制程序。
 
 **1.6.6** 对 NT Alpha 二进制程序的支持如何？
 
@@ -335,9 +335,9 @@ INSTALL.TXT     catpages        compat4x        games           src
 README.HTM      cdrom.inf       crypto          info            tools
 ```
 
-这些文件同样包含在多盘安装集的第一张 CDROM 中，只是在光盘上的布局略有不同。在大多数架构上，安装光盘除了发行版文件外，还包含一个“live 文件系统”。live 文件系统在修复或排查现有 FreeBSD 安装的问题时很有用（用法见[第 4 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#TROUBLE)）。
+这些文件同样包含在多盘安装集的第一张 CDROM 中，只是在光盘上的布局略有不同。在大多数架构上，安装光盘除了发行版文件外，还包含一个“live 文件系统”。live 文件系统在修复或排查现有 FreeBSD 安装的问题时很有用（用法见[第 4 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#TROUBLE)）。
 
-对于无法从 CDROM 介质引导（但能通过其他方式读取 CDROM）的用户，`floppies` 目录特别有用。从 `floppies` 目录生成一套 1.44MB 引导软盘很容易（操作方法见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#FLOPPIES)），并可用它们从 CDROM、FTP 或 NFS 开始安装。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，可能还想完整阅读本文档（安装说明）文件。
+对于无法从 CDROM 介质引导（但能通过其他方式读取 CDROM）的用户，`floppies` 目录特别有用。从 `floppies` 目录生成一套 1.44MB 引导软盘很容易（操作方法见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#FLOPPIES)），并可用它们从 CDROM、FTP 或 NFS 开始安装。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，可能还想完整阅读本文档（安装说明）文件。
 
 如果你打算进行其他类型的安装，或者只是好奇发行版是如何组织的，下面更详细地描述了其中一些项目：
 
@@ -345,7 +345,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 2. `docbook.css` 是级联样式表（CSS）文件，供某些 Web 浏览器格式化 HTML 文档时使用。
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行版组件，为了便于打包到软盘上（如有必要），它们被切分成较小的文件。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以稍后运行其 `install.sh` 脚本安装。
-5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha/#FLOPPIES)。
+5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-alpha.html#FLOPPIES)。
 6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh

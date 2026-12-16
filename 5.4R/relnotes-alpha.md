@@ -1,6 +1,6 @@
 # FreeBSD 5.4-RELEASE alpha 发行说明（2005 年 5 月 9 日）
 
-- 原文链接：[FreeBSD/alpha 5.4-RELEASE Release Notes](https://www.freebsd.org/releases/5.4R/relnotes-alpha/)
+原文链接：[FreeBSD/alpha 5.4-RELEASE Release Notes](https://www.freebsd.org/releases/5.4R/relnotes-alpha/)
 
 **FreeBSD 项目**
 
@@ -24,11 +24,41 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc 在美
 
 FreeBSD 5.4-RELEASE 的发行说明包含自 5.3-RELEASE 以来对 FreeBSD 基本系统所作变更的摘要。本文档列出了自上次发行以来发布的适用安全公告，以及对 FreeBSD 内核和用户空间的重大变更。还提供了一些关于升级的简要说明。
 
+**目录**
+
+**1 [引言](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#INTRO)**
+
 **2 [新特性](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#NEW)**
+
+**2.1 [安全公告](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#SECURITY)**
 
 **2.2 [内核变更](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#KERNEL)**
 
+**2.2.1 [引导加载程序变更](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#BOOT)**
+
+**2.2.2 [硬件支持](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#PROC)**
+
+**2.2.3 [网络协议](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#NET-PROTO)**
+
+**2.2.4 [磁盘与存储](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#DISKS)**
+
+**2.2.5 [文件系统](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#FS)**
+
+**2.2.6 [第三方软件](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#AEN292)**
+
 **2.3 [用户空间变更](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#USERLAND)**
+
+**2.3.1 [/etc/rc.d 脚本](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#RC-SCRIPTS)**
+
+**2.4 [第三方软件](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#CONTRIB)**
+
+**2.5 [Ports/软件包集合基础设施](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#PORTS)**
+
+**2.6 [发行工程与集成](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#RELENG)**
+
+**2.7 [文档](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#DOC)**
+
+**3 [从先前版本的 FreeBSD 升级](https://www.freebsd.org/releases/5.4R/relnotes-alpha.html#UPGRADE)**
 
 ## 1 引言
 
@@ -48,7 +78,7 @@ FreeBSD 5.4-RELEASE 的发行说明包含自 5.3-RELEASE 以来对 FreeBSD 基�
 
 [fetch(1)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=1&format=html) 工具中的一个 bug 已修复，该 bug 允许恶意的 HTTP 服务器覆盖客户端内存的任意部分。更多信息请参阅安全公告 [FreeBSD-SA-04:16.fetch](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:16.fetch.asc)。
 
-[procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html) 中的一个 bug 已修复，该 bug 可能允许恶意的本地用户读取部分内核内存，或通过导致系统恐慌来进行本地拒绝服务攻击。更多信息请参阅安全公告 [FreeBSD-SA-04:17.procfs](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:17.procfs.asc)。
+[procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html) 中的一个 bug 已修复，该 bug 可能允许恶意的本地用户读取部分内核内存，或通过导致系统panic来进行本地拒绝服务攻击。更多信息请参阅安全公告 [FreeBSD-SA-04:17.procfs](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:17.procfs.asc)。
 
 TELNET 客户端程序中的两处缓冲区溢出已修正。它们可能允许恶意的 TELNET 服务器或活跃的网络攻击者使 [telnet(1)](https://man.freebsd.org/cgi/man.cgi?query=telnet&sektion=1&format=html) 以运行它的用户权限执行任意代码。更多信息请参见安全公告 [FreeBSD-SA-05:01.telnet](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-05:01.telnet.asc)。
 
@@ -90,7 +120,7 @@ ULE 调度器中的许多 bug 已修复。
 
 在 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动中，由于此功能与混杂模式之间存在一些相互影响，VLAN 标记的硬件支持现在默认禁用。
 
-[fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动中的以太网流控制现在默认禁用，以防止系统恐慌或停留在内核调试器中的问题。
+[fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动中的以太网流控制现在默认禁用，以防止系统panic或停留在内核调试器中的问题。
 
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动现在是 MPSAFE 的。
 
@@ -98,7 +128,7 @@ ULE 调度器中的许多 bug 已修复。
 
 [sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html) 驱动现在支持设备轮询和 [altq(4)](https://man.freebsd.org/cgi/man.cgi?query=altq&sektion=4&format=html)。
 
-[sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) 驱动中的若干编程错误已修正。这些 bug 特定于 SMP 系统，可能导致恐慌、页面错误、SSH 连接中断或文件传输损坏。更多细节请参见勘误公告 [FreeBSD-EN-05:02.sk](ftp://ftp.FreeBSD.org/pub/FreeBSD/ERRATA/notices/FreeBSD-EN-05:02.sk.asc)。
+[sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) 驱动中的若干编程错误已修正。这些 bug 特定于 SMP 系统，可能导致panic、页面错误、SSH 连接中断或文件传输损坏。更多细节请参见勘误公告 [FreeBSD-EN-05:02.sk](ftp://ftp.FreeBSD.org/pub/FreeBSD/ERRATA/notices/FreeBSD-EN-05:02.sk.asc)。
 
 [sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) 驱动现在支持 [altq(4)](https://man.freebsd.org/cgi/man.cgi?query=altq&sektion=4&format=html)。该驱动现在还支持基于 Yukon 的接口上的巨型帧。
 
@@ -146,7 +176,7 @@ TCP SACK 实现中的若干 bug 已修复。
 
 为“脏” UFS 和 UFS2 文件系统重新计算摘要信息不再在挂载时进行，而是由后台 [fsck(8)](https://man.freebsd.org/cgi/man.cgi?query=fsck&sektion=8&format=html) 完成。此更改提高了崩溃后挂载大型文件系统时的启动速度。可以通过将 `vfs.ffs.compute_summary_at_mount` sysctl 变量设置为非零值来恢复先前的行为。
 
-NFS 服务器中的一个内核恐慌已修复。更多细节请参见勘误公告 [FreeBSD-EN-05:01.nfs](ftp://ftp.FreeBSD.org/pub/FreeBSD/ERRATA/notices/FreeBSD-EN-05:01.nfs.asc)。
+NFS 服务器中的一个内核panic已修复。更多细节请参见勘误公告 [FreeBSD-EN-05:01.nfs](ftp://ftp.FreeBSD.org/pub/FreeBSD/ERRATA/notices/FreeBSD-EN-05:01.nfs.asc)。
 
 #### 2.2.6 第三方软件
 
@@ -214,7 +244,7 @@ NFS 服务器中的一个内核恐慌已修复。更多细节请参见勘误公�
 
 一个导致 [hosts(5)](https://man.freebsd.org/cgi/man.cgi?query=hosts&sektion=5&format=html)、[services(5)](https://man.freebsd.org/cgi/man.cgi?query=services&sektion=5&format=html) 等配置文件的最后一行如果不以换行符结尾就被忽略的 bug 已修复。
 
-#### 2.3.1 `/etc/rc.d` 脚本
+#### 2.3.1 /etc/rc.d 脚本
 
 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 现在支持在启动时更改网络接口名称。例如：
 
@@ -278,6 +308,6 @@ ifconfig_net0="inet 10.0.0.1/16"
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

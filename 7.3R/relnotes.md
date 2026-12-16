@@ -25,6 +25,6 @@
 - 支持的 **KDE** 桌面环境（[`x11/kde4`](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/kde4/pkg-descr)）版本已更新至 4.3.5。
 - FreeBSD 发行 ISO 镜像的文件名现在以“FreeBSD-”开头。
 
-更多详细信息，请参阅[详细发行说明](https://www.freebsd.org/releases/7.3R/relnotes-detailed/)。
+更多详细信息，请参阅[详细发行说明](relnotes-detailed.md)。
 
 当前正在开发的所有平台列表可在[支持的平台](https://www.freebsd.org/platforms/)页面找到。

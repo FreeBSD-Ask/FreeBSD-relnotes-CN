@@ -6,10 +6,10 @@
 
 ## 目录
 
-- [安装 FreeBSD](https://www.freebsd.org/releases/11.0R/installation/#install)
-- [升级 FreeBSD](https://www.freebsd.org/releases/11.0R/installation/#upgrade)
-  - [从源码升级](https://www.freebsd.org/releases/11.0R/installation/#upgrade-source)
-  - [使用“FreeBSD Update”升级](https://www.freebsd.org/releases/11.0R/installation/#upgrade-binary)
+- [安装 FreeBSD](https://www.freebsd.org/releases/11.0R/installation.html#install)
+- [升级 FreeBSD](https://www.freebsd.org/releases/11.0R/installation.html#upgrade)
+  - [从源码升级](https://www.freebsd.org/releases/11.0R/installation.html#upgrade-source)
+  - [使用“FreeBSD Update”升级](https://www.freebsd.org/releases/11.0R/installation.html#upgrade-binary)
 
 ## 安装 FreeBSD
 

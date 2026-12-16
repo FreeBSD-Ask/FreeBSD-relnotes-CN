@@ -24,7 +24,7 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc 在美
 
 本勘误文档包含有关 FreeBSD 5.5-RELEASE 的“最新消息”。在安装此版本之前，务必查阅本文档，以了解发行后发现的任何情况或可能已被发现并修复的问题。
 
-随发行版实际分发的任何勘误文档版本（例如 CDROM 发行版中的版本）按定义都会过时，但其他副本会在互联网上保持更新，应作为本发行版的“当前勘误”查阅。这些勘误副本位于 [http://www.FreeBSD.org/releases/](http://www.freebsd.org/releases/)，以及任何及时镜像该位置的站点。
+随发行版实际分发的任何勘误文档版本（例如 CDROM 发行版中的版本）从定义上说都是过时的，但其他副本会在互联网上保持更新，应作为本发行版的“当前勘误”查阅。这些勘误副本位于 [http://www.FreeBSD.org/releases/](http://www.freebsd.org/releases/)，以及任何保持该位置同步镜像的站点。
 
 FreeBSD 5-STABLE 的源码和二进制快照也包含本文档的最新副本（截至快照生成时）。
 
@@ -45,7 +45,7 @@ FreeBSD 5-STABLE 的源码和二进制快照也包含本文档的最新副本（
 | [SA-06:21.gzip](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:21.gzip.asc) | 2006 年 9 月 19 日 | [gzip(1)](https://man.freebsd.org/cgi/man.cgi?query=gzip&sektion=1&format=html) 中的多个漏洞 |
 | [SA-06:22.openssh](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:22.openssh.asc) | 2006 年 9 月 30 日 | OpenSSH 中的多个漏洞 |
 | [SA-06:23.openssl](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:23.openssl.asc) | 2006 年 9 月 28 日 | [crypto(3)](https://man.freebsd.org/cgi/man.cgi?query=crypto&sektion=3&format=html) 中的多个问题 |
-| [SA-06:25.kmem](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:25.kmem.asc) | 2006 年 12 月 6 日 | [firewire(4)](https://man.freebsd.org/cgi/man.cgi?query=firewire&sektion=4&format=html) 中的内核内存泄漏 |
+| [SA-06:25.kmem](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:25.kmem.asc) | 2006 年 12 月 6 日 | [firewire(4)](https://man.freebsd.org/cgi/man.cgi?query=firewire&sektion=4&format=html) 中的内核内存泄露 |
 | [SA-06:26.gtar](http://security.FreeBSD.org/advisories/FreeBSD-SA-06:26.gtar.asc) | 2006 年 12 月 6 日 | [gtar(1)](https://man.freebsd.org/cgi/man.cgi?query=gtar&sektion=1&format=html) 名称改写符号链接漏洞 |
 | [SA-07:01.jail](http://security.FreeBSD.org/advisories/FreeBSD-SA-07:01.jail.asc) | 2007 年 1 月 11 日 | Jail rc.d 脚本权限提升 |
 | [SA-07:02.bind](http://security.FreeBSD.org/advisories/FreeBSD-SA-07:02.bind.asc) | 2007 年 2 月 9 日 | [named(8)](https://man.freebsd.org/cgi/man.cgi?query=named&sektion=8&format=html) 中的多个拒绝服务漏洞 |

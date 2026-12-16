@@ -16,7 +16,7 @@ $FreeBSD: releng/5.5/release/doc/en_US.ISO8859-1/installation/amd64/article.sgml
 
 本节介绍安装全新 FreeBSD 发行版的过程。这些说明着重于获取 FreeBSD 5.5-RELEASE 发行版以及开始安装过程。《FreeBSD 手册》中的[“安装 FreeBSD”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/install.html)章节提供了关于安装程序本身的更深入信息，包括带截图的引导式操作演示。
 
-如果你是从早期版本的 FreeBSD 升级，请参阅[第 3 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#UPGRADING)获取升级说明。
+如果你是从早期版本的 FreeBSD 升级，请参阅[第 3 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#UPGRADING)获取升级说明。
 
 ### 1.1 准备工作
 
@@ -26,7 +26,7 @@ $FreeBSD: releng/5.5/release/doc/en_US.ISO8859-1/installation/amd64/article.sgml
 
 这套文档看起来可能令人生畏，但花时间阅读它们将以数倍的方式节省你的时间。熟悉可用的资源在安装过程中遇到问题时也会有所帮助。
 
-即使最周密的计划有时也会出错，因此如果遇到问题，请参阅[第 4 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#TROUBLE)，其中包含有价值的故障排除信息。你还应该在安装前阅读最新的 `ERRATA.TXT` 副本，因为它会提醒你注意特定发行版在发布后报告的任何问题。
+即使最周密的计划有时也会出错，因此如果遇到问题，请参阅[第 4 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#TROUBLE)，其中包含有价值的故障排除信息。你还应该在安装前阅读最新的 `ERRATA.TXT` 副本，因为它会提醒你注意特定发行版在发布后报告的任何问题。
 
 > **重要**
 >
@@ -49,7 +49,7 @@ FreeBSD/amd64 不支持基于软盘的安装。
 最简单的安装方式是使用 CDROM。如果你有受支持的 CDROM 驱动器和 FreeBSD 安装光盘，有两种方式从它开始安装：
 
 - 如果你的系统支持可引导 CDROM 介质所遵循的“CDBOOT”标准，并且已启用从 CD 引导，只需将 FreeBSD 安装光盘放入 CDROM 驱动器并引导系统即可开始安装。
-- 使用每个 FreeBSD 发行版中 `floppies/` 目录下的镜像制作一套 FreeBSD 引导软盘。有关在不同操作系统下制作可引导软盘的更多信息，请阅读[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#FLOPPIES)。然后只需从第一张软盘引导，很快你就会进入 FreeBSD 安装程序。
+- 使用每个 FreeBSD 发行版中 `floppies/` 目录下的镜像制作一套 FreeBSD 引导软盘。有关在不同操作系统下制作可引导软盘的更多信息，请阅读[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#FLOPPIES)。然后只需从第一张软盘引导，很快你就会进入 FreeBSD 安装程序。
 
 ### 1.5 各种安装类型的详细说明
 
@@ -65,7 +65,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 #### 1.5.1 从网络 CDROM 安装
 
-如果你只是想从本地 CDROM 驱动器安装，请参阅[第 1.4 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台与你网络连通的机器上的 FreeBSD 发行光盘，也有几种做法：
+如果你只是想从本地 CDROM 驱动器安装，请参阅[第 1.4 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台与你网络连通的机器上的 FreeBSD 发行光盘，也有几种做法：
 
 - 如果你能直接从某台 FreeBSD 机器的 CDROM 驱动器 FTP 安装 FreeBSD，那就很简单：确保 FTP 服务器正在运行，然后（使用 [vipw(8)](https://man.freebsd.org/cgi/man.cgi?query=vipw&sektion=8&format=html) 命令）只需在口令文件中加入以下行：
 
@@ -79,7 +79,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
   >
   > 这可能允许本地网络（或互联网）上的任何人以“匿名 FTP”方式连接这台机器，而这也许并非你所希望的。
 
-- 如果你更愿意直接用 NFS 将 CDROM 导出给要安装的机器，你需要先在（装有 CDROM 的机器上）`/etc/exports` 文件中加入一条记录。下面的示例允许机器 `ziggy.foo.com` 在安装期间直接通过 NFS 挂载该 CDROM：
+- 如果你更愿意直接用 NFS 将 CDROM 导出给要安装的机器，你需要先在（装有 CDROM 的机器上）**/etc/exports** 文件中加入一条记录。下面的示例允许机器 `ziggy.foo.com` 在安装期间直接通过 NFS 挂载该 CDROM：
 
   ```sh
   /cdrom          -ro             ziggy.foo.com
@@ -91,9 +91,9 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 如果你必须从软盘安装（可能是因为硬件不受支持，也可能只是喜欢折腾），首先需要准备一些软盘。
 
-首先，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#FLOPPIES)所述制作引导软盘。
+首先，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#FLOPPIES)所述制作引导软盘。
 
-其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#LAYOUT)，特别留意“发行版格式”一节，因为它说明了需要放到软盘上哪些文件，以及可以安全跳过哪些文件。
+其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#LAYOUT)，特别留意“发行版格式”一节，因为它说明了需要放到软盘上哪些文件，以及可以安全跳过哪些文件。
 
 接下来，你至少需要足够多的 1.44MB 软盘来容纳 `bin`（二进制发行版）目录中的所有文件。如果你是在 DOS 下准备这些软盘，则**必须**使用 MS-DOS 的 `FORMAT` 命令格式化。如果你使用 Windows，请使用 Windows 文件管理器的格式化命令。
 
@@ -147,7 +147,7 @@ C:\> XCOPY /S E:\BASE C:\FREEBSD\BASE
 >
 > 进行安装时，磁带必须**在**从引导软盘引导**之前**就放入驱动器。否则安装程序的“探测”可能找不到它。
 
-现在，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#FLOPPIES)所述制作引导软盘，然后继续安装。
+现在，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#FLOPPIES)所述制作引导软盘，然后继续安装。
 
 #### 1.5.5 通过 FTP 或 NFS 从网络安装
 
@@ -187,9 +187,9 @@ NFS 安装相当直接：只需把你想要的 FreeBSD 发行版文件复制到�
 
 如果你有一块质量不佳、传输速率很慢的以太网卡，也可以切换相应的“选项”标志。
 
-为使 NFS 安装正常工作，服务器还必须支持“子目录挂载”，例如，如果你的 FreeBSD 发行版目录位于 `wiggy:/usr/archive/stuff/FreeBSD`，那么 `wiggy` 必须允许直接挂载 `/usr/archive/stuff/FreeBSD`，而不仅仅是 `/usr` 或 `/usr/archive/stuff`。
+为使 NFS 安装正常工作，服务器还必须支持“子目录挂载”，例如，如果你的 FreeBSD 发行版目录位于 `wiggy` 上的 **/usr/archive/stuff/FreeBSD**，那么 `wiggy` 必须允许直接挂载 **/usr/archive/stuff/FreeBSD**，而不仅仅是 **/usr** 或 **/usr/archive/stuff**。
 
-在 FreeBSD 的 `/etc/exports` 文件中，这由 `-alldirs` 选项控制。其他 NFS 服务器可能有不同的约定。如果你从服务器收到 `Permission Denied` 消息，很可能是因为没有正确启用此项。
+在 FreeBSD 的 **/etc/exports** 文件中，这由 `-alldirs` 选项控制。其他 NFS 服务器可能有不同的约定。如果你从服务器收到 `Permission Denied` 消息，很可能是因为没有正确启用此项。
 
 ##### 1.5.5.5 FTP 安装提示
 
@@ -221,7 +221,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/amd64/4.2-RELEASE
 
 1. 将某种 ANSI（vt100）兼容终端或终端模拟程序连接到正在安装 FreeBSD 的 PC 的 `COM1` 端口。
 2. 拔下键盘（是的，没错！），然后在拔下键盘的状态下，根据你拥有的安装介质类型，尝试从软盘或安装光盘引导。
-3. 如果串口控制台上没有任何输出，请重新插上键盘。如果你是从 CDROM 引导，在听到蜂鸣声后立即转到[第 5 步](https://www.freebsd.org/releases/5.5R/installation-amd64/#HITSPACE)。
+3. 如果串口控制台上没有任何输出，请重新插上键盘。如果你是从 CDROM 引导，在听到蜂鸣声后立即转到[第 5 步](https://www.freebsd.org/releases/5.5R/installation-amd64.html#HITSPACE)。
 4. 如果从软盘引导，当磁盘访问停止时，插入第一张 `kernX.flp` 磁盘并按 `Enter`。当该磁盘访问结束后，插入下一张 `kernX.flp` 磁盘并按 `Enter`，重复此操作直至所有 `kernX.flp` 磁盘都已插入。磁盘活动结束后，重新插入 `boot.flp` 软盘并按 `Enter`。
 5. 听到蜂鸣声后，输入数字 `6`，然后输入
 
@@ -251,7 +251,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/amd64/4.2-RELEASE
 
 **1.6.3** 我可以挂载 DOS 扩展分区吗？
 
-可以。DOS 扩展分区在 FreeBSD 中映射在其他“slice”之后，例如你的 `D:` 盘可能是 `/dev/da0s5`，`E:` 盘是 `/dev/da0s6`，依此类推。当然，此示例假设你的扩展分区位于 SCSI 磁盘 0 上。对于 IDE 磁盘，请将 `da` 相应替换为 `ad`。除此之外，挂载扩展分区与挂载任何其他 DOS 驱动器完全相同，例如：
+可以。DOS 扩展分区在 FreeBSD 中映射在其他“slice”之后，例如你的 `D:` 盘可能是 **/dev/da0s5**，`E:` 盘是 **/dev/da0s6**，依此类推。当然，此示例假设你的扩展分区位于 SCSI 磁盘 0 上。对于 IDE 磁盘，请将 `da` 相应替换为 `ad`。除此之外，挂载扩展分区与挂载任何其他 DOS 驱动器完全相同，例如：
 
 ```sh
 # mount -t msdos /dev/da0s5 /dos_d
@@ -259,17 +259,17 @@ ftp://216.66.64.162/pub/FreeBSD/releases/amd64/4.2-RELEASE
 
 **1.6.4** 我可以在 FreeBSD 下运行 DOS 二进制程序吗？
 
-在许多情况下，BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续开发工作就足够了，尽管它仍有一些粗糙之处。`emulators/doscmd` port/软件包可在 FreeBSD Ports 集合中找到。如果你有兴趣参与这项工作，请发送邮件至 [FreeBSD-emulation 邮件列表](http://lists.freebsd.org/mailman/listinfo/freebsd-emulation) 并表示你愿意加入这一持续的努力！
+在许多情况下，BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续开发工作就足够了，尽管它仍有一些粗糙之处。`emulators/doscmd` Port/软件包可在 FreeBSD Ports 集合中找到。如果你有兴趣参与这项工作，请发送邮件至 [FreeBSD-emulation 邮件列表](http://lists.freebsd.org/mailman/listinfo/freebsd-emulation) 并表示你愿意加入这一持续的努力！
 
-FreeBSD Ports 集合中的 `emulators/pcemu` port/软件包模拟 8088 以及足以运行 DOS 文本模式应用的 BIOS 服务。它需要 X Window 系统（XFree86）才能运行。
+FreeBSD Ports 集合中的 `emulators/pcemu` Port/软件包模拟 8088 以及足以运行 DOS 文本模式应用的 BIOS 服务。它需要 X Window 系统（XFree86）才能运行。
 
 **1.6.5** 我可以在 FreeBSD 下运行 Microsoft® Windows® 应用程序吗？
 
-FreeBSD Ports 集合中有几个 port/软件包可以支持许多 Windows 应用。`emulators/wine` port/软件包在 FreeBSD 之上提供兼容层，使许多 Windows 应用可以在 X Window（XFree86）中运行。
+FreeBSD Ports 集合中有几个 Port/软件包可以支持许多 Windows 应用。`emulators/wine` Port/软件包在 FreeBSD 之上提供兼容层，使许多 Windows 应用可以在 X Window（XFree86）中运行。
 
 **1.6.6** 我可以在 FreeBSD 下运行其他操作系统吗？
 
-同样，FreeBSD Ports 集合中有几个 port/软件包可以模拟“虚拟机”，让其他操作系统运行在 FreeBSD 之上。`emulators/bochs` port/软件包可以让 Microsoft Windows、Linux 甚至其他 FreeBSD 副本在 FreeBSD 桌面的窗口中运行。`emulators/vmware2` 和 `emulators/vmware3` port/软件包则让商业 VMware 虚拟机软件能够在 FreeBSD 上运行。
+同样，FreeBSD Ports 集合中有几个 Port/软件包可以模拟“虚拟机”，让其他操作系统运行在 FreeBSD 之上。`emulators/bochs` Port/软件包可以让 Microsoft Windows、Linux 甚至其他 FreeBSD 副本在 FreeBSD 桌面的窗口中运行。`emulators/vmware2` 和 `emulators/vmware3` Port/软件包则让商业 VMware 虚拟机软件能够在 FreeBSD 上运行。
 
 ## 2 发行版格式
 
@@ -285,9 +285,9 @@ INSTALL.TXT     catpages        compat4x        games           src
 README.HTM      cdrom.inf       crypto          info            tools
 ```
 
-这些文件同样包含在多盘安装集的第一张 CDROM 中，只是在光盘上的布局略有不同。在大多数架构上，安装光盘除了发行版文件外，还包含一个“live 文件系统”。live 文件系统在修复或排查现有 FreeBSD 安装的问题时很有用（用法见[第 4 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#TROUBLE)）。
+这些文件同样包含在多盘安装集的第一张 CDROM 中，只是在光盘上的布局略有不同。在大多数架构上，安装光盘除了发行版文件外，还包含一个“live 文件系统”。live 文件系统在修复或排查现有 FreeBSD 安装的问题时很有用（用法见[第 4 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#TROUBLE)）。
 
-对于无法从 CDROM 介质引导（但能通过其他方式读取 CDROM）的用户，`floppies` 目录特别有用。从 `floppies` 目录生成一套 1.44MB 引导软盘很容易（操作方法见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#FLOPPIES)），并可用它们从 CDROM、FTP 或 NFS 开始安装。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，可能还想完整阅读本文档（安装说明）文件。
+对于无法从 CDROM 介质引导（但能通过其他方式读取 CDROM）的用户，`floppies` 目录特别有用。从 `floppies` 目录生成一套 1.44MB 引导软盘很容易（操作方法见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#FLOPPIES)），并可用它们从 CDROM、FTP 或 NFS 开始安装。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，可能还想完整阅读本文档（安装说明）文件。
 
 如果你打算进行其他类型的安装，或者只是好奇发行版是如何组织的，下面更详细地描述了其中一些项目：
 
@@ -295,7 +295,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 2. `docbook.css` 是级联样式表（CSS）文件，供某些 Web 浏览器格式化 HTML 文档时使用。
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行版组件，为了便于打包到软盘上（如有必要），它们被切分成较小的文件。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以稍后运行其 `install.sh` 脚本安装。
-5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64/#FLOPPIES)。
+5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-amd64.html#FLOPPIES)。
 6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
@@ -304,7 +304,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以将 `packages`/ 中的各个文件名传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports 集合可以像任何其他发行版一样安装，解压后约需 190MB 空间。有关 Ports 集合的更多信息，可以从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，如果你安装了 `doc` 发行版，也可以在本地的 `/usr/share/doc/handbook` 中获取。
+   Ports 集合可以像任何其他发行版一样安装，解压后约需 190MB 空间。有关 Ports 集合的更多信息，可以从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，如果你安装了 `doc` 发行版，也可以在本地 **/usr/share/doc/handbook** 中获取。
 7. 最后，`tools` 目录包含各种 DOS 工具，用于探测磁盘几何参数、安装引导管理器等。它完全是可选的，仅为方便用户而提供。
 
 典型的发行版目录（例如 `info` 发行版）内部如下所示：
@@ -347,7 +347,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 > **警告**
 >
-> 目前不支持从 FreeBSD 4-STABLE 二进制升级到 FreeBSD 5.5-RELEASE。FreeBSD 4-STABLE 中存在一些文件，它们可能造成干扰，但二进制升级不会将其删除。一个显著例子是旧的 `/usr/include/g++` 目录会导致 C++ 程序编译错误（甚至完全无法编译）。
+> 目前不支持从 FreeBSD 4-STABLE 二进制升级到 FreeBSD 5.5-RELEASE。FreeBSD 4-STABLE 中存在一些文件，它们可能造成干扰，但二进制升级不会将其删除。一个显著例子是旧的 **/usr/include/g++** 目录会导致 C++ 程序编译错误（甚至完全无法编译）。
 >
 > 这些升级说明供从较新的 FreeBSD 5.5-STABLE 快照升级的用户使用。
 
@@ -365,9 +365,9 @@ info.aa         info.ac         info.ae         info.mtree
 
 `Xaccel.ini`、`XF86Config`、`adduser.conf`、`aliases`、`aliases.db`、`amd.map`、`crontab`、`csh.cshrc`、`csh.login`、`csh.logout`、`cvsupfile`、`dhclient.conf`、`disktab`、`dm.conf`、`dumpdates`、`exports`、`fbtab`、`fstab`、`ftpusers`、`gettytab`、`gnats`、`group`、`hosts`、`hosts.allow`、`hosts.equiv`、`hosts.lpd`、`inetd.conf`、`localtime`、`login.access`、`login.conf`、`mail`、`mail.rc`、`make.conf`、`manpath.config`、`master.passwd`、`motd`、`namedb`、`networks`、`newsyslog.conf`、`nsmb.conf`、`nsswitch.conf`、`pam.conf`、`passwd`、`periodic`、`ppp`、`printcap`、`profile`、`pwd.db`、`rc.conf`、`rc.conf.local`、`rc.firewall`、`rc.local`、`remote`、`resolv.conf`、`rmt`、`sendmail.cf`、`sendmail.cw`、`services`、`shells`、`skeykeys`、`spwd.db`、`ssh`、`syslog.conf`、`ttys`、`uucp`
 
-这些文件的新版本对应内容会被移到 `/etc/upgrade/` 中。系统管理员可以浏览这些新版本并按需合并。请注意，其中许多文件相互依赖，最好的合并方法是把当前文件中的所有站点特定数据复制到新文件中。
+这些文件的新版本对应内容会被移到 **/etc/upgrade/** 中。系统管理员可以浏览这些新版本并按需合并。请注意，其中许多文件相互依赖，最好的合并方法是把当前文件中的所有站点特定数据复制到新文件中。
 
-在升级过程中，管理员会被要求指定一个位置，用于保存 `/etc/` 中的所有文件。如果其他文件曾做过本地修改，之后可以从该位置找回。
+在升级过程中，管理员会被要求指定一个位置，用于保存 **/etc/** 中的所有文件。如果其他文件曾做过本地修改，之后可以从该位置找回。
 
 ### 3.2 步骤
 
@@ -387,13 +387,13 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被要求检查新的配置文件。此时应进行核对，确保系统配置有效。特别要检查 `/etc/rc.conf` 和 `/etc/fstab` 文件。
+安装过程完成后，管理员会被要求检查新的配置文件。此时应进行核对，确保系统配置有效。特别要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 
 如果你希望采用更灵活、更精细的升级方式，可以参阅《FreeBSD 手册》中的[前沿（The Cutting Edge）](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/cutting-edge.html)一章。该过程涉及从源代码重新构建整个 FreeBSD。它需要可靠的网络连接、额外的磁盘空间和时间，但对网络和其他更复杂的安装有其优势。这大致与跟踪 -STABLE 或 -CURRENT 开发分支所用的过程相同。
 
-`/usr/src/UPDATING` 包含有关从源代码更新 FreeBSD 系统的重要信息。它列出了因 FreeBSD 变更而产生、可能影响升级的各种问题。
+**/usr/src/UPDATING** 包含有关从源代码更新 FreeBSD 系统的重要信息。它列出了因 FreeBSD 变更而产生、可能影响升级的各种问题。
 
 ## 4 疑难解答
 
@@ -407,7 +407,7 @@ FreeBSD 的 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall
 
 CDROM 和软盘的 fixit 环境相似但不完全相同。两者都提供一个 shell，其中包含多种可用于检查、修复和查看文件系统及其内容的命令。CDROM 版 fixit 通过 live 文件系统提供 FreeBSD 基本系统中的所有命令和程序。相比之下，由于空间限制，软盘版 fixit 环境只能提供一部分命令。
 
-在软盘版 fixit 中，一些独立工具位于 `/stand` 或 `/mnt2/stand`。在 CDROM 版 fixit 中，同样的程序位于 `/stand` 或 `/mnt2/rescue`（以及 live 文件系统中的其余程序，它们位于 `/mnt` 下）。
+在软盘版 fixit 中，一些独立工具位于 **/stand** 或 **/mnt2/stand**。在 CDROM 版 fixit 中，同样的程序位于 **/stand** 或 **/mnt2/rescue**（以及 live 文件系统中的其余程序，它们位于 **/mnt** 下）。
 
 ### 4.2 AMD64 架构用户的常见安装问题
 
@@ -419,7 +419,7 @@ FreeBSD 5.0 及以上版本在 i386、amd64 和 ia64 平台上，如果引导时
 set hint.acpi.0.disabled="1"
 ```
 
-每次系统引导时该设置都会重置，因此需要把 `hint.acpi.0.disabled="1"` 添加到 `/boot/loader.conf` 文件中。有关引导加载程序的更多信息可在《FreeBSD 手册》中找到。
+每次系统引导时该设置都会重置，因此需要把 `hint.acpi.0.disabled="1"` 添加到 **/boot/loader.conf** 文件中。有关引导加载程序的更多信息可在《FreeBSD 手册》中找到。
 
 **4.2.2** 我的系统使用 nVidia nForce3 Pro-150 芯片组，引导结束时挂起，或者突然开始丢失中断。
 
@@ -457,7 +457,7 @@ FreeBSD 位于 BIOS 磁盘 1 上，类型为 `ad`，FreeBSD 磁盘号为 2，因
 
 这就是告诉 FreeBSD 你想从 BIOS 磁盘 2（系统中的第一块 SCSI 磁盘）引导。如果你只有一块 IDE 磁盘，则改用 `1:`。
 
-确定正确的值之后，你可以用标准文本编辑器把该命令原样写入 `/boot.config` 文件，就像在提示符下输入一样。除非另有指示，FreeBSD 会把该文件的内容作为 `boot:` 提示符的默认应答。
+确定正确的值之后，你可以用标准文本编辑器把该命令原样写入 **/boot.config** 文件，就像在提示符下输入一样。除非另有指示，FreeBSD 会把该文件的内容作为 `boot:` 提示符的默认应答。
 
 **4.2.5** 安装 FreeBSD 后我第一次从硬盘引导，但引导管理器在引导菜单每次都只打印 `F?`，引导无法继续。
 

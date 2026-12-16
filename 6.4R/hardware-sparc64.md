@@ -6,7 +6,7 @@
 
 ## 1 引言
 
-本文档包含 FreeBSD 6.4-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 6.4-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 6.4-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 6.4-RELEASE）上的硬件兼容性说明。其中列出了已知可在该平台上工作的设备，以及在尝试为新设备配置支持时可能有用的引导期内核定制说明。
 
 > **注意**
 >
@@ -16,9 +16,9 @@
 
 本节描述当前已知在 UltraSPARC 平台上受 FreeBSD 支持的系统。有关各种硬件设计的背景信息，请参阅 [Sun 系统手册](http://sunsolve.sun.com/handbook_pub/)。
 
-所有处理器数量超过 1 的系统都支持 SMP。
+所有处理器数量多于 1 的系统均支持 SMP。
 
-如果你的系统未列在此处，它可能尚未经过 FreeBSD 6.4-RELEASE 的测试。我们鼓励你尝试安装，并将结果（包括哪些设备可用、哪些不可用）发送至 [FreeBSD SPARC 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-sparc64)。
+如果你的系统未列于此，则可能尚未在 FreeBSD 6.4-RELEASE 上测试过。我们鼓励你尝试，并把结果（包括哪些设备可用、哪些不可用）发送至 [FreeBSD SPARC 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-sparc64)。
 
 ### 2.1 完全支持的系统
 
@@ -53,16 +53,16 @@
 
 ### 2.2 部分支持的系统
 
-以下系统受 FreeBSD 部分支持。特别是 sbus 系统中的板载 SCSI 控制器不受支持。
+以下系统受 FreeBSD 部分支持。尤其是 sbus 系统中的板载 SCSI 控制器不受支持。
 
 - Enterprise 3500
 - Enterprise 4500
 
 ### 2.3 不支持的系统
 
-以下系统不受 FreeBSD 支持。原因可能是缺少处理器支持（UltraSPARC III）、系统设计中的某些怪异之处导致 FreeBSD 不稳定，或者对足够外设的支持不足。
+以下系统不受 FreeBSD 支持。这可能是因为缺少处理器支持（UltraSPARC III），或系统设计上的某些怪异之处使 FreeBSD 不稳定，或对足够多板载设备的支持不足，以致 FreeBSD 难以普遍实用。
 
-- All systems containing UltraSPARC III processor(s).
+- 所有包含 UltraSPARC III 处理器的系统。
 
 ## 3 支持的设备
 
@@ -70,13 +70,13 @@
 $FreeBSD: releng/6.4/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml 174714 2007-12-17 12:22:05Z bmah $
 ```
 
-本节描述当前已知在 UltraSPARC 平台上受 FreeBSD 支持的设备。其他配置也可能工作，只是尚未经过测试。欢迎对此列表提供反馈、更新和更正。
+本节描述当前已知在 UltraSPARC 平台上受 FreeBSD 支持的设备。其他配置也可能工作，只是尚未经过测试。欢迎对此列表提出反馈、更新和更正。
 
-在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备、控制器等型号的详细信息，可在手册页中找到。
+在可能的情况下，均列出适用于每个设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则会在此引用。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
 
 > **注意**
 >
-> 本文档中的设备列表是从 FreeBSD 手册页自动生成的。这意味着某些由多个驱动支持的设备可能会出现多次。
+> 本文档中的设备列表由 FreeBSD 手册页自动生成。这意味着某些受多个驱动支持的设备可能会出现多次。
 
 ### 3.1 磁盘控制器
 
@@ -134,7 +134,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - NEC RvII26 (PC-98)
 - NEC PC-9821X-B02L/B09 (PC-98)
 - NEC SV-98/2-B03 (PC-98)
-- Many motherboards with on-board SCSI support
+- 许多带有板载 SCSI 支持的主板
 
 [ahd(4)](https://man.freebsd.org/cgi/man.cgi?query=ahd&sektion=4&format=html) 驱动支持以下内容：
 
@@ -143,7 +143,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Adaptec AIC7902 host adapter chip
 - Adaptec 29320 host adapter
 - Adaptec 39320 host adapter
-- Many motherboards with on-board SCSI support
+- 许多带有板载 SCSI 支持的主板
 
 由 [amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动支持的控制器包括：
 
@@ -194,7 +194,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel RAID Controller SRCS16
 - Intel RAID Controller SRCU42X
 
-[esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动为各种系统和外设卡中常见的 Qlogic FAS216 和 FAS408 SCSI 控制器芯片提供支持，其中包括大多数 Sun Ultra 1e 和 Ultra 2 机器中的 Qlogic SCSI 卡。对于 Qlogic PCI SCSI 主机适配器，应使用 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 驱动代替 [esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动。
+[esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动为各种系统和外设卡中常见的 Qlogic FAS216 和 FAS408 SCSI 控制器芯片提供支持，其中包括大多数 Sun Ultra 1e 和 Ultra 2 机器所配的 Qlogic SCSI 卡。对于 Qlogic PCI SCSI 主机适配器，应以 **isp(4)** 驱动代替 [esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动。
 
 由 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 驱动支持的卡包括：
 
@@ -233,7 +233,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Dell PowerEdge 1750 thru 2850
 - IBM eServer xSeries 335
 
-这些系统还包含 Integrated Raid Mirroring 和 Integrated Raid Mirroring Enhanced，此驱动也支持它们。许多新的基于 AMD/Opteron 的系统（如 Sun 4100）也带有 SAS 控制器芯片。注意，此控制器可同时驱动 SAS 和 SATA 磁盘，或两者的混合。这些控制器可用的 Integrated Raid Mirroring 至多只能算支持不佳。光纤通道控制器芯片组在多种速度和系统中都受支持。Apple 光纤通道 HBA 实际上就是 FC949ES 卡。此驱动还支持光纤通道卡的目标模式。可通过 LSI Logic 固件工具设置核心所需角色来启用此支持，该工具确定卡可以承担哪些角色——无需单独编译。
+这些系统还包含 Integrated Raid Mirroring 与 Integrated Raid Mirroring Enhanced，本驱动也支持它们。许多采用 AMD/Opteron 的新系统（如 Sun 4100）同样配有 SAS 控制器芯片。请注意，该控制器可以同时驱动 SAS 和 SATA 磁盘，也可以驱动两者的混合。这些控制器所提供的 Integrated Raid Mirroring 支持充其量只能算差强人意。光纤通道控制器芯片组在多种速率和各种系统中都得到了支持。Apple 光纤通道 HBA 实际上就是 FC949ES 卡。本驱动还支持光纤通道卡的目标模式。可通过 LSI Logic 固件工具设置核心所需承担的角色来启用此支持，该工具决定该卡能够承担哪些角色，无需另行编译。
 
 [ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 驱动为以下 NCR/Symbios SCSI 控制器芯片提供支持：
 
@@ -289,9 +289,9 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Tekram DC390W, 390U, 390F, 390U2B, 390U2W, 390U3D, and 390U3W
 - Tyan S1365
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，均对 SCSI-I、SCSI-II 和 SCSI-III 外设提供完整支持，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
-目前支持以下 CD-ROM 类型系统：
+目前支持以下类型的 CD-ROM 系统：
 
 - SCSI interface (also includes ProAudio Spectrum and SoundBlaster SCSI) ([cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html))
 - ATAPI IDE interface ([acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html))
@@ -318,10 +318,10 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Accton EN2242 MiniPCI
 - Adico AE310TX (98715A)
 - Alfa Inc GFC2204 (ASIX AX88140A)
-- Built in 10Mbps only Ethernet on Compaq Presario 7900 series desktops (21143, non-MII)
-- Built in DE500-BA on DEC Alpha workstations (21143, non-MII)
-- Built in Sun DMFE 10/100 Mbps Ethernet on Sun Netra X1 and Sun Fire V100 (DM9102A, MII)
-- Built in Ethernet on LinkSys EtherFast 10/100 Instant GigaDrive (DM9102, MII)
+- Compaq Presario 7900 系列台式机内置的仅 10Mbps 以太网（21143，非 MII）
+- DEC Alpha 工作站内置的 DE500-BA（21143，非 MII）
+- Sun Netra X1 和 Sun Fire V100 上内置的 Sun DMFE 10/100 Mbps 以太网（DM9102A，MII）
+- LinkSys EtherFast 10/100 Instant GigaDrive 上内置的以太网（DM9102，MII）
 - CNet Pro110B (ASIX AX88140A)
 - CNet Pro120A (98715A or 98713A) and CNet Pro120B (98715)
 - Compex RL100-TX (98713 or 98713A)
@@ -330,7 +330,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -364,7 +364,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- 许多 Intel 主板上的板载网络接口
 
 由 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动支持的芯片包括：
 
@@ -379,7 +379,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。由 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持的卡包括：
 
 - Sun PCI SunSwift Adapter
-- Sun SBus SunSwift Adapter “( hme” and “SUNW,hme”)
+- Sun SBus SunSwift Adapter（“hme” 和 “SUNW,hme”）
 - Sun PCI Sun100BaseT Adapter 2.0
 - Sun SBus Sun100BaseT 2.0
 - Sun PCI Quad FastEthernet Controller
@@ -461,7 +461,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何驱动都不支持此调制解调器。
@@ -480,9 +480,9 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 
 [ath(4)](https://man.freebsd.org/cgi/man.cgi?query=ath&sektion=4&format=html) 驱动支持所有 Atheros Cardbus 或 PCI 卡，但基于 AR5005VL 芯片组的卡除外。受支持卡的列表可在 [http://customerproducts.atheros.com/customerproducts/default.asp](http://customerproducts.atheros.com/customerproducts/default.asp) 找到。
 
-\[i386, amd64\] Intel PRO/Wireless 2100 MiniPCI 网络适配器（[ipw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipw&sektion=4&format=html) 驱动）
+适用于 i386、amd64：Intel PRO/Wireless 2100 MiniPCI 网络适配器（[ipw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipw&sektion=4&format=html) 驱动）
 
-\[i386, amd64\] Intel PRO/Wireless 2200BG/2915ABG MiniPCI 和 2225BG PCI 网络适配器（[iwi(4)](https://man.freebsd.org/cgi/man.cgi?query=iwi&sektion=4&format=html) 驱动）
+适用于 i386、amd64：Intel PRO/Wireless 2200BG/2915ABG MiniPCI 和 2225BG PCI 网络适配器（[iwi(4)](https://man.freebsd.org/cgi/man.cgi?query=iwi&sektion=4&format=html) 驱动）
 
 ### 3.7 其他网络
 
@@ -492,16 +492,16 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 
 [uart(4)](https://man.freebsd.org/cgi/man.cgi?query=uart&sektion=4&format=html) 驱动支持以下类别的 UART：
 
-- NS8250: standard hardware based on the 8250, 16450, 16550, 16650, 16750 or the 16950 UARTs
-- SAB82532: Siemens SAB 82532 based serial communications controllers in asynchronuous mode.
-- Z8530: Zilog 8530 based serial communications controllers in asynchronuous mode.
+- NS8250：基于 8250、16450、16550、16650、16750 或 16950 UART 的标准硬件
+- SAB82532：基于 Siemens SAB 82532 的异步模式串行通信控制器。
+- Z8530：基于 Zilog 8530 的异步模式串行通信控制器。
 
 ### 3.10 音频设备
 
 [snd_audiocs(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_audiocs&sektion=4&format=html) 驱动支持以下音频设备：
 
-- CS4231 on SBus based UltraSPARC
-- CS4231 on PCI/EBus based UltraSPARC
+- 基于 SBus 的 UltraSPARC 上的 CS4231
+- 基于 PCI/EBus 的 UltraSPARC 上的 CS4231
 
 [snd_es137x(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_es137x&sektion=4&format=html) 驱动支持以下声卡：
 
@@ -531,7 +531,7 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 
 ### 3.13 IEEE 1394（Firewire）设备
 
-[fwohci(4)](https://man.freebsd.org/cgi/man.cgi?query=fwohci&sektion=4&format=html) 驱动为 PCI/CardBus FireWire 接口卡提供支持。此驱动支持以下 IEEE 1394 OHCI 芯片组：
+[fwohci(4)](https://man.freebsd.org/cgi/man.cgi?query=fwohci&sektion=4&format=html) 驱动为 PCI/CardBus FireWire 接口卡提供支持。该驱动支持以下 IEEE 1394 OHCI 芯片组：
 
 - Adaptec AHA-894x/AIC-5800
 - Apple Pangea
@@ -575,6 +575,6 @@ OpenFirmware 控制台（ofwcons 驱动）
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

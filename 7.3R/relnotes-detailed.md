@@ -20,15 +20,17 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC 国际公司在美国及�
 
 许多制造商和销售商用来区分其产品的名称已被声明为商标。在本文件中，如果出现这些名称，并且 FreeBSD 项目知道其商标声明，则这些名称后会附有“™”或“®”符号。
 
-FreeBSD 7.3-RELEASE 的发行说明包含了 7.3-STABLE 开发线对 FreeBSD 基本系统所做更改的摘要。此文档列出了自上次发布以来发布的安全公告，以及对 FreeBSD 内核和用户空间的重大更改。还简要介绍了升级的相关事项。
+## 摘要
+
+FreeBSD 7.3-RELEASE 的发行说明汇总了 7.3-STABLE 开发线上对 FreeBSD 基本系统所做的更改。本文档列出上次发行以来发布的适用安全公告，以及 FreeBSD 内核和用户空间的重大更改，并简要说明升级相关事项。
 
 ## 1 引言
 
 本文档包含了 FreeBSD 7.3-RELEASE 的发行说明。它介绍了 FreeBSD 中最近新增、修改或删除的功能，同时也提供了一些关于从早期版本升级 FreeBSD 的说明。
 
-此版本的 FreeBSD 7.3-RELEASE 为正式发布版本。你可以在 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 或其任何镜像站点找到它。获取此版本（或其他版本）发行版的更多信息，请参阅 [FreeBSD 手册](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/) 中的 [“获取 FreeBSD”附录](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors.html)。
+此版本的 FreeBSD 7.3-RELEASE 为正式发布版本。你可以在 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 或其任何镜像站点找到它。获取此版本（或其他版本）发行版的更多信息，请参阅 [FreeBSD 手册](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/) 中的 [“获取 FreeBSD”附录](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors.html)。
 
-在安装 FreeBSD 之前，所有用户都应查看发布勘误。勘误文档会更新“最新”信息，这些信息是在发布周期的后期或发布后发现的。通常，它包含已知的 bug、相关的安全公告以及文档的修正。FreeBSD 7.3-RELEASE 勘误的最新版本可以在 [http://www.FreeBSD.org/releases/7.3R/errata.html](http://www.freebsd.org/releases/7.3R/errata.html) 找到。
+在安装 FreeBSD 之前，所有用户都应查看发布勘误。勘误文档会更新“最新”信息，这些信息是在发布周期的后期或发布后发现的。通常，它包含已知的 bug、相关的安全公告以及文档的修正。FreeBSD 7.3-RELEASE 勘误的最新版本可以在 [http://www.FreeBSD.org/releases/7.3R/errata.html](http://www.FreeBSD.org/releases/7.3R/errata.html) 找到。
 
 ## 2 新特性
 
@@ -74,13 +76,13 @@ FreeBSD 的 Linux 仿真层现在支持 `SO_PEERCRED` 套接字选项，`MSG_CMS
 
 移除了 PECOFF 镜像激活器支持。
 
-FreeBSD 默认支持 POSIX 信号量（内核选项 **P1003_1B_SEMAPHORES**）。
+FreeBSD 默认支持 POSIX 信号量（内核选项 `P1003_1B_SEMAPHORES`）。
 
 修复了 [sched_ule(4)](https://man.freebsd.org/cgi/man.cgi?query=sched_ule&sektion=4&format=html) 调度器中的死锁问题。更多细节请参阅 [EN-10:02.sched_ule](http://security.freebsd.org/advisories/FreeBSD-EN-10:02.sched_ule.asc)。
 
 新增 [sglist(9)](https://man.freebsd.org/cgi/man.cgi?query=sglist&sektion=9&format=html) API，用于管理物理地址的散布/聚集列表。
 
-FreeBSD 部分结构体的 ABI（系统 V IPC API 使用的结构体）进行了内部更改，现在在 64 位平台上支持大于 2GB 的 System V IPC 共享内存段。对于新的内核模块，函数 `kern_msgctl()`、`kern_semctl()` 和 `kern_shmctl()` 将通过 ABI shim 透明地重命名为新的函数 `kern_new_*()`。旧函数仍保留原名，以提供对旧内核模块的向后兼容。
+FreeBSD 对 System V IPC API 所用部分结构体的 ABI 进行了内部更改，现在在 64 位平台上支持大于 2GB 的 System V IPC 共享内存段。对于新的内核模块，函数 `kern_msgctl()`、`kern_semctl()` 和 `kern_shmctl()` 将通过 ABI shim 透明地重命名为新的函数 `kern_new_*()`。旧函数仍保留原名，以提供对旧内核模块的向后兼容。
 
 新增 sysctl 变量 `security.bsd.map_at_zero`，默认值为 `1`（允许）。该变量控制是否允许 FreeBSD 在地址 `0`（虚拟地址空间的用户控制部分）映射对象。禁用此选项有助于防止通过在该位置注入恶意代码并触发内核中的 NULL 指针解引用来进行攻击。
 
@@ -106,17 +108,17 @@ FreeBSD 部分结构体的 ABI（系统 V IPC API 使用的结构体）进行了
 
 [cpufreq(4)](https://man.freebsd.org/cgi/man.cgi?query=cpufreq&sektion=4&format=html) 驱动程序现在支持 Phenom（Family 10h）。
 
-[amd64, i386] 当更改页面的缓存属性时，CPU 缓存刷新进行了优化，对于支持自窥探的 CPU 不执行任何操作，而在可能的情况下使用 CLFLUSH 而非完全缓存失效。由于在 Intel CPU 上默认情况下会刷新本地 APIC 范围的问题，FreeBSD 不在 Intel CPU 上使用 CLFLUSH。可以通过加载器可调项 `hw.clflush_disable` 进行控制。设置为 1 时禁用 CLFLUSH，设置为 0 时允许在 CPUID_SS 不存在时为 Intel CPU 使用 CLFLUSH。这修复了在 Xen 上发生的内核 Panic 问题，该问题源于禁用了自窥探。
+[amd64, i386] 更改页面的缓存属性时，CPU 缓存刷新已得到优化：对于支持自窥探（self-snooping）的 CPU 不做任何操作，并在可能时使用 `CLFLUSH` 代替完整的缓存失效。由于默认情况下刷新本地 APIC 范围存在问题，FreeBSD 不在 Intel CPU 上使用 `CLFLUSH`。这可以通过加载器可调项 `hw.clflush_disable` 控制。设为 `1` 会禁用 `CLFLUSH`；设为 `0` 则允许在 `CPUID_SS` 不存在时为 Intel CPU 使用 `CLFLUSH`。这修复了在禁用自窥探的 Xen 上发生的内核 panic。
 
 [sparc64] 新增 **epic(4)** 驱动，用于 Sun Fire V215/V245 的前面板 LED。
 
 [sparc64] 新增 **fire(4)** 驱动，用于“Fire”JBus 到 PCIe 桥，该桥至少存在于 Sun Fire V215/V245 和 Sun Ultra 25/45 机器上。
 
-[amd64, i386] 新增 [hwpmc(4)](https://man.freebsd.org/cgi/man.cgi?query=hwpmc&sektion=4&format=html) 驱动程序，支持硬件性能监控计数器。这包括内核驱动程序、接口库 [pmc(3)](https://man.freebsd.org/cgi/man.cgi?query=pmc&sektion=3&format=html)，以及用户空间工具 [pmcannotate(8)](https://man.freebsd.org/cgi/man.cgi?query=pmcannotate&sektion=8&format=html)、[pmccontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=pmccontrol&sektion=8&format=html)，和 [pmcstat(8)](https://man.freebsd.org/cgi/man.cgi?query=pmcstat&sektion=8&format=html)，并允许应用程序使用硬件性能计数器收集特定进程或整个系统的性能数据。
+[amd64, i386] 新增 [hwpmc(4)](https://man.freebsd.org/cgi/man.cgi?query=hwpmc&sektion=4&format=html) 驱动程序，支持硬件性能监控计数器。这包括内核驱动程序、接口库 [pmc(3)](https://man.freebsd.org/cgi/man.cgi?query=pmc&sektion=3&format=html)，以及用户空间工具 [pmcannotate(8)](https://man.freebsd.org/cgi/man.cgi?query=pmcannotate&sektion=8&format=html)、[pmccontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=pmccontrol&sektion=8&format=html) 和 [pmcstat(8)](https://man.freebsd.org/cgi/man.cgi?query=pmcstat&sektion=8&format=html)，并允许应用程序使用硬件性能计数器收集特定进程或整个系统的性能数据。
 
 修复了 [ipmi(4)](https://man.freebsd.org/cgi/man.cgi?query=ipmi&sektion=4&format=html) 驱动程序中的几个错误，这些错误导致看门狗超时设置无法正常工作。
 
-驱动程序 [k8temp(4)](https://man.freebsd.org/cgi/man.cgi?query=k8temp&sektion=4&format=html) 重命名为 [amdtemp(4)](https://man.freebsd.org/cgi/man.cgi?query=amdtemp&sektion=4&format=html)。新驱动程序支持 AMD K10 和 K11 以及 K8。
+[k8temp(4)](https://man.freebsd.org/cgi/man.cgi?query=k8temp&sektion=4&format=html) 驱动重命名为 [amdtemp(4)](https://man.freebsd.org/cgi/man.cgi?query=amdtemp&sektion=4&format=html)。新驱动除 K8 外还支持 AMD K10 和 K11。
 
 新增加载器可调项 `hw.mca.enabled`，用于启用/禁用机器检查代码，默认禁用。
 
@@ -128,7 +130,7 @@ FreeBSD 部分结构体的 ABI（系统 V IPC API 使用的结构体）进行了
 
 ##### 2.2.2.1 多媒体支持
 
-**DRM** 现在支持 Radeon HD 4200 (RS880)、4770 (RV740) 和 R6/7xx 3D，以及 Intel G41 芯片。
+**DRM** 现在支持 Radeon HD 4200（RS880）、4770（RV740）和 R6/7xx 3D，以及 Intel G41 芯片。
 
 针对可以作为子设备附加的 PCI VGA 显示设备的 **vgapci(4)** 驱动现在支持代理子设备的 PCI MSI/MSI-X（消息信号中断）请求和总线中断请求。这使得子设备可以使用 MSI/MSI-X 中断。
 
@@ -154,9 +156,9 @@ FreeBSD 部分结构体的 ABI（系统 V IPC API 使用的结构体）进行了
 
 修复了 [mxge(4)](https://man.freebsd.org/cgi/man.cgi?query=mxge&sektion=4&format=html) 驱动程序中的多个错误，固件版本现在为 1.4.48b。它可能在重置时丢失混杂参数，并在硬件故障时导致内核 Panic。
 
-修复了 [nfe(4)](https://man.freebsd.org/cgi/man.cgi?query=nfe&sektion=4&format=html) 驱动程序中的一个错误，该错误导致大帧的缓冲区分配失败。
+修复了 [nfe(4)](https://man.freebsd.org/cgi/man.cgi?query=nfe&sektion=4&format=html) 驱动程序中的一个错误，该错误导致巨型帧的缓冲区分配失败。
 
-[nge(4)](https://man.freebsd.org/cgi/man.cgi?query=nge&sektion=4&format=html) 驱动程序进行了改进，现在在所有支持的平台上均可工作。它现在支持 [altq(4)](https://man.freebsd.org/cgi/man.cgi?query=altq&sektion=4&format=html)、用于 [vlan(4)](https://man.freebsd.org/cgi/man.cgi?query=vlan&sektion=4&format=html) 标签帧的硬件校验和卸载、WoL（远程唤醒）、大帧和 PCI MWI（内存写入与作废）命令。硬件 MAC 统计数据可以通过新的 sysctl 变量 `dev.nge.N.stats` 获取。另一个新的 sysctl 变量 `dev.nge.N.int_holdoff` 用于控制中断调节。有效范围是 1（100us）到 255，实际的中断交付将根据此值延迟。默认值为 1。更多细节请参阅 [nge(4)](https://man.freebsd.org/cgi/man.cgi?query=nge&sektion=4&format=html) 手册页。
+[nge(4)](https://man.freebsd.org/cgi/man.cgi?query=nge&sektion=4&format=html) 驱动程序进行了改进，现在在所有支持的平台上均可工作。它现在支持 [altq(4)](https://man.freebsd.org/cgi/man.cgi?query=altq&sektion=4&format=html)、用于 [vlan(4)](https://man.freebsd.org/cgi/man.cgi?query=vlan&sektion=4&format=html) 标签帧的硬件校验和卸载、WoL（远程唤醒）、巨型帧和 PCI MWI（内存写入与作废）命令。硬件 MAC 统计数据可以通过新的 sysctl 变量 `dev.nge.N.stats` 获取。另一个新的 sysctl 变量 `dev.nge.N.int_holdoff` 用于控制中断调节。有效范围是 1（100us）到 255，实际的中断交付将根据此值延迟。默认值为 1。更多细节请参阅 [nge(4)](https://man.freebsd.org/cgi/man.cgi?query=nge&sektion=4&format=html) 手册页。
 
 [ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动程序进行了改进，现在在所有支持的平台上均可工作。它现在支持挂起/恢复和 WoL（远程唤醒）。硬件 MAC 统计数据可以通过新的 sysctl 变量 `dev.ste.N.stats` 获取。新增 sysctl 变量 `dev.ste.N.int_rx_mod`，用于控制 RX 中断调节时间。默认值为 150（150us）。更多细节请参阅 [ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 手册页。
 
@@ -172,11 +174,11 @@ IPcomp 协议现在默认启用。可以通过 sysctl 变量 `net.inet.ipcomp.ip
 
 修复了 [ng_iface(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_iface&sektion=4&format=html) 驱动程序中的一个错误。由于隧道传输，当一个数据包依次通过两个不同的 [netgraph(3)](https://man.freebsd.org/cgi/man.cgi?query=netgraph&sektion=3&format=html) 接口时，会发生无限循环。
 
-新的加载器可调项 `net.inet.ip.fw.default_to_accept` 替代了内核选项 **IPFW_DEFAULT_TO_ACCEPT**。可以通过相同名称的 sysctl 变量查询该值。
+新的加载器可调项 `net.inet.ip.fw.default_to_accept` 替代了内核选项 `IPFW_DEFAULT_TO_ACCEPT`。可以通过相同名称的 sysctl 变量查询该值。
 
-[tap(4)](https://man.freebsd.org/cgi/man.cgi?query=tap&sektion=4&format=html) 软件网络接口支持新的 ioctl `TAPGIFNAME`。这是一个方便的快捷方式，从 NetBSD 移植过来，可以通过字符设备的文件描述符获取网络接口名称。
+[tap(4)](https://man.freebsd.org/cgi/man.cgi?query=tap&sektion=4&format=html) 软件网络接口支持新的 ioctl `TAPGIFNAME`。这是从 NetBSD 移植过来的便捷捷径，可通过字符设备的文件描述符获取网络接口名称。
 
-[vlan(4)](https://man.freebsd.org/cgi/man.cgi?query=vlan&sektion=4&format=html) 驱动程序现在在 **GENERIC** 内核中启用。
+[vlan(4)](https://man.freebsd.org/cgi/man.cgi?query=vlan&sektion=4&format=html) 驱动程序现在在 `GENERIC` 内核中启用。
 
 #### 2.2.4 磁盘和存储
 
@@ -184,11 +186,11 @@ IPcomp 协议现在默认启用。可以通过 sysctl 变量 `net.inet.ipcomp.ip
 
 [ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动程序现在支持 Adaptec 39320LPE 适配器。
 
-[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动程序中的 ATA 命令超时增加。此值可以通过内核选项 **ATA_REQUEST_TIMEOUT** 设置。
+[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动程序中的 ATA 命令超时增加。此值可以通过内核选项 `ATA_REQUEST_TIMEOUT` 设置。
 
 修复了 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动程序中的一个错误。它可能会生成一个大于控制器最大 I/O 大小的 I/O 请求，从而导致内核 Panic。
 
-[gmirror(8)](https://man.freebsd.org/cgi/man.cgi?query=gmirror&sektion=8&format=html) GEOM 类中的负载均衡模式算法已更改，现在默认设置为该模式，而不是分割模式。负载模式使用平均的请求数，分配到每个驱动器上，而不是测量每个驱动器的最后请求执行时间并选择执行时间最短的驱动器。
+[gmirror(8)](https://man.freebsd.org/cgi/man.cgi?query=gmirror&sektion=8&format=html) GEOM 类中 `load` 均衡模式的算法已更改，现在默认使用该模式而不是 `split`。`load` 模式使用每个驱动器上运行的平均请求数，而不是测量每个驱动器上一次请求的执行时间并选择时间最短的驱动器。
 
 修复了 GEOM 类 [gpart(8)](https://man.freebsd.org/cgi/man.cgi?query=gpart&sektion=8&format=html) 中的一个错误。它无法处理由 OpenSolaris 写入的 GPT 头，其大小大于 92 字节。
 
@@ -204,13 +206,13 @@ GEOM 类 [gstripe(8)](https://man.freebsd.org/cgi/man.cgi?query=gstripe&sektion=
 
 FreeBSD 网络文件系统现在支持在 NFS 客户端缓存负面路径名查找，并且使用 3 秒超时（之前版本中为 30 秒）来缓存目录的属性。
 
-[pseudofs(9)](https://man.freebsd.org/cgi/man.cgi?query=pseudofs&sektion=9&format=html) 子系统，作为 [procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html) 的一部分，现变为 MPSAFE。
+[pseudofs(9)](https://man.freebsd.org/cgi/man.cgi?query=pseudofs&sektion=9&format=html) 子系统（用于 [procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html) 和 [linprocfs(5)](https://man.freebsd.org/cgi/man.cgi?query=linprocfs&sektion=5&format=html)）现在都是 MPSAFE 的。
 
 **UFS_DIRHASH**（默认启用）现在支持在系统内存不足时移除缓存数据（通过 `vm_lowmem` 事件处理程序）。修复了一个错误，即当将 sysctl 变量 `vfs.ufs.dirhash_maxmem` 设置为低于 **UFS_DIRHASH** 当前使用的内存时，系统会引发 panic。
 
-为 [VFS(9)](https://man.freebsd.org/cgi/man.cgi?query=VFS&sektion=9&format=html) 子系统新增了 sysctl 变量 `vfs.flushbufqtarget`。这个变量可以修复 bufdaemon 中的问题，bufdaemon 是负责刷新脏缓冲区的内核进程，在某些工作负载下可能导致进程死锁。该变量的值决定了在分配新缓冲区之前需要刷新多少缓冲区。该变量在 7.3-RELEASE 中的默认值为 `-1`（禁用）。FreeBSD 8.0-RELEASE 默认值为 `100`。
+为 [VFS(9)](https://man.freebsd.org/cgi/man.cgi?query=VFS&sektion=9&format=html) 子系统新增了 sysctl 变量 `vfs.flushbufqtarget`。这可以修复 `bufdaemon`（负责刷新脏缓冲区的内核进程）中的问题，该问题在某些工作负载下可能导致进程死锁。该变量的值决定了在分配新缓冲区之前刷新多少个缓冲区。该变量在 7.3-RELEASE 中的默认值为 `-1`（禁用）。FreeBSD 8.0-RELEASE 默认使用 `100`。
 
-ZFS 从版本 6 更新至版本 13。此更新包括许多新的 ZFS 特性，如允许非 root 用户执行某些管理功能，支持更多的磁盘用于缓存或 ZFS Intent 日志，和部分 [chflags(2)](https://man.freebsd.org/cgi/man.cgi?query=chflags&sektion=2&format=html) 支持。它还包括一些 FreeBSD 特有的新增功能，如支持从 ZFS 文件系统启动，去除 ARC 大小限制，ARC 背压（允许 ZFS 在 amd64 上无需调节参数即可工作）以及许多 bug 修复。
+ZFS 从版本 6 更新至版本 13。此更新包括许多新的 ZFS 特性，如允许非 `root` 用户执行某些管理功能，支持更多的磁盘用于缓存或 ZFS Intent 日志，以及对 [chflags(2)](https://man.freebsd.org/cgi/man.cgi?query=chflags&sektion=2&format=html) 的部分支持。它还包括一些 FreeBSD 特有的新增功能，如支持从 ZFS 文件系统启动、去除 ARC 大小限制、ARC 背压（使 ZFS 在 amd64 上无需调节参数即可工作）以及许多缺陷修复。
 
 ### 2.3 用户空间变更
 
@@ -222,11 +224,11 @@ ZFS 从版本 6 更新至版本 13。此更新包括许多新的 ZFS 特性，�
 
 [btpand(8)](https://man.freebsd.org/cgi/man.cgi?query=btpand&sektion=8&format=html) 守护进程现在支持在 `-d` 选项中指定 Bluetooth 设备节点名称。
 
-修复了 [chflags(1)](https://man.freebsd.org/cgi/man.cgi?query=chflags&sektion=1&format=html) `-h` 选项的一个错误。它曾将符号链接目标的参数作为原始参数。
+修复了 [chflags(1)](https://man.freebsd.org/cgi/man.cgi?query=chflags&sektion=1&format=html) `-h` 选项的一个错误。它曾把链接目标的标志当作符号链接自身的标志。
 
-[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 命令现在在指定 `-Rp` 选项时保留符号链接的文件参数。之前会报告“功能未实现”的错误。
+[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 命令现在在指定 `-Rp` 选项时保留符号链接上的文件标志。此前它会报告“function not implemented”错误。
 
-[cpucontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=cpucontrol&sektion=8&format=html) 命令现在允许用户对 MSR 寄存器执行原子位与和或操作。新增了两个操作符（`&=` 和 `|=`）。第一个操作符执行 MSR 寄存器当前内容与掩码的位与操作，第二个操作符执行位或操作。该参数可以选择性地以 ~ 取反操作符为前缀。以下是清除 TSC MSR 第二位的示例：
+[cpucontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=cpucontrol&sektion=8&format=html) 命令现在允许用户对 MSR 寄存器执行原子位与和或操作。新增了两个操作符（`&=` 和 `|=`）。第一个操作符执行 MSR 寄存器当前内容与掩码的位与操作，第二个操作符执行位或操作。该参数可以选择性地以 `~` 取反操作符为前缀。以下是清除 TSC MSR 第二位的示例：
 
 ```sh
 # cpucontrol -m 0x10&=~0x02
@@ -240,9 +242,9 @@ ZFS 从版本 6 更新至版本 13。此更新包括许多新的 ZFS 特性，�
 
 修复了 [dhclient(8)](https://man.freebsd.org/cgi/man.cgi?query=dhclient&sektion=8&format=html) 工具在附加 DHCP 服务器提供的以 NUL 终止的文本时的一个错误。
 
-[dhclient(8)](https://man.freebsd.org/cgi/man.cgi?query=dhclient&sektion=8&format=html) 工具现在使用 68（bootpc）作为单播 DHCPREQUEST 数据包的源端口，而不是让协议栈选择一个随机的源端口。这修复了在某些具有严格 DHCP 欺骗策略的网络中，[dhclient(8)](https://man.freebsd.org/cgi/man.cgi?query=dhclient&sektion=8&format=html) 永远无法从 RENEWING 状态过渡到 BOUND 状态，除非经过 REBINDING 状态。
+[dhclient(8)](https://man.freebsd.org/cgi/man.cgi?query=dhclient&sektion=8&format=html) 工具现在使用 `68`（bootpc）作为单播 `DHCPREQUEST` 数据包的源端口，而不是让协议栈选择一个随机的源端口。这修复了在某些对 DHCP 欺骗有严格策略的网络中，[dhclient(8)](https://man.freebsd.org/cgi/man.cgi?query=dhclient&sektion=8&format=html) 在不经过 `REBINDING` 的情况下永远无法从 `RENEWING` 过渡到 `BOUND` 的问题。
 
-[fdisk(8)](https://man.freebsd.org/cgi/man.cgi?query=fdisk&sektion=8&format=html) 工具现在支持大小限定符（K, M 和 G）以及 `*` 用于在命令 `p` 中自动计算。
+[fdisk(8)](https://man.freebsd.org/cgi/man.cgi?query=fdisk&sektion=8&format=html) 工具现在支持大小限定符（K、M 和 G）以及 `*` 用于在命令 `p` 中自动计算。
 
 [fetch(1)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=1&format=html) 命令现在支持 HTTP 摘要认证。
 
@@ -258,11 +260,11 @@ ZFS 从版本 6 更新至版本 13。此更新包括许多新的 ZFS 特性，�
 find -L . -type l -print0 | xargs rm -0
 ```
 
-修复了 [find(1)](https://man.freebsd.org/cgi/man.cgi?query=find&sektion=1&format=html) 和 [rm(1)](https://man.freebsd.org/cgi/man.cgi?query=rm&sektion=1&format=html) 命令中的一个错误，当符号链接具有参数 `uchg` 或 `uappend` 时，这些命令会尝试清除目标文件，而不是符号链接本身。
+修复了 [find(1)](https://man.freebsd.org/cgi/man.cgi?query=find&sektion=1&format=html) 和 [rm(1)](https://man.freebsd.org/cgi/man.cgi?query=rm&sektion=1&format=html) 命令中的一个错误：当符号链接带有 `uchg` 或 `uappend` 标志时，这些命令会尝试清除目标文件，而不是符号链接本身。
 
 [gzip(1)](https://man.freebsd.org/cgi/man.cgi?query=gzip&sektion=1&format=html) 命令现在支持解压由 **pack(1)** 压缩的文件，后者出现在一些商业 Unix 系统中。
 
-[ktrace(1)](https://man.freebsd.org/cgi/man.cgi?query=ktrace&sektion=1&format=html) 工具现在支持新的 KTRACE 记录，用于记录 [sysctl(3)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=3&format=html) 调用。
+[ktrace(1)](https://man.freebsd.org/cgi/man.cgi?query=ktrace&sektion=1&format=html) 工具现在支持针对 [sysctl(3)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=3&format=html) 调用的新 `KTRACE` 记录。
 
 FreeBSD **libc** 库现在包括 [fdopendir(3)](https://man.freebsd.org/cgi/man.cgi?query=fdopendir&sektion=3&format=html) 函数。
 
@@ -282,7 +284,7 @@ FreeBSD **libc** 库现在包括 [getpagesize(3)](https://man.freebsd.org/cgi/ma
 
 [mergemaster(8)](https://man.freebsd.org/cgi/man.cgi?query=mergemaster&sektion=8&format=html) 工具现在支持变量 `DELETE_STALE_RC_FILES`，该变量在 `mergemaster.rc` 文件中可以自动删除过时的 `rc.d` 脚本。
 
-新增用户空间工具 [mfiutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mfiutil&sektion=8&format=html)，用于管理 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 设备。它包括基本的功能来监控控制器、阵列和磁盘的状态，修改基本属性，创建/删除阵列和备用磁盘，以及刷新控制器固件。请注意，这只是一个小工具，并不是 Ports 中官方支持的 MegaCLI 的替代品，后者提供了更多的功能。
+新增用户空间工具 [mfiutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mfiutil&sektion=8&format=html)，用于管理 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 设备。它包括基本的功能来监控控制器、阵列和磁盘的状态，修改基本属性，创建/删除阵列和备用磁盘，以及刷新控制器固件。请注意，这只是一个小工具，并不是 Ports 集合中官方支持的 MegaCLI 的替代品，后者提供了更多的功能。
 
 新增用户空间工具 [mptutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mptutil&sektion=8&format=html)，用于管理 [mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 设备。它包括基本的功能来监控控制器、阵列和磁盘的状态，修改基本属性，以及创建/删除阵列和备用磁盘。
 
@@ -298,13 +300,13 @@ FreeBSD **libc** 库现在包括 [getpagesize(3)](https://man.freebsd.org/cgi/ma
 
 新增 [pwait(1)](https://man.freebsd.org/cgi/man.cgi?query=pwait&sektion=1&format=html) 命令，它等待任何进程终止。
 
-[pwd_mkdb(8)](https://man.freebsd.org/cgi/man.cgi?query=pwd_mkdb&sektion=8&format=html) 现在会在指定 `-C` 选项时验证登录名长度是否小于 `MAXLOGNAME`。请注意，数据库中的登录名过长的条目仍然被允许，并且 `getpwent*()` 和 `getpwuid*()` 函数能够正确返回它们。`getpwnam*()` 在读取数据库时会将其截断为 `MAXLOGNAME - 1`。而 [su(1)](https://man.freebsd.org/cgi/man.cgi?query=su&sektion=1&format=html) 工具会因过长的登录名而失败。
+[pwd_mkdb(8)](https://man.freebsd.org/cgi/man.cgi?query=pwd_mkdb&sektion=8&format=html) 现在会在指定 `-C` 选项时验证登录名长度是否小于 `MAXLOGNAME`。请注意，数据库中的登录名过长的条目仍然被允许，并且 `getpwent*()` 和 `getpwuid*()` 函数能够正确返回它们。`getpwnam*()` 在读取数据库时会将其截断为 `MAXLOGNAME` - 1。而 [su(1)](https://man.freebsd.org/cgi/man.cgi?query=su&sektion=1&format=html) 工具会因过长的登录名而失败。
 
 FreeBSD 运行时链接器 [rtld(1)](https://man.freebsd.org/cgi/man.cgi?query=rtld&sektion=1&format=html) 进行了改进，改进内容包括：
 
-- 在 rpath 和 soname 中实现了动态字符串令牌替换。可以通过设置 [ld(1)](https://man.freebsd.org/cgi/man.cgi?query=ld&sektion=1&format=html) 命令的 `-z origin` 选项来启用此功能。目前，它支持 `$OSNAME`、`$PLATFORM`、`$OSREL` 和 `$ORIGIN` 令牌。对于 setuid/setgid 进程，该翻译始终禁用。
-- PIE（位置无关可执行文件）支持得到改进。运行时链接器现在会为主对象计算重定位基址，并对所有虚拟地址进行重定位调整，以使 PIE 二进制文件能够加载到非零的基地址。
-- ELF 对象映射的方式进行了更改，使得地址空间的连接变得可能。现在，它首先将 PROT_NONE 的匿名内存映射到整个范围，然后将对象的各个段映射到其上。它通过修改保护范围而非重新映射来分配 .bss，并且消除了当文本段末尾不与页面对齐时的多余清除。
+- 在 `rpath` 和 `soname` 中实现了动态字符串令牌替换。可以通过设置 [ld(1)](https://man.freebsd.org/cgi/man.cgi?query=ld&sektion=1&format=html) 命令的 `-z origin` 选项来启用此功能。目前，它识别 `$OSNAME`、`$PLATFORM`、`$OSREL` 和 `$ORIGIN` 令牌。对于 setuid/setgid 进程，该替换始终禁用。
+- PIE（位置无关可执行文件）支持得到改进。运行时链接器现在会为主对象计算重定位基址，并对其中编码进 ELF 结构的所有虚拟地址应用重定位调整，以便能将 PIE 二进制文件加载到非零基地址。
+- ELF 对象的映射方式已更改，使地址空间可以被连接（wiring）。现在它首先将 `PROT_NONE` 匿名内存映射到整个范围，然后将对象的各个段映射到其上。它通过修改范围的保护属性而不是重新映射来分配 `.bss`，并且消除了文本段末尾不与页面对齐时多余的清除操作。
 - 支持新的环境变量 `LD_ELF_HINTS_PATH`，可以覆盖 rtld 提示文件。此功能提供了一种便捷的方式来使用位于非默认位置的自定义共享库并进行切换。如果进程被 setuid/setgid 污染，此环境变量会自动取消设置。
 
 [strptime(3)](https://man.freebsd.org/cgi/man.cgi?query=strptime&sektion=3&format=html) 函数现在支持 `%z` 格式说明符。
@@ -313,7 +315,7 @@ FreeBSD 运行时链接器 [rtld(1)](https://man.freebsd.org/cgi/man.cgi?query=r
 
 [ia64] [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 工具现在为 EFI 分区使用 400MB，而不是之前版本中的 100MB。
 
-[tail(1)](https://man.freebsd.org/cgi/man.cgi?query=tail&sektion=1&format=html) 的参数 `-F` 现在会持续尝试打开文件，而不是在遇到错误时放弃。ENOENT 错误不再报告。这种行为与 GNU 版本一致。
+[tail(1)](https://man.freebsd.org/cgi/man.cgi?query=tail&sektion=1&format=html) 的 `-F` 标志现在会持续尝试打开文件，而不是在遇到错误时放弃。不再报告 `ENOENT` 错误。这种行为与 GNU 版本一致。
 
 [tftp(1)](https://man.freebsd.org/cgi/man.cgi?query=tftp&sektion=1&format=html) 命令现在在成功传输文件时返回正确的退出状态。
 
@@ -335,7 +337,7 @@ FreeBSD 运行时链接器 [rtld(1)](https://man.freebsd.org/cgi/man.cgi?query=r
 
 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 文件现在支持 `vlans_IF` 用于创建 [vlan(4)](https://man.freebsd.org/cgi/man.cgi?query=vlan&sektion=4&format=html) 接口。如果 vlan 接口是一个数字，则该数字将被视为接口的 vlan 标签，接口将命名为“*IF*.*N*”。否则，必须通过变量 `create_args_IF` 中的参数 `vlan` 提供 vlan 标签。
 
-`rc.d/fsck` 脚本现在支持通过选项 `fsck_y_flags` 配置 `fsck_y_enable`。
+`rc.d/fsck` 脚本现在支持通过 `fsck_y_flags` 为 `fsck_y_enable` 提供选项。
 
 `rc.d/named` 脚本现在支持在启动前通过 [named-checkconf(8)](https://man.freebsd.org/cgi/man.cgi?query=named-checkconf&sektion=8&format=html) 检查区域文件，并支持以下选项：
 
@@ -344,7 +346,7 @@ FreeBSD 运行时链接器 [rtld(1)](https://man.freebsd.org/cgi/man.cgi?query=r
 
 `rc.d/savecore` 脚本现在支持在启动时自动调用 [crashinfo(8)](https://man.freebsd.org/cgi/man.cgi?query=crashinfo&sektion=8&format=html)。新增变量 `crashinfo_enable` 来启用此功能。
 
-新增 rc.d/static_arp 脚本。该脚本允许管理员在启动时静态绑定 MAC 地址和 IPv4 地址。以下是一个示例：
+新增 `rc.d/static_arp` 脚本。该脚本允许管理员在启动时静态绑定 MAC 地址和 IPv4 地址。以下是一个示例：
 
 ```sh
 static_arp_pairs="gw"
@@ -371,9 +373,9 @@ static_arp_gw="192.168.1.1 00:01:02:03:04:05"
 
 FreeBSD 发布的 ISO 镜像文件现在在文件名开头添加了“FreeBSD-”。
 
-**GNOME** 桌面环境的支持版本（[x11/gnome2](http://www.freebsd.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）更新为 2.28.2。
+**GNOME** 桌面环境的支持版本（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）更新为 2.28.2。
 
-**KDE** 桌面环境的支持版本（[x11/kde4](http://www.freebsd.org/cgi/url.cgi?ports/x11/kde4/pkg-descr)）更新为 4.3.5。
+**KDE** 桌面环境的支持版本（[x11/kde4](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/kde4/pkg-descr)）更新为 4.3.5。
 
 ## 3 从旧版 FreeBSD 升级
 
@@ -383,13 +385,11 @@ FreeBSD 发布的 ISO 镜像文件现在在文件名开头添加了“FreeBSD-�
 
 根据 **/usr/src/UPDATING** 中的说明，支持基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统）从先前版本升级。
 
-> **重要**
->
-> 在升级 FreeBSD 之前，务必备份**所有**数据和配置文件。
+> **重要：** 升级 FreeBSD 之前，务必备份**所有**数据和配置文件。
 
-该文件和其他与版本相关的文档可以从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
+该文件和其他与版本相关的文档可以从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读 [文档](http://www.freebsd.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
+如有关于 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
 所有使用 FreeBSD 7.3-STABLE 的用户应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 

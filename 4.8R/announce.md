@@ -64,16 +64,16 @@ FreeBSD 还可通过以下国家的匿名 FTP 镜像站点获取：阿根廷、�
 
 | 姓名 | 职责 |
 | :--- | :--- |
-| Scott Long <[scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)> | 发布工程 |
-| Bruce Mah <[bmah@FreeBSD.org](mailto:bmah@FreeBSD.org)> | 发布工程，文档 |
-| Wilko Bulte <[wilko@FreeBSD.org](mailto:wilko@FreeBSD.org)> | 发布工程，alpha 构建 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发布工程，安全 |
-| John Baldwin <[jhb@FreeBSD.org](mailto:jhb@FreeBSD.org)> | 发布工程 |
-| Ruslan Ermilov <[ru@FreeBSD.org](mailto:ru@FreeBSD.org)> | 发布工程 |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
-| Will Andrews <[will@FreeBSD.org](mailto:will@FreeBSD.org)> | 软件包构建，KDE |
-| Joe Marcus Clarke <[marcus@FreeBSD.org](mailto:marcus@FreeBSD.org)> | GNOME 集成 |
-| Julian Elischer <[julian@FreeBSD.org](mailto:julian@FreeBSD.org)> | 发行测试 |
+| Scott Long [scottl@FreeBSD.org](mailto:scottl@FreeBSD.org) | 发布工程 |
+| Bruce Mah [bmah@FreeBSD.org](mailto:bmah@FreeBSD.org) | 发布工程，文档 |
+| Wilko Bulte [wilko@FreeBSD.org](mailto:wilko@FreeBSD.org) | 发布工程，alpha 构建 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发布工程，安全 |
+| John Baldwin [jhb@FreeBSD.org](mailto:jhb@FreeBSD.org) | 发布工程 |
+| Ruslan Ermilov [ru@FreeBSD.org](mailto:ru@FreeBSD.org) | 发布工程 |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
+| Will Andrews [will@FreeBSD.org](mailto:will@FreeBSD.org) | 软件包构建，KDE |
+| Joe Marcus Clarke [marcus@FreeBSD.org](mailto:marcus@FreeBSD.org) | GNOME 集成 |
+| Julian Elischer [julian@FreeBSD.org](mailto:julian@FreeBSD.org) | 发行测试 |
 
 请与我一同感谢他们为制作此发行版所付出的辛勤努力。同时还要感谢 FreeBSD 提交者（<committers@FreeBSD.org>），没有他们就没有可发行的内容；以及全球数以千计的 FreeBSD 用户，他们贡献了 bug 修复、功能和建议。
 

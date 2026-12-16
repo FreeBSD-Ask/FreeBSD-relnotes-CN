@@ -210,9 +210,9 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - Elecom Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A), MACNICA Ethernet ME1 for JEIDA
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
-- Linksys EC2T/PCMPC100/PCM100, PCMLM56, EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - MELCO LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
 - NDC Ethernet Instant-Link
 - National Semiconductor InfoMover NE4100
@@ -375,7 +375,7 @@ MPU-401 及兼容接口（mpu 驱动）
 
 - Q-Vision WaveStar
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的图像采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -532,6 +532,6 @@ NEC PC-98 Note 的电源管理控制器（pmc 驱动）
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

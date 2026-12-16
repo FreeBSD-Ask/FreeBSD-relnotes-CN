@@ -2,7 +2,12 @@
 
 ## 摘要
 
-本文简要说明如何安装 FreeBSD 13.2-RELEASE，以及如何升级运行早期版本的系统。
+本文简要说明如何安装 FreeBSD 13.2-RELEASE，以及如何升级运行旧版本的系统。
+
+## 目录
+
+- [安装 FreeBSD](https://www.freebsd.org/releases/13.2R/installation.html#install)
+- [升级 FreeBSD](https://www.freebsd.org/releases/13.2R/installation.html#upgrade)
 
 ## 安装 FreeBSD
 

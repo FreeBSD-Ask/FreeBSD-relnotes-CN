@@ -54,7 +54,7 @@ FreeBSD 9.2 可以从可引导 ISO 镜像或通过网络安装。某些架构还
 # dd if=FreeBSD-9.2-RELEASE-amd64-memstick.img of=/dev/da0 bs=10240 conv=sync
 ```
 
-务必确保目标（of=）正确。
+务必确保目标（`of=`）正确。
 
 FreeBSD 9.2-RELEASE 也可以从多家供应商处购买 CD-ROM 或 DVD。将提供基于 FreeBSD 9.2 产品的供应商之一是：
 
@@ -102,7 +102,7 @@ FreeBSD 9.2-RELEASE 将受支持至 2014 年 9 月 30 日。生命周期终止�
 | :--- | :--- |
 | Ken Smith <kensmith@FreeBSD.org> | 发行工程负责人 |
 | Marcus von Appen <mva@FreeBSD.org> | 发行工程 |
-| Glen Barber <gjb@FreeBSD.org> | 发行工程，9.2-RELEASE 发行工程师 |
+| Glen Barber <gjb@FreeBSD.org> | 发行工程，9.2-RELEASE 发布工程师 |
 | Konstantin Belousov <kib@FreeBSD.org> | 发行工程 |
 | Joel Dahl <joel@FreeBSD.org> | 发行工程 |
 | Marc Fonvieille <blackend@FreeBSD.org> | 发行工程，文档 |

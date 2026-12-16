@@ -1,6 +1,6 @@
 # FreeBSD 4.0-RELEASE 勘误
 
-在安装此版本 FreeBSD 之前，如果你不打算阅读其他任何文档，至少无论如何都应该**阅读勘误**，以免遇到已经发现并修复的问题。这个 `ERRATA.TXT` 文件按定义显然已经过时，但其他副本会在网络上持续更新，应作为你所用发行版的“当前勘误”查阅。这些勘误副本位于：
+在安装此版本 FreeBSD 之前，如果你不打算阅读其他任何文档，至少无论如何都应该**阅读勘误**，以免遇到已经发现并修复的问题。顾名思义，这个 `ERRATA.TXT` 文件显然已经过时，但其他副本会在网络上持续更新，应作为你所用发行版的“当前勘误”查阅。这些勘误副本位于：
 
 1. <http://www.FreeBSD.org/releases/>
 2. **ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/<your-release>/ERRATA.TXT**（以及任何保持该位置最新镜像的站点）。
@@ -21,9 +21,9 @@
 
 ## 系统更新信息
 
-bin 发行版中的 tcpdump 二进制文件错误地链接到了 libcrypto.so 库，而该库只存在于单独的 crypto 发行版中。
+bin 分发集中的 tcpdump 二进制文件错误地链接到了 libcrypto.so 库，而该库只存在于单独的 crypto 分发集中。
 
-因此，如果你只安装 bin 发行版而不安装 crypto 发行版，tcpdump 安装后将无法正常工作。
+因此，如果你只安装 bin 分发集而不安装 crypto 分发集，tcpdump 安装后将无法正常工作。
 
 **修复方法：** 从以下位置下载新的 tcpdump 二进制文件：
 
@@ -57,4 +57,4 @@ cat stool.?? | tar --unlink -xpzf - -C /usr/src
 
 以安装工具源代码（**/usr/src/tools** 层级）。成功构建 world 需要这些源代码。
 
-[返回发行版首页](../../)
+[发行版首页](https://www.freebsd.org/releases/)

@@ -40,10 +40,10 @@
 | sysinstall 的 GPT 支持 | 需要测试 | Marcel Moolenaar | Sysinstall 和 libdisk 已全面改造，以支持 ia64 上使用的 GPT 分区方案。 |
 | 完成 APIC PCI 中断路由支持 | 需要测试 | John Baldwin | ia32 上的中断路由已被完全重写，以支持 PCI 中断路由的 ACPI 提示以及 CPU 枚举的 ACPI 提示。已有中断风暴或中断无法送达的报告，可能是 ACPI 信息有误所致。需要追踪并解决这些问题。 |
 | ATAng crashdump 导致磁盘损坏 | 需要测试 | Søren Schmidt, Tor Egge | 在 ATA 设备上执行 crashdump 可能导致 MBR 记录损坏。Tor 有一个可能的补丁。 |
-| SMP 用户报告关机时 acpi_cpu 恐慌 | 需要测试 | Nate Lawson | ACPI 代码注册的事件处理程序在系统关机期间 ACPI 关闭时未被注销。结果可能导致关机时恐慌。Nate 正在分发一个据信能纠正此问题的补丁。 |
-| random_harvest 恐慌 | 需要测试 | Mark Murray | 有报告称，由于中断熵收集代码的最后时刻变更，random_harvest_internal() 中出现 witness 恐慌。运行 INVARIANTS 的系统会迅速恐慌。更新：已提交一个变通方法，但原始变更必须被回退或修订，我们才能制作首个 beta。 |
+| SMP 用户报告关机时 acpi_cpu panic | 需要测试 | Nate Lawson | ACPI 代码注册的事件处理程序在系统关机期间 ACPI 关闭时未被注销。结果可能导致关机时panic。Nate 正在分发一个据信能纠正此问题的补丁。 |
+| random_harvest panic | 需要测试 | Mark Murray | 有报告称，由于中断熵收集代码的最后时刻变更，random_harvest_internal() 中出现 witness panic。运行 INVARIANTS 的系统会迅速panic。更新：已提交一个变通方法，但原始变更必须被回退或修订，我们才能制作首个 beta。 |
 | Vinum 数据损坏和内存分配问题 | 需要测试 | Greg Lehey | 上周，出现了两起新的（可能相关的）Vinum 故障报告：Vinum 自动配置失败时会出现警告消息 `vinum: exiting with malloc table inconsistency at 0xc2053c00 from vinumio.c:755`。此外，即使简单的 Vinum I/O 测试用例似乎也会导致从磁盘返回不正确的数据，使 Vinum 在多种可复现配置中无法使用。 |
 | ACPI 内核模块 | 需要测试 | John Baldwin | 新的 i386 中断代码无论 acpi 驱动是编译进内核还是作为模块加载都应能工作。加载器应自动加载尚未编译进内核的模块。 |
 | 报告的 NFS 故障 | 未知 | | 有大量关于 NFS 客户端和服务器挂起的报告。遗憾的是，这些问题难以复现，尚未追溯到某个特定变更或可靠的复现场景。 |
 | Turnstile 断言失败 | 未知 | John Baldwin | `panic: Assertion td->td_turnstile != NULL failed at ../../../kern/subr_turnstile.c:427` 已影响多个平台上的若干用户。希望现在已修复，但还需要更多测试。 |
-| 启用 softupdates 安装时的 fsync 恐慌 | 需要测试 | Doug White, Jeff Roberson | 许多人在安装 5.2-RC1 时、根分区启用 softupdates 的情况下遇到可重复的恐慌。这是由 sysinstall 在节点仍活跃时强制卸载 devfs 触发的。VFS 已修复以更好地处理这种情况，sysinstall 也已修复为不执行强制卸载。 |
+| 启用 softupdates 安装时的 fsync panic | 需要测试 | Doug White, Jeff Roberson | 许多人在安装 5.2-RC1 时、根分区启用 softupdates 的情况下遇到可重复的panic。这是由 sysinstall 在节点仍活跃时强制卸载 devfs 触发的。VFS 已修复以更好地处理这种情况，sysinstall 也已修复为不执行强制卸载。 |

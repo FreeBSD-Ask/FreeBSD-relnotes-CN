@@ -1268,7 +1268,7 @@ AX88760：
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1463,9 +1463,9 @@ AX88760：
 
 **jme** 设备驱动为以下以太网控制器提供支持：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
 - JMicron JMC251 PCI Express 千兆以太网及读卡主机控制器
-- JMicron JMC260 PCI Express Fast Ethernet controller
+- JMicron JMC260 PCI Express 快速以太网控制器
 - JMicron JMC261 PCI Express 千兆以太网及读卡主机控制器
 
 **kue** 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
@@ -1744,8 +1744,8 @@ AX88760：
 
 以下设备受 **smsc** 驱动支持：
 
-- LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
-- LAN89530, LAN9530 and LAN9730 based Ethernet adapters
+- 基于 LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+- 基于 LAN89530、LAN9530 和 LAN9730 的以太网适配器
 - LAN951x Ethernet adapters with integrated USB hub
 
 **ste** 驱动支持基于 Sundance Technologies ST201 的快速以太网适配器和嵌入式控制器，包括：
@@ -1861,7 +1861,7 @@ AX88760：
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡均内置专有调制解调器。**xl** 驱动以及任何其他 FreeBSD 驱动都不支持该调制解调器。
@@ -2680,7 +2680,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
   - UP Series PCI Dual RS232
 - Comtrol RocketPort 550 PCI 16/8/4 port
 - Decision Computer PCCOM PCI 8/4/2 port
-- Digi Neo PCIe 4 and 8 Port (with and without RJ45)
+- Digi Neo PCIe 4 端口与 8 端口（带 RJ45 与不带 RJ45）
 - Digi Neo PCI 4 and 8 Port
 - Dolphin Peripherals PCI 4035/4014
 - Exar：
@@ -2737,9 +2737,9 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - NetMos NM9835 2/1 port UART + 1284 Printer PCI
 - NetMos NM9845 4/6 port UART + 1284 Printer PCI
 - NetMos NM9865 4/3/2 port UART + 1/2 port 1284 Printer PCI
-- Oxford Semiconductor based boards：
+- 基于 Oxford Semiconductor 的板卡：
 
-  - OX16PCI952 UART (with and without Parallel port)
+  - OX16PCI952 UART（带并行端口与不带并行端口）
   - OX16PCI954 UART
   - OX9160/OX16PCI954 UARTs
   - OX16PCI958 UART
@@ -2752,10 +2752,10 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
   - ESC-100/100D/100M PCI
   - QSC-300/200/100 PCI
   - QSCLP-100 PCI
-- SIIG Cyber Series of UART and parallel port boards：
+- SIIG Cyber 系列 UART 与并行端口板卡：
 
   - Cyber 2S and 2SP1 PCI 16550
-  - Cyber 4 and 4S PCI 16C650 (10x family and 20x family)
+  - Cyber 4 与 4S PCI 16C650（10x 系列与 20x 系列）
   - Cyber I/O PCI (10x family and 20x family)
   - Cyber Parallel Dual PCI (10x family and 20x family)
   - Cyber Serial Dual PCI (10x family and 20x family)
@@ -2882,7 +2882,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Sony QN3 Phone Cable
 - Sony Ericsson Datapilot
 - Sony Ericsson DCU-10 and DCU-11 (Susteen) USB Cables
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Speed Dragon USB-Serial Cable
 - Syntech CPT-8001C Barcode Scanner
 - TDK UHA6400 and UPA9664 USB-PHS Adapters
@@ -2896,7 +2896,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 以下设备应可与 **uslcom** 驱动配合工作：
 
-- AC-Services CAN, CIS-IBUS, IBUS and OBD interfaces
+- AC-Services CAN、CIS-IBUS、IBUS 与 OBD 接口
 - Aerocomm Radio
 - AKTACOM ACE-1001 cable
 - AMBER Wireless AMB2560
@@ -2962,7 +2962,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - VStabi Controller
 - WAGO 750-923 USB Service Cable
 - WaveSense Jazz Blood Glucose Meter
-- WIENER Plein & Baus CML Data Logger, RCM Remote, and PL512 and MPOD PSUs
+- WIENER Plein & Baus CML 数据记录器、RCM Remote，以及 PL512 与 MPOD 电源
 - WMR RIGblaster Plug&Play and RIGtalk RT1
 - Zephyr Bioharness
 
@@ -3082,7 +3082,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 **snd_hdspe** 驱动支持以下音频设备：
 
-- RME HDSPe AIO (optional AO4S-192 and AI4S-192 extension boards)
+- RME HDSPe AIO（可选 AO4S-192 与 AI4S-192 扩展板）
 - RME HDSPe RayDAT
 
 默认情况下，每个 **pcm(4)** 设备对应声卡上的一个物理端口。对于 ADAT 端口，支持 8 声道、4 声道和 2 声道格式。ADAT 的有效声道数为：单速（32kHz-48kHz）下 8 声道，双速（64kHz-96kHz）下 4 声道，四倍速（128kHz-192kHz）下 2 声道。取决于所选的采样率和声道格式，并非所有 pcm 声道都能映射到 ADAT 声道，反之亦然。

@@ -42,13 +42,13 @@ NFS 经过大幅改进，修复了错误并进行了性能调优。
 
 新增了对超过 32 个信号的支持。
 
-现在支持符合 POSIX 1003.1 的 `SA_SIGINFO` 信号处理程序。`SIGFPE` 信号处理程序（包括 `SA_SIGINFO` 和传统 BSD 处理程序）现在会获得有意义的错误代码，用于描述错误类型。参见 [sigaction(2)](https://man.freebsd.org/cgi/man.cgi?query=sigaction&sektion=2&format=html)。
+现在支持符合 POSIX 1003.1 的 `SA_SIGINFO` 信号处理程序。`SIGFPE` 信号处理程序（包括 `SA_SIGINFO` 和传统 BSD 处理程序）现在会获得有意义的错误代码，用于描述错误类型。参见 **sigaction(2)**。
 
-IA32 硬件调试寄存器现已受支持。参见 [ptrace(2)](https://man.freebsd.org/cgi/man.cgi?query=ptrace&sektion=2&format=html) 和 [procfs(5)](https://man.freebsd.org/cgi/man.cgi?query=procfs&sektion=5&format=html)。
+IA32 硬件调试寄存器现已受支持。参见 **ptrace(2)** 和 **procfs(5)**。
 
-新增了能感知 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 的 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 变量，用于 Linux 模式。
+新增了能感知 **jail(8)** 的 **sysctl(8)** 变量，用于 Linux 模式。
 
-VM 系统进行了大量错误修复和性能改进，特别是 `mmap()` 及相关函数。新增了 `MAP_NOSYNC` 选项，以更好地支持将共享文件用作 IPC 机制。VM 系统的交换器已完全重写，性能大幅提升，尤其是在通过 NFS 交换时。
+VM 系统进行了大量错误修复和性能改进，特别是 `mmap()` 及相关函数。新增了 `MAP_NOSYNC` 选项，以更好地支持将共享文件用作 IPC 机制。VM 系统的换页进程已完全重写，性能大幅提升，尤其是在通过 NFS 换页时。
 
 新增了 SVR4 二进制模拟器。
 
@@ -88,7 +88,7 @@ IPv6 IPFW 已从 KAME 项目导入。
 
 桥接功能有多项修复，现在支持接口群集，并在每个群集内独立进行桥接。[已合并]
 
-新增了顶层 [syslog(3)](https://man.freebsd.org/cgi/man.cgi?query=syslog&sektion=3&format=html) 分类“security”，IPFW 现在使用 [syslog(3)](https://man.freebsd.org/cgi/man.cgi?query=syslog&sektion=3&format=html) 将所有消息记录到 **/var/log/security**。
+新增了顶层 **syslog(3)** 分类“security”，IPFW 现在使用 **syslog(3)** 将所有消息记录到 **/var/log/security**。
 
 新增了对基于 Silicon Integrated Systems SiS 900 和 SiS 7016 以太网控制器的 PCI 快速以太网适配器的驱动支持。[已合并]
 
@@ -116,13 +116,13 @@ IPfilter 3.3.8 版已集成。
 
 IPv6 支持已从 KAME 项目导入。这包括内核 IPv6 协议栈（**sys/netinet6**）、TCP IPv6 支持、可配置的 IPv6 和 IPv4 隧道（承载于 IPv6 或 IPv4 之上），以及 IPv6 TCP 到 IPv4 TCP 的转换网关支持。libc 中新增了与协议无关的名称解析函数（`getaddrinfo`、`getnameinfo` 等）。
 
-新进程的浮点异常（除零、下溢/溢出、无效范围等）现在默认禁用。使用 [fpsetmask(3)](https://man.freebsd.org/cgi/man.cgi?query=fpsetmask&sektion=3&format=html) 重新启用你需要的异常。请注意，整数除零不受 FPU 覆盖，在此更改后仍会触发陷阱。另请注意，当浮点变量过大时将 float/double 转换为整数，现在也不会触发陷阱（无法将其与我们希望屏蔽的其他操作区分开）。
+新进程的浮点异常（除零、下溢/溢出、无效范围等）现在默认禁用。使用 **fpsetmask(3)** 重新启用你需要的异常。请注意，整数除零不受 FPU 覆盖，在此更改后仍会触发陷阱。另请注意，当浮点变量过大时将 float/double 转换为整数，现在也不会触发陷阱（无法将其与我们希望屏蔽的其他操作区分开）。
 
 ### 1.2. 安全修复
 
 在 FreeBSD 4.0 的开发过程中，应用了大量安全增强和修复。其中大多数也已回溯移植到 3.X-STABLE 系列。
 
-新增了 [jail(2)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=2&format=html) 系统调用和管理命令（[jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html)），为创建安全的进程执行环境提供了更大的灵活性。
+新增了 **jail(2)** 系统调用和管理命令（**jail(8)**），为创建安全的进程执行环境提供了更大的灵活性。
 
 OpenSSL v0.9.4（通用加密与 SSL2/3/TLSv1 工具包）已集成到基本系统中。将来它将为 FreeBSD 工具开箱即用地提供强加密。
 
@@ -168,20 +168,20 @@ FreeBSD 的线程库 `libc_r` 增加了许多功能和性能改进，使其几�
 
 以下应用程序已更新以支持 IPv6：
 
-- usr.bin/netstat
-- usr.bin/fstat
-- usr.bin/sockstat
-- usr.sbin/tcpdchk
-- usr.sbin/tcpdump
-- usr.sbin/trpt
-- libexec/ftpd
-- libexec/rlogind
-- libexec/rshd
-- libexec/telnetd
+- **usr.bin/netstat**
+- **usr.bin/fstat**
+- **usr.bin/sockstat**
+- **usr.sbin/tcpdchk**
+- **usr.sbin/tcpdump**
+- **usr.sbin/trpt**
+- **libexec/ftpd**
+- **libexec/rlogind**
+- **libexec/rshd**
+- **libexec/telnetd**
 
 许多 Port 已更新以支持 IPv6。请参阅 `ipv6` 虚拟 Ports 类别获取列表。
 
-Sysinstall 为 PC 卡安装介质启用了 PC 卡控制器和 [pccardd(8)](https://man.freebsd.org/cgi/man.cgi?query=pccardd&sektion=8&format=html)。
+Sysinstall 为 PC 卡安装介质启用了 PC 卡控制器和 **pccardd(8)**。
 
 ## 2. 支持的配置
 
@@ -210,7 +210,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 
 - BusLogic MultiMaster 控制器：
 
-> **注意**：BusLogic/Mylex“Flashpoint”适配器尚不受支持。
+> **注意**：BusLogic/Mylex“Flashpoint”适配器尚未支持。
 
 - BusLogic MultiMaster“W”系列主机适配器：
   - BT-948、BT-958、BT-958D
@@ -221,11 +221,11 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 - BusLogic MultiMaster“A”系列主机适配器：
   - BT-742A、BT-542B
 
-- 真正的 BusLogic MultiMaster 克隆的 AMI FastDisk 控制器也受支持。
+- 作为 BusLogic MultiMaster 真正克隆产品的 AMI FastDisk 控制器也受支持。
 
 - Buslogic/Bustek BT-640 以及 Storage Dimensions SDC3211B 和 SDC3211F Microchannel（MCA）总线适配器也受支持。
 
-- 支持 DPT SmartCACHE Plus、SmartCACHE III、SmartRAID III、SmartCACHE IV 和 SmartRAID IV SCSI/RAID 控制器。DPT SmartRAID/CACHE V 尚不受支持。
+- 支持 DPT SmartCACHE Plus、SmartCACHE III、SmartRAID III、SmartCACHE IV 和 SmartRAID IV SCSI/RAID 控制器。DPT SmartRAID/CACHE V 尚未支持。
 
 - SymBios（原 NCR）53C810、53C810a、53C815、53C820、53C825a、53C860、53C875、53C875j、53C885、53C895 和 53C896 PCI SCSI 控制器：
   - ASUS SC-200
@@ -250,7 +250,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 - `(scd)` Sony 专有接口（所有型号）
 - `(acd)` ATAPI IDE 接口
 
-以下驱动在旧 SCSI 子系统下受支持，但在新的 CAM SCSI 子系统下尚不受支持：
+以下驱动在旧 SCSI 子系统下受支持，但在新的 CAM SCSI 子系统下尚未支持：
 
 - NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器。
 - UltraStor 14F、24F 和 34F SCSI 控制器。
@@ -260,7 +260,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
 
 > **注意**：目前正在将 UltraStor 驱动移植到新的 CAM SCSI 框架，但尚无法估计何时或是否能完成。
 
-不受维护的驱动，它们可能适用于你的硬件，也可能不适用：
+以下驱动无人维护，可能适用于你的硬件，也可能不适用：
 
 - `(mcd)` Mitsumi 专有 CD-ROM 接口（所有型号）
 
@@ -578,13 +578,13 @@ Concord CA 94520
 
 <freebsd-bugs@FreeBSD.org>
 
-请注意，send-pr 本身是一个 shell 脚本，应该很容易移植，甚至到完全不同的系统。我们更希望你使用这个接口，因为它便于跟踪问题报告。不过，在提交之前，请尽量确认问题是否已经被修复。
+请注意，send-pr 本身是一个 shell 脚本，很容易移植到其他系统，哪怕是完全不同的系统。我们更希望你使用这个接口，因为它便于跟踪问题报告。不过，在提交之前，请尽量确认该问题是否已经在此后被修复。
 
 否则，如有任何疑问或技术支持问题，请发送邮件至：
 
 <freebsd-questions@FreeBSD.org>
 
-此外，作为一个志愿者项目，我们总是乐于见到愿意伸出援手的人——我们想要的改进已经远远超出我们自己的处理能力！如需就技术问题联系我们，或提供帮助，请发送邮件至：
+此外，作为志愿者项目，我们总是乐于见到愿意伸出援手的人——我们期望的改进早已远远超出我们独自能处理的范围！如需就技术问题联系我们，或提供帮助，请发送邮件至：
 
 <freebsd-hackers@FreeBSD.org>
 
@@ -615,3 +615,5 @@ FreeBSD 凝聚了来自世界各地的数十人乃至数百人的累积工作，
 我们真诚希望你喜爱这个 FreeBSD 发行版！
 
 **FreeBSD 项目**
+
+[发行版首页](https://www.freebsd.org/releases/)

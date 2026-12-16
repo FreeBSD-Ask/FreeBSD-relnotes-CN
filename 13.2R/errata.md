@@ -6,6 +6,15 @@
 
 FreeBSD 13.2-RELEASE 的勘误文档将维护至 FreeBSD 13.3-RELEASE 发布。
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/13.2R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/13.2R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/13.2R/errata.html#errata)
+- [未解决问题](https://www.freebsd.org/releases/13.2R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/13.2R/errata.html#late-news)
+- [公告中的勘误](https://www.freebsd.org/releases/13.2R/errata.html#erratas-announcement)
+
 ## 引言
 
 本勘误文档包含关于 FreeBSD 13.2-RELEASE 的“最新消息”。在安装本版本之前，务必查阅本文档，以了解发行后的新发现，或可能已经发现并修复的问题。
@@ -33,9 +42,9 @@ FreeBSD 13-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | [FreeBSD-SA-23:15.stdio](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-23:15.stdio.asc) | 2023 年 11 月 8 日 | libc stdio 缓冲区溢出 |
 | [FreeBSD-SA-23:16.cap_net](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-23:16.cap_net.asc) | 2023 年 11 月 8 日 | libcap_net 限制列表操作错误 |
 | [FreeBSD-SA-23:17.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-23:17.pf.asc) | 2023 年 12 月 5 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中的 TCP 欺骗漏洞 |
-| [FreeBSD-SA-23:18.nfsclient](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-23:18.nfsclient.asc) | 2023 年 12 月 12 日 | NFS 客户端数据损坏和内核内存泄漏 |
+| [FreeBSD-SA-23:18.nfsclient](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-23:18.nfsclient.asc) | 2023 年 12 月 12 日 | NFS 客户端数据损坏和内核内存泄露 |
 | [FreeBSD-SA-23:19.openssh](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-23:19.openssh.asc) | 2023 年 12 月 19 日 | SSH 协议中的前缀截断攻击 |
-| [FreeBSD-SA-24:01.bhyveload](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-24:01.bhyveload.asc) | 2024 年 2 月 14 日 | [bhyveload(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyveload&sektion=8&format=html) 宿主文件访问 |
+| [FreeBSD-SA-24:01.bhyveload](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-24:01.bhyveload.asc) | 2024 年 2 月 14 日 | [bhyveload(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyveload&sektion=8&format=html) 主机文件访问 |
 | [FreeBSD-SA-24:02.tty](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-24:02.tty.asc) | 2024 年 2 月 14 日 | [jail(2)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=2&format=html) 信息泄露 |
 | [FreeBSD-SA-24:03.unbound](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-24:03.unbound.asc) | 2024 年 3 月 28 日 | unbound 中的多个漏洞 |
 | [FreeBSD-SA-24:04.openssh](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-24:04.openssh.asc) | 2024 年 7 月 1 日 | OpenSSH 预认证远程代码执行 |
@@ -46,7 +55,7 @@ FreeBSD 13-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | :--- | :--- | :--- |
 | [FreeBSD-EN-23:06.loader](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:06.loader.asc) | 2023 年 6 月 21 日 | x86 内核控制台配置 |
 | [FreeBSD-EN-23:07.mpr](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:07.mpr.asc) | 2023 年 6 月 21 日 | [mpr(4)](https://man.freebsd.org/cgi/man.cgi?query=mpr&sektion=4&format=html) 可能无法初始化设备 |
-| [FreeBSD-EN-23:08.vnet](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:08.vnet.asc) | 2023 年 8 月 1 日 | VNET 和 DPCPU 模块在 arm64 上导致内核恐慌 |
+| [FreeBSD-EN-23:08.vnet](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:08.vnet.asc) | 2023 年 8 月 1 日 | VNET 和 DPCPU 模块在 arm64 上导致内核 panic |
 | [FreeBSD-EN-23:09.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:09.freebsd-update.asc) | 2023 年 9 月 6 日 | freebsd-update 在升级时错误合并文件 |
 | [FreeBSD-EN-23:10.pci](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:10.pci.asc) | 2023 年 9 月 6 日 | PCI-e 热插拔在某些设备上失效 |
 | [FreeBSD-EN-23:11.caroot](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:11.caroot.asc) | 2023 年 9 月 6 日 | 根证书包更新 |
@@ -56,8 +65,8 @@ FreeBSD 13-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | [FreeBSD-EN-23:16.openzfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-23:16.openzfs.asc) | 2023 年 12 月 1 日 | OpenZFS 数据损坏 |
 | [FreeBSD-EN-24:01.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-24:01.tzdata.asc) | 2024 年 2 月 14 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-24:02.libutil](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-24:02.libutil.asc) | 2024 年 2 月 14 日 | 登录类资源限制和 CPU 掩码绕过 |
-| [FreeBSD-EN-24:03.kqueue](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-24:03.kqueue.asc) | 2024 年 2 月 14 日 | 使用 [rfork(2)](https://man.freebsd.org/cgi/man.cgi?query=rfork&sektion=2&format=html) 退出时 [kqueue_close(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue_close&sektion=2&format=html) 页面错误 |
-| [FreeBSD-EN-24:05.tty](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-24:05.tty.asc) | 2024 年 3 月 28 日 | TTY 内核恐慌 |
+| [FreeBSD-EN-24:03.kqueue](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-24:03.kqueue.asc) | 2024 年 2 月 14 日 | 使用 [rfork(2)](https://man.freebsd.org/cgi/man.cgi?query=rfork&sektion=2&format=html) 退出时 [kqueue_close(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue_close&sektion=2&format=html) 发生缺页错误 |
+| [FreeBSD-EN-24:05.tty](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-24:05.tty.asc) | 2024 年 3 月 28 日 | TTY 内核 panic |
 | [FreeBSD-EN-24:06.wireguard](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-24:06.wireguard.asc) | 2024 年 3 月 28 日 | WireGuard [if_wg(4)](https://man.freebsd.org/cgi/man.cgi?query=if_wg&sektion=4&format=html) 中屏障不足 |
 
 ## 未解决问题

@@ -23,6 +23,6 @@
 | [devfs(5)](https://man.freebsd.org/cgi/man.cgi?query=devfs&sektion=5&format=html) 修复 | 需要测试 | Konstantin Belousov | [devfs(5)](https://man.freebsd.org/cgi/man.cgi?query=devfs&sektion=5&format=html) 中的若干死锁和锁定错误已修复。 |
 | [tty(4)](https://man.freebsd.org/cgi/man.cgi?query=tty&sektion=4&format=html) 修复 | 需要测试 | Martin Blapp | 针对 [tty(4)](https://man.freebsd.org/cgi/man.cgi?query=tty&sektion=4&format=html) 层中已知问题的若干变通方案已提交。 |
 
-## 压力测试恐慌
+## 压力测试引发的内核 panic
 
-系统持续接受 Peter Holm 的 [内核压力测试套件](http://www.holm.cc/stress/) 的测试。以下问题最近由该测试套件发现。
+系统一直在接受 Peter Holm 的[内核压力测试套件](http://www.holm.cc/stress/)的测试。以下问题最近由该测试套件发现。

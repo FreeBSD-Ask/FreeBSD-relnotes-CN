@@ -246,6 +246,10 @@ ftp://216.66.64.162/pub/FreeBSD/releases/alpha/4.2-RELEASE
 你可以使用三种 FTP 安装模式：
 
 - FTP：此方法使用标准的“主动”传输模式，即由服务器向客户端发起连接。它无法穿过大多数防火墙，但通常对不支持被动模式的旧 FTP 服务器效果最好。如果你的连接在被动模式下挂起，请尝试这一种。
+- FTP Passive（被动）：此选项设置 FTP 的“被动”模式，避免服务器向客户端发起连接。对于需要穿过不允许在随机端口上建立入站连接的防火墙的用户，这个选项最合适。
+- 通过 HTTP 代理的 FTP：此选项让 FreeBSD 使用 HTTP 连接到代理，以完成所有 FTP 操作。代理会转换请求并将其发送给 FTP 服务器。这样用户可以穿过完全不允许 FTP、但提供 HTTP 代理的防火墙。除 FTP 服务器外，你还必须指定代理的主机名。
+
+  在少数情况下，如果你的 FTP 代理不经过 HTTP，可以指定类似这样的 URL：
 
   ```sh
   ftp://foo.bar.com:port/pub/FreeBSD
@@ -435,6 +439,6 @@ FreeBSD 在引导软盘的主菜单中提供了“Fixit”选项。要使用它�
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -34,7 +34,7 @@ FreeBSD 项目将 FreeBSD 11.4-RELEASE 献给 Bruce Evans 以表纪念。
 
 ## 获取途径
 
-FreeBSD 11.4-RELEASE 现已支持 amd64、i386、powerpc、powerpc64、sparc64、armv6 和 aarch64 架构。
+FreeBSD 11.4-RELEASE 现已在 amd64、i386、powerpc、powerpc64、sparc64、armv6 和 aarch64 架构上提供。
 
 FreeBSD 11.4-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架构还支持从 USB 闪存盘安装。所需文件可按以下说明下载。
 
@@ -52,7 +52,7 @@ FreeBSD 11.4-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 **dvd1**
 
-包含安装 FreeBSD 基本系统、文档、调试发行版和少量预构建软件包（旨在启动图形工作站）所需的全部内容。还支持启动到基于“livefs”的救援模式。若你能刻录并使用 DVD 介质，这应是你所需的全部。
+包含安装 FreeBSD 基本系统、文档、调试发行集和少量预构建软件包（旨在让图形工作站启动并运行）所需的全部内容。还支持启动到基于“livefs”的救援模式。若你能刻录并使用 DVD 介质，这应是你所需的全部。
 
 **disc1**
 

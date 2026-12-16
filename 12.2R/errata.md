@@ -2,7 +2,7 @@
 
 ## 摘要
 
-本文列出 FreeBSD 12.2-RELEASE 的勘误条目，包含发行后或发行周期后期才发现、无法纳入发行文档的重要信息。这些信息包括安全公告，以及可能影响软件或文档运行与可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
+本文列出 FreeBSD 12.2-RELEASE 的勘误条目，包含发行后或发行周期后期才发现、无法纳入发行文档的重要信息。这些信息包括安全公告，以及与软件或文档相关、可能影响其运行或可用性的消息。安装此版本 FreeBSD 前，应始终查阅本文档的最新版本。
 
 FreeBSD 12.2-RELEASE 的勘误文档将维护至 FreeBSD 12.3-RELEASE 发布为止。
 
@@ -32,14 +32,14 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-SA-20:32.rtsold](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:32.rtsold.asc) | 2020 年 12 月 1 日 | 多个漏洞 |
 | [FreeBSD-SA-20:33.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:33.openssl.asc) | 2020 年 12 月 8 日 | 空指针解引用 |
 | [FreeBSD-SA-21:01.fsdisclosure](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:01.fsdisclosure.asc) | 2021 年 1 月 29 日 | 内核栈泄露 |
-| [FreeBSD-SA-21:02.xenoom](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:02.xenoom.asc) | 2021 年 1 月 29 日 | 内核崩溃 |
+| [FreeBSD-SA-21:02.xenoom](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:02.xenoom.asc) | 2021 年 1 月 29 日 | 内核 panic |
 | [FreeBSD-SA-21:03.pam_login_access](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:03.pam_login_access.asc) | 2021 年 2 月 24 日 | 权限提升 |
 | [FreeBSD-SA-21:04.jail_remove](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:04.jail_remove.asc) | 2021 年 2 月 24 日 | 权限提升 |
 | [FreeBSD-SA-21:05.jail_chdir](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:05.jail_chdir.asc) | 2021 年 2 月 24 日 | 权限提升 |
 | [FreeBSD-SA-21:06.xen](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:06.xen.asc) | 2021 年 2 月 24 日 | 资源泄漏 |
 | [FreeBSD-SA-21:07.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-21:07.openssl.asc) | 2021 年 3 月 25 日 | 多个漏洞 |
-| [FreeBSD-SA-21:08.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:08.vm.asc) | 2021 年 4 月 6 日 | 内核内存泄漏 |
-| [FreeBSD-SA-21:09.accept_filter](https://www.freebsd.org/security/advisories/FreeBSD-SA-21:09.accept_filter.asc) | 2021 年 4 月 6 日 | 权限提升或内存泄漏 |
+| [FreeBSD-SA-21:08.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:08.vm.asc) | 2021 年 4 月 6 日 | 内核内存泄露 |
+| [FreeBSD-SA-21:09.accept_filter](https://www.freebsd.org/security/advisories/FreeBSD-SA-21:09.accept_filter.asc) | 2021 年 4 月 6 日 | 权限提升或内存泄露 |
 | [FreeBSD-SA-21:10.jail_mount](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:10.jail_mount.asc) | 2021 年 4 月 6 日 | 权限提升 |
 | [FreeBSD-SA-21:11.smap](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:11.smap.asc) | 2021 年 5 月 26 日 | 缓解措施绕过 |
 | [FreeBSD-SA-21:12.libradius](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-21:12.libradius.asc) | 2021 年 5 月 26 日 | 拒绝服务 |
@@ -61,7 +61,7 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-EN-20:21.ipfw](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:21.ipfw.asc) | 2020 年 12 月 1 日 | 未初始化的变量 |
 | [FreeBSD-EN-20:22.callout](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:22.callout.asc) | 2020 年 12 月 1 日 | callout CPU 迁移中的竞争条件 |
 | [FreeBSD-EN-21:01.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:01.tzdata.asc) | 2021 年 1 月 29 日 | 时区数据库信息更新 |
-| [FreeBSD-EN-21:03.vnet](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:03.vnet.asc) | 2021 年 1 月 29 日 | 同时销毁 VNET 和 epair 时发生内核崩溃 |
+| [FreeBSD-EN-21:03.vnet](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:03.vnet.asc) | 2021 年 1 月 29 日 | 同时销毁 VNET 和 epair 时发生内核 panic |
 | [FreeBSD-EN-21:04.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:04.zfs.asc) | 2021 年 1 月 29 日 | zfs recv 无法传播快照删除 |
 | [FreeBSD-EN-21:06.microcode](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:06.microcode.asc) | 2021 年 2 月 24 日 | 启动时加载微码导致启动挂起 |
 | [FreeBSD-EN-21:07.caroot](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:07.caroot.asc) | 2021 年 2 月 24 日 | 根证书捆绑包更新 |
@@ -78,7 +78,7 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-EN-21:24.libcrypto](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:24.libcrypto.asc) | 2021 年 8 月 24 日 | OpenSSL 1.1.1e API 函数未导出 |
 | [FreeBSD-EN-21:25.bhyve](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:25.bhyve.asc) | 2021 年 8 月 24 日 | 修复大 I/O 的 NVMe iovec 构造 |
 | [FreeBSD-EN-21:27.caroot](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:27.caroot.asc) | 2021 年 11 月 4 日 | 根证书捆绑包更新 |
-| [FreeBSD-EN-21:28.vmci](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:28.vmci.asc) | 2021 年 11 月 4 日 | 修复 vmci 驱动初始化时的内核崩溃 |
+| [FreeBSD-EN-21:28.vmci](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:28.vmci.asc) | 2021 年 11 月 4 日 | 修复 vmci 驱动初始化时的内核 panic |
 | [FreeBSD-EN-21:29.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:29.tzdata.asc) | 2021 年 11 月 4 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-22:02.xsave](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:02.xsave.asc) | 2022 年 1 月 11 日 | XSAVE 状态大小不正确 |
 | [FreeBSD-EN-22:03.hyperv](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:03.hyperv.asc) | 2022 年 1 月 11 日 | 与某些 Hyper-V 版本的 vPCI 兼容性改进 |

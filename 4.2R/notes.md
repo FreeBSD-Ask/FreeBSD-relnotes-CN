@@ -63,17 +63,17 @@ i386 引导加载器现在支持“nullconsole”控制台类型，适用于既�
 
 将 `PQ_*CACHE` 选项替换为单一的 `PQ_CACHESIZE` 选项，以千字节为单位设置缓存大小。为向后兼容，旧选项仍受支持。
 
-用于配置 SMP 内核的 `NCPU`、`NAPIC`、`NBUS` 和 `NINTR` 内核配置选项已被移除。`NCPU` 现在最大设为 16，上述其他选项现在则是动态的。
+移除了用于配置 SMP 内核的 `NCPU`、`NAPIC`、`NBUS` 和 `NINTR` 内核配置选项。`NCPU` 现在最大设为 16，上述其他选项现在则是动态的。
 
-[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动已更新。
+[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动更新完成。
 
-[amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动已更新，支持新的 AMI MegaRAID 型号。
+[amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动更新完成，支持新的 AMI MegaRAID 型号。
 
 新增了用于 National Semiconductor DP8393X（SONIC）以太网控制器的 [snc(4)](https://man.freebsd.org/cgi/man.cgi?query=snc&sektion=4&format=html) 驱动。目前该驱动仅用于 PC-98 架构。
 
 新增了用于 Intel 82801AA（ICH）SMBus 控制器及兼容设备的 [ich(4)](https://man.freebsd.org/cgi/man.cgi?query=ich&sektion=4&format=html) 驱动。
 
-[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动已更新到 2.15。新增了新的调谐器类型，并改进了 KLD 模块和内存分配。[4.1.1] 该驱动随后又更新到 2.17，修复了卸载和重新加载时 devfs 中的错误，并同步了一些 NetBSD 的更改。
+[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动更新到 2.15。新增了新的调谐器类型，并改进了 KLD 模块和内存分配。[4.1.1] 该驱动随后又更新到 2.17，修复了卸载和重新加载时 devfs 中的错误，并同步了一些 NetBSD 的更改。
 
 PC 卡接口控制器（pcic）的默认设置改为轮询模式（irq 0）。
 
@@ -81,7 +81,7 @@ PC 卡接口控制器（pcic）的默认设置改为轮询模式（irq 0）。
 
 新增了 [mly(4)](https://man.freebsd.org/cgi/man.cgi?query=mly&sektion=4&format=html) 驱动，用于固件 6.x 及更高版本的 Mylex PCI 转 SCSI AccelRAID 和 eXtremeRAID 控制器。
 
-用于 3ware 控制器的 [twe(4)](https://man.freebsd.org/cgi/man.cgi?query=twe&sektion=4&format=html) 驱动已更新，改进了队列、错误处理与报告，并为 3ware 提供的 `3dm` 监控工具提供了用户接口。
+用于 3ware 控制器的 [twe(4)](https://man.freebsd.org/cgi/man.cgi?query=twe&sektion=4&format=html) 驱动更新完成，改进了队列、错误处理与报告，并为 3ware 提供的 `3dm` 监控工具提供了用户接口。
 
 新增了 [uscanner(4)](https://man.freebsd.org/cgi/man.cgi?query=uscanner&sektion=4&format=html) 驱动，使用 SANE 提供基本的 USB 扫描仪支持。（支持的扫描仪请见 SANE 主页。）已知 HP ScanJet 4100C、5200C 和 6300C 可以工作。
 
@@ -97,11 +97,11 @@ PC 卡接口控制器（pcic）的默认设置改为轮询模式（irq 0）。
 
 TCP 现在在选择初始序列号时使用更强的随机性（见安全公告 FreeBSD-SA-00:52）。
 
-[finger(1)](https://man.freebsd.org/cgi/man.cgi?query=finger&sektion=1&format=html) 中一个可能让远程用户查看全局可读文件的错误已被修复（见安全公告 FreeBSD-SA-00:54）。
+修复了 [finger(1)](https://man.freebsd.org/cgi/man.cgi?query=finger&sektion=1&format=html) 中一个可能让远程用户查看全局可读文件的错误（见安全公告 FreeBSD-SA-00:54）。
 
 [rlogind(8)](https://man.freebsd.org/cgi/man.cgi?query=rlogind&sektion=8&format=html)、[rshd(8)](https://man.freebsd.org/cgi/man.cgi?query=rshd&sektion=8&format=html) 和 [fingerd(8)](https://man.freebsd.org/cgi/man.cgi?query=fingerd&sektion=8&format=html) 现在在 **/etc/inetd.conf** 中默认禁用。此更改仅影响新安装。
 
-[tcpdump(1)](https://man.freebsd.org/cgi/man.cgi?query=tcpdump&sektion=1&format=html) 中的若干缓冲区溢出问题已得到修正（见安全公告 FreeBSD-SA-00:61）。
+修正了 [tcpdump(1)](https://man.freebsd.org/cgi/man.cgi?query=tcpdump&sektion=1&format=html) 中的若干缓冲区溢出问题（见安全公告 FreeBSD-SA-00:61）。
 
 修正了 [top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中的一个安全漏洞（见安全公告 FreeBSD-SA-00:62）。
 
@@ -121,7 +121,7 @@ RSA Security 已放弃对 RSA 算法的所有专利权（在专利即将到期�
 
 已安装软件包的版本号有了新的（向后兼容的）语法，支持 Ports 集合 Makefile 中的 `PORTREVISION` 和 `PORTEPOCH` 变量。这些更改有助于跟踪 Ports 集合条目中的变化，如安全补丁或 FreeBSD 特有的更新，这些变化并未反映在原始第三方软件发行版中。[pkg_version(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_version&sektion=1&format=html) 现在可以比较这些新式版本号。[4.1.1]
 
-sendmail 已从 8.9.3 版升级到 8.11.1 版。重要变化包括：新的默认文件位置（见 **/usr/src/contrib/sendmail/cf/README**）；newaliases 仅限 root 和受信任用户使用；STARTTLS 加密；MSA 端口（587）默认开启。更多信息请参阅 **/usr/src/contrib/sendmail/RELEASE_NOTES**。
+sendmail 从 8.9.3 版升级到 8.11.1 版。重要变化包括：新的默认文件位置（见 **/usr/src/contrib/sendmail/cf/README**）；newaliases 仅限 root 和受信任用户使用；STARTTLS 加密；MSA 端口（587）默认开启。更多信息请参阅 **/usr/src/contrib/sendmail/RELEASE_NOTES**。
 
 [mail.local(8)](https://man.freebsd.org/cgi/man.cgi?query=mail.local&sektion=8&format=html) 不再以 set-user-id 二进制文件安装。如果你使用的是自 3.1.0 以来任意时刻 FreeBSD 附带的默认 sendmail.cf 中的 **/etc/mail/sendmail.cf**，就没有问题。如果你使用手工配置的 sendmail.cf 和 mail.local 进行投递，请检查 Mlocal 行上是否设置了 `F="S"` 标志。使用 `.mc` 文件且需要添加该标志的人，可以在其 `.mc` 文件中加入以下行并重新生成 sendmail.cf 文件：
 
@@ -129,25 +129,25 @@ sendmail 已从 8.9.3 版升级到 8.11.1 版。重要变化包括：新的默�
 MODIFY_MAILER_FLAGS(`LOCAL', `+S')dnl
 ```
 
-请注意，`FEATURE(`local_lmtp')` 已经这样做了。
+请注意，``FEATURE(`local_lmtp')`` 已经这样做了。
 
 默认的 **/etc/mail/sendmail.cf** 禁用了 SMTP EXPN 和 VRFY 命令。
 
-[vacation(1)](https://man.freebsd.org/cgi/man.cgi?query=vacation&sektion=1&format=html) 已更新为使用 sendmail 附带的版本。
+[vacation(1)](https://man.freebsd.org/cgi/man.cgi?query=vacation&sektion=1&format=html) 更新为使用 sendmail 附带的版本。
 
 [sendmail(8)](https://man.freebsd.org/cgi/man.cgi?query=sendmail&sektion=8&format=html) 的配置构建工具安装在 **/usr/share/sendmail/cf/** 中。
 
-OpenSSH 已升级到 2.2.0。[ssh-add(1)](https://man.freebsd.org/cgi/man.cgi?query=ssh-add&sektion=1&format=html) 和 [ssh-agent(1)](https://man.freebsd.org/cgi/man.cgi?query=ssh-agent&sektion=1&format=html) 现在可以处理 DSA 密钥。新增了可与 ssh.com 客户端等互操作的 sftp 服务器。[scp(1)](https://man.freebsd.org/cgi/man.cgi?query=scp&sektion=1&format=html) 现在可以处理大于 2GB 的文件。与其他 ssh2 客户端/服务器的互操作性已得到改进。sshd 中新增了一项功能，用于限制未认证 SSH 连接的最大数量。
+OpenSSH 升级到 2.2.0。[ssh-add(1)](https://man.freebsd.org/cgi/man.cgi?query=ssh-add&sektion=1&format=html) 和 [ssh-agent(1)](https://man.freebsd.org/cgi/man.cgi?query=ssh-agent&sektion=1&format=html) 现在可以处理 DSA 密钥。新增了可与 ssh.com 客户端等互操作的 sftp 服务器。[scp(1)](https://man.freebsd.org/cgi/man.cgi?query=scp&sektion=1&format=html) 现在可以处理大于 2GB 的文件。改进了与其他 ssh2 客户端/服务器的互操作性。sshd 中新增了一项功能，用于限制未认证 SSH 连接的最大数量。
 
 编译器链现在使用 FSF 提供的 C/C++ 运行时初始化代码。此更改带来了与各种 egcs 和 gcc Port 生成的代码以及 FSF 官方公开源代码更好的兼容性。
 
-[cvs(1)](https://man.freebsd.org/cgi/man.cgi?query=cvs&sektion=1&format=html) 已更新到 1.11。
+[cvs(1)](https://man.freebsd.org/cgi/man.cgi?query=cvs&sektion=1&format=html) 更新到 1.11。
 
 线程库获得了一些信号处理方面的更改、错误修复和性能增强（包括零系统调用线程切换）。[gdb(1)](https://man.freebsd.org/cgi/man.cgi?query=gdb&sektion=1&format=html) 的线程支持也已更新以配合这些更改。
 
 GDB 现在支持硬件观察点。[4.1.1]
 
-[routed(8)](https://man.freebsd.org/cgi/man.cgi?query=routed&sektion=8&format=html) 已更新到 2.22 版。[4.1.1]
+[routed(8)](https://man.freebsd.org/cgi/man.cgi?query=routed&sektion=8&format=html) 更新到 2.22 版。[4.1.1]
 
 新增了 [truncate(1)](https://man.freebsd.org/cgi/man.cgi?query=truncate&sektion=1&format=html) 工具，用于截断或扩展文件长度。[4.1.1]
 
@@ -159,9 +159,9 @@ GDB 现在支持硬件观察点。[4.1.1]
 
 [logger(1)](https://man.freebsd.org/cgi/man.cgi?query=logger&sektion=1&format=html) 现在可以直接将消息发送到远程 syslog。[4.1.1]
 
-OpenSSL 已升级到 0.9.5a，包含大量错误修复和改进。[4.1.1]
+OpenSSL 升级到 0.9.5a，包含大量错误修复和改进。[4.1.1]
 
-[finger(1)](https://man.freebsd.org/cgi/man.cgi?query=finger&sektion=1&format=html) 现在可以通过 `finger.conf(5)` 文件支持 finger 别名。[4.1.1]
+[finger(1)](https://man.freebsd.org/cgi/man.cgi?query=finger&sektion=1&format=html) 现在可以通过 **finger.conf(5)** 文件支持 finger 别名。[4.1.1]
 
 [xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动现在支持某些笔记本电脑上使用的 3Com 3C556 和 3C556B MiniPCI 适配器。[4.1.1]
 
@@ -171,7 +171,7 @@ OpenSSL 已升级到 0.9.5a，包含大量错误修复和改进。[4.1.1]
 
 [ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 命令可以设置接口的链路层地址。[4.1.1]
 
-[setproctitle(3)](https://man.freebsd.org/cgi/man.cgi?query=setproctitle&sektion=3&format=html) 已从 libutil 移到 libc。[4.1.1]
+[setproctitle(3)](https://man.freebsd.org/cgi/man.cgi?query=setproctitle&sektion=3&format=html) 从 libutil 移到 libc。[4.1.1]
 
 [sed(1)](https://man.freebsd.org/cgi/man.cgi?query=sed&sektion=1&format=html) 现在接受 `-E` 选项，以支持扩展正则表达式。[4.1.1]
 
@@ -181,11 +181,11 @@ OpenSSL 已升级到 0.9.5a，包含大量错误修复和改进。[4.1.1]
 
 用户空间 [ppp(8)](https://man.freebsd.org/cgi/man.cgi?query=ppp&sektion=8&format=html) 获得了许多更新和错误修复。
 
-Perl 的内部构建过程已改变，不再依赖（也不再安装）miniperl。从源代码升级的用户应删除 **/usr/bin/miniperl**。
+Perl 的内部构建过程有所改变，不再依赖（也不再安装）miniperl。从源代码升级的用户应删除 **/usr/bin/miniperl**。
 
-为提高性能和磁盘利用率，FreeBSD Ports 集合中的“Port 骨架”已重组。已安装的 Port 和软件包不应受到影响。
+为提高性能和磁盘利用率，FreeBSD Ports 集合中的“Port 骨架”进行了重组。已安装的 Port 和软件包不应受到影响。
 
-ncurses 已更新到 ncurses-5.1-20001009。
+ncurses 更新到 ncurses-5.1-20001009。
 
 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 新增了 `:C///`（正则表达式替换）、`:L`（小写）和 `:U`（大写）变量修饰符。加入这些是为了减少 FreeBSD 与 OpenBSD/NetBSD make 程序之间的差异。
 
@@ -657,7 +657,7 @@ FreeBSD 目前运行在各种基于 ISA、VLB、EISA、MCA 和 PCI 总线的 PC 
   - PLANEX GeoWave/GW-NS110
   - TDK LAK-CD011WL
 
-  注意：这些适配器的 ISA 版本实际上是 PCMCIA 卡与 ISA 转 PCMCIA 桥接卡的组合，因此两种设备都使用同一驱动。
+> **注意**：这些适配器的 ISA 版本实际上是 PCMCIA 卡与 ISA 转 PCMCIA 桥接卡的组合，因此两种设备都使用同一驱动。
 
 - Aironet 4500/4800 系列 802.11 无线适配器。PCMCIA、PCI 和 ISA 适配器均受支持。
 - Cisco Systems Aironet 340 系列（包括 340、341 和 342 型号）11Mbps 802.11 无线网卡
@@ -727,7 +727,7 @@ Concord CA 94520
 
 <freebsd-hackers@FreeBSD.org>
 
-请注意，这些邮件列表的流量可能**相当**大。如果你的邮件访问较慢或费用较高，且只关注 FreeBSD 的重要事件，你可能会更愿意改订阅：
+请注意，这些邮件列表的流量可能 **相当** 大。如果你的邮件访问较慢或费用较高，且只关注 FreeBSD 的重要事件，你可能会更愿意改订阅：
 
 <freebsd-announce@FreeBSD.org>
 
@@ -751,3 +751,5 @@ FreeBSD 凝聚了来自世界各地的数十人乃至数百人的累积工作，
 我们真诚希望你喜爱这个 FreeBSD 发行版！
 
 **FreeBSD 项目**
+
+[发行版首页](https://www.freebsd.org/releases/)

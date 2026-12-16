@@ -121,7 +121,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 首先，按[第 1.3 节](https://www.freebsd.org/releases/6.1R/installation-i386.html#FLOPPIES)所述制作引导软盘。
 
-其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/6.1R/installation-i386.html#LAYOUT)，特别注意“Distribution Format”一节，因为它说明了哪些文件需要放到软盘上，哪些可以放心跳过。
+其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/6.1R/installation-i386.html#LAYOUT)，特别注意“发行版格式”一节，因为它说明了哪些文件需要放到软盘上，哪些可以放心跳过。
 
 接下来，你至少需要足够多的 1.44MB 软盘来容纳 `bin`（二进制发行版）目录中的所有文件。如果你在 DOS 下准备这些软盘，则这些软盘*必须*使用 MS-DOS `FORMAT` 命令格式化。如果你使用 Windows，请使用 Windows 文件管理器的格式化命令。
 
@@ -518,7 +518,7 @@ FreeBSD 位于 BIOS 磁盘 1 上，类型为 `ad`，FreeBSD 磁盘编号为 2，
 
 你的卡可能位于与 **/boot/device.hints** 文件中指定的不同的 IRQ 上。ed 驱动默认不使用“软”配置（在 DOS 中使用 EZSETUP 输入的值），但如果你在接口的 hints 中指定 `-1`，它将使用软件配置。
 
-要么将卡上的跳线移到硬配置设置（必要时修改内核设置），要么通过设置提示“hint.ed.0.irq="-1"”将 IRQ 指定为 `-1`。这会告诉内核使用软配置。
+要么将卡上的跳线移到硬配置设置（必要时修改内核设置），要么通过设置提示 `hint.ed.0.irq="-1"` 将 IRQ 指定为 `-1`。这会告诉内核使用软配置。
 
 另一种可能是你的卡位于 IRQ 9，该中断与 IRQ 2 共享，经常是问题的根源（尤其是当你有一块使用 IRQ 2 的 VGA 卡时！）。如果可能，应避免使用 IRQ 2 或 9。
 

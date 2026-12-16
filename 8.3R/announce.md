@@ -4,9 +4,9 @@
 
 FreeBSD 发行工程团队很高兴地宣布 FreeBSD 8.3-RELEASE 现已可用。这是 8-STABLE 分支的第四个发行版本，改进了 FreeBSD 8.2 的功能并引入一些新特性。部分亮点：
 
-- [usb(4)](https://man.freebsd.org/cgi/man.cgi?query=usb&sektion=4&format=html) 现在支持 USB 数据包过滤
-- TCP/IP 网络栈现在支持 [mod_cc(9)](https://man.freebsd.org/cgi/man.cgi?query=mod_cc&sektion=9&format=html) 可插拔拥塞控制框架
-- 新增 [graid(8)](https://man.freebsd.org/cgi/man.cgi?query=graid&sektion=8&format=html) GEOM 类，支持各种基于 BIOS 的软件 RAID 控制器（替代 [ataraid(4)](https://man.freebsd.org/cgi/man.cgi?query=ataraid&sektion=4&format=html)）
+- **usb(4)** 现在支持 USB 数据包过滤器
+- TCP/IP 网络栈现在支持 **mod_cc(9)** 可插拔拥塞控制框架
+- 新增 **graid(8)** GEOM 类，支持各种基于 BIOS 的软件 RAID 控制器（替代 **ataraid(4)**）
 - ZFS 子系统更新至 SPA 版本 28
 - GNOME 版本 2.32.1，KDE 版本 4.7.4
 
@@ -27,7 +27,7 @@ FreeBSD 8.3 可以从可引导 ISO 镜像或通过网络安装。某些架构（
 
 发行版 ISO 镜像的 MD5 和 SHA256 校验和附于本消息底部。
 
-发行版中所提供镜像的用途如下：
+发行版中提供的各镜像用途如下：
 
 **dvd1**
 
@@ -47,9 +47,9 @@ FreeBSD 8.3 可以从可引导 ISO 镜像或通过网络安装。某些架构（
 
 **memstick**
 
-可写入 USB 闪存盘（闪存盘）并用于在能够从 USB 驱动器引导的机器上进行安装。它还支持引导进入基于“livefs”的救援模式。提供文档包，但不提供其他软件包。
+可写入 USB 记忆棒（闪存盘），用于在能够从 USB 驱动器引导的机器上进行安装。它还支持引导进入基于“livefs”的救援模式。提供文档包，但不提供其他软件包。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似以下命令应该可行：
+以下为使用 memstick 镜像的示例：假设 USB 驱动器在你的机器上显示为 **/dev/da0**，则类似以下命令应该可行：
 
 ```sh
 # dd if="FreeBSD"-8.3-RELEASE-amd64-memstick.img of=/dev/da0 bs="10240" conv="sync"
@@ -113,7 +113,7 @@ FreeBSD 安全团队目前计划支持 FreeBSD 8.3 至 2014 年 4 月 30 日。�
 8.3-RELEASE 的发行工程团队包括：
 
 | 姓名 | 职责 |
-| :--- | :--- |
+| :--: | :--: |
 | Ken Smith <kensmith@FreeBSD.org> | 发行工程，amd64、i386、sparc64 发行构建，镜像站点协调 |
 | Robert Watson <rwatson@FreeBSD.org> | 发行工程，安全 |
 | Konstantin Belousov <kib@FreeBSD.org> | 发行工程 |

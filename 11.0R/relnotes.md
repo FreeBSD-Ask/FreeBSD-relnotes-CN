@@ -6,42 +6,42 @@ FreeBSD 11.0-RELEASE 的发行说明汇总了 11.0-STABLE 开发线上 FreeBSD �
 
 ## 目录
 
-- [引言](https://www.freebsd.org/releases/11.0R/relnotes/#intro)
-- [重要说明](https://www.freebsd.org/releases/11.0R/relnotes/#important)
-  - [用户可见的变更](https://www.freebsd.org/releases/11.0R/relnotes/#important-notes)
-- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.0R/relnotes/#upgrade)
-- [用户空间](https://www.freebsd.org/releases/11.0R/relnotes/#userland)
-  - [用户空间配置变更](https://www.freebsd.org/releases/11.0R/relnotes/#userland-config)
-  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.0R/relnotes/#userland-programs)
-  - [第三方软件](https://www.freebsd.org/releases/11.0R/relnotes/#userland-contrib)
-  - [安装和配置工具](https://www.freebsd.org/releases/11.0R/relnotes/#userland-installer)
-  - [**/etc/rc.d** 脚本](https://www.freebsd.org/releases/11.0R/relnotes/#userland-rc)
-  - [**/etc/periodic** 脚本](https://www.freebsd.org/releases/11.0R/relnotes/#userland-periodic)
-  - [运行时库和 API](https://www.freebsd.org/releases/11.0R/relnotes/#userland-libraries)
-  - [ABI 兼容性](https://www.freebsd.org/releases/11.0R/relnotes/#userland-abi)
-- [内核](https://www.freebsd.org/releases/11.0R/relnotes/#kernel)
-  - [内核错误修复](https://www.freebsd.org/releases/11.0R/relnotes/#kernel-bugfix)
-  - [内核配置](https://www.freebsd.org/releases/11.0R/relnotes/#kernel-config)
-  - [系统调优与控制](https://www.freebsd.org/releases/11.0R/relnotes/#kernel-sysctl)
-- [设备与驱动](https://www.freebsd.org/releases/11.0R/relnotes/#drivers)
-  - [设备驱动程序](https://www.freebsd.org/releases/11.0R/relnotes/#drivers-device)
-  - [存储驱动程序](https://www.freebsd.org/releases/11.0R/relnotes/#drivers-storage)
-  - [网络驱动程序](https://www.freebsd.org/releases/11.0R/relnotes/#drivers-network)
-- [硬件支持](https://www.freebsd.org/releases/11.0R/relnotes/#hardware)
-  - [硬件支持](https://www.freebsd.org/releases/11.0R/relnotes/#hardware-support)
-  - [虚拟化支持](https://www.freebsd.org/releases/11.0R/relnotes/#hardware-virtualization)
-  - [ARM 支持](https://www.freebsd.org/releases/11.0R/relnotes/#hardware-arm)
-- [存储](https://www.freebsd.org/releases/11.0R/relnotes/#storage)
-  - [通用存储](https://www.freebsd.org/releases/11.0R/relnotes/#storage-general)
-  - [网络存储](https://www.freebsd.org/releases/11.0R/relnotes/#storage-net)
-  - [ZFS](https://www.freebsd.org/releases/11.0R/relnotes/#storage-zfs)
-  - [geom(4)](https://www.freebsd.org/releases/11.0R/relnotes/#storage-geom)
-- [引导加载程序变更](https://www.freebsd.org/releases/11.0R/relnotes/#boot)
-  - [引导加载程序变更](https://www.freebsd.org/releases/11.0R/relnotes/#boot-loader)
-- [网络](https://www.freebsd.org/releases/11.0R/relnotes/#network)
-  - [网络协议](https://www.freebsd.org/releases/11.0R/relnotes/#network-protocols)
-- [发布工程与集成](https://www.freebsd.org/releases/11.0R/relnotes/#releng)
-  - [集成变更](https://www.freebsd.org/releases/11.0R/relnotes/#releng-changes)
+- [引言](https://www.freebsd.org/releases/11.0R/relnotes.html#intro)
+- [重要说明](https://www.freebsd.org/releases/11.0R/relnotes.html#important)
+  - [用户可见的变更](https://www.freebsd.org/releases/11.0R/relnotes.html#important-notes)
+- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.0R/relnotes.html#upgrade)
+- [用户空间](https://www.freebsd.org/releases/11.0R/relnotes.html#userland)
+  - [用户空间配置变更](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-config)
+  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-programs)
+  - [第三方软件](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-contrib)
+  - [安装和配置工具](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-installer)
+  - [**/etc/rc.d** 脚本](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-rc)
+  - [**/etc/periodic** 脚本](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-periodic)
+  - [运行时库和 API](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-libraries)
+  - [ABI 兼容性](https://www.freebsd.org/releases/11.0R/relnotes.html#userland-abi)
+- [内核](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel)
+  - [内核错误修复](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel-bugfix)
+  - [内核配置](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel-config)
+  - [系统调优与控制](https://www.freebsd.org/releases/11.0R/relnotes.html#kernel-sysctl)
+- [设备与驱动](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers)
+  - [设备驱动程序](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers-device)
+  - [存储驱动程序](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers-storage)
+  - [网络驱动程序](https://www.freebsd.org/releases/11.0R/relnotes.html#drivers-network)
+- [硬件支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware)
+  - [硬件支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware-support)
+  - [虚拟化支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware-virtualization)
+  - [ARM 支持](https://www.freebsd.org/releases/11.0R/relnotes.html#hardware-arm)
+- [存储](https://www.freebsd.org/releases/11.0R/relnotes.html#storage)
+  - [通用存储](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-general)
+  - [网络存储](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-net)
+  - [ZFS](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-zfs)
+  - [geom(4)](https://www.freebsd.org/releases/11.0R/relnotes.html#storage-geom)
+- [引导加载程序变更](https://www.freebsd.org/releases/11.0R/relnotes.html#boot)
+  - [引导加载程序变更](https://www.freebsd.org/releases/11.0R/relnotes.html#boot-loader)
+- [网络](https://www.freebsd.org/releases/11.0R/relnotes.html#network)
+  - [网络协议](https://www.freebsd.org/releases/11.0R/relnotes.html#network-protocols)
+- [发布工程与集成](https://www.freebsd.org/releases/11.0R/relnotes.html#releng)
+  - [集成变更](https://www.freebsd.org/releases/11.0R/relnotes.html#releng-changes)
 
 ## 引言
 
@@ -61,13 +61,13 @@ FreeBSD 11.0-RELEASE 的发行说明汇总了 11.0-STABLE 开发线上 FreeBSD �
 
 ### 用户可见的变更
 
-自 `r303719` 起，默认禁用 OpenSSH 的 `DSA` 密钥生成。升级前更新 OpenSSH 密钥非常重要。此外，已移除对 `Protocol 1` 的支持。
+自 `r303719` 起，默认禁用 OpenSSH 的 `DSA` 密钥生成。升级前更新 OpenSSH 密钥非常重要。此外，移除了对 `Protocol 1` 的支持。
 
 ## 从旧版 FreeBSD 升级
 
 [amd64, i386] RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。二进制升级过程将更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有互联网连接。
 
-基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统）从旧版本开始即受支持，请使用 **/usr/src/UPDATING** 中的说明。
+支持从旧版本进行基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统），请遵循 **/usr/src/UPDATING** 中的说明。
 
 有关通过 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 升级的信息，请参阅安装页面中的“二进制升级”部分。
 
@@ -85,7 +85,7 @@ FreeBSD 11.0-RELEASE 的发行说明汇总了 11.0-STABLE 开发线上 FreeBSD �
 
 [mailwrapper(8)](https://man.freebsd.org/cgi/man.cgi?query=mailwrapper&sektion=8&format=html) 工具已更新为从 `LOCALBASE` 环境变量读取 [mailer.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=mailer.conf&sektion=5&format=html)，如果未设置该变量，则默认为 **/usr/local**。[(r270675)](http://svn.freebsd.org/viewvc/base?view=revision&revision=270675)
 
-已移除 `MK_ARM_EABI` [src.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=src.conf&sektion=5&format=html) 选项，它现在是 FreeBSD/arm 唯一支持的 ABI。[(r272350)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272350)
+移除了 `MK_ARM_EABI` [src.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=src.conf&sektion=5&format=html) 选项，它现在是 FreeBSD/arm 唯一支持的 ABI。[(r272350)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272350)
 
 ntp 套件已更新至版本 4.2.8p8。[(r301247)](http://svn.freebsd.org/viewvc/base?view=revision&revision=301247)
 
@@ -125,7 +125,7 @@ ntp 套件已更新至版本 4.2.8p8。[(r301247)](http://svn.freebsd.org/viewvc
 | `--formats` | [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 支持的磁盘镜像文件格式 |
 | `--schemes` | [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 支持的分区方案 |
 
-已新增 [dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 中对用户空间 [ctf(5)](https://man.freebsd.org/cgi/man.cgi?query=ctf&sektion=5&format=html) 的支持。此变更后，[dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 能够解析函数和 USDT 探针参数以及函数返回值的类型信息。[(r272488)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272488)
+[dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 新增了对用户空间 [ctf(5)](https://man.freebsd.org/cgi/man.cgi?query=ctf&sektion=5&format=html) 的支持。此变更后，[dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 能够解析函数和 USDT 探针参数以及函数返回值的类型信息。[(r272488)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272488)
 
 [elfdump(1)](https://man.freebsd.org/cgi/man.cgi?query=elfdump&sektion=1&format=html) 工具已更新，支持 [capsicum(4)](https://man.freebsd.org/cgi/man.cgi?query=capsicum&sektion=4&format=html) 提供的 capability 模式。[(r274960)](http://svn.freebsd.org/viewvc/base?view=revision&revision=274960)
 
@@ -272,13 +272,13 @@ ACPICA 已更新至版本 20160527。[(r300879)](http://svn.freebsd.org/viewvc/b
 
 [jemalloc(3)](https://man.freebsd.org/cgi/man.cgi?query=jemalloc&sektion=3&format=html) 库已更新至版本 4.2.1。[(r301718)](http://svn.freebsd.org/viewvc/base?view=revision&revision=301718)
 
-blacklistd-helper 脚本已添加对 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 包过滤器的支持。[(r301736)](http://svn.freebsd.org/viewvc/base?view=revision&revision=301736)（由 FreeBSD 基金会赞助）
+blacklistd-helper 脚本新增了对 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 包过滤器的支持。[(r301736)](http://svn.freebsd.org/viewvc/base?view=revision&revision=301736)（由 FreeBSD 基金会赞助）
 
-blacklistd-helper 脚本已添加对 [ipfilter(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfilter&sektion=4&format=html) 包过滤器的支持。[(r301843)](http://svn.freebsd.org/viewvc/base?view=revision&revision=301843)（由 FreeBSD 基金会赞助）
+blacklistd-helper 脚本新增了对 [ipfilter(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfilter&sektion=4&format=html) 包过滤器的支持。[(r301843)](http://svn.freebsd.org/viewvc/base?view=revision&revision=301843)（由 FreeBSD 基金会赞助）
 
 [file(1)](https://man.freebsd.org/cgi/man.cgi?query=file&sektion=1&format=html) 工具已更新至版本 5.28。[(r302221)](http://svn.freebsd.org/viewvc/base?view=revision&revision=302221)
 
-OpenSSH 已移除 SSHv1 支持。[(r303716)](http://svn.freebsd.org/viewvc/base?view=revision&revision=303716)
+OpenSSH 移除了 SSHv1 支持。[(r303716)](http://svn.freebsd.org/viewvc/base?view=revision&revision=303716)
 
 OpenSSH 默认禁用 DSA 支持。[(r303719)](http://svn.freebsd.org/viewvc/base?view=revision&revision=303719)
 
@@ -350,7 +350,7 @@ Blowfish [crypt(3)](https://man.freebsd.org/cgi/man.cgi?query=crypt&sektion=3&fo
 
 若干标准包含头文件已更新，以使用 gcc 属性，如 `__result_use_check()`、`__alloc_size()` 和 `__nonnull()`。[(r281130)](http://svn.freebsd.org/viewvc/base?view=revision&revision=281130)
 
-已新增对 MAC 中文件验证的支持。[(r281845)](http://svn.freebsd.org/viewvc/base?view=revision&revision=281845)
+新增了对 MAC 中文件验证的支持。[(r281845)](http://svn.freebsd.org/viewvc/base?view=revision&revision=281845)
 
 `libgomp` 库现在仅在从基本系统构建 GCC 时构建。最新版本可从 Ports 集合中的 `devel/libiomp5-devel` 获取。[(r282973)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282973)（由 FreeBSD 基金会赞助）
 
@@ -376,11 +376,11 @@ Linux 兼容版本已更新为 `2.6.18`。`compat.linux.osrelease` [sysctl(8)](h
 
 修复了 FreeBSD/powerpc 上对 [dtrace(1)](https://man.freebsd.org/cgi/man.cgi?query=dtrace&sektion=1&format=html) 栈跟踪的支持，改用 `trapexit()` 和 `asttrapexit()` 函数，而不是在被寻址的内核空间内进行检查。[(r271697)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271697)
 
-修复了销毁使用 [gif(4)](https://man.freebsd.org/cgi/man.cgi?query=gif&sektion=4&format=html) 配置的 [vnet(9)](https://man.freebsd.org/cgi/man.cgi?query=vnet&sektion=9&format=html) [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 时触发的内核崩溃。[(r271917)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271917)
+修复了销毁使用 [gif(4)](https://man.freebsd.org/cgi/man.cgi?query=gif&sektion=4&format=html) 配置的 [vnet(9)](https://man.freebsd.org/cgi/man.cgi?query=vnet&sektion=9&format=html) [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 时触发的内核 panic。[(r271917)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271917)
 
-修复了销毁使用 [gre(4)](https://man.freebsd.org/cgi/man.cgi?query=gre&sektion=4&format=html) 配置的 [vnet(9)](https://man.freebsd.org/cgi/man.cgi?query=vnet&sektion=9&format=html) [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 时触发的内核崩溃。[(r271918)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271918)
+修复了销毁使用 [gre(4)](https://man.freebsd.org/cgi/man.cgi?query=gre&sektion=4&format=html) 配置的 [vnet(9)](https://man.freebsd.org/cgi/man.cgi?query=vnet&sektion=9&format=html) [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 时触发的内核 panic。[(r271918)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271918)
 
-修复了 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 中的一个 bug：在第 2 层使用 [dummynet(4)](https://man.freebsd.org/cgi/man.cgi?query=dummynet&sektion=4&format=html) 时，该 bug 可能导致内核崩溃。[(r272089)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272089)
+修复了 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 中的一个 bug：在第 2 层使用 [dummynet(4)](https://man.freebsd.org/cgi/man.cgi?query=dummynet&sektion=4&format=html) 时，该 bug 可能导致内核 panic。[(r272089)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272089)
 
 内核 RPC 已更新，包含多项增强：[(r280930)](http://svn.freebsd.org/viewvc/base?view=revision&revision=280930)（由 MIT Computer Science & Artificial Intelligence Laboratory 赞助）
 

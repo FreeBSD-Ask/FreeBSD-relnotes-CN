@@ -24,7 +24,7 @@ FreeBSD 14.5-RELEASE 此发行版属于正式发行版，可从 [https://www.Fre
 
 ## 从旧版本 FreeBSD 升级
 
-使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。升级流程随版本而异，请参见 [FreeBSD 14.5-RELEASE 升级信息](https://www.freebsd.org/releases/14.5R/installation/#upgrade-binary)，更多细节参见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。这一操作会更新未做修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
+使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。升级流程随版本而异，请参见 [FreeBSD 14.5-RELEASE 升级信息](https://www.freebsd.org/releases/14.5R/installation.html#upgrade-binary)，更多细节参见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。这一操作会更新未做修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
 
 从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源代码）受支持，请按 **/usr/src/UPDATING** 中的说明操作。
 
@@ -121,7 +121,7 @@ local-unbound-setup 现在能在仅支持 IPv6 的系统上正确配置 DNS 解�
 
 ### 用户空间应用程序变更
 
-rc.firewall 脚本现在支持从磁盘文件读取 IP 地址或子网，用于 `firewall_allowservices` 和 `firewall_trusted` 列表变量。看似绝对路径的元素会被逐行读取，跳过注释和空行，每行的第一个词被视为地址或子网。[10075baae2c1](https://cgit.freebsd.org/src/commit/?id=10075baae2c1)。
+**rc.firewall** 脚本现在支持从磁盘文件读取 IP 地址或子网，用于 `firewall_allowservices` 和 `firewall_trusted` 列表变量。看似绝对路径的元素会被逐行读取，跳过注释和空行，每行的第一个词被视为地址或子网。[10075baae2c1](https://cgit.freebsd.org/src/commit/?id=10075baae2c1)。
 
 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html) 的默认历史记录大小已从 100 增至 128，以符合 POSIX.1-2024 的最低要求。[9bc3d8e002b9](https://cgit.freebsd.org/src/commit/?id=9bc3d8e002b9)。
 
@@ -249,7 +249,7 @@ lualoader 现支持 `be-list` 和 `be-switch` 命令，可在加载器命令提�
 
 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 现在会在安装后正确创建 FreeBSD UEFI 引导条目，修复了部分机器因缺少引导条目而无法引导的回归问题。[cfdd90abab51](https://cgit.freebsd.org/src/commit/?id=cfdd90abab51)。
 
-引导加载器的 Lua 脚本现支持通过 local.lua 中用户定义的回调筛选引导环境列表，运维人员可借此隐藏某些引导环境（如以点开头的引导环境）。[9ef671ef0c6c](https://cgit.freebsd.org/src/commit/?id=9ef671ef0c6c)。
+引导加载器的 Lua 脚本现支持通过 `local.lua` 中用户定义的回调筛选引导环境列表，运维人员可借此隐藏某些引导环境（如以点开头的引导环境）。[9ef671ef0c6c](https://cgit.freebsd.org/src/commit/?id=9ef671ef0c6c)。
 
 在使用 `MD_IMAGE_SIZE` 构建时，加载器现在优先将内嵌内存盘作为当前设备，改善了此类配置下的引导行为。[a4a3825d3e1d](https://cgit.freebsd.org/src/commit/?id=a4a3825d3e1d)。（由 Chelsio Communications 赞助）
 
@@ -279,7 +279,7 @@ Beastie 和 fbsdbw 的引导徽标位置已更正。[9ac7e0362a24](https://cgit.
 
 本节介绍基本系统中随附的手册（[man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html)）页和其他文档的变更。
 
-### Man 页
+### 手册页
 
 新增 [libusb20_open(3)](https://man.freebsd.org/cgi/man.cgi?query=libusb20_open&sektion=3&format=html) 和 [libusb20_be_device_foreach(3)](https://man.freebsd.org/cgi/man.cgi?query=libusb20_be_device_foreach&sektion=3&format=html) 的手册页，记录了这些库函数。[3e05b2366af1](https://cgit.freebsd.org/src/commit/?id=3e05b2366af1)。
 

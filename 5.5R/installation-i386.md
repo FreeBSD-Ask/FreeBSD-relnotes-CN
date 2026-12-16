@@ -16,7 +16,7 @@ $FreeBSD: releng/5.5/release/doc/en_US.ISO8859-1/installation/i386/article.sgml 
 
 本节介绍安装全新 FreeBSD 发行版的过程。这些说明着重于获取 FreeBSD 5.5-RELEASE 发行版以及开始安装过程。《FreeBSD 手册》中的[“安装 FreeBSD”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/install.html)章节提供了关于安装程序本身的更深入信息，包括带截图的引导式操作演示。
 
-如果你是从早期版本的 FreeBSD 升级，请参阅[第 3 节](https://www.freebsd.org/releases/5.5R/installation-i386/#UPGRADING)获取升级说明。
+如果你是从早期版本的 FreeBSD 升级，请参阅[第 3 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#UPGRADING)获取升级说明。
 
 ### 1.1 准备工作
 
@@ -26,7 +26,7 @@ $FreeBSD: releng/5.5/release/doc/en_US.ISO8859-1/installation/i386/article.sgml 
 
 这套文档看起来可能令人生畏，但花时间阅读它们将以数倍的方式节省你的时间。熟悉可用的资源在安装过程中遇到问题时也会有所帮助。
 
-即使最周密的计划有时也会出错，因此如果遇到问题，请参阅[第 4 节](https://www.freebsd.org/releases/5.5R/installation-i386/#TROUBLE)，其中包含有价值的故障排除信息。你还应该在安装前阅读最新的 `ERRATA.TXT` 副本，因为它会提醒你注意特定发行版在发布后报告的任何问题。
+即使最周密的计划有时也会出错，因此如果遇到问题，请参阅[第 4 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#TROUBLE)，其中包含有价值的故障排除信息。你还应该在安装前阅读最新的 `ERRATA.TXT` 副本，因为它会提醒你注意特定发行版在发布后报告的任何问题。
 
 > **重要**
 >
@@ -76,14 +76,14 @@ C> fdimage boot.flp a:
 
 都可以正常工作，具体取决于你的硬件和操作系统环境（不同版本的 UNIX 对软盘驱动器有不同的命名）。
 
-如果你没有 CDROM（或你的计算机不支持从 CDROM 引导），而想简单地通过 PPP、SLIP 或专线连接从网络安装，则应按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386/#FLOPPIES)中的说明，用 `floppies/boot.flp` 和 `floppies/kernX.flp` 文件制作一套 FreeBSD 引导软盘来开始安装。用 `boot.flp` 软盘重启计算机；按提示插入其他软盘。然后请转到[第 1.5.5 节](https://www.freebsd.org/releases/5.5R/installation-i386/#FTPNFS)获取通过 FTP 或 NFS 安装的更多提示。
+如果你没有 CDROM（或你的计算机不支持从 CDROM 引导），而想简单地通过 PPP、SLIP 或专线连接从网络安装，则应按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#FLOPPIES)中的说明，用 `floppies/boot.flp` 和 `floppies/kernX.flp` 文件制作一套 FreeBSD 引导软盘来开始安装。用 `boot.flp` 软盘重启计算机；按提示插入其他软盘。然后请转到[第 1.5.5 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#FTPNFS)获取通过 FTP 或 NFS 安装的更多提示。
 
 ### 1.4 从 CDROM 或互联网安装 FreeBSD
 
 最简单的安装方式是使用 CDROM。如果你有受支持的 CDROM 驱动器和 FreeBSD 安装光盘，有两种方式从它开始安装：
 
 - 如果你的系统支持可引导 CDROM 介质所遵循的“CDBOOT”标准，并且已启用从 CD 引导，只需将 FreeBSD 安装光盘放入 CDROM 驱动器并引导系统即可开始安装。
-- 使用每个 FreeBSD 发行版中 `floppies/` 目录下的镜像制作一套 FreeBSD 引导软盘。有关在不同操作系统下制作可引导软盘的更多信息，请阅读[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386/#FLOPPIES)。然后只需从第一张软盘引导，很快你就会进入 FreeBSD 安装程序。
+- 使用每个 FreeBSD 发行版中 `floppies/` 目录下的镜像制作一套 FreeBSD 引导软盘。有关在不同操作系统下制作可引导软盘的更多信息，请阅读[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#FLOPPIES)。然后只需从第一张软盘引导，很快你就会进入 FreeBSD 安装程序。
 
 ### 1.5 各种安装类型的详细说明
 
@@ -99,7 +99,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 #### 1.5.1 从网络 CDROM 安装
 
-如果你只是想从本地 CDROM 驱动器安装，请参阅[第 1.4 节](https://www.freebsd.org/releases/5.5R/installation-i386/#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台与你网络连通的机器上的 FreeBSD 发行光盘，也有几种做法：
+如果你只是想从本地 CDROM 驱动器安装，请参阅[第 1.4 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台与你网络连通的机器上的 FreeBSD 发行光盘，也有几种做法：
 
 - 如果你能直接从某台 FreeBSD 机器的 CDROM 驱动器 FTP 安装 FreeBSD，那就很简单：确保 FTP 服务器正在运行，然后（使用 [vipw(8)](https://man.freebsd.org/cgi/man.cgi?query=vipw&sektion=8&format=html) 命令）只需在口令文件中加入以下行：
 
@@ -125,9 +125,9 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 如果你必须从软盘安装（可能是因为硬件不受支持，也可能只是喜欢折腾），首先需要准备一些软盘。
 
-首先，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386/#FLOPPIES)所述制作引导软盘。
+首先，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#FLOPPIES)所述制作引导软盘。
 
-其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/5.5R/installation-i386/#LAYOUT)，特别留意“发行版格式”一节，因为它说明了需要放到软盘上哪些文件，以及可以安全跳过哪些文件。
+其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#LAYOUT)，特别留意“发行版格式”一节，因为它说明了需要放到软盘上哪些文件，以及可以安全跳过哪些文件。
 
 接下来，你至少需要足够多的 1.44MB 软盘来容纳 `bin`（二进制发行版）目录中的所有文件。如果你是在 DOS 下准备这些软盘，则**必须**使用 MS-DOS 的 `FORMAT` 命令格式化。如果你使用 Windows，请使用 Windows 文件管理器的格式化命令。
 
@@ -181,7 +181,7 @@ C:\> XCOPY /S E:\BASE C:\FREEBSD\BASE
 >
 > 进行安装时，磁带必须**在**从引导软盘引导**之前**就放入驱动器。否则安装程序的“探测”可能找不到它。
 
-现在，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386/#FLOPPIES)所述制作引导软盘，然后继续安装。
+现在，按[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#FLOPPIES)所述制作引导软盘，然后继续安装。
 
 #### 1.5.5 通过 FTP 或 NFS 从网络安装
 
@@ -255,7 +255,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 1. 将某种 ANSI（vt100）兼容终端或终端模拟程序连接到正在安装 FreeBSD 的 PC 的 `COM1` 端口。
 2. 拔下键盘（是的，没错！），然后在拔下键盘的状态下，根据你拥有的安装介质类型，尝试从软盘或安装光盘引导。
-3. 如果串口控制台上没有任何输出，请重新插上键盘。如果你是从 CDROM 引导，在听到蜂鸣声后立即转到[第 5 步](https://www.freebsd.org/releases/5.5R/installation-i386/#HITSPACE)。
+3. 如果串口控制台上没有任何输出，请重新插上键盘。如果你是从 CDROM 引导，在听到蜂鸣声后立即转到[第 5 步](https://www.freebsd.org/releases/5.5R/installation-i386.html#HITSPACE)。
 4. 如果从软盘引导，当磁盘访问停止时，插入第一张 `kernX.flp` 磁盘并按 `Enter`。当该磁盘访问结束后，插入下一张 `kernX.flp` 磁盘并按 `Enter`，重复此操作直至所有 `kernX.flp` 磁盘都已插入。磁盘活动结束后，重新插入 `boot.flp` 软盘并按 `Enter`。
 5. 听到蜂鸣声后，输入数字 `6`，然后输入
 
@@ -293,17 +293,17 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 **1.6.4** 我可以在 FreeBSD 下运行 DOS 二进制程序吗？
 
-在许多情况下，BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续开发工作就足够了，尽管它仍有一些粗糙之处。`emulators/doscmd` port/软件包可在 FreeBSD Ports 集合中找到。如果你有兴趣参与这项工作，请发送邮件至 [FreeBSD-emulation 邮件列表](http://lists.freebsd.org/mailman/listinfo/freebsd-emulation) 并表示你愿意加入这一持续的努力！
+在许多情况下，BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续开发工作就足够了，尽管它仍有一些粗糙之处。`emulators/doscmd` Port/软件包可在 FreeBSD Ports 集合中找到。如果你有兴趣参与这项工作，请发送邮件至 [FreeBSD-emulation 邮件列表](http://lists.freebsd.org/mailman/listinfo/freebsd-emulation) 并表示你愿意加入这一持续的努力！
 
-FreeBSD Ports 集合中的 `emulators/pcemu` port/软件包模拟 8088 以及足以运行 DOS 文本模式应用的 BIOS 服务。它需要 X Window 系统（XFree86）才能运行。
+FreeBSD Ports 集合中的 `emulators/pcemu` Port/软件包模拟 8088 以及足以运行 DOS 文本模式应用的 BIOS 服务。它需要 X Window 系统（XFree86）才能运行。
 
 **1.6.5** 我可以在 FreeBSD 下运行 Microsoft® Windows® 应用程序吗？
 
-FreeBSD Ports 集合中有几个 port/软件包可以支持许多 Windows 应用。`emulators/wine` port/软件包在 FreeBSD 之上提供兼容层，使许多 Windows 应用可以在 X Window（XFree86）中运行。
+FreeBSD Ports 集合中有几个 Port/软件包可以支持许多 Windows 应用。`emulators/wine` Port/软件包在 FreeBSD 之上提供兼容层，使许多 Windows 应用可以在 X Window（XFree86）中运行。
 
 **1.6.6** 我可以在 FreeBSD 下运行其他操作系统吗？
 
-同样，FreeBSD Ports 集合中有几个 port/软件包可以模拟“虚拟机”，让其他操作系统运行在 FreeBSD 之上。`emulators/bochs` port/软件包可以让 Microsoft Windows、Linux 甚至其他 FreeBSD 副本在 FreeBSD 桌面的窗口中运行。`emulators/vmware2` 和 `emulators/vmware3` port/软件包则让商业 VMware 虚拟机软件能够在 FreeBSD 上运行。
+同样，FreeBSD Ports 集合中有几个 Port/软件包可以模拟“虚拟机”，让其他操作系统运行在 FreeBSD 之上。`emulators/bochs` Port/软件包可以让 Microsoft Windows、Linux 甚至其他 FreeBSD 副本在 FreeBSD 桌面的窗口中运行。`emulators/vmware2` 和 `emulators/vmware3` Port/软件包则让商业 VMware 虚拟机软件能够在 FreeBSD 上运行。
 
 ## 2 发行版格式
 
@@ -319,9 +319,9 @@ INSTALL.TXT     catpages        compat4x        games           src
 README.HTM      cdrom.inf       crypto          info            tools
 ```
 
-这些文件同样包含在多盘安装集的第一张 CDROM 中，只是在光盘上的布局略有不同。在大多数架构上，安装光盘除了发行版文件外，还包含一个“live 文件系统”。live 文件系统在修复或排查现有 FreeBSD 安装的问题时很有用（用法见[第 4 节](https://www.freebsd.org/releases/5.5R/installation-i386/#TROUBLE)）。
+这些文件同样包含在多盘安装集的第一张 CDROM 中，只是在光盘上的布局略有不同。在大多数架构上，安装光盘除了发行版文件外，还包含一个“live 文件系统”。live 文件系统在修复或排查现有 FreeBSD 安装的问题时很有用（用法见[第 4 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#TROUBLE)）。
 
-对于无法从 CDROM 介质引导（但能通过其他方式读取 CDROM）的用户，`floppies` 目录特别有用。从 `floppies` 目录生成一套 1.44MB 引导软盘很容易（操作方法见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386/#FLOPPIES)），并可用它们从 CDROM、FTP 或 NFS 开始安装。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，可能还想完整阅读本文档（安装说明）文件。
+对于无法从 CDROM 介质引导（但能通过其他方式读取 CDROM）的用户，`floppies` 目录特别有用。从 `floppies` 目录生成一套 1.44MB 引导软盘很容易（操作方法见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#FLOPPIES)），并可用它们从 CDROM、FTP 或 NFS 开始安装。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，可能还想完整阅读本文档（安装说明）文件。
 
 如果你打算进行其他类型的安装，或者只是好奇发行版是如何组织的，下面更详细地描述了其中一些项目：
 
@@ -329,7 +329,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 2. `docbook.css` 是级联样式表（CSS）文件，供某些 Web 浏览器格式化 HTML 文档时使用。
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行版组件，为了便于打包到软盘上（如有必要），它们被切分成较小的文件。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以稍后运行其 `install.sh` 脚本安装。
-5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386/#FLOPPIES)。
+5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/5.5R/installation-i386.html#FLOPPIES)。
 6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh

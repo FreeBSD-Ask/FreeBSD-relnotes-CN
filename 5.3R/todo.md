@@ -60,16 +60,16 @@
 | KSE 作为默认线程库 | 需要测试 | David Xu, Daniel Eischen | KSE 已成熟到比传统 libc_r 更稳定且更符合 POSIX 的程度。所有 Tier-1 平台都**必须**为 5.3 提供稳定的 KSE 支持，以实现一致的过渡。此外，所有依赖 pthreads API 的 Port 都必须修改，以正确检测和支持默认线程库。 |
 | 为所有平台更新 binutils | 需要测试 | David O'Brien | Binutils 需要更新，以支持新平台、更新的 GDB 版本和线程局部存储。 |
 | gcc 3.3 浮点对齐回归 | 需要测试 | | 先前的 GCC 3.3 快照包含浮点参数对齐的回归，导致性能大幅下降。最近的 GCC 3.4.2 导入应该能修复此问题，但还需要更多测试。 |
-| in6_pcbnotify() 在 TCP 下引发恐慌 | 完成 | Robert Watson | Jun Kuriyama 报告了 IPv6 TCP 通知中一次失败的加锁断言。据信此问题已修正。 |
+| in6_pcbnotify() 在 TCP 下引发panic | 完成 | Robert Watson | Jun Kuriyama 报告了 IPv6 TCP 通知中一次失败的加锁断言。据信此问题已修正。 |
 | 各平台的线程局部存储 | 需要测试 | Doug Rabson, Marcel Moolenaar | 为了完成 FreeBSD 上线程局部存储的支持，必须进行各架构的变更。目前待处理的平台有 amd64、alpha、ia64、i386、sparc64 和 powerpc。 |
 | 负载下的 SMP 不稳定性 | 需要测试 | Doug White, Alan L. Cox | SMP 系统上的高负载似乎会导致与 VM IPI 相关的硬挂起。Doug White 准备了一个候选补丁，似乎能解决此不稳定性，目前正在测试以合并到 CVS HEAD。 |
 | 不使用 Giant 的细粒度网络栈加锁 | 需要测试 | Robert Watson | 网络栈的重要部分（特别是 IPv4、UNIX 域 IPC 和套接字）现在对其数据结构进行了细粒度加锁。许多常见的网络子系统和服务可以在不使用 Giant 锁的情况下运行。然而，许多设备驱动程序和较少见的网络子系统目前尚不具备 MPSAFE 特性。5.3 的 beta 版默认随不带 Giant 的网络功能发布，后续 beta 版和发布候选版中有一些 bug 报告和修复。请将任何问题报告到 current@ 邮件列表。 |
 | amd64 的 kld 支持 | 需要测试 | David O'Brien, Ian Dowse | KLD 从用户空间加载时可以工作，但从加载器加载时不行。kldxref 和加载器支持已提交到 HEAD 和 RELENG_5，需要最终测试。 |
-| sparc64 下的 ATA 恐慌 | 需要测试 | Søren Schmidt, Scott Long | 最近对 ATA 驱动程序的变更在 sparc64 上触发了一个 bug，导致引导时恐慌。这由 busdma 中的 bug 引起，希望这些 bug 已修复。 |
+| sparc64 下的 ATA panic | 需要测试 | Søren Schmidt, Scott Long | 最近对 ATA 驱动程序的变更在 sparc64 上触发了一个 bug，导致引导时panic。这由 busdma 中的 bug 引起，希望这些 bug 已修复。 |
 | ifconf() 睡眠警告 | 完成 | Brooks Davis | 用于列出网络接口的 ifconf() ioctl 在持有全局 ifnet 列表互斥锁时执行 copyout()。如果 copyout() 产生页错误，这会在 witness 中产生警告，并有引发更严重问题的风险。据信此问题已修正。 |
 | debug.mpsafenet="1" 时 poll()/select() 应用程序卡死的报告 | 完成 | Robert Watson | 有报告称，在不使用 Giant 锁运行网络栈时，应用程序会卡在 poll() 和 select() 中。最近的 sleepq 变更似乎使部分观察到的问题消失了（其他问题由于近期的 SMP 不稳定性而难以测试）。此问题似乎已修正。 |
 | if_em 在高 pps 下卡死 | 完成 | Max Laier | 有若干报告称 if_em 网卡在高每秒数据包负载下“卡死”。此问题似乎已修正。 |
-| USB 设备分离时恐慌 | 需要测试 | Warner Losh, Scott Long | USB 代码中最近的回归导致 USB 设备分离时恐慌，尤其是 USB 集线器。修复已在 RELENG_5 中。 |
+| USB 设备分离时panic | 需要测试 | Warner Losh, Scott Long | USB 代码中最近的回归导致 USB 设备分离时panic，尤其是 USB 集线器。修复已在 RELENG_5 中。 |
 | KAME IPSEC 与 racoon 和 mbuma 的“ENOBUFS”问题 | 完成 | Robert Watson, Sam Leffler | 有报告称，由于向 pfkey 套接字发送时返回 ENOBUFS，racoon 无法完成 IKE 协商。这似乎是由于 mbuma 引起的变更加剧了对 mbuf 数据大小的错误假设。此问题似乎已修正。 |
 | 将 BIND9 导入 5-CURRENT | 完成 | Doug Barton, Dag-Erling Smørgrav, Tom Rhodes | BIND9 现在已在 RELENG_5 和 HEAD 中。需要对基本功能、从 8.x 迁移以及 Ports 树中的第三方软件包进行测试。 |
 | Synaptics 触摸板问题 | 需要测试 | Philip Paeps | 对 [psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动程序的 Synaptics 更新导致某些用户的点击和按键事件交互性不佳。支持现已默认禁用，但将继续工作以修复根本问题。 |
@@ -78,7 +78,7 @@
 | tcp_output() 中套接字缓冲区损坏的报告 | 完成 | Robert Watson | 有报告称套接字缓冲区偶尔会损坏。这可能是由于 tcp_output() 中缺少套接字缓冲区加锁所致，现已在 6.x 和 5.x 中修正；据信此问题已修复。 |
 | 使用 i4b（isdn4bsd）时挂起的报告 | 完成 | Robert Watson | 有报告称在 SMP 系统上使用 i4b ISDN 框架的 ISDN 时系统会挂起。这很可能是由于 i4b 实现在不使用 Giant 锁在网络上运行时的同步不足所致。在修复之前的变通方法是，当 i4b 编译进内核时，在网络栈上重新施加 Giant 锁；这已提交到 6.x 和 5.x。此问题似乎已修正。 |
 | 多播和 setuid 二进制文件/守护进程的问题 | 完成 | Robert Watson, Christian S.J. Peron | 有报告称，原始套接字上的多播套接字选项在更改权限的守护进程或 setuid 二进制文件中不再正常工作。这些症状已追溯到与 jail() 中允许有限使用原始套接字相关的 bug。修正这些问题的补丁已合并到 6.x 和 5.x。此问题似乎已修正。 |
-| 高负载下 sodealloc() 恐慌的报告 | 完成 | Robert Watson, Brian F. Feldman | 有报告称 sofree() 中出现 so_count 不变式违规，这可能与 sofree() 和 accept() 之间的竞争条件有关，后者最近在 6.x 中得到修正，并已合并到 5.x。此问题似乎已修正。 |
+| 高负载下 sodealloc() panic的报告 | 完成 | Robert Watson, Brian F. Feldman | 有报告称 sofree() 中出现 so_count 不变式违规，这可能与 sofree() 和 accept() 之间的竞争条件有关，后者最近在 6.x 中得到修正，并已合并到 5.x。此问题似乎已修正。 |
 | 合并 Darwin msdosfs 及其他修复 | 完成 | -- | Apple 的 Darwin 操作系统对 msdosfs 和其他内核服务有相当广泛的改进；这些修复必须经过审阅并合并到 FreeBSD 树中。 |
 | if_de 驱动程序（de 以太网接口）性能不佳的报告 | 完成 | Robert Watson, John-Mark Gurney | 有报告称 if_de 以太网卡在 debug.mpsafenet="1" 时表现不佳，尽管该驱动程序被标记为在 Giant 锁下运行所有部分。这表明存在此驱动器特有的竞争条件，目前正在调试。补丁已提交到 6.x 和 5.x 分支，似乎能解决此问题。 |
 | 线程化应用程序被 GDB 触碰后陷入不可杀死的状态 | 完成 | David Xu | 将 GDB 附加到线程化进程会使该进程处于不可杀死的状态。重启机器是唯一的恢复方法。当 KDE 应用程序崩溃并且 KDE 自动将 GDB 附加到它上面以提取堆栈跟踪时，很容易触发此问题。候选修复已在 6-CURRENT 中。需要更多测试和审阅。 |

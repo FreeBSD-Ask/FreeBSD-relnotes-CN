@@ -18,9 +18,9 @@ FreeBSD/i386 可在各种“IBM PC 兼容”机器上运行。由于该体系结
 
 该体系结构有种类繁多的主板可用。使用 ISA、VLB、EISA、AGP 和 PCI 扩展总线的主板得到良好支持。对 IBM PS/2 系列 PC 所用 MCA（“MicroChannel”）扩展总线有一些有限的支持。
 
-FreeBSD 通常支持对称多处理（SMP）系统，不过在某些情况下，BIOS 或主板错误可能会引发一些问题。翻阅 FreeBSD 对称多处理邮件列表 <[freebsd-smp@FreeBSD.org](mailto:freebsd-smp@FreeBSD.org)> 的存档可能会找到一些线索。
+FreeBSD 通常支持对称多处理（SMP）系统，不过在某些情况下，BIOS 或主板错误可能会引发一些问题。翻阅 FreeBSD 对称多处理邮件列表 [freebsd-smp@FreeBSD.org](mailto:freebsd-smp@FreeBSD.org) 的存档可能会找到一些线索。
 
-FreeBSD 通常可以在基于 i386 的笔记本电脑上运行，但对声音、图形、电源管理和 PCCARD 扩展槽等某些硬件特性的支持程度各有不同。这些特性在不同机器上往往表现出各不相同的特点，经常需要在 FreeBSD 中进行特殊处理，以绕过硬件错误或其他异常。如有疑问，搜索 FreeBSD 笔记本电脑邮件列表 <[freebsd-mobile@FreeBSD.org](mailto:freebsd-mobile@FreeBSD.org)> 的存档可能会有帮助。
+FreeBSD 通常可以在基于 i386 的笔记本电脑上运行，但对声音、图形、电源管理和 PCCARD 扩展槽等某些硬件特性的支持程度各有不同。这些特性在不同机器上往往表现出各不相同的特点，经常需要在 FreeBSD 中进行特殊处理，以绕过硬件错误或其他异常。如有疑问，搜索 FreeBSD 笔记本电脑邮件列表 [freebsd-mobile@FreeBSD.org](mailto:freebsd-mobile@FreeBSD.org) 的存档可能会有帮助。
 
 ## 3 支持的设备
 
@@ -388,7 +388,7 @@ NE2000 兼容 PC 卡（PCMCIA）以太网和快速以太网卡（[ed(4)](https:/
 - Elecom Laneed LD-CDL/TX、LD-CDF、LD-CDS、LD-10/100CD、LD-CDWA（DP83902A）、MACNICA Ethernet ME1 for JEIDA
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2、KNE-PCM/x 以太网
 - Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Melco LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
@@ -980,7 +980,7 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的帧采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -1145,6 +1145,6 @@ X-10 电源控制器（[tw(4)](https://man.freebsd.org/cgi/man.cgi?query=tw&sekt
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

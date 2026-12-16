@@ -594,39 +594,18 @@ Qlogic 2740/2742/2764 (aka 2722/2714)
 
 以下控制器受 **mpt** 驱动支持：
 
--	LSI Logic 53c1030,
-	LSI Logic LSI2x320-X
-	(Single and Dual Ultra320
-	`SCSI`)
--	LSI Logic AS1064,
-	LSI Logic AS1068
-	(`SAS/SATA`)
--	LSI Logic FC909
-	(1Gb/s
-	`Fibre Channel`)
--	LSI Logic FC909A
-	(Dual 1Gb/s
-	`Fibre Channel`)
--	LSI Logic FC919,
-	LSI Logic 7102XP-LC
-	(Single 2Gb/s
-	`Fibre Channel`)
--	LSI Logic FC929,
-	LSI Logic FC929X,
-	LSI Logic 7202XP-LC
-	(Dual 2Gb/s
-	`Fibre Channel`)
--	LSI Logic FC949X
-	(Dual 4Gb/s
-	`Fibre Channel`)
--	LSI Logic FC949E,
-	LSI Logic FC949ES
-	(Dual 4Gb/s
-	`Fibre Channel PCI-Express)`
+-	LSI Logic 53c1030、LSI Logic LSI2x320-X（单通道和双通道 Ultra320 `SCSI`）
+-	LSI Logic AS1064、LSI Logic AS1068（`SAS/SATA`）
+-	LSI Logic FC909（1Gb/s `Fibre Channel`）
+-	LSI Logic FC909A（双通道 1Gb/s `Fibre Channel`）
+-	LSI Logic FC919、LSI Logic 7102XP-LC（单通道 2Gb/s `Fibre Channel`）
+-	LSI Logic FC929、LSI Logic FC929X、LSI Logic 7202XP-LC（双通道 2Gb/s `Fibre Channel`）
+-	LSI Logic FC949X（双通道 4Gb/s `Fibre Channel`）
+-	LSI Logic FC949E、LSI Logic FC949ES（双通道 4Gb/s `Fibre Channel PCI-Express`）
 
 **mpt** 驱动支持的 `Ultra 320 SCSI` 控制器芯片可见于许多系统的板载，包括：
 
--	Dell PowerEdge 1750 through 2850
+-	Dell PowerEdge 1750 至 2850
 -	IBM eServer xSeries 335
 
 这些系统还包含集成 RAID 镜像和增强型集成 RAID 镜像，本驱动也支持。
@@ -748,7 +727,7 @@ Emulex 64/32G FC GEN 7 HBAS
 **smartpqi** 驱动支持以下 Adaptec Series 9 设备：
 
 - HPE Gen10 Smart Array Controller Family
-- OEM Controllers based on the Microsemi Chipset
+- 基于 Microsemi 芯片组的 OEM 控制器
 
 **sym** 驱动为以下 Symbios/LSI Logic PCI SCSI 控制器提供支持：
 
@@ -886,7 +865,7 @@ Emulex 64/32G FC GEN 7 HBAS
 -	HP hn210e
 -	I-O Data USB ETTX
 -	Kingston KNU101TX
--	LinkSys USB10T adapters that contain the AN986 Pegasus chipset,
+-	包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，
 	USB10TA, USB10TX, USB100TX, USB100H1
 -	MELCO LUA-TX, LUA2-TX
 -	Netgear FA101
@@ -1146,7 +1125,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 -	ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 -	Hawking CB102 CardBus
 -	IBM EtherJet Cardbus Adapter
--	Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+-	Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 -	Jaton XpressNet (Davicom DM9102)
 -	Kingston KNE100TX (21143, MII)
 -	Kingston KNE110TX (PNIC 82c169)
@@ -1264,10 +1243,10 @@ Intel Ethernet 700 系列中大多数带 SFP+/SFP28/QSFP+ 插槽的适配器，�
 
 **jme** 设备驱动为以下以太网控制器提供支持：
 
--	JMicron JMC250 PCI Express Gigabit Ethernet controller
--	JMicron JMC251 PCI Express Gigabit Ethernet with Card Read Host controller
--	JMicron JMC260 PCI Express Fast Ethernet controller
--	JMicron JMC261 PCI Express Gigabit Ethernet with Card Read Host controller
+-	JMicron JMC250 PCI Express 千兆以太网控制器
+-	JMicron JMC251 PCI Express 千兆以太网，带读卡主机控制器
+-	JMicron JMC260 PCI Express 快速以太网控制器
+-	JMicron JMC261 PCI Express 千兆以太网，带读卡主机控制器
 
 **kue** 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1500,9 +1479,9 @@ Intel Ethernet 700 系列中大多数带 SFP+/SFP28/QSFP+ 插槽的适配器，�
 
 以下设备受 **smsc** 驱动支持：
 
--	SMSC LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
--	SMSC LAN89530, LAN9530 and LAN9730 based Ethernet adapters
--	SMSC LAN951x Ethernet adapters with integrated USB hub
+-	基于 SMSC LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+-	基于 SMSC LAN89530、LAN9530 和 LAN9730 的以太网适配器
+-	带集成 USB 集线器的 SMSC LAN951x 以太网适配器
 
 **ste** 驱动支持基于 Sundance Technologies ST201 的快速以太网适配器及嵌入式控制器，包括：
 
@@ -1584,7 +1563,7 @@ Intel Ethernet 700 系列中大多数带 SFP+/SFP28/QSFP+ 插槽的适配器，�
 -	3Com 3c450 HomeConnect adapters
 -	3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 -	3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT,
-	3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and
+	3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 以及
 	3CXFEM656C CardBus adapters
 -	3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
@@ -2646,7 +2625,7 @@ Cronyx Tau-PCI-STS1
 -	Sony QN3 Phone Cable
 -	Sony Ericsson Datapilot
 -	Sony Ericsson DCU-10 and DCU-11 (Susteen) USB Cables
--	SOURCENEXT KeikaiDenwa 8 (with and without charger)
+-	SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 -	Speed Dragon USB-Serial Cable
 -	Syntech CPT-8001C Barcode Scanner
 -	TDK UHA6400 and UPA9664 USB-PHS Adapters

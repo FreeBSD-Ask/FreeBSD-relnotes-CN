@@ -6,8 +6,8 @@
 
 ## 目录
 
-- [安装 FreeBSD](https://www.freebsd.org/releases/13.4R/installation/#install)
-- [升级 FreeBSD](https://www.freebsd.org/releases/13.4R/installation/#upgrade)
+- [安装 FreeBSD](https://www.freebsd.org/releases/13.4R/installation.html#install)
+- [升级 FreeBSD](https://www.freebsd.org/releases/13.4R/installation.html#upgrade)
 
 ## 安装 FreeBSD
 
@@ -15,7 +15,7 @@ FreeBSD 手册的[安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/bsd
 
 ## 升级 FreeBSD
 
-如果你要从旧版 FreeBSD 升级，请仔细阅读[发行说明](https://www.freebsd.org/releases/13.4R/relnotes/)中的升级部分，了解值得注意的不兼容性。
+如果你要从旧版 FreeBSD 升级，请仔细阅读[发行说明](relnotes.md)中的升级部分，了解值得注意的不兼容性。
 
 ## 从源码升级
 

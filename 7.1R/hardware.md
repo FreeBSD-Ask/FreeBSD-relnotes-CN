@@ -1082,7 +1082,7 @@ FreeBSD 不支持以下系统。原因可能是缺少处理器支持（UltraSPAR
 - Danpex EN-6200P2
 - D-Link DE-298、DE-298P（flags 0x500000）（PC-98）
 - D-Link DE-650/660
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P（flags 0x500000）（PC-98）
 - ELECOM LD-BDN、LD-NW801G（flags 0x200000）（PC-98）
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -1096,7 +1096,7 @@ FreeBSD 不支持以下系统。原因可能是缺少处理器支持（UltraSPAR
 - Kansai KLA-98C/T（flags 0x900000）（PC-98）
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T（flags 0xb00000）（PC-98）
 - 用于 JEIDA 的 MACNICA Ethernet ME1
 - MACNICA ME98（flags 0x900000）（PC-98）
@@ -1474,9 +1474,9 @@ FreeBSD 不支持以下系统。原因可能是缺少处理器支持（UltraSPAR
 - Motorola Mariner Ethernet/Modem PC Card
 - Ositech Seven of Diamonds 以太网 PC Card
 - Ositech Jack of Hearts 以太网/调制解调器 PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -2201,7 +2201,7 @@ FreeBSD 不支持以下系统。原因可能是缺少处理器支持（UltraSPAR
 - Creative Sound Blaster Audigy 2 和 Creative Sound Blaster Audigy 4（CA0102 芯片组）。PCM 支持仅限于 48kHz/16 位立体声（不支持此芯片组的 192kHz/24 位部分）。
 - Creative Sound Blaster Audigy 2 Value（CA0108 芯片组）。PCM 支持仅限于 48kHz/16 位立体声（不支持此芯片组的 192kHz/24 位部分）。此卡不支持 MIDI。
 
-[i386,amd64] The [snd_emu10kx(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_emu10kx&sektion=4&format=html) 驱动确实支持以下声卡（尽管它们的名称与某些受支持的声卡相似）：
+[i386,amd64] [snd_emu10kx(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_emu10kx&sektion=4&format=html) 驱动确实支持以下声卡（尽管它们的名称与某些受支持的声卡相似）：
 
 - Creative Sound Blaster Live! 24-Bit，识别为
 - Creative Sound Blaster Audigy LS / ES，识别为
@@ -2248,7 +2248,7 @@ FreeBSD 不支持以下系统。原因可能是缺少处理器支持（UltraSPAR
 
 - Ensoniq ESS ISA PnP/非 PnP
 
-[i386,amd64] The [snd_fm801(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_fm801&sektion=4&format=html) 驱动支持基于以下芯片组的音频设备：
+[i386,amd64] [snd_fm801(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_fm801&sektion=4&format=html) 驱动支持基于以下芯片组的音频设备：
 
 - Forte Media FM801
 
@@ -2415,11 +2415,11 @@ FreeBSD 不支持以下系统。原因可能是缺少处理器支持（UltraSPAR
 - VIA VT8237
 - VIA VT8251
 
-[i386,amd64] The [snd_via82c686(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_via82c686&sektion=4&format=html) 驱动支持基于以下芯片组的音频设备：
+[i386,amd64] [snd_via82c686(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_via82c686&sektion=4&format=html) 驱动支持基于以下芯片组的音频设备：
 
 - VIA 82C686A
 
-[i386,amd64] The [snd_vibes(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_vibes&sektion=4&format=html) 驱动支持基于以下芯片组的音频设备：
+[i386,amd64] [snd_vibes(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_vibes&sektion=4&format=html) 驱动支持基于以下芯片组的音频设备：
 
 - S3 SonicVibes
 
@@ -2837,6 +2837,6 @@ FreeBSD 不支持以下系统。原因可能是缺少处理器支持（UltraSPAR
 
 此文件及其他版本相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-关于 FreeBSD 的问题，请在联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)> 之前阅读[文档](http://www.FreeBSD.org/docs.html)。
+关于 FreeBSD 的问题，请在联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org) 之前阅读[文档](http://www.FreeBSD.org/docs.html)。
 
-关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

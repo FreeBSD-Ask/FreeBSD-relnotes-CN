@@ -24,7 +24,7 @@ FreeBSD 13.5-RELEASE 的发行说明汇总了 13-STABLE 开发分支上对 FreeB
 
 ## 从旧版 FreeBSD 升级
 
-可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。请参阅针对本版本的升级步骤 [FreeBSD 13.5-RELEASE 升级信息](https://www.freebsd.org/releases/13.5R/installation/#upgrade-binary)，更多细节可见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。该工具将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
+可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。请参阅针对本版本的升级步骤 [FreeBSD 13.5-RELEASE 升级信息](https://www.freebsd.org/releases/13.5R/installation.html#upgrade-binary)，更多细节可见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。该工具将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
 从旧版本进行基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统）同样受支持，请遵循 **/usr/src/UPDATING** 中的说明。
 

@@ -63,10 +63,10 @@ NXP Semiconductors：
 - SolidRun HoneyComb LX2
 - Traverse Technologies Ten64
 
-树莓派，更多支持信息请参阅[树莓派 Wiki 页面](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
+Raspberry Pi，更多支持信息请参阅 [Raspberry Pi Wiki 页面](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
 
-- 树莓派 3
-- 树莓派 4
+- Raspberry Pi 3
+- Raspberry Pi 4
 
 RockChip（64 位），更多支持信息请参阅 [RockChip Wiki 页面](https://wiki.freebsd.org/arm/RockChip)：
 
@@ -119,11 +119,11 @@ NXP i.MX6（32 位），更多支持信息请参阅 [NXP i.MX6 Wiki 页面](http
 - CuBox i
 - HummingBoard
 
-树莓派，更多支持信息请参阅[树莓派 Wiki 页面](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
+Raspberry Pi，更多支持信息请参阅 [Raspberry Pi Wiki 页面](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
 
-- 树莓派 1
-- 树莓派 2
-- 树莓派 Zero
+- Raspberry Pi 1
+- Raspberry Pi 2
+- Raspberry Pi Zero
 - RPi Zero W
 
 ### RISC-V 架构支持
@@ -1448,7 +1448,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 - Sun Gigabit Ethernet PCI 2.0/3.0 (GBE/P)（部件号 501-4373）
 
-[genet(4)](https://man.freebsd.org/cgi/man.cgi?query=genet&sektion=4&format=html) 驱动支持树莓派 4 Model B 及相关系统上 Broadcom BCM2711 的以太网控制器部分。它使用 BCM54213PE PHY。
+[genet(4)](https://man.freebsd.org/cgi/man.cgi?query=genet&sektion=4&format=html) 驱动支持 Raspberry Pi 4 Model B 及相关系统上 Broadcom BCM2711 的以太网控制器部分。它使用 BCM54213PE PHY。
 
 [gve(4)](https://man.freebsd.org/cgi/man.cgi?query=gve&sektion=4&format=html) 驱动支持 Google Cloud Compute Engine（GCE）虚拟网卡（gVNIC）。
 

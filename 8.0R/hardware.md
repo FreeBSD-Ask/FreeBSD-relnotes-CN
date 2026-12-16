@@ -392,7 +392,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 - NEC RvII26 (PC-98)
 - NEC PC-9821X-B02L/B09 (PC-98)
 - NEC SV-98/2-B03 (PC-98)
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [i386,sparc64,ia64,amd64] [ahd(4)](https://man.freebsd.org/cgi/man.cgi?query=ahd&sektion=4&format=html) 驱动支持以下设备：
 
@@ -401,7 +401,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 - Adaptec AIC7902 host adapter chip
 - Adaptec 29320 host adapter
 - Adaptec 39320 host adapter
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [i386,pc98,amd64] [aic(4)](https://man.freebsd.org/cgi/man.cgi?query=aic&sektion=4&format=html) 驱动支持的适配器包括：
 
@@ -576,7 +576,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 - Midori-Denshi MDC-554NA and MDC-926R
 - NEC PC-9801-55, 92 and compatibles
 - SMIT transfer type SCSI host adapters
-- TEXA HA-55BS2 and its later models
+- TEXA HA-55BS2 及其后续型号
 
 [i386,ia64,amd64] [dpt(4)](https://man.freebsd.org/cgi/man.cgi?query=dpt&sektion=4&format=html) 驱动为以下 RAID 适配器提供支持：
 
@@ -649,7 +649,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 - Intel Server RAID Controller U3-l (SRCU31a)
 - Intel Server RAID Controller U3-1L (SRCU31La)
 - Intel Server RAID Controller U3-2 (SRCU32)
-- All past and future releases of Intel and ICP RAID Controllers.
+- Intel 与 ICP RAID 控制器的过去和未来所有发行版本。
 - Intel RAID Controller SRCU21 (discontinued)
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
@@ -958,7 +958,7 @@ SAS 控制器芯片也出现在许多新的基于 AMD/Opteron 的系统上，如
 - HP hn210e
 - I-O Data USB ETTX
 - Kingston KNU101TX
-- LinkSys USB10T adapters that contain the AN986 Pegasus chipset, USB10TA, USB10TX, USB100TX, USB100H1
+- 包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，以及 USB10TA、USB10TX、USB100TX、USB100H1
 - MELCO LUA-TX, LUA2-TX
 - Netgear FA101
 - Planex UE-200TX
@@ -1109,7 +1109,7 @@ AX88772：
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1173,7 +1173,7 @@ AX88772：
 - Danpex EN-6200P2
 - D-Link DE-298, DE-298P (flags 0x500000) (PC-98)
 - D-Link DE-660, DE-660+
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P (flags 0x500000) (PC-98)
 - ELECOM LD-BDN, LD-NW801G (flags 0x200000) (PC-98)
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -1188,7 +1188,7 @@ AX88772：
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - KTI ET32P2 PCI
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T (flags 0xb00000) (PC-98)
 - MACNICA Ethernet ME1 for JEIDA
 - MACNICA ME98 (flags 0x900000) (PC-98)
@@ -1281,7 +1281,7 @@ AX88772：
 - 3Com 3CXE589EC, 3CCE589EC, 3CXE589ET, 3CCE589ET PCMCIA
 - 3Com Megahertz 3CCEM556, 3CXEM556, 3CCEM556B, 3CXEM556B, 3C3FEM556C PCMCIA
 - 3Com OfficeConnect 3CXSH572BT, 3CCSH572BT PCMCIA
-- Farallon EtherWave and EtherMac PC Card (P/n 595/895 with BLUE arrow)
+- Farallon EtherWave 与 EtherMac PC 卡（P/n 595/895，带 BLUE 箭头）
 
 [i386,amd64] [ex(4)](https://man.freebsd.org/cgi/man.cgi?query=ex&sektion=4&format=html) 驱动支持以下以太网适配器：
 
@@ -1376,8 +1376,8 @@ AX88772：
 
 [jme(4)](https://man.freebsd.org/cgi/man.cgi?query=jme&sektion=4&format=html) 设备驱动为以下以太网控制器提供支持：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
-- JMicron JMC260 PCI Express Fast Ethernet controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
+- JMicron JMC260 PCI Express 快速以太网控制器
 
 [i386,pc98,ia64,amd64,powerpc] [kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1593,11 +1593,11 @@ AX88772：
 - 3Com Megahertz XJEM and CCEM series: CCEM3288C, CCEM3288T, CCEM3336, CEM3336C, CCEM3336T, XJEM1144C, XJEM1144T, XJEM3288C, XJEM3288T, XJEM3336
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -1751,7 +1751,7 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动或其他 FreeBSD 驱动均不支持此调制解调器。
@@ -2182,7 +2182,7 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 
 [amd64, i386] 使用共享 IRQ 的 AST 4 端口串行卡
 
-- ARNET 8 port serial card using shared IRQ
+- 使用共享 IRQ 的 ARNET 8 端口串行卡
 - ARNET (now Digiboard) Sync 570/i high-speed serial
 
 [i386] Boca 多端口串行卡
@@ -2338,16 +2338,16 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 
 [i386,amd64] [snd_emu10kx(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_emu10kx&sektion=4&format=html) 驱动支持以下声卡：
 
-- Creative Sound Blaster Live! (EMU10K1 Chipset). Both PCM and MIDI interfaces are available.
-- Creative Sound Blaster Audigy (CA0100 and CA0101 Chipset). PCM and two MIDI interfaces available.
-- Creative Sound Blaster Audigy 2 and Creative Sound Blaster Audigy 4 (CA0102 Chipset). PCM support is limited to 48kHz/16 bit stereo (192kHz/24 bit part of this chipset is not supported).
-- Creative Sound Blaster Audigy 2 Value (CA0108 Chipset). PCM support is limited to 48kHz/16 bit stereo (192kHz/24 bit part of this chipset is not supported). There is no MIDI support for this card.
+- Creative Sound Blaster Live!（EMU10K1 芯片组）。提供 PCM 与 MIDI 接口。
+- Creative Sound Blaster Audigy（CA0100 和 CA0101 芯片组）。提供 PCM 与两个 MIDI 接口。
+- Creative Sound Blaster Audigy 2 和 Creative Sound Blaster Audigy 4（CA0102 芯片组）。PCM 支持限于 48 kHz/16 位立体声（该芯片组的 192 kHz/24 位部分不受支持）。
+- Creative Sound Blaster Audigy 2 Value（CA0108 芯片组）。PCM 支持限于 48 kHz/16 位立体声（该芯片组的 192 kHz/24 位部分不受支持）。此卡不支持 MIDI。
 
 [snd_emu10kx(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_emu10kx&sektion=4&format=html) 驱动确实支持以下声卡（尽管它们的名称与某些受支持的型号相似）：
 
 - Creative Sound Blaster Live! 24-Bit, identified by FreeBSD as
 - Creative Sound Blaster Audigy LS / ES, identified by FreeBSD as
-- All other Creative sound cards with -DAT chipsets.
+- 所有其他带 -DAT 芯片组的 Creative 声卡。
 - All Creative X-Fi series sound cards.
 
 [i386,amd64] [snd_envy24(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_envy24&sektion=4&format=html) 驱动支持以下音频设备：
@@ -2744,7 +2744,7 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 - RATOC REX-USB60
 - Radio Shack USB Serial Cable
 - Sandberg USB to Serial Link (model number 133-08)
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Sony Ericsson USB Cable (Susteen USB Data Cable)
 - Willcom W-SIM DD PHS terminal.(WS002IN)
 
@@ -2919,9 +2919,6 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 
 [amd64, i386, pc98] 传真调制解调器/PCCARD
 
-- Netgear WG111v2
-- Safehome WLG-1500SMA5
-- Shuttle XPC Accessory PN20
 - MELCO IGM-PCM56K/IGM-PCM56KH
 - Nokia Card Phone 2.0 (gsm900/dcs1800 HSCSD terminal)
 

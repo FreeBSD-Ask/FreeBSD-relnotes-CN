@@ -6,6 +6,14 @@
 
 FreeBSD 13.0-RELEASE 的勘误文档将维护至 FreeBSD 13.1-RELEASE 发布为止。
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/13.0R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/13.0R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/13.0R/errata.html#errata)
+- [未决问题](https://www.freebsd.org/releases/13.0R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/13.0R/errata.html#late-news)
+
 ## 引言
 
 本勘误文档包含关于 FreeBSD 13.0-RELEASE 的“最新消息”。安装此版本之前，务必查阅本文档，了解发行后发现的、可能已经修复的问题。
@@ -36,7 +44,7 @@ FreeBSD 13-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | [FreeBSD-SA-22:08.zlib](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:08.zlib.asc) | 2022 年 4 月 6 日 | zlib 压缩越界写入 |
 | [FreeBSD-SA-22:09.elf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:09.elf.asc) | 2022 年 8 月 9 日 | elf_note_prpsinfo() 中的越界读取 |
 | [FreeBSD-SA-22:10.aio](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:10.aio.asc) | 2022 年 8 月 9 日 | AIO 凭据引用计数泄漏 |
-| [FreeBSD-SA-22:11.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:11.vm.asc) | 2022 年 8 月 9 日 | 陈旧虚拟内存映射导致的内存泄漏 |
+| [FreeBSD-SA-22:11.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:11.vm.asc) | 2022 年 8 月 9 日 | 陈旧虚拟内存映射导致的内存泄露 |
 | [FreeBSD-SA-22:12.lib9p](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:12.lib9p.asc) | 2022 年 8 月 9 日 | 9p 消息处理中缺少边界检查 |
 | [FreeBSD-SA-22:13.zlib](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:13.zlib.asc) | 2022 年 8 月 30 日 | zlib 堆缓冲区溢出 |
 
@@ -53,14 +61,14 @@ FreeBSD 13-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | [FreeBSD-EN-21:18.libc++](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:18.libc++.asc) | 2021 年 6 月 30 日 | libc++ 中缺少 C++20 头文件 |
 | [FreeBSD-EN-21:19.libcasper](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:19.libcasper.asc) | 2021 年 6 月 30 日 | libcasper 断言失败 |
 | [FreeBSD-EN-21:20.vlan](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:20.vlan.asc) | 2021 年 6 月 30 日 | **vlan(4)** 缺少向后兼容性 |
-| [FreeBSD-EN-21:21.ipfw](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:21.ipfw.asc) | 2021 年 6 月 30 日 | 启用 ipfw 链路层过滤时内核恐慌 |
+| [FreeBSD-EN-21:21.ipfw](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:21.ipfw.asc) | 2021 年 6 月 30 日 | 启用 ipfw 链路层过滤时内核 panic |
 | [FreeBSD-EN-21:22.linux_futex](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:22.linux_futex.asc) | 2021 年 6 月 30 日 | Linux 兼容层 **futex(2)** 系统调用漏洞 |
 | [FreeBSD-EN-21:23.virtio_blk](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:23.virtio_blk.asc) | 2021 年 8 月 24 日 | **virtio_blk(4)** 在某些管理程序上无法挂接 |
 | [FreeBSD-EN-21:24.libcrypto](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:24.libcrypto.asc) | 2021 年 8 月 24 日 | OpenSSL 1.1.1e API 函数未导出 |
 | [FreeBSD-EN-21:25.bhyve](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:25.bhyve.asc) | 2021 年 8 月 24 日 | 修复大 I/O 的 NVMe iovec 构造 |
 | [FreeBSD-EN-21:26.libevent](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:26.libevent.asc) | 2021 年 11 月 4 日 | libevent1 ABI 破坏 |
 | [FreeBSD-EN-21:27.caroot](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:27.caroot.asc) | 2021 年 11 月 4 日 | 根证书包更新 |
-| [FreeBSD-EN-21:28.vmci](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:28.vmci.asc) | 2021 年 11 月 4 日 | 修复 vmci 驱动初始化中的内核恐慌 |
+| [FreeBSD-EN-21:28.vmci](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:28.vmci.asc) | 2021 年 11 月 4 日 | 修复 vmci 驱动初始化中的内核 panic |
 | [FreeBSD-EN-21:29.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-21:29.tzdata.asc) | 2021 年 11 月 4 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-22:01.fsck_ffs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:01.fsck_ffs.asc) | 2022 年 1 月 11 日 | fsck_ffs 无法纠正某些错误 |
 | [FreeBSD-EN-22:02.xsave](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:02.xsave.asc) | 2022 年 1 月 11 日 | XSAVE 状态大小不正确 |
@@ -70,7 +78,7 @@ FreeBSD 13-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | [FreeBSD-EN-22:07.la57](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:07.la57.asc) | 2022 年 2 月 1 日 | Intel CPU LA57 引导失败 |
 | [FreeBSD-EN-22:10.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:10.zfs.asc) | 2022 年 3 月 15 日 | ZFS 写入无法更新文件大小 |
 | [FreeBSD-EN-22:11.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:11.zfs.asc) | 2022 年 3 月 15 日 | ZFS **lseek(2)** 不一致 |
-| [FreeBSD-EN-22:12.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:12.zfs.asc) | 2022 年 3 月 15 日 | 并发执行 `zfs list` 时 ZFS 恐慌 |
+| [FreeBSD-EN-22:12.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:12.zfs.asc) | 2022 年 3 月 15 日 | 并发执行 `zfs list` 时 ZFS 崩溃 |
 | [FreeBSD-EN-22:13.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:13.zfs.asc) | 2022 年 3 月 21 日 | ZFS 数据丢失 |
 | [FreeBSD-EN-22:14.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:14.tzdata.asc) | 2022 年 3 月 22 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-22:15.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:15.pf.asc) | 2022 年 4 月 6 日 | **pf(4)** 表可能无法加载 |

@@ -1,7 +1,5 @@
 # FreeBSD 6.2-RELEASE amd64 发行说明（2007 年 1 月 15 日）
 
-- 原文链接：[FreeBSD/amd64 6.2-RELEASE Release Notes](https://www.freebsd.org/releases/6.2R/relnotes-amd64/)
-
 **FreeBSD 项目**
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007 FreeBSD 文档项目
@@ -70,7 +68,7 @@ FreeBSD 内核现在支持安全事件审计，可通过内核配置选项 `AUDI
 
 内核转储现在默认只转储已主动映射到内核虚拟内存中的页，而不再包含全部物理内存。此功能需要将新的 `debug.minidump` sysctl 变量设为 `1`。
 
-[tty(4)](https://man.freebsd.org/cgi/man.cgi?query=tty&sektion=4&format=html) 层中针对若干缺陷的变通方案已添加；这些变更避免了多种观察到的内核恐慌。
+[tty(4)](https://man.freebsd.org/cgi/man.cgi?query=tty&sektion=4&format=html) 层中针对若干缺陷的变通方案已添加；这些变更避免了多种观察到的内核panic。
 
 内核 UMA 内存分配器中的统计代码有一个缺陷已修复。该缺陷导致内存分配失败计数（如 `netstat -m` 所示）错误地增加。
 
@@ -282,8 +280,8 @@ OpenBSM [auditd(8)](https://man.freebsd.org/cgi/man.cgi?query=auditd&sektion=8&f
 
 本文档及其他发行相关文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-FreeBSD 6.2-STABLE 的所有用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+FreeBSD 6.2-STABLE 的所有用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

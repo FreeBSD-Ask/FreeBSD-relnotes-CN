@@ -43,7 +43,7 @@ FreeBSD 8.3-RELEASE 的发行说明总结了 8.3-STABLE 开发线上对 FreeBSD 
 以下安全公告中描述的问题已修复。更多信息请查阅 <http://security.FreeBSD.org/> 上提供的各条公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-11:01.mountd](http://security.freebsd.org/advisories/FreeBSD-SA-11:01.mountd.asc) | 2011 年 4 月 20 日 | [mountd(8)](https://man.freebsd.org/cgi/man.cgi?query=mountd&sektion=8&format=html) 中的网络 ACL 处理错误 |
 | [SA-11:02.bind](http://security.freebsd.org/advisories/FreeBSD-SA-11:02.bind.asc) | 2011 年 5 月 28 日 | 使用大型 RRSIG RRset 和负缓存的 BIND 远程拒绝服务 |
 | [SA-11:04.compress](http://security.freebsd.org/advisories/FreeBSD-SA-11:04.compress.asc) | 2011 年 9 月 28 日 | [compress(1)](https://man.freebsd.org/cgi/man.cgi?query=compress&sektion=1&format=html) 和 [gzip(1)](https://man.freebsd.org/cgi/man.cgi?query=gzip&sektion=1&format=html) 处理损坏的压缩文件时的错误 |
@@ -64,7 +64,7 @@ FreeBSD 8.3-RELEASE 的发行说明总结了 8.3-STABLE 开发线上对 FreeBSD 
 
 [open(2)](https://man.freebsd.org/cgi/man.cgi?query=open&sektion=2&format=html) 和 [fhopen(2)](https://man.freebsd.org/cgi/man.cgi?query=fhopen&sektion=2&format=html) 系统调用现在支持 `O_CLOEXEC` 标志，该标志允许为新创建的文件描述符设置 `FD_CLOEXEC` 标志。这在 IEEE Std 1003.1-2008（POSIX，Single UNIX Specification 第 4 版）中已标准化。[r220241](http://svn.freebsd.org/viewvc/base?view=revision&revision=220241)
 
-已实现 [posix_fallocate(2)](https://man.freebsd.org/cgi/man.cgi?query=posix_fallocate&sektion=2&format=html) 系统调用。这是 POSIX 中的一项函数，用于确保常规文件数据的某部分存储在文件系统存储介质上完成分配。[r227573](http://svn.freebsd.org/viewvc/base?view=revision&revision=227573)
+已实现 [posix_fallocate(2)](https://man.freebsd.org/cgi/man.cgi?query=posix_fallocate&sektion=2&format=html) 系统调用。这是 POSIX 中的一项函数，用于确保常规文件数据的部分存储空间在文件系统存储介质上完成分配。[r227573](http://svn.freebsd.org/viewvc/base?view=revision&revision=227573)
 
 已实现 [posix_fadvise(2)](https://man.freebsd.org/cgi/man.cgi?query=posix_fadvise&sektion=2&format=html) 系统调用。这是 POSIX 中与 [madvise(2)](https://man.freebsd.org/cgi/man.cgi?query=madvise&sektion=2&format=html) 类似的一项函数，区别在于它作用于文件描述符而非内存区域。[r229725](http://svn.freebsd.org/viewvc/base?view=revision&revision=229725)
 

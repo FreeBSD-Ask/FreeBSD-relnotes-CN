@@ -42,7 +42,7 @@
 
 带有 ARC 或 AlphaBIOS 控制台固件的机器原本是为 WindowsNT 设计的。有些机器在系统 ROM 中提供 SRM 控制台固件，你只需（通过 ARC 或 AlphaBIOS 菜单）选择它。另一些情况下，你需要用 SRM 代码重新刷写 ROM。请查看 [http://ftp.digital.com/pub/DEC/Alpha/firmware](http://ftp.digital.com/pub/DEC/Alpha/firmware)，了解你的系统有哪些可用固件。无论如何：没有 SRM 就意味着*没有* FreeBSD（就此而言，也没有 NetBSD、OpenBSD、Tru64 Unix 或 OpenVMS）。随着 WindowsNT/alpha 的消亡，许多原 NT 机器出现在二手市场上。从控制台固件的角度看，仅支持 NT 的机器几乎没有或完全没有折价价值。所以，如果价格看起来太美好，要提高警惕。
 
-Known non-SRM machines are:
+已知的非 SRM 机器有：
 
 - Digital XL series
 - Digital XLT series
@@ -78,7 +78,7 @@ Alpha 机器可以让 SRM 运行在图形控制台或串行控制台上。如有
 
 大多数基于 PCI 的 Alpha 可以使用普通的 PC 型 VGA 卡。SRM 足够聪明，能让它们工作。但这并不意味着市面上每一块 PCI VGA 卡都能在 Alpha 机器上工作。S3 Trio64、Mach64 和 Matrox Millennium 之类的卡一般可用。那些老的基于 ET4000 的 ISA 卡在我这里也能用。不过购买之前最好先打听一下。
 
-大多数来自 PC 世界的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 `/sys/alpha/conf/GENERIC` 文件以了解最新情况。如果你想使用带 PCI 桥芯片的 PCI 卡，请查阅相应机型的讨论。在某些情况下，PCI 卡无法正确处理 PCI 奇偶校验会带来问题，并可能导致恐慌。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
+大多数来自 PC 世界的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 `/sys/alpha/conf/GENERIC` 文件以了解最新情况。如果你想使用带 PCI 桥芯片的 PCI 卡，请查阅相应机型的讨论。在某些情况下，PCI 卡无法正确处理 PCI 奇偶校验会带来问题，并可能导致panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -170,7 +170,7 @@ NoName 在串行控制台方面有些顽固。它需要
 
 如果有选择，请购买 PS/2 变体的主板。除了额外提供一个鼠标端口之外，如果你将来想运行或需要运行 Tru64 Unix，它也受到其直接支持。“DIN 插头”变体对 FreeBSD 应该也能正常工作。
 
-The [OEM manual](ftp://ftp.digital.com/pub/DEC/axppci/design_guide.ps) is recommended reading.
+推荐阅读 [OEM 手册](ftp://ftp.digital.com/pub/DEC/axppci/design_guide.ps)。
 
 NoName 内核的内核配置文件必须包含：
 
@@ -364,14 +364,12 @@ MiataGL 的 PCI 转接卡上的 PCI-PCI 桥芯片比某些 MX5 转接卡版本�
 
 并非所有 VGA 卡都能在 PCI-PCI 桥后工作，表现为完全没有视频输出。变通方法是将 VGA 卡插在桥“之前”的 64 位 PCI 插槽中。使用 64 位插槽的图形性能通常要好得多。
 
-MX5 和 MiataGL 都有板载声卡芯片 ESS1888。它仿真 SoundBlaster，可以通过加入以下内容启用
+MX5 和 MiataGL 都有板载声卡芯片 ESS1888。它仿真 SoundBlaster，可以通过在内核配置文件中加入以下内容来启用：
 
 ```sh
 device pcm
 device  sbc
 ```
-
-in your kernel configuration file:
 
 如果你的 Miata 安装了可选缓存板，请确保它插紧。曾观察到稍微松动的缓存导致奇怪的崩溃（这并不奇怪，但排查问题时可能就不那么明显了）。缓存模块在 MX5 和 MiataGL 上是相同的。
 
@@ -381,7 +379,7 @@ in your kernel configuration file:
 
 升级到更快的 CPU 相当简单：换掉 CPU 芯片，并把倍频拨码开关设置成新 CPU 的速度即可。
 
-If you experience SRM errors like
+如果你遇到如下 SRM 错误
 
 ```sh
 ERROR: scancode 0xa3 not supported on PCXAL
@@ -489,7 +487,7 @@ Symbios 53C825[a] 也可以作为引导适配器工作。Diamond FirePort 虽然
 
 164SX 上最多可以有 1 Gbyte 内存。据说 4 条普通 256MB PC133 ECC DIMM 工作良好。512MB DIMM 是否也能工作目前尚不清楚。
 
-164SX 有时不欢迎 PCI 桥芯片，这种情况下会导致 SRM 错误和内核恐慌。这似乎取决于 SRM 控制台能否识别并因此正确初始化该卡。164SX 的板载 IDE 接口相当慢，使用 Promise 卡可带来 3-4 倍的速度提升。
+164SX 有时不欢迎 PCI 桥芯片，这种情况下会导致 SRM 错误和内核panic。这似乎取决于 SRM 控制台能否识别并因此正确初始化该卡。164SX 的板载 IDE 接口相当慢，使用 Promise 卡可带来 3-4 倍的速度提升。
 
 在 PC164 上，SRM 有时似乎会丢失变量设置。“对于 PC164，目前流传的迷信说法是：为避免丢失设置，应先降级到 SRM 4.x，再升级到 5.x。”曾经观察到的一个错误示例如下：
 
@@ -661,13 +659,11 @@ AS600 有一个 Qlogic SCSI 芯片专用于内部设备，而另一个 Qlogic SC
 
 请注意，AS500 和 AS600 都是 EISA 机器。这意味着在添加 EISA 卡之后，或要更改板载 I/O 的配置设置之类时，你必须从软盘运行 EISA 配置实用程序（ECU）。对于没有物理 EISA 插槽的 AS500，ECU 用于配置板载声音接口等。
 
-AS500 的板载声音可以通过添加如下行来使用
+AS500 的板载声音可以通过向内核配置文件添加如下行来使用
 
 ```sh
 device pcm
 ```
-
-to the kernel configuration file.
 
 我用 ECU 将 AS500 配置为使用 IRQ 10、端口 0x530、drq 0。相应条目连同 flags 0x10011 必须写入 `device.hints` 文件。请注意，这个 flags 值相当不规范。
 
@@ -790,7 +786,7 @@ PCI 总线上支持 32 位和 64 位卡，有 3.3V 和 5V 两种规格。
 
 USB 端口不受支持，在近期所有 SRM 版本中都被 SRM 控制台禁用。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_ST6600
@@ -847,7 +843,7 @@ FreeBSD 支持 USB 接口。如果你在使用 USB 接口时遇到问题，请�
 
 声卡芯片目前不受 FreeBSD 支持。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_ST6600
@@ -907,7 +903,7 @@ DS20 上集成的 Adaptec SCSI 芯片已被禁用，因此无法在 FreeBSD 下�
 
 不要尝试在连接到 hose 1 的 PCI 插槽中使用基于 Symbios 芯片的 SCSI 适配器。有一个尚未查明的 FreeBSD bug 会导致它无法正常工作。DS20 默认在 hose 1 上附带一块 Symbios 卡，因此在安装/引导 FreeBSD 之前必须移动这块卡。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_ST6600
@@ -943,7 +939,7 @@ UP2000 上板载的 Adaptec SCSI HBA 可以启动。
 
 总线主控 DMA 仅在第一个 IDE 接口上受支持。系统可以从其 IDE 硬盘和 CDROM 驱动器启动。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_ST6600
@@ -1021,7 +1017,7 @@ Sable、DemiSable 和 Lynx 都有基于 Symbios 810 的板载 Fast SCSI。请用
 >>> SET PKA0_FAST 1
 ```
 
-enables Fast SCSI speeds.
+可启用 Fast SCSI 速度。
 
 AS2100[A] 配备一个 7 槽 StorageWorks SCSI 笼子。机箱内还可以再加一个笼子。AS2000 只有一个 7 槽 SCSI 笼子，无法增加。请注意，与标准 StorageWorks 架相比，这些笼子的槽位与 SCSI ID 的对应关系不同。在单总线配置下，从上到下的槽位 ID 依次为 0、4、1、5、2、6、3。
 
@@ -1041,7 +1037,7 @@ DemiSable 有 7 个 EISA 插槽和 3 个 PCI 插槽。Sable 有 8 个 EISA 插�
 
 这些机器可配备冗余电源。请注意，机箱装有联锁开关，打开机箱时会切断电源。系统的散热风扇是调速的。当机器有超过 2 个 CPU 和超过 1 块内存板时，必须使用双电源。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_2100_A500
@@ -1079,7 +1075,7 @@ Rawhide 采用基于 I2C 的电源控制系统。如果你要确保系统完全�
 
 Rawhide 具有 RCM 功能，意味着你可以远程开关机、重置等。另请参阅本文档 DS10 一节中对 RMC 的描述。RCM 与 RMC 并非笔误，我查阅的各种文档都交替使用这两个缩写。请注意，若要让远程开关机功能生效，你需要给机器接上一个小型直流适配器为 RCM 逻辑供电。你需要向键盘接口旁边的小插座提供 9-12V 直流电。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_KN300
@@ -1110,7 +1106,7 @@ Tincup 有 5 个 64 位 PCI 插槽、1 个 32 位 PCI 插槽和 1 个 EISA 插�
 
 该系统采用基于 I2C 的电源控制系统。如果你要确保系统完全断电，请拔掉电源线。Tincup 使用双电源，但工作在负载分担模式，而非冗余对。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_KN300
@@ -1290,7 +1286,7 @@ CS20 集成了超薄型 IDE CD 驱动器。还有一个可从前面访问的托�
 
 请注意，它没有软驱（也没有可加装软驱的接口）。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_ST6600
@@ -1325,7 +1321,7 @@ ES40 配有 ATA CDROM 驱动器，但使用 SCSI 硬盘。常见的 Symbios 和 
 
 ES40 与 DS10 和 DS20 一样具有 RMC 远程电源控制功能。请参阅本文档 DS10 一节中对 RMC 的描述。大多数 ES40 变体有多个电源，可实现 N+1 冗余。安装 CPU 卡时必须拔掉所有电源线，因为 CPU 卡由电源提供待机电力。最大内存配置需要比默认数量更多的电源。
 
-The kernel config file must contain:
+内核配置文件必须包含：
 
 ```sh
 options    DEC_ST6600
@@ -1364,13 +1360,13 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 编写本文档时我参考了多种信息来源，其中 [NetBSD 网站](http://www.netbsd.org/)是宝贵的信息来源。如果没有 NetBSD/alpha，大概根本就不会有 FreeBSD/alpha。
 
-People who kindly helped me create this section:
+热心协助我编写本节的人员：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1626,7 +1622,7 @@ Keyboards including:
 - PS/2 键盘（[atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) 驱动）
 - USB 键盘（[ukbd(4)](https://man.freebsd.org/cgi/man.cgi?query=ukbd&sektion=4&format=html) 驱动）
 
-Pointing devices including:
+定点设备包括：
 
 - PS/2 鼠标及兼容设备，包括许多笔记本的定位设备（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
 - 串行鼠标及兼容设备
@@ -1638,6 +1634,6 @@ Pointing devices including:
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

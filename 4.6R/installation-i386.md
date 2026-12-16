@@ -510,7 +510,7 @@ FreeBSD 位于 BIOS 磁盘 1 上，类型为 `wd`，FreeBSD 磁盘编号为 2，
 
 请确认 [matcd(4)](https://man.freebsd.org/cgi/man.cgi?query=matcd&sektion=4&format=html) 驱动所设置的 I/O 端口与你所拥有主机接口卡相匹配。（某些 SoundBlaster DOS 驱动报告的 CD-ROM 接口硬件 I/O 端口地址比实际低 0x10。）
 
-如果你通过检查板卡或文档无法确定卡的设置，可以使用 UserConfig 将“port”地址（I/O 端口）改为 -1 并启动系统。此设置会使驱动查看各厂商用于其 Matsushita/Panasonic/Creative CD-ROM 接口的多个 I/O 端口。一旦驱动定位到地址，你应再次运行 UserConfig 并指定正确的地址。将“port”参数保持为 -1 会增加系统引导所需的时间，并可能干扰其他设备。
+如果你通过检查板卡或文档无法确定卡的设置，可以使用 UserConfig 将 `port` 参数（I/O 端口）改为 -1 并启动系统。此设置会使驱动查看各厂商用于其 Matsushita/Panasonic/Creative CD-ROM 接口的多个 I/O 端口。一旦驱动定位到地址，你应再次运行 UserConfig 并指定正确的地址。将 `port` 参数保持为 -1 会增加系统引导所需的时间，并可能干扰其他设备。
 
 仅支持倍速的 Matsushita CR-562 和 CR-563。
 

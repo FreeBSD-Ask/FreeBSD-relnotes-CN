@@ -2,19 +2,19 @@
 
 ## 引言
 
-这是 FreeBSD 4.11 的具体发布日程。有关发布工程流程的更多一般信息，请参阅网站上的[发布工程](https://www.freebsd.org/releng/index.html)部分。
+这是 FreeBSD 4.11 的具体发布日程。有关发布工程流程的更多一般信息，请参阅网站上的“发布工程”部分。
 
-有关发布工程流程或质量保证问题的一般讨论，请发送至公开的 [freebsd-qa](mailto:FreeBSD-qa@FreeBSD.org) 邮件列表。[MFC](https://www.freebsd.org/doc/en_US.ISO8859-1/books/faq/misc.html#DEFINE-MFC) 请求请发送至 [re@FreeBSD.org](mailto:re@FreeBSD.org)。
+有关发布工程流程或质量保证问题的一般讨论，请发送至公开的 [freebsd-qa](mailto:FreeBSD-qa@FreeBSD.org) 邮件列表。MFC 请求请发送至 [re@FreeBSD.org](mailto:re@FreeBSD.org)。
 
 ## 日程
 
 | 操作 | 预期 | 实际 | 描述 |
-| :--- | :--- | :--- | :--- |
+| :--: | :--: | :--: | :--: |
 | 提醒公告 | 2004 年 11 月 30 日 | 2004 年 11 月 30 日 | 发布工程师向开发者发送公告邮件，附上 FreeBSD 4.11 发行的大致日程。 |
-| 4.11-BETA 测试指南发布 | -- | -- | 应发布一份[测试指南](https://www.freebsd.org/releases/4.11R/qa.html)，其中包含有关近期变更以及预发行/RC 期间应彻底测试的系统区域的信息。 |
+| 发布 4.11-BETA 测试指南 | -- | -- | 应发布一份[测试指南](https://www.freebsd.org/releases/4.11R/qa.html)，其中包含有关近期变更以及预发行/RC 期间应彻底测试的系统区域的信息。 |
 | 宣布 Ports 冻结 | -- | 2004 年 12 月 18 日 | `portmgr@` 的某位成员应向 `freebsd-ports@` 发送邮件，确定为期一周的 Ports 冻结以及 Ports 树打标签的日期。 |
 | `4.11-PRERELEASE` | 2004 年 12 月 6 日 | 2004 年 12 月 6 日 | 更新 `newvers.sh`。 |
-| 代码冻结开始 | 2004 年 12 月 13 日 | 2004 年 12 月 13 日 | 此日期之后，所有提交至 `RELENG_4` 分支的变更都必须经 [re@FreeBSD.org](mailto:re@FreeBSD.org) 批准。某些非常活跃的文档提交者在对 man 页/发行说明进行例行更新时可豁免此规则。应向开发者以及 `stable@` 和 `qa@` 邮件列表发送预警邮件。 |
+| 代码冻结开始 | 2004 年 12 月 13 日 | 2004 年 12 月 13 日 | 此日期之后，所有提交至 `RELENG_4` 分支的变更都必须经 [re@FreeBSD.org](mailto:re@FreeBSD.org) 批准。某些非常活跃的文档提交者在进行例行的手册页/发行说明更新时可豁免此规则。应向开发者以及 `stable@` 和 `qa@` 邮件列表发送预警邮件。 |
 | `RELENG_4_11` 分支 | 2004 年 12 月 17 日 | 2004 年 12 月 17 日 | 创建发行分支。更新相关各分支上的 `newvers.sh` 和 `release.ent`。 |
 | 解冻代码树 | 2004 年 12 月 17 日 | 2004 年 12 月 17 日 | 向开发者发布公告，说明提交至 `RELENG_4` 不再需要批准。同时说明提交至 `RELENG_4_11` 分支的政策。 |
 | `4.11-RC` | 2004 年 12 月 17 日 | 2004 年 12 月 17 日 | 更新 `newvers.sh` 和 `release.ent`。 |
@@ -29,7 +29,7 @@
 | `doc/` 树半冻结 | 2005 年 1 月 14 日 | 2005 年 1 月 15 日 | 从此时起至 `doc/` 树打标签之后，应推迟向 `en_US.ISO8859-1/` 子树的非必要提交，以便翻译团队有时间同步其工作。 |
 | Ports 树打标签 | 2005 年 1 月 6 日 | 2005 年 1 月 8 日 | 为 `ports/` 打上 `RELEASE_4_11_0` 标签。 |
 | Ports 树解冻 | 2005 年 1 月 7 日 | 2005 年 1 月 8 日 | `ports/` 树打标签后将重新开放提交，但打标签之后的提交不会进入 4.11-RELEASE。 |
-| 最终软件包构建开始 | 2005 年 1 月 6 日 | -- | Ports 集群和 [pointyhat](http://pointyhat.freebsd.org) 构建最终软件包。 |
+| 最终软件包构建开始 | 2005 年 1 月 6 日 | -- | Ports 集群和 [pointyhat](http://pointyhat.FreeBSD.org) 构建最终软件包。 |
 | `doc/` 树打标签。 | 2005 年 1 月 18 日 | -- | 提升 `doc/` 子树的版本号。为 `doc/` 打上 `RELEASE_4_11_0` 标签。`doc/` 半冻结期此时结束。 |
 | 版本号提升。 | 2005 年 1 月 20 日 | 2005 年 1 月 21 日 | 更新[此处](https://www.freebsd.org/doc/en_US.ISO8859-1/articles/releng/article.html#VERSIONBUMP)列出的文件，以反映这是 FreeBSD 4.11。 |
 | src 树打标签。 | 2005 年 1 月 20 日 | 2005 年 1 月 21 日 | 为 `src/` 打上 `RELENG_4_11_0_RELEASE` 标签。 |

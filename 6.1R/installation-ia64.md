@@ -76,7 +76,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 首先，按[第 1.3 节](https://www.freebsd.org/releases/6.1R/installation-ia64.html#FLOPPIES)所述制作引导软盘。
 
-其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/6.1R/installation-ia64.html#LAYOUT)，特别注意“Distribution Format”一节，因为它说明了哪些文件需要放到软盘上，哪些可以放心跳过。
+其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/6.1R/installation-ia64.html#LAYOUT)，特别注意“发行版格式”一节，因为它说明了哪些文件需要放到软盘上，哪些可以放心跳过。
 
 接下来，你至少需要足够多的 1.44MB 软盘来容纳 `bin`（二进制发行版）目录中的所有文件。如果你在 DOS 下准备这些软盘，则这些软盘*必须*使用 MS-DOS `FORMAT` 命令格式化。如果你使用 Windows，请使用 Windows 文件管理器的格式化命令。
 

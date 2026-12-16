@@ -48,7 +48,7 @@ FreeBSD 采用依赖源代码仓库中多个分支的开发模式。主分支称
 
 CURRENT 的下一个发行版很可能是从 CVS `HEAD` 创建的 6.0-RELEASE。截至本文撰写时，6.0 尚无确定日期，但预计在 2005 年第三季度的某个时候。未来的发行工程计划要求大约每 18 个月发布一个新的主版本，大约每 4 个月发布一个次版本。
 
-4-STABLE 开发分支上计划的最后一个发行版是 4.11-RELEASE，于 2005 年 1 月公告。目前 4-STABLE 分支没有计划新的大功能，今后的工作可能仅限于 bug 修复和安全补丁。对于特别保守的用户来说，暂时继续使用 4.*X* 发行版也许是合理的。安全官团队 `<[security-officer@FreeBSD.org](mailto:security-officer@FreeBSD.org)>` 将继续按照其公布的政策支持从 4-STABLE 分支创建的发行版，这些政策可在 FreeBSD 网站上的[安全页面](http://www.FreeBSD.org/security/index.html)中找到。
+4-STABLE 开发分支上计划的最后一个发行版是 4.11-RELEASE，于 2005 年 1 月公告。目前 4-STABLE 分支没有计划新的大功能，今后的工作可能仅限于 bug 修复和安全补丁。对于特别保守的用户来说，暂时继续使用 4.*X* 发行版也许是合理的。安全官团队 `[security-officer@FreeBSD.org](mailto:security-officer@FreeBSD.org)` 将继续按照其公布的政策支持从 4-STABLE 分支创建的发行版，这些政策可在 FreeBSD 网站上的[安全页面](http://www.FreeBSD.org/security/index.html)中找到。
 
 有关 FreeBSD 发行工程过程的更多信息，可在[发行工程网页](http://www.FreeBSD.org/releng/index.html)以及[《FreeBSD 发行工程》](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/releng/index.html)一文中找到。
 
@@ -77,7 +77,7 @@ FreeBSD 4.*X* 与 5.*X* 之间的某些差异值得特别提及，因为它们�
 - 内核数据结构和 ABI/API 的变更意味着许多第三方二进制设备驱动必须修改后才能在 FreeBSD 5.*X* 下正常工作。在某些（希望是罕见的）情况下，用户可见的数据结构发生了变化，需要重新编译应用程序或重装 Ports/软件包。与 4.*X* 系列一样，FreeBSD 开发团队的目标是不允许 5.*X* 分支未来发行版中出现不兼容的变更。
 - 基本系统某些部分因用户和维护者短缺而失修，这些已被移除。例子包括生成 `a.out` 风格的可执行文件、[^1] XNS 网络支持和 X-10 控制器驱动。还发现许多其他旧 ISA 设备的驱动无法工作并将其移除。更多细节见发行说明。
 - 在 FreeBSD/i386 4.*X* 上，ISA 设备的配置最初在内核配置中指定。这些配置可以在启动时用交互式 **UserConfig** 工具修改。在 FreeBSD 5.*X* 上，这两种机制都被 [device.hints(5)](https://man.freebsd.org/cgi/man.cgi?query=device.hints&sektion=5&format=html) 机制取代，从而无需在内核中硬编码 ISA 配置参数。启动时的 ISA 配置不再是菜单驱动，而是通过在引导加载程序命令行提示符输入新参数来完成。
-- `MAKEDEV` 不再可用，也不再需要。FreeBSD 5.*X* 使用设备文件系统，会按需自动创建设备节点。设备文件系统中条目的配置可以使用 [devfs(8)](https://man.freebsd.org/cgi/man.cgi?query=devfs&sektion=8&format=html) 工具或 `/etc/devfs.conf` 机制完成。更多信息可在 [devfs(5)](https://man.freebsd.org/cgi/man.cgi?query=devfs&sektion=5&format=html) 手册页中找到。
+- `MAKEDEV` 不再可用，也不再需要。FreeBSD 5.*X* 使用设备文件系统，会按需自动创建设备节点。设备文件系统中条目的配置可以使用 [devfs(8)](https://man.freebsd.org/cgi/man.cgi?query=devfs&sektion=8&format=html) 工具或 **/etc/devfs.conf** 机制完成。更多信息可在 [devfs(5)](https://man.freebsd.org/cgi/man.cgi?query=devfs&sektion=5&format=html) 手册页中找到。
 - 对于使用 [newfs(8)](https://man.freebsd.org/cgi/man.cgi?query=newfs&sektion=8&format=html) 创建的文件系统，UFS2 是默认的磁盘格式。对于除 pc98 外的所有平台，在 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 的磁盘标签屏幕中创建的文件系统也默认使用 UFS2。由于 FreeBSD 4.*X* 只理解 UFS1（不理解 UFS2），必须由 5.*X* 和 4.*X* 双方访问的磁盘分区必须用 UFS1 创建。可以通过 [newfs(8)](https://man.freebsd.org/cgi/man.cgi?query=newfs&sektion=8&format=html) 的 `-O1` 选项，或在 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 的磁盘标签屏幕中指定。这种情况最常出现在双重启动 FreeBSD 4.*X* 和 FreeBSD 5.*X* 的单台机器上。请注意，无法在两种磁盘格式之间转换文件系统（除了备份、重建文件系统并恢复之外）。
 - 由于 **GCC** 编译器升级，C++ 程序通常需要重新编译并重装。这一要求源于 C++ ABI 的变化。
 - 为 FreeBSD 4.*X* 编译的可执行文件或许可以借助 `compat4x` 发行版（或等效的 [`misc/compat4x`](http://www.FreeBSD.org/cgi/url.cgi?ports/misc/compat4x/pkg-descr) 软件包/Port）运行。不过，如果系统上的任何 Ports 或软件包需要升级，一般建议重建并重装系统上的*所有*已安装 Ports。这可以避免程序因链接到新旧库的某种组合而出问题。[`sysutils/portupgrade`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr) 工具可能有助于重装 Ports。请注意，无论如何，都有许多已知的向后不兼容情况。例如，由于 `statfs` 结构的变化，[`devel/gnomevfs2`](http://www.FreeBSD.org/cgi/url.cgi?ports/devel/gnomevfs2/pkg-descr)、[`mail/postfix`](http://www.FreeBSD.org/cgi/url.cgi?ports/mail/postfix/pkg-descr) 和 [`security/cfs`](http://www.FreeBSD.org/cgi/url.cgi?ports/security/cfs/pkg-descr) 等 Ports 需要重新编译。
@@ -289,6 +289,6 @@ CDROM 的布局已从 4.*X* 系列发生变化。从 5.4-RELEASE 开始，除 ia
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

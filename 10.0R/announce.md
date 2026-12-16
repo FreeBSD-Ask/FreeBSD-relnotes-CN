@@ -109,10 +109,10 @@ FreeBSD 10.0-RELEASE 将获得支持至 2015 年 1 月 31 日。生命周期终�
 10.0-RELEASE 的发行工程团队包括：
 
 | 成员 | 角色 |
-| :--- | :--- |
+| :--: | :--: |
 | Ken Smith <kensmith@FreeBSD.org> | 发行工程负责人 |
 | Marcus von Appen <mva@FreeBSD.org> | 发行工程 |
-| Glen Barber <gjb@FreeBSD.org> | 发行工程，10.0-RELEASE 发行工程师 |
+| Glen Barber <gjb@FreeBSD.org> | 发行工程，10.0-RELEASE 发布工程师 |
 | Konstantin Belousov <kib@FreeBSD.org> | 发行工程 |
 | Joel Dahl <joel@FreeBSD.org> | 发行工程 |
 | Baptiste Daroussin <bapt@FreeBSD.org> | 软件包构建 |

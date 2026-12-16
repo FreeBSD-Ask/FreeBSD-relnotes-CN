@@ -2,20 +2,22 @@
 
 ## 引言
 
-这是 FreeBSD 12.0 的发布计划。关于发布工程流程的更多信息，请参阅网站的 [发布工程](https://www.freebsd.org/releng/) 部分。
+这是 FreeBSD 12.0 的发布计划。有关发布工程流程的更多信息，请参阅网站上的[发布工程](https://www.freebsd.org/releng/)部分。
 
-关于即将发布的版本和已知问题的一般讨论，请发送至公开的 [freebsd-stable](mailto:FreeBSD-stable@FreeBSD.org) 邮件列表。
-
-有关 ALPHA 快照可用性的公告将发送至 [freebsd-current](mailto:freebsd-current@FreeBSD.org) 和 [freebsd-snapshots](mailto:freebsd-snapshots@FreeBSD.org) 邮件列表。
+关于即将发布的版本和已知问题的一般讨论，请发送至公开的 [freebsd-current](mailto:FreeBSD-current@FreeBSD.org) 邮件列表。`releng/12.0` 不再接受 [MFC](https://docs.freebsd.org/en/books/handbook/glossary/#mfc-glossary) 请求。
 
 ## 计划
+
+在 `head` 冻结期间，发布工程团队可能会制作 ALPHA 快照用于测试。由于 ALPHA 快照的频率和总数取决于 `head` 分支冻结时间的长短，因此不提供正式计划。
+
+有关 ALPHA 快照可用性的公告将发送至 [freebsd-current](mailto:freebsd-current@FreeBSD.org) 和 [freebsd-snapshots](mailto:freebsd-snapshots@FreeBSD.org) 邮件列表。
 
 | 操作 | 预期 | 实际 | 描述 |
 | :--- | :--- | :--- | :--- |
 | 初始发布计划公告 | - | 2018 年 4 月 24 日 | 发布工程师向开发者发送包含大致计划的公告邮件。 |
 | 发布计划提醒 | 2018 年 7 月 6 日 | 2018 年 7 月 11 日 | 发布工程师向开发者发送更新计划的提醒公告邮件。 |
 | 代码冻结开始 | 2018 年 8 月 10 日 | 2018 年 8 月 10 日 | 发布工程师宣布此后对 `head` 分支的所有提交不再需要明确批准，但应避免引入新功能。 |
-| 代码冻结生效 | 2018 年 8 月 24 日 | 2018 年 8 月 24 日 | 发布工程师宣布此后对 `head` 分支的所有提交都需要明确批准。对开发、文档改进等狭窄领域会给予一定的统一批准。 |
+| 代码正式冻结 | 2018 年 8 月 24 日 | 2018 年 8 月 24 日 | 发布工程师宣布此后对 `head` 分支的所有提交都需要明确批准。对开发、文档改进等狭窄领域会给予一定的统一批准。 |
 | KBI 冻结开始 | 2018 年 9 月 7 日 | 2018 年 9 月 7 日 | 发布工程师宣布此后对 `head` 分支的所有提交都需要明确批准。此外，在 `head` 分支分出 `stable/12` 之前，KBI 不得变更。 |
 | `stable/12` 分支 | 2018 年 10 月 19 日 | 2018 年 10 月 19 日 | 创建 Subversion 分支；发布工程在该分支上继续进行。 |
 | BETA1 构建开始 | 2018 年 10 月 19 日 | 2018 年 10 月 19 日 | 第一个 beta 测试快照。 |

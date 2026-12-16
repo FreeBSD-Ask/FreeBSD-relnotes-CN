@@ -4,11 +4,32 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.2R/hardware-i386.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/5.2R/hardware-i386.html#PROC)
+- [3 支持的设备](https://www.freebsd.org/releases/5.2R/hardware-i386.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN65)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN786)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN796)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN815)
+  - [3.6 其他网络](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN841)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN864)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN928)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN1101)
+  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN1223)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.2R/hardware-i386.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.2R/hardware-i386.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.2R/hardware-i386.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN1451)
+  - [3.15 其他](https://www.freebsd.org/releases/5.2R/hardware-i386.html#AEN1469)
+
 ## 1 引言
 
-本文档包含 FreeBSD 5.2-RELEASE 在 i386 硬件平台（也称为 FreeBSD/i386 5.2-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 5.2-RELEASE 在 i386 硬件平台（也称为 FreeBSD/i386 5.2-RELEASE）上的硬件兼容说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
-> **注意：** 本文档包含特定于 i386 硬件平台的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
+> **注意：** 本文档包含特定于 i386 硬件平台的信息。其他架构的硬件兼容说明在某些细节上会有所不同。
 
 ## 2 支持的处理器和主板
 
@@ -34,7 +55,7 @@ hint.acpi.0.disabled="1"
 
 调试 ACPI 相关问题的用户可能会发现禁用部分 ACPI 功能很有用。[acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页有更多关于如何通过加载器可调选项执行此操作的信息。
 
-ACPI 依赖于每台机器 BIOS 提供的区分系统描述表（DSDT）。一些机器的 DSDT 有错误或不完整，导致 ACPI 无法正常工作。某些机器的替换 DSDT 可在 [ACPI4Linux](http://acpi.sourceforge.net/) 项目网站的 [DSDT](http://acpi.sourceforge.net/dsdt/index.php) 部分找到。FreeBSD 可以使用这些 DSDT 来覆盖 BIOS 提供的 DSDT；更多信息请参阅 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页。
+ACPI 依赖于每台机器 BIOS 提供的差分系统描述表（DSDT）。一些机器的 DSDT 有错误或不完整，导致 ACPI 无法正常工作。某些机器的替换 DSDT 可在 [ACPI4Linux](http://acpi.sourceforge.net/) 项目网站的 [DSDT](http://acpi.sourceforge.net/dsdt/index.php) 部分找到。FreeBSD 可以使用这些 DSDT 来覆盖 BIOS 提供的 DSDT；更多信息请参阅 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页。
 
 ## 3 支持的设备
 
@@ -146,7 +167,7 @@ LSI Logic Fusion/MP 架构光纤通道控制器（[mpt(4)](https://man.freebsd.o
 
 使用 Tekram TRM-S1040 SCSI 芯片组的 PCI SCSI 主机适配器（[trm(4)](https://man.freebsd.org/cgi/man.cgi?query=trm&sektion=4&format=html) 驱动）
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -219,7 +240,7 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - Elecom Laneed LD-CDL/TX、LD-CDF、LD-CDS、LD-10/100CD、LD-CDWA（DP83902A）、用于 JEIDA 的 MACNICA Ethernet ME1
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2、KNE-PCM/x 以太网
 - Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - MELCO LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
@@ -345,7 +366,7 @@ Raytheon Raylink 2.4GHz 无线适配器（[ray(4)](https://man.freebsd.org/cgi/m
 
 基于 Atheros AR5210、AR5211 和 AR5212 的 802.11a/b/g 网络接口（[ath(4)](https://man.freebsd.org/cgi/man.cgi?query=ath&sektion=4&format=html) 驱动）
 
-### 3.6 其他网络设备
+### 3.6 其他网络
 
 Cronyx-Sigma 同步/异步串行适配器（[cx(4)](https://man.freebsd.org/cgi/man.cgi?query=cx&sektion=4&format=html) 驱动）
 
@@ -549,7 +570,7 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的帧捕获卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -565,9 +586,9 @@ Matrox Meteor 视频帧捕获卡（[meteor(4)](https://man.freebsd.org/cgi/man.c
 
 支持一系列 USB 外设；已知可工作的设备列于本节。由于大多数 USB 设备的通用性，除少数例外，给定类别的任何设备都会受到支持，即使此处未明确列出。
 
-> **注意：** USB 以太网适配器可在列出[以太网接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#ETHERNET)的一节中找到。
+> **注意：** USB 以太网适配器见[以太网接口](https://www.freebsd.org/releases/5.2R/hardware-i386.html#ETHERNET)一节。
 
-> **注意：** USB 蓝牙适配器可在 [Bluetooth](https://www.freebsd.org/releases/5.2R/hardware-i386.html#BLUETOOTH) 一节中找到。
+> **注意：** USB 蓝牙适配器见 [Bluetooth](https://www.freebsd.org/releases/5.2R/hardware-i386.html#BLUETOOTH) 一节。
 
 兼容 OHCI 1.0 的主机控制器（[ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动）
 
@@ -603,7 +624,7 @@ Matrox Meteor 视频帧捕获卡（[meteor(4)](https://man.freebsd.org/cgi/man.c
 - Canon BJ F850、S600
 - Canon LBP-1310、350
 - Entrega USB 转并行打印机适配器
-- Hewlett-Packard HP Deskjet 3420（P/N：C8947A #ABJ）
+- Hewlett-Packard HP Deskjet 3420（P/N: C8947A #ABJ）
 - Oki Data MICROLINE ML660PS
 - Seiko Epson PM-900C、880C、820C、730C
 
@@ -621,7 +642,7 @@ Matrox Meteor 视频帧捕获卡（[meteor(4)](https://man.freebsd.org/cgi/man.c
 - IBM ThinkPad USB 便携式 CD-ROM 驱动器（P/N 33L5151）
 - I-O DATA USB x6 CD-RW 驱动器 CDRW-i64/USB（仅 CDROM）
 - I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM 驱动器 DVR-iUH2（仅 CDROM、DVD-RAM）
-- Iomega USB Zip 100Mb（仍为原始支持）
+- Iomega USB Zip 100Mb（仍仅提供初步支持）
 - Iomega Zip750 USB2.0 驱动器
 - Keian USB1.1/2.0 3.5 英寸 HDD 盒 KU350A
 - Kurouto Shikou USB 2.5 英寸 HDD 盒 GAWAP2.5PS-USB2.0
@@ -726,10 +747,10 @@ PHS 数据通信卡/PCCARD
 - Panasonic KX-PH405
 - SII MC-P200
 
-兼容 [Virtual Computers](http://www.vcc.com/) 的 HOT1 的基于 Xilinx XC6200 的可重构硬件卡（xrpu 驱动）。
+基于 Xilinx XC6200 的可重构硬件卡，兼容 [Virtual Computers](http://www.vcc.com/) 的 HOT1（xrpu 驱动）。
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

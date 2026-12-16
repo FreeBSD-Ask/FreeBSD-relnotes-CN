@@ -987,7 +987,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 - HP hn210e
 - I-O Data USB ETTX
 - Kingston KNU101TX
-- LinkSys USB10T adapters that contain the AN986 Pegasus chipset, USB10TA, USB10TX, USB100TX, USB100H1
+- 包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，以及 USB10TA、USB10TX、USB100TX、USB100H1
 - MELCO LUA-TX, LUA2-TX
 - Netgear FA101
 - Planex UE-200TX
@@ -1280,7 +1280,7 @@ AX88760:
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1461,10 +1461,10 @@ AX88760:
 
 [jme(4)](https://man.freebsd.org/cgi/man.cgi?query=jme&sektion=4&format=html) 设备驱动为以下以太网控制器提供支持：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
-- JMicron JMC251 PCI Express Gigabit Ethernet with Card Read Host controller
-- JMicron JMC260 PCI Express Fast Ethernet controller
-- JMicron JMC261 PCI Express Gigabit Ethernet with Card Read Host controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
+- JMicron JMC251 PCI Express 千兆以太网，带读卡主机控制器
+- JMicron JMC260 PCI Express 快速以太网控制器
+- JMicron JMC261 PCI Express 千兆以太网，带读卡主机控制器
 
 [kue(4)](https://man.freebsd.org/cgi/man.cgi?query=kue&sektion=4&format=html) 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1578,7 +1578,7 @@ AX88760:
 
 - Microchip LAN7800 USB 3.1 Gigabit Ethernet controller with PHY
 - Microchip LAN7850 USB 2.0 Gigabit Ethernet controller with PHY
-- Microchip LAN7515 USB 2 hub and Gigabit Ethernet controller with PHY
+- Microchip LAN7515，USB 2 集线器与带 PHY 的千兆以太网控制器
 
 [mxge(4)](https://man.freebsd.org/cgi/man.cgi?query=mxge&sektion=4&format=html) 驱动支持基于 Myricom LANai Z8E 芯片的 10 千兆以太网适配器：
 
@@ -1742,8 +1742,8 @@ AX88760:
 
 以下设备受 [smsc(4)](https://man.freebsd.org/cgi/man.cgi?query=smsc&sektion=4&format=html) 驱动支持：
 
-- LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
-- LAN89530, LAN9530 and LAN9730 based Ethernet adapters
+- 基于 LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+- 基于 LAN89530、LAN9530 和 LAN9730 的以太网适配器
 - LAN951x Ethernet adapters with integrated USB hub
 
 [ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动支持基于 Sundance Technologies ST201 的 Fast Ethernet 适配器及嵌入式控制器，包括：
@@ -1859,7 +1859,7 @@ AX88760:
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡均内置专有调制解调器。**xl** 驱动及任何其他 FreeBSD 驱动都不支持该调制解调器。
@@ -2607,7 +2607,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Vodafone Mobile Connect Card 3G
 - Vodafone Mobile Broadband K3772-Z
 - Qualcomm Inc. CDMA MSM
-- Qualcomm Inc. GOBI 1000, 2000 and 3000 devices with MDM1000 or MDM2000 chipsets
+- Qualcomm Inc. GOBI 1000、2000 和 3000 设备，采用 MDM1000 或 MDM2000 芯片组
 - QUECTEL BGX, ECX, EGX, EMX, EPX, RGX series
 - Quectel EM160R（参见 **CAVEATS**）
 - Huawei B190, E180v, E220, E3372, E3372v153, E5573Cs322（“Huawei Mobile”）
@@ -2626,7 +2626,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 [scc(4)](https://man.freebsd.org/cgi/man.cgi?query=scc&sektion=4&format=html) 驱动支持以下类别的串行通信控制器：
 
-- QUICC: Freescale/NXP QUad Integrated Communications Controllers.
+- QUICC：Freescale/NXP 的四通道集成通信控制器。
 - Z8530：基于 Zilog 8530 的串行通信控制器。
 
 [puc(4)](https://man.freebsd.org/cgi/man.cgi?query=puc&sektion=4&format=html) 驱动支持以下 PCI 多端口串行和并行适配器：
@@ -3004,7 +3004,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Sony QN3 Phone Cable
 - Sony Ericsson Datapilot
 - Sony Ericsson DCU-10 and DCU-11 (Susteen) USB Cables
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Speed Dragon USB-Serial Cable
 - Syntech CPT-8001C Barcode Scanner
 - TDK UHA6400 and UPA9664 USB-PHS Adapters
@@ -3018,7 +3018,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 以下设备应可与 [uslcom(4)](https://man.freebsd.org/cgi/man.cgi?query=uslcom&sektion=4&format=html) 驱动配合工作：
 
-- AC-Services CAN, CIS-IBUS, IBUS and OBD interfaces
+- AC-Services CAN、CIS-IBUS、IBUS 与 OBD 接口
 - Aerocomm Radio
 - AKTACOM ACE-1001 cable
 - AMBER Wireless AMB2560
@@ -3084,7 +3084,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - VStabi Controller
 - WAGO 750-923 USB Service Cable
 - WaveSense Jazz Blood Glucose Meter
-- WIENER Plein & Baus CML Data Logger, RCM Remote, and PL512 and MPOD PSUs
+- WIENER Plein & Baus CML 数据记录器、RCM Remote，以及 PL512 与 MPOD 电源
 - WMR RIGblaster Plug&Play and RIGtalk RT1
 - Zephyr Bioharness
 
@@ -3757,22 +3757,40 @@ MAX31820
 
 [udl(4)](https://man.freebsd.org/cgi/man.cgi?query=udl&sektion=4&format=html) 驱动支持基于 DisplayLink DL-120 / DL-160 图形芯片的 USB 显示设备，包括：
 
-- Century Corp. Japan Plus One LCD-8000U
-- Century Corp. Japan Plus One LCD-4300U
-- DisplayLink USB to DVI
-- ForwardVideo EasyCAP008 USB to DVI
-- HP USB 2.0 Docking Station (FQ834)
-- HP USB Graphics Adapter (NL571)
-- IOGEAR USB 2.0 External DVI (GUC2020)
-- Koenig CMP-USBVGA10 and CMP-USBVGA11
-- Lenovo 45K5296 USB to DVI
-- Lenovo ThinkVision LT1421
-- Lilliput UM-70
-- Nanovision MiMo UM-710 and UM-740
-- Rextron VCUD60 USB to DVI
-- Samsung LD220
-- StarTech CONV-USB2DVI
-- Sunweit USB to DVI
-- Unitek Y-2240 USB to DVI
-- VideoHome NBdock1920
-- i-tec USB 2.0 Docking Station (USBDVIDOCK)
+Century Corp. Japan Plus One LCD-8000U
+
+Century Corp. Japan Plus One LCD-4300U
+
+DisplayLink USB to DVI
+
+ForwardVideo EasyCAP008 USB to DVI
+
+HP USB 2.0 Docking Station (FQ834)
+
+HP USB Graphics Adapter (NL571)
+
+IOGEAR USB 2.0 External DVI (GUC2020)
+
+Koenig CMP-USBVGA10 and CMP-USBVGA11
+
+Lenovo 45K5296 USB to DVI
+
+Lenovo ThinkVision LT1421
+
+Lilliput UM-70
+
+Nanovision MiMo UM-710 and UM-740
+
+Rextron VCUD60 USB to DVI
+
+Samsung LD220
+
+StarTech CONV-USB2DVI
+
+Sunweit USB to DVI
+
+Unitek Y-2240 USB to DVI
+
+VideoHome NBdock1920
+
+i-tec USB 2.0 Docking Station (USBDVIDOCK)

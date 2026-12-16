@@ -1,7 +1,5 @@
 # FreeBSD 7.1-RELEASE 发行说明（2009 年 1 月 4 日）
 
-原文链接：[FreeBSD 7.1-RELEASE Release Notes](https://www.freebsd.org/releases/7.1R/relnotes/)
-
 **FreeBSD 项目**
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008 FreeBSD 文档项目
@@ -38,7 +36,7 @@ FreeBSD 7.1-RELEASE 的发行说明概述了 7.1-STABLE 开发线上对 FreeBSD 
 
 本节介绍自 7.0-RELEASE 以来 FreeBSD 中最显著的新增或变更的用户可见功能。
 
-典型的发行说明条目记录 7.0-RELEASE 之后发布的最新安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复或第三方软件升级。它们也可能列出主要 Port/软件包或发行工程实践的变更。显然，发行说明无法列出两次发行之间 FreeBSD 的每一项变更；本文档主要关注安全公告、用户可见的变更和重大架构改进。
+典型的发行说明条目记录 7.0-RELEASE 之后发布的最新安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复或第三方软件升级。它们也可能列出主要 Ports/软件包或发行工程实践的变更。显然，发行说明无法列出两次发行之间 FreeBSD 的每一项变更；本文档主要关注安全公告、用户可见的变更和重大架构改进。
 
 ### 2.1 安全公告
 
@@ -50,7 +48,7 @@ FreeBSD 7.1-RELEASE 的发行说明概述了 7.1-STABLE 开发线上对 FreeBSD 
 | [SA-08:06.bind](http://security.freebsd.org/advisories/FreeBSD-SA-08:06.bind.asc) | 2008 年 7 月 13 日 | DNS 缓存投毒 |
 | [SA-08:07.amd64](http://security.freebsd.org/advisories/FreeBSD-SA-08:07.amd64.asc) | 2008 年 9 月 3 日 | amd64 swapgs 本地权限提升 |
 | [SA-08:08.nmount](http://security.freebsd.org/advisories/FreeBSD-SA-08:08.nmount.asc) | 2008 年 9 月 3 日 | [nmount(2)](https://man.freebsd.org/cgi/man.cgi?query=nmount&sektion=2&format=html) 本地任意代码执行 |
-| [SA-08:09.icmp6](http://security.freebsd.org/advisories/FreeBSD-SA-08:09.icmp6.asc) | 2008 年 9 月 3 日 | IPv6 连接上的远程内核崩溃 |
+| [SA-08:09.icmp6](http://security.freebsd.org/advisories/FreeBSD-SA-08:09.icmp6.asc) | 2008 年 9 月 3 日 | IPv6 连接上的远程内核 panic |
 | [SA-08:10.nd6](http://security.freebsd.org/advisories/FreeBSD-SA-08:10.nd6.asc) | 2008 年 10 月 1 日 | IPv6 邻居发现协议路由漏洞 |
 | [SA-08:11.arc4random](http://security.freebsd.org/advisories/FreeBSD-SA-08:11.arc4random.asc) | 2008 年 11 月 24 日 | [arc4random(9)](https://man.freebsd.org/cgi/man.cgi?query=arc4random&sektion=9&format=html) 可预测序列漏洞 |
 | [SA-08:12.ftpd](http://security.freebsd.org/advisories/FreeBSD-SA-08:12.ftpd.asc) | 2008 年 12 月 23 日 | [ftpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ftpd&sektion=8&format=html) 中的跨站请求伪造 |
@@ -128,7 +126,7 @@ FreeBSD 内核现在支持一种新的内核转储文本转储格式。文本转
 
 修复了部分 [miibus(4)](https://man.freebsd.org/cgi/man.cgi?query=miibus&sektion=4&format=html) 支持的驱动中的缺陷：IEEE 802.3 自动协商以错误的顺序执行。现在它按附件 28B.3 中描述的顺序选择 IEEE 802.3 支持的正确技术。
 
-为 [msk(4)](https://man.freebsd.org/cgi/man.cgi?query=msk&sektion=4&format=html) 驱动短帧的 TCP/UDP 硬件校验和卸载缺陷添加了变通方法。注意，对于需要硬件插入 VLAN 标签的帧，由于 VLAN 标签之后 mbuf 中校验和偏移发生变化，校验和卸载变通方法不起作用。因此在这种情况下，需要对 VLAN 接口禁用硬件校验和卸载。
+针对 [msk(4)](https://man.freebsd.org/cgi/man.cgi?query=msk&sektion=4&format=html) 驱动程序处理短帧时 TCP/UDP 硬件校验和卸载的缺陷，添加了变通方法。注意，对于需要硬件插入 VLAN 标签的帧，由于 VLAN 标签之后 mbuf 中的校验和偏移发生变化，校验和卸载变通方法不起作用。因此在这种情况下，需要对 VLAN 接口禁用硬件校验和卸载。
 
 [ndis(4)](https://man.freebsd.org/cgi/man.cgi?query=ndis&sektion=4&format=html) NDIS 微型端口驱动包装器已改进。
 

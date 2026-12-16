@@ -139,7 +139,7 @@ FreeBSD 10.1-RELEASE 将获得支持至 2017 年 1 月 1 日。生命周期终�
 
 | 成员 | 角色 |
 | :--- | :--- |
-| Glen Barber <gjb@FreeBSD.org> | 发行工程负责人，10.1-RELEASE 发行工程师 |
+| Glen Barber <gjb@FreeBSD.org> | 发行工程负责人，10.1-RELEASE 发布工程师 |
 | Konstantin Belousov <kib@FreeBSD.org> | 发行工程 |
 | Joel Dahl <joel@FreeBSD.org> | 发行工程 |
 | Baptiste Daroussin <bapt@FreeBSD.org> | 软件包构建 |

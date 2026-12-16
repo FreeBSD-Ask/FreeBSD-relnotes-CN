@@ -1,7 +1,5 @@
 # FreeBSD 6.2-RELEASE i386 硬件兼容列表
 
-- 原文链接：[FreeBSD/i386 6.2-RELEASE Hardware Notes](https://www.freebsd.org/releases/6.2R/hardware-i386/)
-
 **FreeBSD 文档项目**
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006 FreeBSD 文档项目
@@ -824,7 +822,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Danpex EN-6200P2
 - D-Link DE-298, DE-298P (flags 0x500000) (PC-98)
 - D-Link DE-650/660
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P (flags 0x500000) (PC-98)
 - ELECOM LD-BDN, LD-NW801G (flags 0x200000) (PC-98)
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -837,7 +835,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Kansai KLA-98C/T (flags 0x900000) (PC-98)
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T (flags 0xb00000) (PC-98)
 - MACNICA Ethernet ME1 for JEIDA
 - MACNICA ME98 (flags 0x900000) (PC-98)
@@ -1147,9 +1145,9 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Motorola Mariner Ethernet/Modem PC Card
 - Ositech Seven of Diamonds 以太网 PC Card
 - Ositech Jack of Hearts 以太网/调制解调器 PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -1479,15 +1477,15 @@ USRobotics Sportster ISDN TA intern
 
 ARNET 串行卡（[ar(4)](https://man.freebsd.org/cgi/man.cgi?query=ar&sektion=4&format=html) 驱动程序）
 
-- ARNET 8 port serial card using shared IRQ
+- 使用共享 IRQ 的 ARNET 8 端口串行卡
 - ARNET (now Digiboard) Sync 570/i high-speed serial
 
 Boca 多端口串行卡
 
-- Boca BB1004 4-Port serial card (Modems *not* supported)
-- Boca IOAT66 6-Port serial card (Modems supported)
-- Boca BB1008 8-Port serial card (Modems *not* supported)
-- Boca BB2016 16-Port serial card (Modems supported)
+- Boca BB1004 4 端口串行卡（*不*支持调制解调器）
+- Boca IOAT66 6 端口串行卡（支持调制解调器）
+- Boca BB1008 8 端口串行卡（*不*支持调制解调器）
+- Boca BB2016 16 端口串行卡（支持调制解调器）
 
 Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&sektion=4&format=html) 驱动程序）
 
@@ -2181,8 +2179,8 @@ PHS 数据通信卡/PCCARD
 
 此文件及其他与发行相关的文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-FreeBSD 6.2-STABLE 的所有用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+FreeBSD 6.2-STABLE 的所有用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -1,6 +1,6 @@
 # FreeBSD 7.0-RELEASE 发行公告
 
-日期：2008 年 2 月 27 日
+日期：2008 年 2 月 27 日（周三）17:19:52 -0500
 
 发件人：Ken Smith <kensmith@FreeBSD.org>
 
@@ -36,12 +36,12 @@ FreeBSD 发行工程团队很高兴地宣布 FreeBSD 7.0-RELEASE 现已可用。
 
 关于新功能和已知问题的完整列表，请参阅在线发行说明和勘误列表，地址如下：
 
-- [http://www.FreeBSD.org/releases/7.0R/relnotes.html](http://www.freebsd.org/releases/7.0R/relnotes.html)
-- [http://www.FreeBSD.org/releases/7.0R/errata.html](http://www.freebsd.org/releases/7.0R/errata.html)
+[http://www.FreeBSD.org/releases/7.0R/relnotes.html](http://www.freebsd.org/releases/7.0R/relnotes.html)
+[http://www.FreeBSD.org/releases/7.0R/errata.html](http://www.freebsd.org/releases/7.0R/errata.html)
 
 关于 FreeBSD 发行工程活动的更多信息，请参阅：
 
-- [http://www.FreeBSD.org/releng/](http://www.freebsd.org/releng/)
+[http://www.FreeBSD.org/releng/](http://www.freebsd.org/releng/)
 
 ## 可用性
 
@@ -61,27 +61,27 @@ FreeBSD 7.0-RELEASE 也可以从多家供应商处购买 CD-ROM。将提供基�
 
 7.0-RELEASE ISO 可通过 BitTorrent 获取。用于下载镜像的 torrent 文件集合位于：
 
-- [http://torrents.freebsd.org:8080/](http://torrents.freebsd.org:8080/)
+[http://torrents.freebsd.org:8080/](http://torrents.freebsd.org:8080/)
 
 ## FTP
 
 主镜像站点为：
 
-- [ftp://ftp.freebsd.org/pub/FreeBSD/](ftp://ftp.freebsd.org/pub/FreeBSD/)
+[ftp://ftp.freebsd.org/pub/FreeBSD/](ftp://ftp.freebsd.org/pub/FreeBSD/)
 
 不过，在尝试中央 FTP 站点之前，请先访问以下地址查看你所在地区的镜像：
 
-- `ftp://ftp.<yourdomain>.FreeBSD.org/pub/FreeBSD`
+`ftp://ftp.<yourdomain>.FreeBSD.org/pub/FreeBSD`
 
 任何额外的镜像站点将标记为 ftp2、ftp3 等。
 
 关于 FreeBSD 镜像站点的更多信息，请参阅：
 
-- [http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)
+[http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)
 
 关于安装 FreeBSD 的说明，请参阅《FreeBSD 手册》第 2 章。它为新用户提供完整的安装指南，可在以下网址在线获取：
 
-- [http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/install.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/install.html)
+[http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/install.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/install.html)
 
 ## 更新现有系统
 
@@ -97,8 +97,8 @@ FreeBSD 7.0-RELEASE 也可以从多家供应商处购买 CD-ROM。将提供基�
 
 基于源代码进行更新的过程在 FreeBSD 手册中描述：
 
-- [http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/synching.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/synching.html)
-- [http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/makeworld.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/makeworld.html)
+[http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/synching.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/synching.html)
+[http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/makeworld.html](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/makeworld.html)
 
 用于更新源代码的分支标签为 `RELENG_7_0`。
 
@@ -147,13 +147,13 @@ FreeBSD 7.0-RELEASE 也可以从多家供应商处购买 CD-ROM。将提供基�
 
 更多信息，请参阅：
 
-- [http://www.daemonology.net/blog/2007-11-11-freebsd-major-version-upgrade.html](http://www.daemonology.net/blog/2007-11-11-freebsd-major-version-upgrade.html)
+[http://www.daemonology.net/blog/2007-11-11-freebsd-major-version-upgrade.html](http://www.daemonology.net/blog/2007-11-11-freebsd-major-version-upgrade.html)
 
 ## 支持
 
 FreeBSD 安全团队目前计划支持 FreeBSD 7.0 至 2009 年 2 月 28 日。关于安全团队及其对各种 FreeBSD 分支支持的更多信息，请参阅：
 
-- [http://www.freebsd.org/security/](http://www.freebsd.org/security/)
+[http://www.freebsd.org/security/](http://www.freebsd.org/security/)
 
 ## 致谢
 

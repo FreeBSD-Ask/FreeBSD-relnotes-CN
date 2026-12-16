@@ -262,7 +262,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 **1.6.3.** 我可以挂载 DOS 扩展分区吗？
 
-可以。DOS 扩展分区在 FreeBSD 中会映射到其他“slice”之后，例如你的 `D:` 盘可能是 **/dev/da0s5**，`E:` 盘是 **/dev/da0s6**，依此类推。当然，此示例假设你的扩展分区位于 SCSI 0 号盘上。对于 IDE 盘，请相应地将 `ad` 替换为 `da`。除此之外，挂载扩展分区与挂载其他任何 DOS 盘完全一样，例如：
+可以。DOS 扩展分区在 FreeBSD 中会映射到其他“slice”之后，例如你的 `D:` 盘可能是 **/dev/da0s5**，`E:` 盘是 **/dev/da0s6**，依此类推。当然，此示例假设你的扩展分区位于 SCSI 0 号盘上。对于 IDE 盘，请相应地将 `da` 替换为 `ad`。除此之外，挂载扩展分区与挂载其他任何 DOS 盘完全一样，例如：
 
 ```sh
 # mount -t msdos /dev/da0s5 /dos_d
@@ -547,7 +547,7 @@ eisa 12
 quit
 ```
 
-（除了 `quit`，你也可以输入 `visual`，然后在图形模式下完成其余配置会话。）虽然推荐编译自定义内核，但 dset 现在也懂得保存此值。
+（除了 `quit`，你也可以输入 `visual`，然后在图形模式下完成其余配置会话。）虽然推荐编译自定义内核，但 `dset` 现在也懂得保存此值。
 
 有关此问题的解释以及如何继续，请参阅 FAQ 主题 3.16。请记住，如果你安装了 `doc` 发行版，可以在本地系统的 **/usr/share/doc/FAQ** 中找到 FAQ。
 
@@ -595,6 +595,6 @@ Mylex 驱动中存在 bug，导致它忽略 BIOS 中的“8GB”几何模式设�
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

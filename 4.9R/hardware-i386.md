@@ -64,14 +64,14 @@ Adaptec SCSI 控制器
 - Adaptec 1535 ISA SCSI controllers
 - Adaptec 154x series ISA SCSI controllers ([aha(4)](https://man.freebsd.org/cgi/man.cgi?query=aha&sektion=4&format=html) driver)
 - Adaptec 164x series MCA SCSI controllers ([aha(4)](https://man.freebsd.org/cgi/man.cgi?query=aha&sektion=4&format=html) driver)
-- Adaptec 174x series EISA SCSI controller in standard and enhanced mode ([aha(4)](https://man.freebsd.org/cgi/man.cgi?query=aha&sektion=4&format=html) and [ahb(4)](https://man.freebsd.org/cgi/man.cgi?query=ahb&sektion=4&format=html) driver)
-- Adaptec 274x series EISA SCSI controllers, including narrow and wide variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
-- Adaptec 284x series VLB SCSI controllers, including narrow and wide variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
+- Adaptec 174x 系列 EISA SCSI 控制器，支持标准和增强模式（[aha(4)](https://man.freebsd.org/cgi/man.cgi?query=aha&sektion=4&format=html) 和 [ahb(4)](https://man.freebsd.org/cgi/man.cgi?query=ahb&sektion=4&format=html) 驱动）
+- Adaptec 274x 系列 EISA SCSI 控制器，包括窄带和宽带变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
+- Adaptec 284x 系列 VLB SCSI 控制器，包括窄带和宽带变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
 - Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x series PCI SCSI controllers, including Narrow/Wide/Twin/Ultra/Ultra2 variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
-- Adaptec AIC7770, AIC7850, AIC7860, AIC7870, AIC7880, and AIC789x on-board SCSI controllers ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
-- Adaptec 1510 series ISA SCSI controllers (not for bootable devices)
+- 板载 Adaptec AIC7770、AIC7850、AIC7860、AIC7870、AIC7880 和 AIC789x SCSI 控制器（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
+- Adaptec 1510 系列 ISA SCSI 控制器（不适用于可引导设备）
 - Adaptec 152x series ISA SCSI controllers ([aha(4)](https://man.freebsd.org/cgi/man.cgi?query=aha&sektion=4&format=html) driver)
-- Adaptec AIC-6260 and AIC-6360 based boards, which includes the AHA-152x and SoundBlaster SCSI cards ([aic(4)](https://man.freebsd.org/cgi/man.cgi?query=aic&sektion=4&format=html) driver)
+- 基于 Adaptec AIC-6260 和 AIC-6360 的主板，包括 AHA-152x 和 SoundBlaster SCSI 卡（[aic(4)](https://man.freebsd.org/cgi/man.cgi?query=aic&sektion=4&format=html) 驱动）
 
 基于 Adaptec AIC7901、AIC7901A 和 AIC7902 Ultra320 控制器芯片的 Ultra-320 SCSI 控制器（[ahd(4)](https://man.freebsd.org/cgi/man.cgi?query=ahd&sektion=4&format=html) 驱动）
 
@@ -240,10 +240,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 
 - Qlogic 1020, 1040 SCSI and Ultra SCSI host adapters
 - Qlogic 1240 dual Ultra SCSI controllers
-- Qlogic 1080 Ultra2 LVD and 1280 Dual Ultra2 LVD controllers
+- Qlogic 1080 Ultra2 LVD 和 1280 双 Ultra2 LVD 控制器
 - Qlogic 12160 Ultra3 LVD controllers
 - Qlogic 2100 and Qlogic 2200 Fibre Channel SCSI controllers
-- Qlogic 2300 and Qlogic 2312 2-Gigabit Fibre Channel SCSI controllers
+- Qlogic 2300 和 Qlogic 2312 2-Gigabit 光纤通道 SCSI 控制器
 - Performance Technology SBS440 ISP1000 variants
 - Performance Technology SBS450 ISP1040 variants
 - Performance Technology SBS470 ISP2100 variants
@@ -260,9 +260,9 @@ Tekram DC390 和 DC390T 控制器，也许还有其他基于 AMD 53c974 的卡�
 
 并口转 SCSI 接口（[vpo(4)](https://man.freebsd.org/cgi/man.cgi?query=vpo&sektion=4&format=html) 驱动）
 
-- AIC 7110 SCSI controller (built-in to Iomega ZIP drive)
+- AIC 7110 SCSI 控制器（内置于 Iomega ZIP 驱动器）
 - Iomega Jaz Traveller interface
-- Iomega MatchMaker SCSI interface (built-in to Iomega ZIP+ drive)
+- Iomega MatchMaker SCSI 接口（内置于 Iomega ZIP+ 驱动器）
 
 Compaq 智能驱动器阵列控制器（[ida(4)](https://man.freebsd.org/cgi/man.cgi?query=ida&sektion=4&format=html) 驱动）
 
@@ -279,7 +279,7 @@ Compaq 智能驱动器阵列控制器（[ida(4)](https://man.freebsd.org/cgi/man
 Intel 集成 RAID 控制器（[iir(4)](https://man.freebsd.org/cgi/man.cgi?query=iir&sektion=4&format=html) 驱动）
 
 - Intel RAID Controller SRCMR
-- ICP Vortex SCSI RAID controllers (all Wide/Ultra160, 32-bit/64-bit PCI models)
+- ICP Vortex SCSI RAID 控制器（所有 Wide/Ultra160、32 位/64 位 PCI 型号）
 
 Promise SuperTrak ATA RAID 控制器（[pst(4)](https://man.freebsd.org/cgi/man.cgi?query=pst&sektion=4&format=html) 驱动）
 
@@ -299,7 +299,7 @@ Promise SuperTrak ATA RAID 控制器（[pst(4)](https://man.freebsd.org/cgi/man.
 
 目前支持以下 CD-ROM 类型系统：
 
-- SCSI interface (also includes ProAudio Spectrum and SoundBlaster SCSI) ([cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html))
+- SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - Sony proprietary interface (all models) ([scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html))
 - ATAPI IDE interface ([acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html))
 
@@ -379,7 +379,7 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - RealTek 8029
 - SMC Elite 16 WD8013 Ethernet interface
 - SMC Elite Ultra
-- SMC WD8003E, WD8003EBT, WD8003W, WD8013W, WD8003S, WD8003SBT and WD8013EBT and clones
+- SMC WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 及克隆品
 - Surecom NE-34
 - VIA VT86C926
 - Winbond W89C940
@@ -400,9 +400,9 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - Elecom Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A), MACNICA Ethernet ME1 for JEIDA
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
-- Linksys EC2T/PCMPC100/PCM100, PCMLM56, EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Melco LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
 - NDC Ethernet Instant-Link
 - National Semiconductor InfoMover NE4100
@@ -692,7 +692,7 @@ National Semiconductor DP8393X（SONIC）以太网卡（snc 驱动）
 - 3Com 3c996-SX, 3c996-T
 - Netgear GA302T
 - SysKonnect SK-9D21 and 9D41
-- Built-in Gigabit Ethernet NICs on DELL PowerEdge 2550 servers
+- DELL PowerEdge 2550 服务器上的内置千兆以太网 NIC
 
 基于 Intel 82542 和 82543 控制器芯片的千兆以太网 NIC（[wx(4)](https://man.freebsd.org/cgi/man.cgi?query=wx&sektion=4&format=html)、[gx(4)](https://man.freebsd.org/cgi/man.cgi?query=gx&sektion=4&format=html) 和 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动），以及由 Intel 82540EM、82544、82545EM 和 82546EB 控制器芯片支持的 NIC（仅 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动）
 
@@ -704,8 +704,8 @@ National Semiconductor DP8393X（SONIC）以太网卡（snc 驱动）
 
 Myson 以太网 NIC（my 驱动）
 
-- Myson MTD80X Based Fast Ethernet Card
-- Myson MTD89X Based Gigabit Ethernet Card
+- 基于 Myson MTD80X 的快速以太网卡
+- 基于 Myson MTD89X 的千兆以太网卡
 
 ### 3.3 FDDI 接口
 
@@ -729,12 +729,12 @@ FreeBSD 中的 ATM 支持支持以下信令协议：
 
 提供了对 IETF“Classical IP and ARP over ATM”模型的支持，符合以下 RFC 和 Internet Draft：
 
-- RFC 1483, “Multiprotocol Encapsulation over ATM Adaptation Layer 5”
-- RFC 1577, “Classical IP and ARP over ATM”
-- RFC 1626, “Default IP MTU for use over ATM AAL5”
-- RFC 1755, “ATM Signaling Support for IP over ATM”
-- RFC 2225, “Classical IP and ARP over ATM”
-- RFC 2334, “Server Cache Synchronization Protocol (SCSP)”
+- RFC 1483，“Multiprotocol Encapsulation over ATM Adaptation Layer 5”
+- RFC 1577，“Classical IP and ARP over ATM”
+- RFC 1626，“Default IP MTU for use over ATM AAL5”
+- RFC 1755，“ATM Signaling Support for IP over ATM”
+- RFC 2225，“Classical IP and ARP over ATM”
+- RFC 2334，“Server Cache Synchronization Protocol (SCSP)”
 - Internet Draft `draft-ietf-ion-scsp-atmarp-00.txt`, “A Distributed ATMARP Service Using SCSP”
 
 还提供了对 ATM sockets 接口的支持。
@@ -811,7 +811,7 @@ Raytheon Raylink 2.4GHz 无线适配器（[ray(4)](https://man.freebsd.org/cgi/m
 
 Granch SBNI12 点对点通信适配器（[sbni(4)](https://man.freebsd.org/cgi/man.cgi?query=sbni&sektion=4&format=html) 驱动）
 
-- SBNI12-XX and SBNI12D-XX ISA and PCI
+- SBNI12-XX 和 SBNI12D-XX ISA 与 PCI
 
 Granch SBNI16 SHDSL 调制解调器（[sbsh(4)](https://man.freebsd.org/cgi/man.cgi?query=sbsh&sektion=4&format=html) 驱动）
 
@@ -879,7 +879,7 @@ Traverse Technologies NETjet-S PCI
 
 USRobotics Sportster ISDN TA intern
 
-Winbond W6692 based PCI cards
+基于 Winbond W6692 的 PCI 卡
 
 ### 3.8 多端口串行接口
 
@@ -913,7 +913,7 @@ PCI 多端口串行板（[puc(4)](https://man.freebsd.org/cgi/man.cgi?query=puc&
 - Actiontech 56K PCI
 - Avlab Technology, PCI IO 2S and PCI IO 4S
 - Comtrol RocketPort 550
-- Decision Computers PCCOM 4-port serial and dual port RS232/422/485
+- Decision Computers PCCOM 4 端口串口和双端口 RS232/422/485
 - Dolphin Peripherals 4025/4035/4036
 - IC Book Labs Dreadnought 16x Lite and Pro
 - Lava Computers 2SP-PCI/DSerial-PCI/Quattro-PCI/Octopus-550
@@ -935,8 +935,8 @@ PCI 多端口串行板（[puc(4)](https://man.freebsd.org/cgi/man.cgi?query=puc&
 
 SDL Communication 串行板
 
-- SDL Communications Riscom/8 Serial Board (rc driver)
-- SDL Communications RISCom/N2 and N2pci high-speed sync serial boards ([sr(4)](https://man.freebsd.org/cgi/man.cgi?query=sr&sektion=4&format=html) driver)
+- SDL Communications Riscom/8 串行板（rc 驱动）
+- SDL Communications RISCom/N2 和 N2pci 高速同步串口板（[sr(4)](https://man.freebsd.org/cgi/man.cgi?query=sr&sektion=4&format=html) 驱动）
 
 Stallion Technologies 多端口串行板
 
@@ -1017,12 +1017,12 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的帧采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
 - AverMedia cards
-- Hauppauge Wincast TV and WinTV boards (PCI)
+- Hauppauge Wincast TV 与 WinTV 卡（PCI）
 - Intel Smart Video Recorder III
 - Miro PC TV
 - STB TV PCI
@@ -1117,7 +1117,7 @@ USB 主机控制器（PCI）
 
 串行设备
 
-- Belkin F5U103 and F5U120 (ubsa driver)
+- Belkin F5U103 和 F5U120（ubsa 驱动）
 - e-Tek Labs Kwik232 (ubsa driver)
 - GoHubs GoCOM232（ubsa 驱动）
 - HP USB-Serial adapter ([uftdi(4)](https://man.freebsd.org/cgi/man.cgi?query=uftdi&sektion=4&format=html) driver)
@@ -1227,6 +1227,6 @@ X-10 电源控制器（[tw(4)](https://man.freebsd.org/cgi/man.cgi?query=tw&sekt
 
 本文档及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

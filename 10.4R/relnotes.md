@@ -6,36 +6,36 @@ FreeBSD 10.4-RELEASE 的发行说明汇总了 10.4-STABLE 开发线上对 FreeBS
 
 ## 目录
 
-- [引言](#引言)
-- [从旧版 FreeBSD 升级](#从旧版-freebsd-升级)
-- [安全与勘误](#安全与勘误)
-  - [安全公告](#安全公告)
-  - [勘误通知](#勘误通知)
-- [用户空间](#用户空间)
-  - [用户空间配置变更](#用户空间配置变更)
-  - [用户空间应用程序变更](#用户空间应用程序变更)
-  - [贡献软件](#贡献软件)
-  - [安装与配置工具](#安装与配置工具)
-  - [运行时库与 API](#运行时库与-api)
-  - [ABI 兼容性](#abi-兼容性)
-  - [用户空间调试](#用户空间调试)
-- [内核](#内核)
-  - [杂项内核变更](#杂项内核变更)
-  - [内核缺陷修复](#内核缺陷修复)
-  - [系统调优与控制](#系统调优与控制)
-- [设备与驱动](#设备与驱动)
-  - [设备驱动](#设备驱动)
-  - [存储驱动](#存储驱动)
-  - [网络驱动](#网络驱动)
-- [硬件支持](#硬件支持)
-  - [虚拟化支持](#虚拟化支持)
-- [存储](#存储)
-  - [网络存储](#网络存储)
-- [网络](#网络)
-  - [通用网络变更](#通用网络变更)
-  - [网络协议](#网络协议)
-- [Ports 与软件包基础设施](#ports-与软件包基础设施)
-  - [软件包变更](#软件包变更)
+- [引言](https://www.freebsd.org/releases/10.4R/relnotes.html#intro)
+- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/10.4R/relnotes.html#upgrade)
+- [安全与勘误](https://www.freebsd.org/releases/10.4R/relnotes.html#security-errata)
+  - [安全公告](https://www.freebsd.org/releases/10.4R/relnotes.html#security)
+  - [勘误通知](https://www.freebsd.org/releases/10.4R/relnotes.html#errata)
+- [用户空间](https://www.freebsd.org/releases/10.4R/relnotes.html#userland)
+  - [用户空间配置变更](https://www.freebsd.org/releases/10.4R/relnotes.html#userland-config)
+  - [用户空间应用程序变更](https://www.freebsd.org/releases/10.4R/relnotes.html#userland-programs)
+  - [贡献软件](https://www.freebsd.org/releases/10.4R/relnotes.html#userland-contrib)
+  - [安装与配置工具](https://www.freebsd.org/releases/10.4R/relnotes.html#userland-installer)
+  - [运行时库与 API](https://www.freebsd.org/releases/10.4R/relnotes.html#userland-libraries)
+  - [ABI 兼容性](https://www.freebsd.org/releases/10.4R/relnotes.html#userland-abi)
+  - [用户空间调试](https://www.freebsd.org/releases/10.4R/relnotes.html#userland-debug)
+- [内核](https://www.freebsd.org/releases/10.4R/relnotes.html#kernel)
+  - [杂项内核变更](https://www.freebsd.org/releases/10.4R/relnotes.html#kernel-misc)
+  - [内核缺陷修复](https://www.freebsd.org/releases/10.4R/relnotes.html#kernel-bugfix)
+  - [系统调优与控制](https://www.freebsd.org/releases/10.4R/relnotes.html#kernel-sysctl)
+- [设备与驱动](https://www.freebsd.org/releases/10.4R/relnotes.html#drivers)
+  - [设备驱动](https://www.freebsd.org/releases/10.4R/relnotes.html#drivers-device)
+  - [存储驱动](https://www.freebsd.org/releases/10.4R/relnotes.html#drivers-storage)
+  - [网络驱动](https://www.freebsd.org/releases/10.4R/relnotes.html#drivers-network)
+- [硬件支持](https://www.freebsd.org/releases/10.4R/relnotes.html#hardware)
+  - [虚拟化支持](https://www.freebsd.org/releases/10.4R/relnotes.html#hardware-virtualization)
+- [存储](https://www.freebsd.org/releases/10.4R/relnotes.html#storage)
+  - [网络存储](https://www.freebsd.org/releases/10.4R/relnotes.html#storage-net)
+- [网络](https://www.freebsd.org/releases/10.4R/relnotes.html#network)
+  - [通用网络变更](https://www.freebsd.org/releases/10.4R/relnotes.html#network-general)
+  - [网络协议](https://www.freebsd.org/releases/10.4R/relnotes.html#network-protocols)
+- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/10.4R/relnotes.html#ports)
+  - [软件包变更](https://www.freebsd.org/releases/10.4R/relnotes.html#ports-packages)
 
 ## 引言
 
@@ -287,9 +287,9 @@ Dummynet AQM 已导入基本系统，这是 ipfw/dummynet 所用的 CoDel 和 FQ
 
 新增了对 GARP（无偿 ARP）重传的支持。新增 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 项 `net.link.ether.inet.garp_rexmit_count`，设为非零值时指定最大重传次数。[r309340](http://svn.freebsd.org/viewvc/base?view=revision&revision=309340)（由 Dell EMC 赞助）
 
-## Ports 与软件包基础设施
+## Ports 集合与软件包基础设施
 
-本节涵盖 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
+本节涵盖 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
 
 ## 软件包变更
 

@@ -6,6 +6,14 @@
 
 FreeBSD 14.4-RELEASE 的勘误文档将维护至 FreeBSD 14.5-RELEASE 发布为止。
 
+## 目录
+
+- [引言](#引言)
+- [安全公告](#安全公告)
+- [勘误通知](#勘误通知)
+- [未决问题](#未决问题)
+- [最新消息](#最新消息)
+
 ## 引言
 
 本勘误文档包含有关 FreeBSD 14.4-RELEASE 的“最新消息”。在安装此版本前，务必查阅本文档，了解发行后发现的、可能已经修复的问题。
@@ -131,7 +139,7 @@ FreeBSD 14-STABLE 的源码和二进制快照也包含本文档的最新副本�
    **解决方法**：运行 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 安装软件包管理工具，然后重新使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html)。**状态**：未解决——[https://bugs.freebsd.org/293516](https://bugs.freebsd.org/293516)
 
 2. [loader_lua(8)](https://man.freebsd.org/cgi/man.cgi?query=loader_lua&sektion=8&format=html) 引导加载器脚本中的一处回归会导致 **/boot/kernel** 为符号链接时选中错误的内核。
-   **解决方法**：在 **/boot/loader.conf** 中添加 `kernels_autodetect="NO"`，禁用自动内核检测。**状态**：已在该分支中于 2026 年 6 月 16 日之后修复——[https://bugs.freebsd.org/293654](https://bugs.freebsd.org/293654)
+   **解决方法**：在 **/boot/loader.conf** 中添加 `kernels_autodetect="NO"`，禁用自动内核检测。**状态**：2026 年 6 月 16 日之后在 14-STABLE 中修复——[https://bugs.freebsd.org/293654](https://bugs.freebsd.org/293654)
 
 ## 最新消息
 

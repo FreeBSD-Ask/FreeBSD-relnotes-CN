@@ -1199,7 +1199,7 @@ AX88772：
 - Danpex EN-6200P2
 - D-Link DE-298, DE-298P (flags 0x500000) (PC-98)
 - D-Link DE-660, DE-660+
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P (flags 0x500000) (PC-98)
 - ELECOM LD-BDN, LD-NW801G (flags 0x200000) (PC-98)
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -1214,7 +1214,7 @@ AX88772：
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - KTI ET32P2 PCI
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T (flags 0xb00000) (PC-98)
 - 用于 JEIDA 的 MACNICA Ethernet ME1
 - MACNICA ME98 (flags 0x900000) (PC-98)
@@ -1625,9 +1625,9 @@ AX88772：
 - Motorola Mariner Ethernet/Modem PC Card
 - Ositech Seven of Diamonds 以太网 PC Card
 - Ositech Jack of Hearts 以太网/调制解调器 PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -2580,7 +2580,7 @@ Farallon EtherWave 和 EtherMac 卡有两种变体。**ep(4)** 驱动支持 595 
 
 - Q-Vision WaveStar
 
-### 3.9 摄像头和视频采集设备
+### 3.9 摄像头与视频采集设备
 
 [i386,pc98] [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 

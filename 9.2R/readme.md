@@ -1,7 +1,5 @@
 # FreeBSD 9.2-RELEASE 自述文件
 
-## 摘要
-
 本文简要介绍 FreeBSD 9.2-RELEASE。内容包括获取 FreeBSD 的一些信息、联系 FreeBSD 项目的各种方式，以及其他信息来源的指引。
 
 ## 引言
@@ -22,7 +20,7 @@ FreeBSD 是一款基于 4.4 BSD Lite 的操作系统，运行于 AMD64 和 Intel
 
 使用本快照的基本要求是具备 FreeBSD 技术能力，并了解 FreeBSD 9.2-STABLE 的持续开发流程（如 [FreeBSD-CURRENT 邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-current)中所讨论）。
 
-对于更倾向于将 FreeBSD 用于业务而非尝试 FreeBSD 新技术的用户，正式发行版（如 9.1-RELEASE）通常更为合适。发行版经过一段时间的测试和质量保证检查，以确保高可靠性和稳定性。
+对于更倾向于将 FreeBSD 用于业务而非尝试 FreeBSD 新技术的用户，正式发行版（如 9.1-RELEASE）通常更为合适。发行版经过一段时间的测试和质量保证检查，以确保高可靠性和可信赖性。
 
 ## 获取 FreeBSD
 
@@ -36,7 +34,7 @@ FreeBSD 发行版可从多家出版商订购 CDROM 或 DVD。这通常是新安�
 
 ## FTP
 
-你可以使用 FTP 从 `ftp://ftp.FreeBSD.org/`（FreeBSD 官方发行站点）或其任何“镜像站点”获取 FreeBSD 及其全部或部分可选软件包。
+你可以使用 FTP 从 <ftp://ftp.FreeBSD.org/>（FreeBSD 官方发行站点）或其任何“镜像站点”获取 FreeBSD 及其全部或部分可选软件包。
 
 镜像 FreeBSD 的站点列表见手册的 [FTP 站点](https://docs.freebsd.org/en/books/handbook/#mirrors-ftp)一节。强烈建议选择一个（网络意义上）较近的镜像站点下载发行版。
 
@@ -54,7 +52,7 @@ FreeBSD 发行版可从多家出版商订购 CDROM 或 DVD。这通常是新安�
 
 FreeBSD 项目主要由志愿者推动，始终欢迎愿意施以援手的人加入——待实现的改进需求早已远超现有时间所能完成的数量。如需就技术问题联系开发者或提供帮助，请发送邮件至 [FreeBSD 技术讨论邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-hackers)。
 
-请注意，这些邮件列表的流量可能*非常*大。如果你的邮件访问速度较慢或费用较高，或仅关注 FreeBSD 的重大事件，订阅 [FreeBSD 公告邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-announce)可能更为合适。
+请注意，这些邮件列表的流量可能*相当*大。如果你的邮件访问速度较慢或费用较高，或仅关注 FreeBSD 的重大事件，订阅 [FreeBSD 公告邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-announce)可能更为合适。
 
 所有邮件列表均可由任何有意者自由加入。请访问 [FreeBSD Mailman 信息页](http://www.FreeBSD.org/mailman/listinfo)。那里有加入各列表、访问存档等更多信息。此外还有许多面向特殊兴趣小组、未在此列出的邮件列表；更多信息可从 Mailman 页面或 FreeBSD 网站的[邮件列表部分](https://www.freebsd.org/support/#mailing-list)获取。
 
@@ -105,6 +103,6 @@ FreeBSD 项目还维护了许多涵盖更专业化 FreeBSD 主题的在线书籍
 
 ## 致谢
 
-FreeBSD 是世界各地数以百计甚至千计的个人累计工作的成果，他们投入了无数小时来完成本快照。完整的 FreeBSD 开发者和贡献者列表，请参阅 FreeBSD 网站或其任一镜像上的[《FreeBSD 贡献者》](https://docs.freebsd.org/en/articles/contributors/)。
+FreeBSD 是世界各地成百上千乃至数以千计的个人累计工作的成果，他们投入了无数小时来完成本快照。完整的 FreeBSD 开发者和贡献者列表，请参阅 FreeBSD 网站或其任一镜像上的[《FreeBSD 贡献者》](https://docs.freebsd.org/en/articles/contributors/)。
 
 同时，特别感谢全球数以千计的 FreeBSD 用户和测试者，没有他们，本快照将无法实现。

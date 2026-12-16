@@ -1,18 +1,16 @@
 # FreeBSD 2.1.5-RELEASE 发行公告
 
-FreeBSD [2.1.5-RELEASE](ftp://ftp.FreeBSD.org/pub/FreeBSD/2.1.5-RELEASE) 现已在 ftp.FreeBSD.org 及全球各 FTP 镜像站点上提供。也可从 [Walnut Creek CDROM](http://www.cdrom.com/) 订购 [CD](http://www.cdrom.com/titles/freebsd.html)。
+FreeBSD [2.1.5-RELEASE](ftp://ftp.FreeBSD.org/pub/FreeBSD/2.1.5-RELEASE) 现已在 ftp.FreeBSD.org 及全球各 FTP 镜像站点上提供。也可以从 [Walnut Creek CDROM](http://www.cdrom.com/) 订购 [CD](http://www.cdrom.com/titles/freebsd.html)。
 
-FreeBSD 2.1.5 代表了自 FreeBSD 2.0.5 开始以来，在 FreeBSD 的 2.1-STABLE 分支上超过一年工作的成果。自 2.1 发布以来的 7 个月中，进行了许多漏洞修复、更新和谨慎的增强，你现在看到的就是这些工作的成果。
+FreeBSD 2.1.5 代表了自 FreeBSD 2.0.5 起一年多以来在 FreeBSD 2.1-STABLE 分支上全部工作的结晶。在 2.1 发布以来的 7 个月里，我们做了许多缺陷修复、更新和审慎的增强，你现在看到的就是这些成果。
 
-STABLE 分支的设立源于这样一种需求：允许 FreeBSD 发展并支持长期开发项目（如 devfs、NFSv3、IPX、PCCARD 等），同时又不影响现有用户群的稳定性。FreeBSD 2.1.5 标志着这一努力的终点，除为解决重大问题而可能发布的小型“slipstream”版本外，预计不会再沿 2.1-STABLE 分支发布新版本。“稳定”和“实验”分支的概念并未放弃，只是今后我们会以略微不同的方式来进行。
-
-有关 2.1.5 版本本身的更多信息，请参阅[发行说明](notes.md)。
+有关 2.1.5 发行版本身的更多信息，请参阅[发行说明](notes.md)。
 
 FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeBSD.org/pub/FreeBSD) 获取。
 
 或通过万维网访问：[www.FreeBSD.org](http://www.FreeBSD.org/releases/)。
 
-以及 Walnut Creek CDROM 提供的 CD-ROM：
+也可以购买 Walnut Creek CDROM 提供的 CD-ROM：
 
 ```sh
      Walnut Creek CDROM
@@ -58,7 +56,7 @@ FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeB
 
 - [ftp://sunsite.mff.cuni.cz/OS/FreeBSD](ftp://sunsite.mff.cuni.cz/OS/FreeBSD)
 
-  问题联系人：<jj@sunsite.mff.cuni.cz>
+问题联系人：<jj@sunsite.mff.cuni.cz>
 
 ## 爱沙尼亚
 
@@ -76,7 +74,7 @@ FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeB
 
 - [ftp://ftp.ibp.fr/pub/FreeBSD](ftp://ftp.ibp.fr/pub/FreeBSD)
 
-  问题联系人：<Remy.Card@ibp.fr>。
+问题联系人：<Remy.Card@ibp.fr>。
 
 ## 德国
 
@@ -94,7 +92,7 @@ FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeB
 
 - [ftp://ftp.hk.super.net/pub/FreeBSD](ftp://ftp.hk.super.net/pub/FreeBSD)
 
-  问题联系人：<ftp-admin@HK.Super.NET>。
+问题联系人：<ftp-admin@HK.Super.NET>。
 
 ## 爱尔兰
 
@@ -106,11 +104,11 @@ FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeB
 
 - [ftp://orgchem.weizmann.ac.il/pub/FreeBSD](ftp://orgchem.weizmann.ac.il/pub/FreeBSD)
 
-  问题联系人：<serg@klara.weizmann.ac.il>。
+问题联系人：<serg@klara.weizmann.ac.il>。
 
 - [ftp://xray4.weizmann.ac.il/pub/FreeBSD](ftp://xray4.weizmann.ac.il/pub/FreeBSD)
 
-  问题联系人：<serg@klara.weizmann.ac.il>。
+问题联系人：<serg@klara.weizmann.ac.il>。
 
 ## 日本
 
@@ -140,13 +138,13 @@ FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeB
 
 - [ftp://SunSITE.icm.edu.pl/pub/FreeBSD](ftp://SunSITE.icm.edu.pl/pub/FreeBSD)
 
-  问题联系人：<ftp@SunSITE.icm.edu.pl>
+问题联系人：<ftp@SunSITE.icm.edu.pl>
 
 ## 葡萄牙
 
 - [ftp://ftp.ua.pt/pub/misc/FreeBSD](ftp://ftp.ua.pt/pub/misc/FreeBSD)
 
-  问题联系人：<archie@ua.pt>
+问题联系人：<archie@ua.pt>
 
 ## 俄罗斯
 
@@ -181,7 +179,7 @@ FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeB
 
 - [ftp://ftp.nectec.or.th/pub/FreeBSD](ftp://ftp.nectec.or.th/pub/FreeBSD)
 
-  问题联系人：<ftpadmin@ftp.nectec.or.th>
+问题联系人：<ftpadmin@ftp.nectec.or.th>
 
 ## 美国
 
@@ -202,9 +200,9 @@ FreeBSD 的官方源码可通过匿名 FTP 从 [ftp.FreeBSD.org](ftp://ftp.FreeB
 - [ftp://ftp2.uk.FreeBSD.ORG/pub/walnut.creek/FreeBSD](ftp://ftp2.uk.FreeBSD.ORG/pub/walnut.creek/FreeBSD)
 - [ftp://ftp3.uk.FreeBSD.ORG/pub/BSD/FreeBSD](ftp://ftp3.uk.FreeBSD.ORG/pub/BSD/FreeBSD)
 
-## 出口受限代码分发站点
+FreeBSD 出口受限代码（2.0C 或更高版本，即 eBones 与 secure）的最新版本在以下地点提供。如果你身处美国或加拿大之外，请从下列境外分发站点之一获取 secure（DES）和 eBones（Kerberos）：
 
-FreeBSD 出口受限代码（2.0C 或更高版本）的最新版本（eBones 和 secure）可在以下地点获取。如果你身处美国或加拿大以外的地区，请从以下境外分发站点获取 secure（DES）和 eBones（Kerberos）：
+## 出口受限代码分发站点
 
 ### 南非
 
@@ -218,3 +216,5 @@ FreeBSD 出口受限代码（2.0C 或更高版本）的最新版本（eBones 和
 ### 芬兰
 
 - [ftp://nic.funet.fi/pub/unix/FreeBSD/eurocrypt](ftp://nic.funet.fi/pub/unix/FreeBSD/eurocrypt)
+
+[发行版首页](https://www.freebsd.org/releases/)

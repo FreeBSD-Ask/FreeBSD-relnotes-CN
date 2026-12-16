@@ -89,7 +89,7 @@ FreeBSD 14-STABLE 的源代码和二进制快照也包含本文档的最新副�
 | [FreeBSD-EN-25:12.efi](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:12.efi.asc) | 2025 年 8 月 8 日 | [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 在具有……的系统上未复制正确的 loader |
 | [FreeBSD-EN-25:13.wlan_tkip](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:13.wlan_tkip.asc) | 2025 年 8 月 8 日 | net80211 TKIP 加密支持在某些驱动上失效 |
 | [FreeBSD-EN-25:14.route](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:14.route.asc) | 2025 年 8 月 8 日 | [route(8)](https://man.freebsd.org/cgi/man.cgi?query=route&sektion=8&format=html) 监视器重定向到文件时缓冲过多 |
-| [FreeBSD-EN-25:15.arm64](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:15.arm64.asc) | 2025 年 9 月 16 日 | arm64 [syscall(2)](https://man.freebsd.org/cgi/man.cgi?query=syscall&sektion=2&format=html) 允许非特权用户导致内核崩溃 |
+| [FreeBSD-EN-25:15.arm64](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:15.arm64.asc) | 2025 年 9 月 16 日 | arm64 [syscall(2)](https://man.freebsd.org/cgi/man.cgi?query=syscall&sektion=2&format=html) 允许非特权用户导致内核 panic |
 | [FreeBSD-EN-25:16.vfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:16.vfs.asc) | 2025 年 9 月 16 日 | [copy_file_range(2)](https://man.freebsd.org/cgi/man.cgi?query=copy_file_range&sektion=2&format=html) 未能设置输出参数 |
 | [FreeBSD-EN-25:17.bnxt](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:17.bnxt.asc) | 2025 年 9 月 16 日 | [bnxt(4)](https://man.freebsd.org/cgi/man.cgi?query=bnxt&sektion=4&format=html) 在某些情况下未能设置介质类型 |
 | [FreeBSD-EN-25:18.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-25:18.freebsd-update.asc) | 2025 年 9 月 30 日 | [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以错误顺序安装库 |
@@ -113,10 +113,10 @@ FreeBSD 14-STABLE 的源代码和二进制快照也包含本文档的最新副�
 
 - 即使将 `net.inet6.ip6.use_deprecated` 设为零（非默认），SCTP 仍可使用已弃用的地址。
 
-- 卸载 `snd_dummy` 内核模块可能导致内核崩溃。
+- 卸载 `snd_dummy` 内核模块可能导致内核 panic。
 
 - 某些 Wi-Fi 驱动无法连接使用（早已弃用的）TKIP 协议的网络。
 
 ## 最新消息
 
-AMD64 的 ZFS raw 虚拟机镜像容易出现内核崩溃（[bug 287482](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=287482)）。`FreeBSD-14.3-RELEASE-amd64-zfs.raw.xz` 已从 download.freebsd.org 移除，但仍可在 archive.freebsd.org 上供参考。应避免使用该文件的种子下载。
+AMD64 的 ZFS raw 虚拟机镜像容易出现内核 panic（[bug 287482](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=287482)）。`FreeBSD-14.3-RELEASE-amd64-zfs.raw.xz` 已从 download.freebsd.org 移除，但仍可在 archive.freebsd.org 上供参考。应避免使用该文件的种子下载。

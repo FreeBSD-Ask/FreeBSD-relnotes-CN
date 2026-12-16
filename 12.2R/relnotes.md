@@ -14,9 +14,9 @@ FreeBSD 12.2-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 
 本次 FreeBSD 12.2-RELEASE 发行属于正式发行版本，可从 [https://www.FreeBSD.org/releases/](https://www.freebsd.org/releases/) 或其任一镜像站点获取。有关获取此（或其他）FreeBSD 发行版本的更多信息，请参阅 [FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/) 中的 [获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/mirrors)。
 
-建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会随时更新在发行周期后期或发行后发现的“最新”信息，通常包括已知缺陷、安全公告和文档更正。FreeBSD 12.2-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
+建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会收录在发行周期后期或发行后发现的“最新”信息，通常包括已知缺陷、安全公告和文档更正。FreeBSD 12.2-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
 
-本文档介绍了自 12.1-RELEASE 以来 FreeBSD 中最显著的新增或变更功能。一般来说，除非明确标记为已合并（MERGED）的特性，此处描述的变更均为 12-STABLE 分支所独有。
+本文档介绍了自 12.1-RELEASE 以来 FreeBSD 中最值得用户注意的新增或变更功能。一般来说，除非明确标记为已合并（MERGED）的特性，此处描述的变更均为 12-STABLE 分支所独有。
 
 典型的发行说明条目记录了 12.1-RELEASE 之后发布的安全公告、新增的驱动或硬件支持、新增的命令或选项、重大缺陷修复，或随附软件的升级。它们也可能列出主要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 的每一项变更；本文档主要关注安全公告、用户可见的变更和重大架构改进。
 
@@ -46,18 +46,18 @@ FreeBSD 12.2-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 | [FreeBSD-SA-20:05.if_oce_ioctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:05.if_oce_ioctl.asc) | 2020 年 3 月 18 日 | [ioctl(2)](https://man.freebsd.org/cgi/man.cgi?query=ioctl&sektion=2&format=html) 权限检查不足 |
 | [FreeBSD-SA-20:06.if_ixl_ioctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:06.if_ixl_ioctl.asc) | 2020 年 3 月 18 日 | [ioctl(2)](https://man.freebsd.org/cgi/man.cgi?query=ioctl&sektion=2&format=html) 权限检查不足 |
 | [FreeBSD-SA-20:07.epair](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:07.epair.asc) | 2020 年 3 月 18 日 | 用户可控指针使用不当 |
-| [FreeBSD-SA-20:08.jail](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:08.jail.asc) | 2020 年 3 月 18 日 | 嵌套 Jail 导致的内核内存泄漏 |
+| [FreeBSD-SA-20:08.jail](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:08.jail.asc) | 2020 年 3 月 18 日 | 嵌套 Jail 导致的内核内存泄露 |
 | [FreeBSD-SA-20:09.ntp](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:09.ntp.asc) | 2020 年 3 月 18 日 | 多种拒绝服务 |
 | [FreeBSD-SA-20:10.ipfw](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:10.ipfw.asc) | 2020 年 4 月 21 日 | 无效的 [mbuf(9)](https://man.freebsd.org/cgi/man.cgi?query=mbuf&sektion=9&format=html) 处理 |
 | [FreeBSD-SA-20:11.openssl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:11.openssl.asc) | 2020 年 4 月 21 日 | 远程拒绝服务 |
 | [FreeBSD-SA-20:12.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:12.libalias.asc) | 2020 年 5 月 12 日 | 数据包长度验证不足 |
-| [FreeBSD-SA-20:13.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:13.libalias.asc) | 2020 年 5 月 12 日 | 内存泄漏漏洞 |
+| [FreeBSD-SA-20:13.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:13.libalias.asc) | 2020 年 5 月 12 日 | 内存泄露漏洞 |
 | [FreeBSD-SA-20:15.cryptodev](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:15.cryptodev.asc) | 2020 年 5 月 12 日 | 释放后使用问题 |
 | [FreeBSD-SA-20:16.cryptodev](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:16.cryptodev.asc) | 2020 年 5 月 12 日 | MAC 密钥长度检查不足 |
 | [FreeBSD-SA-20:17.usb](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:17.usb.asc) | 2020 年 6 月 9 日 | HID 描述符解析错误 |
 | [FreeBSD-SA-20:19.unbound](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:19.unbound.asc) | 2020 年 7 月 8 日 | 多个漏洞 |
 | [FreeBSD-SA-20:20.ipv6](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:20.ipv6.asc) | 2020 年 7 月 8 日 | 竞争条件与释放后使用 |
-| [FreeBSD-SA-20:21.usb_net](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:21.usb_net.asc) | 2020 年 8 月 5 日 | 内存破坏 |
+| [FreeBSD-SA-20:21.usb_net](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:21.usb_net.asc) | 2020 年 8 月 5 日 | 内存损坏 |
 | [FreeBSD-SA-20:22.sqlite](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:22.sqlite.asc) | 2020 年 8 月 5 日 | 多个漏洞 |
 | [FreeBSD-SA-20:23.sendmsg](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:23.sendmsg.asc) | 2020 年 8 月 5 日 | 权限提升 |
 | [FreeBSD-SA-20:25.sctp](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:25.sctp.asc) | 2020 年 9 月 2 日 | 释放后使用缺陷 |
@@ -83,10 +83,10 @@ FreeBSD 12.2-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 | [FreeBSD-EN-20:11.ena](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:11.ena.asc) | 2020 年 6 月 9 日 | [ena(4)](https://man.freebsd.org/cgi/man.cgi?query=ena&sektion=4&format=html) 的稳定性问题 |
 | [FreeBSD-EN-20:12.iflib](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:12.iflib.asc) | 2020 年 6 月 9 日 | 看门狗超时重置空闲队列 |
 | [FreeBSD-EN-20:13.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:13.bhyve.asc) | 2020 年 7 月 8 日 | PCI 设备直通时崩溃 |
-| [FreeBSD-EN-20:14.linuxkpi](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:14.linuxkpi.asc) | 2020 年 7 月 8 日 | 内核崩溃 |
-| [FreeBSD-EN-20:15.mps](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:15.mps.asc) | 2020 年 7 月 8 日 | 内核崩溃 |
+| [FreeBSD-EN-20:14.linuxkpi](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:14.linuxkpi.asc) | 2020 年 7 月 8 日 | 内核 panic |
+| [FreeBSD-EN-20:15.mps](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:15.mps.asc) | 2020 年 7 月 8 日 | 内核 panic |
 | [FreeBSD-EN-20:16.vmx](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:16.vmx.asc) | 2020 年 8 月 5 日 | 丢包与性能下降 |
-| [FreeBSD-EN-20:17.linuxthread](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:17.linuxthread.asc) | 2020 年 9 月 2 日 | 内核崩溃 |
+| [FreeBSD-EN-20:17.linuxthread](https://www.freebsd.org/security/advisories/FreeBSD-EN-20:17.linuxthread.asc) | 2020 年 9 月 2 日 | 内核 panic |
 
 ## 用户空间
 
@@ -254,7 +254,7 @@ ZFS 文件系统已更新，可按数据集输出读写的 `kstat` 信息。[r36
 
 [ena(4)](https://man.freebsd.org/cgi/man.cgi?query=ena&sektion=4&format=html) 驱动更新至 2.2.0 版本。[r365381](http://svn.freebsd.org/viewvc/base?view=revision&revision=365381)（由 Amazon, Inc. 赞助）
 
-无线网络协议栈和多个驱动的更新已引入，以提供更好的 802.11n 和 802.11ac 支持。[r365670](http://svn.freebsd.org/viewvc/base?view=revision&revision=365670)（由 Rubicon Communications, LLC（“Netgate”）赞助）
+无线网络协议栈和多个驱动的更新已引入，以提供更好的 802.11n 和 802.11ac 支持。[r365670](http://svn.freebsd.org/viewvc/base?view=revision&revision=365670)（由 Rubicon Communications, LLC（Netgate）赞助）
 
 新增 **ice(4)** 驱动，支持 Intel 100Gb 以太网卡。[r365733](http://svn.freebsd.org/viewvc/base?view=revision&revision=365733)（由 Intel Corporation 赞助）
 
@@ -276,7 +276,7 @@ ZFS 文件系统已更新，可按数据集输出读写的 `kstat` 信息。[r36
 
 这意味着默认生成的二进制文件将要求 686 级 CPU，包括但不限于 FreeBSD 发布工程团队提供的二进制文件。FreeBSD 13.0 将继续支持较旧的 CPU，但需要此功能的用户必须自行构建发行版才能获得官方支持。
 
-由于 i486 和 i586 CPU 的主要用途通常是在嵌入式市场，对普通最终用户的影响预计很小：这类 CPU 的新硬件早已淡出，从统计上看，此类系统的已部署基数也大多接近退役年限。
+由于 i486 和 i586 CPU 的主要用途通常是在嵌入式市场，对普通最终用户的影响预计很小：这类 CPU 的新硬件早已淡出，从统计上看，此类系统的部署基数也大多接近退役年限。
 
 此项变更考虑了多个因素。例如，i486 不支持 64 位原子操作；虽然可以在内核中模拟，却无法在用户空间中模拟。此外，32 位 amd64 库自诞生起就是 i686。
 

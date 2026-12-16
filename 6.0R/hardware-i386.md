@@ -6,29 +6,29 @@
 
 **目录**
 
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-i386/#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-i386/#PROC)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-i386/#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#SOUND)
-  - [3.11 摄像头和视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-i386/#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-i386/#MISC)
+- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-i386.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-i386.html#PROC)
+- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-i386.html#DISK)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#ETHERNET)
+  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#TOKENRING)
+  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#FDDI)
+  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#ATM)
+  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#WLAN)
+  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#MISC-NETWORK)
+  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#ISDN)
+  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#SERIAL)
+  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#SOUND)
+  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#CAMERA)
+  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#USB)
+  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#FIREWIRE)
+  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#BLUETOOTH)
+  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-i386.html#CRYPTO-ACCEL)
+  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-i386.html#MISC)
 
 ## 1 引言
 
-本文档包含 i386 硬件平台上 FreeBSD 6.0-RELEASE 的硬件兼容性说明（也称为 FreeBSD/i386 6.0-RELEASE）。它列出了已知在此平台上工作的设备，并包含一些关于启动时内核定制的说明，在尝试为新设备配置支持时可能有用。
+本文档包含 i386 硬件平台上 FreeBSD 6.0-RELEASE 的硬件兼容性说明（也称为 FreeBSD/i386 6.0-RELEASE）。它列出了已知可在此平台上运行的设备，并包含一些关于启动时内核定制的说明，在尝试为新设备配置支持时可能有用。
 
 > **注意：** 本文档包含 i386 硬件平台特有的信息。其他架构的硬件兼容性说明在细节上会有所不同。
 
@@ -42,9 +42,9 @@ FreeBSD/i386 可在各种“IBM PC 兼容”机器上运行。由于此架构可
 
 FreeBSD 通常支持对称多处理（SMP）系统，尽管在某些情况下 BIOS 或主板的缺陷可能引发一些问题。查阅 [FreeBSD 对称多处理邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-smp)的存档可能会有所启发。
 
-FreeBSD 会利用支持超线程（HTT）功能的 Intel CPU 上的该功能。启用了 `options SMP` 功能的内核会自动检测额外的逻辑处理器。默认的 FreeBSD 调度器将逻辑处理器与额外的物理处理器同等对待；换言之，由于同一 CPU 内的逻辑处理器共享资源，调度决策没有针对此做任何优化。由于这种朴素的调度可能导致次优性能，在某些情况下，使用 `machdep.hlt_logical_cpus` sysctl 变量禁用逻辑处理器可能有用。也可以使用 `machdep.hlt_cpus` sysctl 变量在空闲循环中停止任何 CPU。更多细节见 [smp(4)](https://man.freebsd.org/cgi/man.cgi?query=smp&sektion=4&format=html) 手册页。
+对于支持超线程（HTT）功能的 Intel CPU，FreeBSD 会利用该功能。启用了 `options SMP` 功能的内核会自动检测额外的逻辑处理器。默认的 FreeBSD 调度器将逻辑处理器与额外的物理处理器同等对待；换言之，由于同一 CPU 内的逻辑处理器共享资源，调度决策没有针对此做任何优化。由于这种朴素的调度可能导致次优性能，在某些情况下，使用 `machdep.hlt_logical_cpus` sysctl 变量禁用逻辑处理器可能有用。也可以使用 `machdep.hlt_cpus` sysctl 变量在空闲循环中停止任何 CPU。更多细节见 [smp(4)](https://man.freebsd.org/cgi/man.cgi?query=smp&sektion=4&format=html) 手册页。
 
-FreeBSD 会利用支持物理地址扩展（PAE）的 CPU 上的该功能。启用了 `PAE` 功能的内核会检测 4GB 以上的内存并允许系统使用它。此功能对设备驱动程序和可能使用的其他 FreeBSD 功能施加了限制；更多细节请查阅 [pae(4)](https://man.freebsd.org/cgi/man.cgi?query=pae&sektion=4&format=html) 手册页。
+对于支持物理地址扩展（PAE）的 CPU，FreeBSD 会利用该功能。启用了 `PAE` 功能的内核会检测 4GB 以上的内存并允许系统使用它。此功能对设备驱动程序和可能使用的其他 FreeBSD 功能施加了限制；更多细节请查阅 [pae(4)](https://man.freebsd.org/cgi/man.cgi?query=pae&sektion=4&format=html) 手册页。
 
 FreeBSD 通常可在基于 i386 的笔记本电脑上运行，尽管对声音、图形、电源管理和 PCCARD 扩展槽等某些硬件特性的支持程度不一。这些特性往往因机器而异，且经常需要 FreeBSD 提供特殊情况支持以绕过硬件缺陷或其他怪异之处。如有疑问，搜索 [FreeBSD 笔记本电脑邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-mobile)的存档可能有帮助。
 
@@ -62,7 +62,7 @@ ACPI 依赖于每台机器 BIOS 提供的差异化系统描述表（DSDT）。�
 
 `$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.3 2005/09/24 10:46:38 brueffer Exp $`
 
-本节描述目前在 i386 平台上已知 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
+本节介绍目前在 i386 平台上已知受 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
 在可能的情况下，会列出适用于每个设备或设备类别的驱动程序。如果相关驱动程序在 FreeBSD 基本发行版中有手册页（大多数应该有），这里会引用它。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
 
@@ -218,7 +218,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Adaptec AHA-1520A, AHA-1520B (ISA)
 - Adaptec AHA-1522A, AHA-1522B (ISA)
 - Adaptec AHA-1535 (ISA)
-- Creative Labs SoundBlaster SCSI 主机适配器 (ISA)
+- Creative Labs SoundBlaster SCSI 主机适配器（ISA）
 - Adaptec AHA-1460, AHA-1460B, AHA-1460C, AHA-1460D (PC Card)
 - Adaptec AHA-1030B, AHA-1030P (PC98)
 - NEC PC-9801-100 (PC98)
@@ -497,7 +497,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 [ncv(4)](https://man.freebsd.org/cgi/man.cgi?query=ncv&sektion=4&format=html) 驱动程序目前支持以下设备：
 
 - I-O DATA PCSC-DV
-- KME KXLC002 (TAXAN ICD-400PN 等)、KXLC004 和 UJDCD450
+- KME KXLC002（TAXAN ICD-400PN 等）、KXLC004 和 UJDCD450
 - Macnica Miracle SCSI-II mPS110
 - Media Intelligent MSC-110, MSC-200
 - NEC PC-9801N-J03R
@@ -522,7 +522,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - MELCO IFC-SC
 - RATOC REX-5536, REX-5536AM, REX-5536M, REX-9836A
 
-请注意，Adaptec 2920C 由 [ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动程序支持。
+请注意，Adaptec 2920C 由 **ahc(4)** 驱动程序支持。
 
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动程序为以下 Symbios/LSI Logic PCI SCSI 控制器提供支持：
 
@@ -566,7 +566,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Tekram DC-395UW PCI Ultra-Wide SCSI 适配器（带闪存 BIOS）
 - Tekram DC-395U2W PCI Ultra2-Wide SCSI 适配器（带闪存 BIOS）
 
-对于 Tekram DC-310/U 和 DC-390F/U/UW/U2B/U2W/U3W PCI SCSI 主机适配器，请使用 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动程序。
+对于 Tekram DC-310/U 和 DC-390F/U/UW/U2B/U2W/U3W PCI SCSI 主机适配器，请使用 **sym(4)** 驱动程序。
 
 [twa(4)](https://man.freebsd.org/cgi/man.cgi?query=twa&sektion=4&format=html) 驱动程序支持以下 SATA RAID 控制器：
 
@@ -604,9 +604,9 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Iomega Jaz Traveller 接口
 - Iomega MatchMaker SCSI 接口（内置于 Iomega ZIP+ 驱动器）
 
-[wds(4)](https://man.freebsd.org/cgi/man.cgi?query=wds&sektion=4&format=html) 驱动程序支持 WD7000 SCSI 控制器。
+**wds(4)** 驱动程序支持 WD7000 SCSI 控制器。
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -658,13 +658,13 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 [bge(4)](https://man.freebsd.org/cgi/man.cgi?query=bge&sektion=4&format=html) 驱动程序为基于 Broadcom BCM570x 系列千兆以太网控制器芯片的各种网卡提供支持，包括：
 
 - 3Com 3c996-T (10/100/1000baseTX)
-- Dell PowerEdge 1750 集成 BCM5704C 网卡 (10/100/1000baseTX)
-- Dell PowerEdge 2550 集成 BCM5700 网卡 (10/100/1000baseTX)
-- Dell PowerEdge 2650 集成 BCM5703 网卡 (10/100/1000baseTX)
-- IBM x235 服务器集成 BCM5703x 网卡 (10/100/1000baseTX)
-- HP ProLiant NC7760 嵌入式千兆网卡 (10/100/1000baseTX)
-- HP ProLiant NC7770 PCI-X 千兆网卡 (10/100/1000baseTX)
-- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡 (10/100/1000baseTX)
+- Dell PowerEdge 1750 集成 BCM5704C 网卡（10/100/1000baseTX）
+- Dell PowerEdge 2550 集成 BCM5700 网卡（10/100/1000baseTX）
+- Dell PowerEdge 2650 集成 BCM5703 网卡（10/100/1000baseTX）
+- IBM x235 服务器集成 BCM5703x 网卡（10/100/1000baseTX）
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
+- HP ProLiant NC7770 PCI-X 千兆网卡（10/100/1000baseTX）
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -688,7 +688,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Lite-On 82c168 and 82c169 PNIC
 - Lite-On/Macronix 82c115 PNIC II
 - Macronix 98713, 98713A, 98715, 98715A, 98715AEC-C, 98725, 98727 and 98732
-- Xircom X3201 (cardbus only)
+- Xircom X3201（仅 CardBus）
 
 以下网卡目前已知可与 [dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动程序配合工作：
 
@@ -698,13 +698,13 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Accton EN2242 MiniPCI
 - Adico AE310TX (98715A)
 - Alfa Inc GFC2204 (ASIX AX88140A)
-- Compaq Presario 7900 系列台式机内置的仅 10Mbps 以太网 (21143, non-MII)
-- DEC Alpha 工作站内置的 DE500-BA (21143, non-MII)
-- Sun Netra X1 和 Sun Fire V100 内置的 Sun DMFE 10/100 Mbps 以太网 (DM9102A, MII)
-- LinkSys EtherFast 10/100 Instant GigaDrive 内置以太网 (DM9102, MII)
+- Compaq Presario 7900 系列台式机内置的仅 10Mbps 以太网（21143，非 MII）
+- DEC Alpha 工作站内置的 DE500-BA（21143，非 MII）
+- Sun Netra X1 和 Sun Fire V100 内置的 Sun DMFE 10/100 Mbps 以太网（DM9102A，MII）
+- LinkSys EtherFast 10/100 Instant GigaDrive 内置以太网（DM9102，MII）
 - CNet Pro110B (ASIX AX88140A)
-- CNet Pro120A (98715A or 98713A) and CNet Pro120B (98715)
-- Compex RL100-TX (98713 or 98713A)
+- CNet Pro120A（98715A 或 98713A）和 CNet Pro120B（98715）
+- Compex RL100-TX（98713 或 98713A）
 - D-Link DFE-570TX (21143, MII, quad port)
 - Digital DE500-BA 10/100 (21143, non-MII)
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
@@ -772,7 +772,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Danpex EN-6200P2
 - D-Link DE-298, DE-298P (flags 0x500000) (PC-98)
 - D-Link DE-650/660
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P (flags 0x500000) (PC-98)
 - ELECOM LD-BDN, LD-NW801G (flags 0x200000) (PC-98)
 - ELECOM Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A)
@@ -785,9 +785,9 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Kansai KLA-98C/T (flags 0x900000) (PC-98)
 - Kingston KNE-PC2, CIO10T, KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100, PCMLM56
-- Linksys EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T (flags 0xb00000) (PC-98)
-- MACNICA Ethernet ME1 for JEIDA
+- 适用于 JEIDA 的 MACNICA Ethernet ME1
 - MACNICA ME98 (flags 0x900000) (PC-98)
 - MACNICA NE2098 (flags 0x400000) (PC-98)
 - MELCO EGY-98 (flags 0x300000) (PC-98)
@@ -816,7 +816,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及克隆产品
 - SMC EZCard PC Card, 8040-TX, 8041-TX
 - Socket LP-E, ES-1000 Ethernet/Serial, LP-E CF, LP-FE CF
 - Surecom EtherPerfect EP-427
@@ -872,7 +872,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 - Intel EtherExpress Pro/10
 - Intel EtherExpress Pro/10+
-- The Olicom OC2220
+- Olicom OC2220
 
 [fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html) 驱动程序支持的控制器和卡包括：
 
@@ -905,7 +905,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Contec C-NET(PI)-100TX (PC-98)
 - NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持的卡包括：
 
@@ -965,7 +965,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Novell NE2100
 - Novell NE32-VL
 
-也支持可与 [pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) 驱动程序配合使用的适配器。[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4&format=html) 驱动程序以兼容模式运行这些设备，因此应优先使用 [pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) 驱动程序。
+也支持可与 **pcn(4)** 驱动程序配合使用的适配器。[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4&format=html) 驱动程序以兼容模式运行这些设备，因此应优先使用 **pcn(4)** 驱动程序。
 
 [my(4)](https://man.freebsd.org/cgi/man.cgi?query=my&sektion=4&format=html) 驱动程序为基于 Myson 芯片组的各种网卡提供支持。支持的型号包括：
 
@@ -1019,7 +1019,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 [rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) 驱动程序支持的适配器包括：
 
-- Accton “Cheetah” EN1207D (MPX 5030/5038; RealTek 8139 clone)
+- Accton “Cheetah” EN1207D（MPX 5030/5038；RealTek 8139 克隆）
 - Allied Telesyn AT2550
 - Allied Telesyn AT2500TX
 - Belkin F5D5000
@@ -1065,7 +1065,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - ANA-69011 32-bit single port 10/100baseTX adapter
 - ANA-62020 64-bit single port 100baseFX adapter
 
-[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动程序支持基于 Silicon Integrated Systems SiS 900 和 SiS 7016 的快速以太网适配器和嵌入式控制器，以及基于 National Semiconductor DP83815 (MacPhyter) 芯片的快速以太网适配器。支持的适配器包括：
+[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动程序支持基于 Silicon Integrated Systems SiS 900 和 SiS 7016 的快速以太网适配器和嵌入式控制器，以及基于 National Semiconductor DP83815（MacPhyter）芯片的快速以太网适配器。支持的适配器包括：
 
 - @Nifty FNECHARD IFC USUP-TX
 - MELCO LGY-PCI-TXC
@@ -1095,15 +1095,15 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com Megahertz X-Jack Ethernet PC-Card XJ10BC
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
-[sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html) 驱动程序支持 SMC 的 SMC 91C90、SMC 91C92、SMC 91C94、SMC 91C95、SMC 91C96、SMC91C100 和 SMC 91C100FD 芯片。Farallon EtherWave 和 EtherMac 卡有两种变体。[ep(4)](https://man.freebsd.org/cgi/man.cgi?query=ep&sektion=4&format=html) 驱动程序支持 595 和 895 卡。这些卡正面有蓝色箭头以及 3Com 标志。正面有红色箭头的 Farallon 595a 卡也称为 EtherWave 和 EtherMac。它们由 [sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html) 驱动程序支持。
+[sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html) 驱动程序支持 SMC 的 SMC 91C90、SMC 91C92、SMC 91C94、SMC 91C95、SMC 91C96、SMC91C100 和 SMC 91C100FD 芯片。Farallon EtherWave 和 EtherMac 卡有两种变体。**ep(4)** 驱动程序支持 595 和 895 卡。这些卡正面有蓝色箭头以及 3Com 标志。正面有红色箭头的 Farallon 595a 卡也称为 EtherWave 和 EtherMac。它们由 [sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html) 驱动程序支持。
 
 [ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动程序支持基于 Sundance Technologies ST201 的快速以太网适配器和嵌入式控制器，包括：
 
@@ -1149,7 +1149,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Compaq NetFlex 3P Integrated
 - Compaq NetFlex 3P w/BNC
 
-基于 SMC 83c17x (EPIC) 的以太网卡（[tx(4)](https://man.freebsd.org/cgi/man.cgi?query=tx&sektion=4&format=html) 驱动程序）
+基于 SMC 83c17x（EPIC）的以太网卡（[tx(4)](https://man.freebsd.org/cgi/man.cgi?query=tx&sektion=4&format=html) 驱动程序）
 
 [txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html) 驱动程序支持以下卡：
 
@@ -1180,8 +1180,8 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 - 3Com 3c590 EtherLink III PCI
 - 3Com 3c592 EtherLink III EISA
-- 3Com 3c595 Fast EtherLink III PCI in 10 Mbps mode
-- 3Com 3c597 Fast EtherLink III EISA in 10 Mbps mode
+- 10 Mbps 模式下的 3Com 3c595 Fast EtherLink III PCI
+- 10 Mbps 模式下的 3Com 3c597 Fast EtherLink III EISA
 
 [wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html) 驱动程序支持基于 Winbond W89C840F 的快速以太网适配器和嵌入式控制器，包括：
 
@@ -1224,7 +1224,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
@@ -1286,7 +1286,7 @@ Raytheon Raylink 2.4GHz 无线适配器（[ray(4)](https://man.freebsd.org/cgi/m
 - Nokia C020 WLAN
 - Farallon SkyLINE
 
-最初的 Xircom Netwave AirSurfer 由 [cnw(4)](https://man.freebsd.org/cgi/man.cgi?query=cnw&sektion=4&format=html) 驱动程序支持。
+最初的 Xircom Netwave AirSurfer 由 **cnw(4)** 驱动程序支持。
 
 [cnw(4)](https://man.freebsd.org/cgi/man.cgi?query=cnw&sektion=4&format=html) 驱动程序支持的卡包括：
 
@@ -1377,19 +1377,21 @@ Granch SBNI16 SHDSL 调制解调器（[sbsh(4)](https://man.freebsd.org/cgi/man.
 
 - SMC90c26
 - SMC90c56
-- SMC90c66 in '56 compatibility mode.
+- 运行于 '56 兼容模式的 SMC90c66
 
 ### 3.8 ISDN 接口
 
 AcerISDN P10 ISA PnP（实验性）
+
+Asuscom ISDNlink 128K ISA
 
 ASUSCOM P-IN100-ST-D（以及其他基于 Winbond W6692 的卡）
 
 AVM
 
 - A1
-- B1 ISA (tested with V2.0)
-- B1 PCI (tested with V4.0)
+- B1 ISA（使用 V2.0 测试）
+- B1 PCI（使用 V4.0 测试）
 - Fritz!Card classic
 - Fritz!Card PnP
 - Fritz!Card PCI
@@ -1403,11 +1405,11 @@ Creatix
 
 Compaq Microcom 610 ISDN (Compaq series PSB2222I) ISA PnP
 
-Dr. Neuhaus Niccy Go@ and compatibles
+Dr. Neuhaus Niccy Go@ 及兼容产品
 
-Dynalink IS64PPH and IS64PPH+
+Dynalink IS64PPH 和 IS64PPH+
 
-Eicon Diehl DIVA 2.0 and 2.02
+Eicon Diehl DIVA 2.0 和 2.02
 
 ELSA
 
@@ -1416,13 +1418,13 @@ ELSA
 - MicroLink ISDN/PCI
 - QuickStep 1000pro PCI
 
-ITK ix1 Micro ( < V.3, non-PnP version )
+ITK ix1 Micro（低于 V.3，非 PnP 版本）
 
 Sedlbauer Win Speed
 
 Siemens I-Surf 2.0
 
-TELEINT ISDN SPEED No.1 (experimental)
+TELEINT ISDN SPEED No.1（实验性）
 
 Teles
 
@@ -1430,14 +1432,14 @@ Teles
 - S0/16
 - S0/16.3
 - S0/16.3 PnP
-- 16.3c ISA PnP (experimental)
+- 16.3c ISA PnP（实验性）
 - Teles PCI-TJ
 
 Traverse Technologies NETjet-S PCI
 
 USRobotics Sportster ISDN TA intern
 
-Winbond W6692 based PCI cards
+基于 Winbond W6692 的 PCI 卡
 
 ### 3.9 串行接口
 
@@ -1447,15 +1449,15 @@ Winbond W6692 based PCI cards
 
 ARNET 串行卡（[ar(4)](https://man.freebsd.org/cgi/man.cgi?query=ar&sektion=4&format=html) 驱动程序）
 
-- ARNET 8 port serial card using shared IRQ
-- ARNET (now Digiboard) Sync 570/i high-speed serial
+- 使用共享 IRQ 的 ARNET 8 端口串行卡
+- ARNET（现为 Digiboard）Sync 570/i 高速串行卡
 
 Boca 多端口串行卡
 
-- Boca BB1004 4-Port serial card (Modems *not* supported)
-- Boca IOAT66 6-Port serial card (Modems supported)
-- Boca BB1008 8-Port serial card (Modems *not* supported)
-- Boca BB2016 16-Port serial card (Modems supported)
+- Boca BB1004 4 端口串行卡（不支持调制解调器）
+- Boca IOAT66 6 端口串行卡（支持调制解调器）
+- Boca BB1008 8 端口串行卡（不支持调制解调器）
+- Boca BB2016 16 端口串行卡（支持调制解调器）
 
 Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&sektion=4&format=html) 驱动程序）
 
@@ -1470,11 +1472,11 @@ DigiBoard 智能串行卡（digi 驱动程序）
 - Actiontech 56K PCI
 - Avlab Technology, PCI IO 2S and PCI IO 4S
 - Comtrol RocketPort 550
-- Decision Computers PCCOM 4-port serial and dual port RS232/422/485
+- Decision Computers PCCOM 4 端口串行和双端口 RS232/422/485
 - Dolphin Peripherals 4025/4035/4036
 - IC Book Labs Dreadnought 16x Lite and Pro
 - Lava Computers 2SP-PCI/DSerial-PCI/Quattro-PCI/Octopus-550
-- Middle Digital, Weasle serial port
+- Middle Digital 的 Weasle 串行端口
 - Moxa Industio CP-114, Smartio C104H-PCI and C168H/PCI
 - NEC PK-UG-X001 and PK-UG-X008
 - Netmos NM9835 PCI-2S-550
@@ -1484,7 +1486,7 @@ DigiBoard 智能串行卡（digi 驱动程序）
 - SIIG Cyber 2P1S PCI 16C550/16C650/16C850
 - SIIG Cyber 2S1P PCI 16C550/16C650/16C850
 - SIIG Cyber 4S PCI 16C550/16C650/16C850
-- SIIG Cyber Serial (Single and Dual) PCI 16C550/16C650/16C850
+- SIIG Cyber Serial（单口和双口）PCI 16C550/16C650/16C850
 - Syba Tech Ltd. PCI-4S2P-550-ECP
 - Titan PCI-200H and PCI-800H
 - US Robotics (3Com) 3CP5609 modem
@@ -1498,7 +1500,7 @@ DigiBoard 智能串行卡（digi 驱动程序）
 - SDL Communications N2pci
 - SDL Communications WANic 400/405 PCI
 
-Specialix SI/XIO/SX 多端口串行卡，同时支持较旧的 SIHOST2.x 和新的“增强型”（基于 transputer，又称 JET）主机卡（支持 ISA、EISA 和 PCI）（[si(4)](https://man.freebsd.org/cgi/man.cgi?query=si&sektion=4&format=html) 驱动程序）
+Specialix SI/XIO/SX 多端口串行卡，可搭配较旧的 SIHOST2.x 和新的“增强型”（基于 transputer，又称 JET）主机卡（支持 ISA、EISA 和 PCI）（[si(4)](https://man.freebsd.org/cgi/man.cgi?query=si&sektion=4&format=html) 驱动程序）
 
 ### 3.10 声音设备
 
@@ -1507,7 +1509,7 @@ Specialix SI/XIO/SX 多端口串行卡，同时支持较旧的 SIHOST2.x 和新�
 - CS4231, CS4232, CS4236, CS4237 (ISA)
 - Creative Labs SoundBlaster PCI
 - Intel 443MX, 810, 815, and 815E integrated sound devices
-- MSS/WSS Compatible DSPs
+- 兼容 MSS/WSS 的 DSP
 - OPTi931/82C931 (ISA)
 - Yamaha OPL-SAx (ISA)
 
@@ -1645,7 +1647,7 @@ Specialix SI/XIO/SX 多端口串行卡，同时支持较旧的 SIHOST2.x 和新�
 - ESS Solo-1 (ES1938 Chipset)
 - ESS Solo-1E (ES1946 Chipset)
 
-请注意，采用 ES18xx 芯片组的较旧 ESS ISA 卡通过 [snd_ess(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_ess&sektion=4&format=html) 和/或 [snd_sbc(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_sbc&sektion=4&format=html) 支持。
+请注意，采用 ES18xx 芯片组的较旧 ESS ISA 卡通过 **snd_ess(4)** 和/或 **snd_sbc(4)** 支持。
 
 [snd_t4dwave(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_t4dwave&sektion=4&format=html) 驱动程序支持以下音频设备：
 
@@ -1670,7 +1672,7 @@ Specialix SI/XIO/SX 多端口串行卡，同时支持较旧的 SIHOST2.x 和新�
 
 - S3 SonicVibes
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动程序支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 
@@ -1701,9 +1703,9 @@ Connectix QuickCam
 
 支持多种 USB 外设；本节列出已知可用的设备。由于大多数 USB 设备的通用性，除少数例外，某一类别的任何设备都会受支持，即使此处未明确列出。
 
-> **注意：** USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.0R/hardware-i386/#ETHERNET)一节中找到。
+> **注意：** USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.0R/hardware-i386.html#ETHERNET)一节中找到。
 
-> **注意：** USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.0R/hardware-i386/#BLUETOOTH)一节中找到。
+> **注意：** USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.0R/hardware-i386.html#BLUETOOTH)一节中找到。
 
 [ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动程序支持所有符合 OHCI v1.0 的控制器，包括：
 
@@ -1753,11 +1755,11 @@ Connectix QuickCam
 
 [ulpt(4)](https://man.freebsd.org/cgi/man.cgi?query=ulpt&sektion=4&format=html) 驱动程序为 USB 打印机和并行打印机转换线缆提供支持，包括：
 
-- ATen parallel printer adapter
-- Belkin F5U002 parallel printer adapter
+- ATen 并行打印机适配器
+- Belkin F5U002 并行打印机适配器
 - Canon BJ F850, S600
 - Canon LBP-1310, 350
-- Entrega USB-to-parallel printer adapter
+- Entrega USB 转并行打印机适配器
 - Hewlett-Packard HP Deskjet 3420 (P/N: C8947A #ABJ)
 - Oki Data MICROLINE ML660PS
 - Seiko Epson PM-900C, 880C, 820C, 730C
@@ -1768,7 +1770,7 @@ Connectix QuickCam
 - Belkin F5U120
 - e-Tek Labs Kwik232
 - GoHubs GoCOM232
-- Peracom single port serial adapter
+- Peracom 单端口串行适配器
 - Vodafone Mobile Connect 3G datacard
 
 [ubser(4)](https://man.freebsd.org/cgi/man.cgi?query=ubser&sektion=4&format=html) 驱动程序为 BWCT 控制台管理串行适配器提供支持。
@@ -1776,7 +1778,7 @@ Connectix QuickCam
 [uftdi(4)](https://man.freebsd.org/cgi/man.cgi?query=uftdi&sektion=4&format=html) 驱动程序支持以下适配器：
 
 - B&B Electronics USB->RS422/485 adapter
-- HP USB-Serial adapter shipped with some HP laptops
+- 随某些 HP 笔记本电脑提供的 HP USB 串行适配器
 - Inland UAS111
 - QVS USC-1000
 
@@ -1787,7 +1789,7 @@ Connectix QuickCam
 - BAFO BF-810
 - ELECOM UC-SGT
 - HAL Corporation Crossam2+USB IR commander
-- Hama USB RS-232 Serial Adapter
+- Hama USB RS-232 串行适配器
 - IOGEAR UC-232A
 - I/O DATA USB-RSAQ
 - I/O DATA USB-RSAQ2
@@ -1795,7 +1797,7 @@ Connectix QuickCam
 - PLANEX USB-RS232 URS-03
 - RATOC REX-USB60
 - Sandberg USB to Serial Link (model number 133-08)
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器和不带充电器）
 - Sony Ericsson USB Cable (Susteen USB Data Cable)
 
 [umct(4)](https://man.freebsd.org/cgi/man.cgi?query=umct&sektion=4&format=html) 驱动程序支持以下适配器：
@@ -1910,8 +1912,8 @@ Connectix QuickCam
 - IBM 32MB USB Memory Key (P/N 22P5296)
 - IBM 256MB USB Drive (MSYSTEM DiskOnKey2)
 - IBM ThinkPad USB Portable CD-ROM Drive (P/N 33L5151)
-- I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM Drive DVR-iUH2 (CDROM, DVD-RAM only)
-- I-O DATA USB x6 CD-RW Drive CDRW-i64/USB (CDROM only)
+- I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM Drive DVR-iUH2（仅 CDROM、DVD-RAM）
+- I-O DATA USB x6 CD-RW Drive CDRW-i64/USB（仅 CDROM）
 - I-O DATA USB/IEEE1394 Portable HD Drive HDP-i30P/CI, HDP-i40P/CI
 - Iomega USB Zip 100/250 drive
 - Iomega Zip750 USB2.0 drive
@@ -1922,7 +1924,7 @@ Connectix QuickCam
 - Logitec Mobile USB Memory LMC-256UD
 - Logitec USB1.1/2.0 HDD Unit SHD-E60U2
 - Logitec USB Double-Speed Floppy Drive LFD-31U2
-- Logitec USB/IEEE1394 DVD-RAM/R/RW Unit LDR-N21FU2 (CDROM only)
+- Logitec USB/IEEE1394 DVD-RAM/R/RW Unit LDR-N21FU2（仅 CDROM）
 - MELCO USB Flash Disk "ClipDrive", RUF-C32M, -C64M, -C128M, -C256M, -C512M
 - MELCO USB Flash Disk "PetitDrive", RUF-32M, -64M, -128M, -256Mm
 - MELCO USB2.0 Flash Disk "PetitDrive2", RUF-256M/U2, -512M/U2
@@ -1934,13 +1936,13 @@ Connectix QuickCam
 - Panasonic ("Matshita FDD CF-VFDU03")
 - Panasonic KXL-CB20AN Portable DVD-ROM/CD-R/RW
 - Panasonic KXL-CB35AN (DVD-ROM & CD-R/RW)
-- Panasonic USB2.0 Portable CD-RW Drive KXL-RW40AN (CDROM only)
+- Panasonic USB2.0 Portable CD-RW Drive KXL-RW40AN（仅 CDROM）
 - Panasonic floppy drive
 - RATOC Systems USB2.0 Removable HDD Case U2-MDK1, U2-MDK1B
 - SanDisk SDDR-31 (Compact Flash)
-- SanDisk SDDR-75 (only Compact Flash port works)
+- SanDisk SDDR-75（仅 Compact Flash 端口可用）
 - Sitecom CN-300 MultiFlash (MMC/SD, SmartMedia, CF, MemoryStick)
-- Sony Portable CD-R/RW Drive CRX10U (CDROM only)
+- Sony Portable CD-R/RW Drive CRX10U（仅 CDROM）
 - TEAC Portable USB CD-ROM Unit CD-110PU/210PU
 - Trek Thumbdrive 8MB
 - VAIO floppy drive (includes Y-E Data Flashbuster-U)
@@ -2020,9 +2022,9 @@ Connectix QuickCam
 - 3Com 3CREB96
 - AIPTEK BR0R02
 - EPoX BT-DG02
-- Mitsumi Bluetooth USB adapter
+- Mitsumi 蓝牙 USB 适配器
 - MSI MS-6967
-- TDK Bluetooth USB adapter
+- TDK 蓝牙 USB 适配器
 
 ### 3.15 加密加速器
 
@@ -2058,7 +2060,7 @@ Connectix QuickCam
 传真调制解调器/PCCARD
 
 - MELCO IGM-PCM56K/IGM-PCM56KH
-- Nokia Card Phone 2.0 (gsm900/dcs1800 HSCSD terminal)
+- Nokia Card Phone 2.0（gsm900/dcs1800 HSCSD 终端）
 
 软盘驱动器（[fdc(4)](https://man.freebsd.org/cgi/man.cgi?query=fdc&sektion=4&format=html) 驱动程序）
 
@@ -2091,12 +2093,12 @@ PHS 数据通信卡/PCCARD
 - Panasonic KX-PH405
 - SII MC-P200
 
-兼容 [Virtual Computers](http://www.vcc.com/) 的 HOT1 的基于 Xilinx XC6200 的可重构硬件卡（xrpu 驱动程序）。
+基于 Xilinx XC6200 的可重构硬件卡，兼容 [Virtual Computers](http://www.vcc.com/) 的 HOT1（xrpu 驱动程序）。
 
 ---
 
 本文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

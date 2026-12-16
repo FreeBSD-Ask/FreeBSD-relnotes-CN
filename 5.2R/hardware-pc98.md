@@ -4,11 +4,32 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#INTRO)
+- [2 支持的系统](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#SUPPORT-SYS)
+- [3 支持的设备](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN34)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN755)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN765)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN784)
+  - [3.6 其他网络](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN810)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN833)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN897)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN1070)
+  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN1192)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN1420)
+  - [3.15 其他](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#AEN1438)
+
 ## 1 引言
 
-本文档包含 FreeBSD 5.2-RELEASE 在 NEC PC-98x1 硬件平台（也称为 FreeBSD/pc98 5.2-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 5.2-RELEASE 在 NEC PC-98x1 硬件平台（也称为 FreeBSD/pc98 5.2-RELEASE）上的硬件兼容说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
-> **注意：** 本文档包含特定于 NEC PC-98x1 硬件平台的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
+> **注意：** 本文档包含特定于 NEC PC-98x1 硬件平台的信息。其他架构的硬件兼容说明在某些细节上会有所不同。
 
 ## 2 支持的系统
 
@@ -75,42 +96,64 @@ IDE/ATA 控制器（wdc 驱动）
 NEC PC-9801-55、92 及其兼容的 C-Bus SCSI 接口（ct 驱动）
 
 - NEC PC-9801-55、92 及其兼容产品
+
   ICM IF-2660
+
   Midori-Denshi MDC-554NA
+
   Logitec LHA-N151
-  > **注意：** DMA 传输模式需要在内核配置中设置 *flags 0x00000*。
+
+  > **注意：** DMA 传输模式需要在内核配置中设置 `flags 0x00000`。
 - I-O DATA SC-98II
-  > **注意：** DMA 传输模式需要在内核配置中设置 *flags 0x10000*。
+
+  > **注意：** DMA 传输模式需要在内核配置中设置 `flags 0x10000`。
 - TEXA HA-55BS2 及更高版本
+
   Midori-Denshi MDC-926Rs
-  > **注意：** 总线主控传输模式需要在内核配置中设置 *flags 0x20000*。
+
+  > **注意：** 总线主控传输模式需要在内核配置中设置 `flags 0x20000`。
 - ELECOM 总线主控 SCSI 接口
-  > **注意：** 总线主控传输模式需要在内核配置中设置 *flags 0x30000*。
+
+  > **注意：** 总线主控传输模式需要在内核配置中设置 `flags 0x30000`。
 - 所有 SMIT 传输类型的 SCSI 接口
-  > **注意：** SMIT 传输模式需要在内核配置中设置 *flags 0x40000*。
+
+  > **注意：** SMIT 传输模式需要在内核配置中设置 `flags 0x40000`。
 - Logitec LHA-20x 系列
+
   ICM IF-2766、IF-2766ET、IF-2767 和 IF-2769
-  > **注意：** 总线主控传输模式需要在内核配置中设置 *flags 0x50000*。
+
+  > **注意：** 总线主控传输模式需要在内核配置中设置 `flags 0x50000`。
 
 NEC PC-9801-55、92 及其兼容的 C-Bus SCSI 接口（bs 驱动）
 
 - NEC PC-9801-55、92 及其兼容产品
+
   ICM IF-2660
+
   Midori-Denshi MDC-554NA
+
   Logitec LHA-N151
-  > **注意：** DMA 传输模式需要在内核配置中设置“flags 0x00000”。
+
+  > **注意：** DMA 传输模式需要在内核配置中设置 `flags 0x00000`。
 - I-O DATA SC-98II
-  > **注意：** DMA 传输模式需要在内核配置中设置“flags 0x10000”。
+
+  > **注意：** DMA 传输模式需要在内核配置中设置 `flags 0x10000`。
 - TEXA HA-55BS2 及更高版本
+
   Midori-Denshi MDC-926Rs
-  > **注意：** 总线主控传输模式需要在内核配置中设置“flags 0x20000”。
+
+  > **注意：** 总线主控传输模式需要在内核配置中设置 `flags 0x20000`。
 - ELECOM 总线主控 SCSI 接口
-  > **注意：** 总线主控传输模式需要在内核配置中设置“flags 0x30000”。
+
+  > **注意：** 总线主控传输模式需要在内核配置中设置 `flags 0x30000`。
 - 所有 SMIT 传输类型的 SCSI 接口
-  > **注意：** SMIT 传输模式需要在内核配置中设置“flags 0x40000”。
+
+  > **注意：** SMIT 传输模式需要在内核配置中设置 `flags 0x40000`。
 - Logitec LHA-20x 系列
+
   ICM IF-2766、IF-2766ET、IF-2767 和 IF-2769
-  > **注意：** 总线主控传输模式需要在内核配置中设置“flags 0x50000”。
+
+  > **注意：** 总线主控传输模式需要在内核配置中设置 `flags 0x50000`。
 
 AdvanSys SCSI 控制器（所有型号，[adv(4)](https://man.freebsd.org/cgi/man.cgi?query=adv&sektion=4&format=html) 和 [adw(4)](https://man.freebsd.org/cgi/man.cgi?query=adw&sektion=4&format=html) 驱动）
 
@@ -206,7 +249,7 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - Elecom Laneed LD-CDL/TX、LD-CDF、LD-CDS、LD-10/100CD、LD-CDWA（DP83902A）、用于 JEIDA 的 MACNICA Ethernet ME1
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2、KNE-PCM/x 以太网
 - Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - MELCO LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
@@ -314,7 +357,7 @@ Raytheon Raylink 2.4GHz 无线适配器（[ray(4)](https://man.freebsd.org/cgi/m
 
 基于 AMD Am79C930 和 Harris（Intersil）的 802.11b 卡（[awi(4)](https://man.freebsd.org/cgi/man.cgi?query=awi&sektion=4&format=html) 驱动）
 
-### 3.6 其他网络设备
+### 3.6 其他网络
 
 ### 3.7 ISDN 接口
 
@@ -332,23 +375,23 @@ NEC PC-9861K、PC-9801-101 和 Midori-Denshi MDC-926Rs（[sio(4)](https://man.fr
 
 NEC PC-9801-120（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
-> **注意：** 内核配置中需要“flags 0x11000000”。
+> **注意：** 内核配置中需要 `flags 0x11000000`。
 
 Microcore MC-16550、MC-16550II、MC-RS98（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
-> **注意：** 内核配置中需要“flags 0x14000?01”。
+> **注意：** 内核配置中需要 `flags 0x14000?01`。
 
 Media Intelligent RSB-2000、RSB-3000 和 AIWA B98-02（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
-> **注意：** 内核配置中需要“flags 0x15000?01”。
+> **注意：** 内核配置中需要 `flags 0x15000?01`。
 
 Media Intelligent RSB-384（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
-> **注意：** 内核配置中需要“flags 0x16000001”。
+> **注意：** 内核配置中需要 `flags 0x16000001`。
 
 I-O DATA RSA-98III（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
-> **注意：** 内核配置中需要“flags 0x18000?01”。
+> **注意：** 内核配置中需要 `flags 0x18000?01`。
 
 Hayes ESP98（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
@@ -371,7 +414,7 @@ MPU-401 及兼容接口（mpu 驱动）
 
 - Q-Vision WaveStar
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的帧捕获卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -379,9 +422,9 @@ MPU-401 及兼容接口（mpu 驱动）
 
 支持一系列 USB 外设；已知可工作的设备列于本节。由于大多数 USB 设备的通用性，除少数例外，给定类别的任何设备都会受到支持，即使此处未明确列出。
 
-> **注意：** USB 以太网适配器可在列出[以太网接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#ETHERNET)的一节中找到。
+> **注意：** USB 以太网适配器见[以太网接口](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#ETHERNET)一节。
 
-> **注意：** USB 蓝牙适配器可在 [Bluetooth](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#BLUETOOTH) 一节中找到。
+> **注意：** USB 蓝牙适配器见 [Bluetooth](https://www.freebsd.org/releases/5.2R/hardware-pc98.html#BLUETOOTH) 一节。
 
 兼容 OHCI 1.0 的主机控制器（[ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动）
 
@@ -417,7 +460,7 @@ MPU-401 及兼容接口（mpu 驱动）
 - Canon BJ F850、S600
 - Canon LBP-1310、350
 - Entrega USB 转并行打印机适配器
-- Hewlett-Packard HP Deskjet 3420（P/N：C8947A #ABJ）
+- Hewlett-Packard HP Deskjet 3420（P/N: C8947A #ABJ）
 - Oki Data MICROLINE ML660PS
 - Seiko Epson PM-900C、880C、820C、730C
 
@@ -435,7 +478,7 @@ MPU-401 及兼容接口（mpu 驱动）
 - IBM ThinkPad USB 便携式 CD-ROM 驱动器（P/N 33L5151）
 - I-O DATA USB x6 CD-RW 驱动器 CDRW-i64/USB（仅 CDROM）
 - I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM 驱动器 DVR-iUH2（仅 CDROM、DVD-RAM）
-- Iomega USB Zip 100Mb（仍为原始支持）
+- Iomega USB Zip 100Mb（仍仅提供初步支持）
 - Iomega Zip750 USB2.0 驱动器
 - Keian USB1.1/2.0 3.5 英寸 HDD 盒 KU350A
 - Kurouto Shikou USB 2.5 英寸 HDD 盒 GAWAP2.5PS-USB2.0
@@ -528,6 +571,6 @@ NEC PC-98 Note 的电源管理控制器（pmc 驱动）
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -38,7 +38,7 @@ FreeBSD 5.3-RELEASE 的发行说明包含自 5.2.1-RELEASE 以来对 FreeBSD 基
 
 修复了 **OpenSSL** 处理 SSL/TLS ChangeCipherSpec 消息时可能导致空指针解引用的一个 bug。这可能使远程攻击者使使用 **OpenSSL** 的应用程序崩溃，从而造成系统拒绝服务。详见安全公告 [FreeBSD-SA-04:05](ftp://ftp.freebsd.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:05.openssl.asc)。[已合并]
 
-修复了在 [setsockopt(2)](https://man.freebsd.org/cgi/man.cgi?query=setsockopt&sektion=2&format=html) 系统调用中处理某些 IPv6 套接字选项时的编程错误。此错误使本地攻击者可以导致系统恐慌，并可能允许未经授权访问内核内存的某些部分，可能导致敏感信息泄露、绕过访问控制机制或特权提升。详见安全公告 [FreeBSD-SA-04:06](ftp://ftp.freebsd.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:06.ipv6.asc)。
+修复了在 [setsockopt(2)](https://man.freebsd.org/cgi/man.cgi?query=setsockopt&sektion=2&format=html) 系统调用中处理某些 IPv6 套接字选项时的编程错误。此错误使本地攻击者可以导致内核 panic，并可能允许未经授权访问内核内存的某些部分，可能导致敏感信息泄露、绕过访问控制机制或特权提升。详见安全公告 [FreeBSD-SA-04:06](ftp://ftp.freebsd.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:06.ipv6.asc)。
 
 修复了 **CVS** 中的两个编程错误。它们允许服务器覆盖客户端上的任意文件，并允许客户端在访问远程 CVS 仓库时读取服务器上的任意文件。详见安全公告 [FreeBSD-SA-04:07](ftp://ftp.freebsd.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:07.cvs.asc)。[已合并]
 
@@ -150,7 +150,7 @@ FreeBSD 的动态和静态链接器现在支持线程局部存储（TLS），这
 
 [pcic(4)](https://man.freebsd.org/cgi/man.cgi?query=pcic&sektion=4&format=html) 驱动程序不再维护，已从 **GENERIC** 内核配置文件中移除。该条目实际上已被注释掉很长时间。
 
-`tga` 驱动程序已从 GENERIC 中移除，因为它需要大量工作才能不再导致内核启动时恐慌。建议改用串行控制台或普通的 `vga` 卡。
+`tga` 驱动程序已从 GENERIC 中移除，因为它需要大量工作才能不再导致内核启动时 panic。建议改用串行控制台或普通的 `vga` 卡。
 
 已移除对 TurboLaser 级机器的支持。
 
@@ -242,7 +242,7 @@ count ip from any to any jail 2
 
 新增 sysctl `net.inet.ip.process_options`，用于控制 IP 选项的处理。当此 sysctl 设置为 `0` 时，忽略 IP 选项并原样传递；设置为 `1` 时，处理所有 IP 选项（默认）；设置为 `2` 时，所有带 IP 选项的数据包都会被拒绝，并返回 ICMP filter prohibited 消息。
 
-修复了 KAME 项目 IPsec 实现中的一些 bug。这些 bug 与在所有引用被移除之前释放内存对象有关，可能在对安全策略数据库（SPD）执行刷新后导致异常行为或内核恐慌。
+修复了 KAME 项目 IPsec 实现中的一些 bug。这些 bug 与在所有引用被移除之前释放内存对象有关，可能在对安全策略数据库（SPD）执行刷新后导致异常行为或内核 panic。
 
 [natd(8)](https://man.freebsd.org/cgi/man.cgi?query=natd&sektion=8&format=html) 现在通过新选项 `globalports` 支持多个实例。这允许 [natd(8)](https://man.freebsd.org/cgi/man.cgi?query=natd&sektion=8&format=html) 绑定到不同的网络接口并分担负载。
 
@@ -328,7 +328,7 @@ RFC 1948 的实现已改进。初始序列号（ISN）的时间偏移分量现�
 
 EXT2FS 文件系统代码现在包含对大型（> 4GB）文件的部分支持。之所以是部分支持，是因为它会拒绝在尚未升级到 `EXT2_DYN_REV` 或超级块中未设置 `EXT2_FEATURE_RO_COMPAT_LARGE_FILE` 标志的文件系统上创建大型文件。
 
-修复了 NFSv4 客户端中的一个恐慌；它发生在尝试对仅支持 NFSv3/NFSv2 的服务器执行操作时。
+修复了 NFSv4 客户端中的一个内核 panic；它发生在尝试对仅支持 NFSv3/NFSv2 的服务器执行操作时。
 
 新增内核选项 `MSDOSFS_LARGE`，以支持大于 128GB 的 FAT32 文件系统。此选项默认禁用。它为磁盘上的每个文件至少使用 32 字节内核内存；此外，它仅在特定受控情况下使用才安全，例如只读挂载且文件数少于 100 万等。不支持通过 NFS 导出这些大型文件系统。
 

@@ -6,20 +6,20 @@
 
 ## 目录
 
-- [引言](#引言)
-  - [关于 FreeBSD](#关于-freebsd)
-  - [目标读者](#目标读者)
-- [获取 FreeBSD](#获取-freebsd)
-  - [CDROM 和 DVD](#cdrom-和-dvd)
-  - [FTP](#ftp)
-- [联系 FreeBSD 项目](#联系-freebsd-项目)
-  - [电子邮件和邮件列表](#电子邮件和邮件列表)
-  - [提交问题报告](#提交问题报告)
-- [进一步阅读](#进一步阅读)
-  - [发行文档](#发行文档)
-  - [手册页](#手册页)
-  - [书籍和文章](#书籍和文章)
-- [致谢](#致谢)
+- [引言](https://www.freebsd.org/releases/10.4R/readme.html#intro)
+  - [关于 FreeBSD](https://www.freebsd.org/releases/10.4R/readme.html#about)
+  - [目标读者](https://www.freebsd.org/releases/10.4R/readme.html#audience)
+- [获取 FreeBSD](https://www.freebsd.org/releases/10.4R/readme.html#obtain)
+  - [CDROM 和 DVD](https://www.freebsd.org/releases/10.4R/readme.html#cdromdvd)
+  - [FTP](https://www.freebsd.org/releases/10.4R/readme.html#ftp)
+- [联系 FreeBSD 项目](https://www.freebsd.org/releases/10.4R/readme.html#contacting)
+  - [电子邮件和邮件列表](https://www.freebsd.org/releases/10.4R/readme.html#emailmailinglists)
+  - [提交问题报告](https://www.freebsd.org/releases/10.4R/readme.html#pr)
+- [进一步阅读](https://www.freebsd.org/releases/10.4R/readme.html#seealso)
+  - [发行文档](https://www.freebsd.org/releases/10.4R/readme.html#release-docs)
+  - [手册页](https://www.freebsd.org/releases/10.4R/readme.html#manpages)
+  - [书籍和文章](https://www.freebsd.org/releases/10.4R/readme.html#booksarticles)
+- [致谢](https://www.freebsd.org/releases/10.4R/readme.html#acknowledgements)
 
 ## 引言
 
@@ -31,7 +31,7 @@ FreeBSD 是一款基于 4.4 BSD Lite 的操作系统，支持基于 AMD64 和 In
 
 本发行版包含运行此类系统所需的一切，包括内核和基本发行版中所有工具的完整源代码。安装源码发行版后，你只需一条命令即可从头重新编译整个系统，因此非常适合学生、研究人员，或只想了解系统运作方式的用户。
 
-此外还提供大量第三方移植软件（“Ports”），便于为 FreeBSD 获取并安装你喜爱的各种传统 UNIX 工具。每个“port”由一组脚本组成，用一条命令即可完成某款软件的获取、配置、构建和安装。超过 24,000 个 port，涵盖编辑器、编程语言和图形应用，使 FreeBSD 成为强大而全面的操作环境，远超许多商业 UNIX 版本所提供的内容。大多数 port 也以预编译“软件包”的形式提供，可通过安装程序快速安装。
+此外还提供大量第三方移植软件（“Ports”），便于为 FreeBSD 获取并安装你喜爱的各种传统 UNIX 工具。每个“Port”由一组脚本组成，用一条命令即可完成某款软件的获取、配置、构建和安装。超过 24,000 个 Port，涵盖编辑器、编程语言和图形应用，使 FreeBSD 成为强大而全面的操作环境，远超许多商业 UNIX 版本所提供的内容。大多数 Port 也以预编译“软件包”的形式提供，可通过安装程序快速安装。
 
 ## 目标读者
 

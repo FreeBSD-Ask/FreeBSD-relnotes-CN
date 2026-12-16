@@ -248,7 +248,7 @@ FreeBSD 14.1-RELEASE amd64 BASIC-CI 镜像可从以下地址下载：
 | Mike Karels <karels@FreeBSD.org> | 发行工程副负责人 |
 | Xin Li <delphij@FreeBSD.org> | 发行工程、安全团队联络人 |
 | Ed Maste <emaste@FreeBSD.org> | 安全官副手 |
-| Colin Percival <cperciva@FreeBSD.org> | 发行工程负责人、14.1-RELEASE 发行工程师 |
+| Colin Percival <cperciva@FreeBSD.org> | 发行工程负责人、14.1-RELEASE 发布工程师 |
 
 ## 商标
 

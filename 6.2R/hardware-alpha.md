@@ -1,7 +1,5 @@
 # FreeBSD 6.2-RELEASE alpha 硬件兼容列表
 
-- 原文链接：[FreeBSD/alpha 6.2-RELEASE Hardware Notes](https://www.freebsd.org/releases/6.2R/hardware-alpha/)
-
 **FreeBSD 文档项目**
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006 FreeBSD 文档项目
@@ -82,7 +80,7 @@ Alpha 机器既可以在图形控制台，也可以在串口控制台上运行 S
 
 大多数基于 PCI 的 Alpha 可以使用普通的 PC 型 VGA 卡。SRM 足够智能，能让它们工作。但这并不意味着市面上每一块 PCI VGA 卡都能在 Alpha 机器上工作。S3 Trio64、Mach64 和 Matrox Millennium 之类的通常可用。基于 ET4000 的旧 ISA 卡在我这里也曾工作。但购买前请先打听一下。
 
-来自 PC 世界的大多数 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥芯片的 PCI 卡，请参阅相应机型类型的讨论。在某些情况下，你可能遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题，这可能导致恐慌。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
+来自 PC 世界的大多数 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件了解最新情况。如果你想使用带 PCI 桥芯片的 PCI 卡，请参阅相应机型类型的讨论。在某些情况下，你可能遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题，这可能导致panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -114,8 +112,8 @@ NoName 是一块基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板�
 
 特性：
 
-- 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz. 21068 CPUs are also possible, but are even slower.
-- on-board Bcache / L2 cache: 0, 256k or 1 Mbyte (uses DIL chips)
+- 21066 Alpha CPU，166 MHz；或 21066A CPU，233 MHz。也可以使用 21068 CPU，但速度更慢。
+- 板载 Bcache / L2 缓存：0、256 KB 或 1 MB（使用 DIL 芯片）
 - PS/2 mouse & keyboard port OR 5pin DIN keyboard (2 mainboard models)
 - memory:
 
@@ -125,7 +123,7 @@ NoName 是一块基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板�
   - installed in pairs of 2
   - 4 SIMM sockets
   - uses ECC
-- 512kB Flash ROM for the console code.
+- 512 KB 控制台代码用 Flash ROM。
 - 2 16550A serial ports
 - 1 parallel port
 - floppy interface
@@ -134,7 +132,7 @@ NoName 是一块基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板�
 
   - 3 32 bit PCI slots (1 shared with ISA)
   - 5 ISA slots (1 shared with PCI)
-- embedded Fast SCSI using a Symbios 53C810 chip
+- 使用 Symbios 53C810 芯片的嵌入式 Fast SCSI
 
 NoName 的 Flash ROM 中只能有 SRM *或* ARC 控制台固件。Flash ROM 不够大，无法同时容纳 ARC 和 SRM 并允许通过软件选择替代的控制台代码。不过你反正只需要 SRM。
 
@@ -204,7 +202,7 @@ Miata 是一台打算放在桌子下面的小型塔式机器。Miata 有多个�
 
   - MX5 使用 21142 或 21143 以太网芯片，具体取决于 PCI 转接卡的版本
   - MiataGL 使用 21143 芯片
-  - the bulkhead can be 10/100 Mbit UTP, or 10 Mbit UTP/BNC
+- 挡板接口可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
 - 2 个板载 [E]IDE 磁盘接口，基于 CMD646（MX5）或 Cypress 82C693（MiataGL）
 - 1 Ultra-Wide SCSI Qlogic 1040 [MiataGL only]
 - 2 64-bit PCI slots
@@ -214,7 +212,7 @@ Miata 是一台打算放在桌子下面的小型塔式机器。Miata 有多个�
 - 1 parallel port
 - PS/2 keyboard & mouse port
 - USB interface [MiataGL only]
-- embedded sound based on an ESS1888 chip
+- 基于 ESS1888 芯片的嵌入式声卡
 
 Miata 的逻辑电路分为两块印刷电路板。机器底部的主板有 PCI 和 ISA 插槽以及声卡芯片等。顶板有 CPU、Pyxis 芯片、内存等。注意 MX5 和 MiataGL 使用不同的 PCI 转接板。这意味着你不能只升级到 MiataGL CPU 板（带较新的 Pyxis 芯片），还需要不同的转接板。据说 MX5 的转接板配 MiataGL CPU 板能工作，但这绝对不是受支持或经过测试的配置。其他一切（机箱、布线等）对 MX5 和 MiataGL 都是相同的。
 
@@ -325,7 +323,7 @@ DEC 为推广 Alpha CPU，生产了许多所谓的评估板。此系列的成员
   - uses parity memory
 - Bcache / L2 cache: 0, 512 kByte, 1 Mbyte or 2 Mbytes
 - 21072 (“APECS”) chip set
-- Intel 82378ZB PCI to ISA bridge chip (“Saturn”)
+- Intel 82378ZB PCI 转 ISA 桥芯片（“Saturn”）
 - dual 16550A serial ports
 - parallel printer port
 - Symbios 53C810 Fast-SCSI (not on AlphaPC64)
@@ -387,7 +385,7 @@ EB164 是较新设计的评估板，基于 21164A CPU。此设计衍生出了多
 - parallel port
 - 32 bits PCI
 - 64 bits PCI [some models]
-- ISA slots via an Intel 82378ZB PCI to ISA bridge chip
+- 经 Intel 82378ZB PCI 转 ISA 桥芯片的 ISA 插槽
 
 使用 8 条 SIMM 组成 256 位宽内存，相比 4 条 SIMM/128 位宽内存可以带来有趣的速度提升。显然，要使其工作，全部 8 条 SIMM 必须类型相同。系统必须明确设置以使用 8 SIMM 内存布局。你必须有 8 条 SIMM，分布在 2 个 bank 的 4 条 SIMM 不行。对于 AlphaPC164，使用 8 条 128MB SIMM 时最多可有 1GB RAM。手册上说明最大值是 512 MB。
 
@@ -401,7 +399,7 @@ Symbios 53C825[a] 也可作为引导适配器工作。Diamond FirePort 虽然基
 
 164SX 最多可有 1 GB RAM。据报道，4 条普通（PC100 或 PC133）256MB DIMM 工作正常。512MB DIMM 是否也能工作目前未知。你可以使用 ECC 或非 ECC DIMM。非 ECC 的与 PC 中常见的一样。不幸的是 164SX 对 DIMM 相当挑剔，请做好测试和试验的准备。
 
-164SX 有时不待见 PCI 桥芯片，这种情况下会导致 SRM 错误和内核恐慌。这似乎取决于 SRM 控制台是否能识别并因此正确初始化该卡。164SX 的板载 IDE 接口相当慢，一块 Promise 卡能带来 3-4 倍的速度提升。
+164SX 有时不待见 PCI 桥芯片，这种情况下会导致 SRM 错误和内核panic。这似乎取决于 SRM 控制台是否能识别并因此正确初始化该卡。164SX 的板载 IDE 接口相当慢，一块 Promise 卡能带来 3-4 倍的速度提升。
 
 在 PC164 上，SRM 有时似乎会丢失其变量设置。“对于 PC164，目前流行的说法是，为避免丢失设置，应先将 SRM 降级到 4.x，再升级到 5.x。”观察到的一个错误示例是：
 
@@ -444,7 +442,7 @@ Digital AlphaStation 200 和 400 系列系统是早期低端基于 PCI 的工作
 
 特性：
 
-- 21064 or 21064A CPU at speeds of 100 up to 333 MHz
+- 21064 或 21064A CPU，速度 100 至 333 MHz
 - DECchip 21071-AA core logic chip set
 - Bcache / L2 cache: 512 Kbytes (200 and 400 series) or 2048KBytes (250 series)
 - memory:
@@ -527,8 +525,8 @@ AS500 和 600 是高端 EV5 / 基于 PCI 的工作站。与此同时，基于 EV
   - installed in sets of 8
   - maximum memory is 1 GB
   - uses ECC
-- Qlogic 1020 based wide SCSI bus (1 bus/chip for AS500, 2 buses/chip for AS600)
-- 21040 based 10 Mbit Ethernet adapter, both Thinwire and UTP connectors
+- 基于 Qlogic 1020 的宽 SCSI 总线（AS500 每芯片 1 条总线，AS600 每芯片 2 条总线）
+- 基于 21040 的 10 Mbit 以太网适配器，带 Thinwire 与 UTP 两种接头
 - expansion:
 
   - AS500:
@@ -541,8 +539,8 @@ AS500 和 600 是高端 EV5 / 基于 PCI 的工作站。与此同时，基于 EV
     - 3 64-bit PCI slots
     - 1 PCI/EISA physically shared slot
     - 3 EISA slots
-    - 1 PCI and 1 EISA slot are occupied by default
-- 21050 PCI-to-PCI bridge chip
+- 默认占用 1 个 PCI 与 1 个 EISA 插槽
+- 21050 PCI 转 PCI 桥芯片
 - Intel 82375EB PCI-EISA bridge (AS600 only)
 - 2 16550A serial ports
 - 1 parallel port
@@ -669,14 +667,14 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
   - industry standard 200 pin 83 MHz buffered ECC SDRAM DIMMs
   - 4 DIMM slots for DS10; 2GB max memory
   - 2 DIMM slots for DS10L; 1GB max memory
-  - DIMMs are installed in pairs of 2
+- DIMM 成对安装（2 条一组）
 - 21271 Core Logic chipset (“Tsunami”)
 - 2 on-board 21143 Fast Ethernet controllers
 - AcerLabs M5237 (Aladdin-V) USB controller (disabled)
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
 - embedded dual EIDE
-- expansion: 3 64-bit PCI slots and 1 32-bit PCI slot. DS10L has a single 64bit PCI slot
+- 扩展：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有单个 64 位 PCI 插槽
 - 2 16550A serial ports
 - 1 parallel port
 - 2 USB
@@ -726,11 +724,11 @@ cpu EV5
 
   - hose 0: (the upper 3 slots) 2 64-bit PCI slots 1 32-bit PCI slot
   - hose 1: (the bottom 2 slots) 2 32-bit PCI slots (behind a 21154 PCI-PCI bridge)
-  - 2 of the 64-bit PCI slots are for full-length cards
-  - all of the 32-bit PCI slots are for short cards
+- 其中 2 个 64 位 PCI 插槽用于全长卡
+- 所有 32 位 PCI 插槽均用于短卡
   - 32 位 PCI 插槽中有 1 个与 ISA 插槽物理共用
   - 所有 PCI 插槽均以 33MHz 运行
-- 1 Ultra-Wide SCSI port based on a Qlogic 1040 chip
+- 1 个基于 Qlogic 1040 芯片的 Ultra-Wide SCSI 端口
 - 2 16550A serial port
 - 1 parallel port
 - PS/2 keyboard & mouse port
@@ -850,7 +848,7 @@ UP2000 由 Alpha Processor Inc. 制造。
 - memory: SDRAM DIMMs installed in sets of 4, uses ECC, 16 DIMM slots, max. 4GB
 - 21272 core logic chip set (“Tsunami”)
 - 2 embedded Adaptec AIC7890/91 Wide Ultra2 SCSI chips
-- 2 embedded IDE based on Cypress 82C693 chips
+- 2 个基于 Cypress 82C693 芯片的嵌入式 IDE
 - embedded USB via Cypress 82C693
 - expansion:
 
@@ -1021,7 +1019,7 @@ AlphaServer 1200 是 AlphaServer 1000A 的后继机型。它使用与 1000A 相�
 
 - 21164A EV56 CPUs at 400 or 533 Mhz
 - cache: 4 Mbytes per CPU
-- memory bus: 128 bit with ECC, DIMM memory on two memory daughter boards
+- 内存总线：128 位带 ECC，DIMM 内存分布在两块内存子板上
 - embedded floppy controller
 - 2 serial ports
 - 1 parallel port
@@ -1058,7 +1056,7 @@ UP1000 是一块基于 21264a CPU 的 ATX 主板，CPU 本身位于 Slot B 模�
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1543C PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1103,7 +1101,7 @@ UP1100 是一块基于 21264a CPU、运行频率 600 MHz 的 ATX 主板。它通
 - AMD AMD-751 (“Irongate”) system controller chip
 - Acer Labs M1535D PCI-ISA bridge controller / super-IO chip
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽；支持的 DIMM 容量为 64、128 或 256 MB
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
@@ -1984,8 +1982,8 @@ VGA 兼容显卡（[vga(4)](https://man.freebsd.org/cgi/man.cgi?query=vga&sektio
 
 此文件及其他与发行相关的文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-FreeBSD 6.2-STABLE 的所有用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+FreeBSD 6.2-STABLE 的所有用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -100,7 +100,7 @@ OpenSSL 中的缓冲区溢出（先前某个安全补丁修复有误）已更正
 
 新增 [ng_deflate(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_deflate&sektion=4&format=html) NetGraph 节点类型。它实现 Deflate PPP 压缩。
 
-[ng_ppp(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_ppp&sektion=4&format=html) Netgraph 节点现在支持多处理器安全（MPSAFE）。
+[ng_ppp(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_ppp&sektion=4&format=html) Netgraph 节点现在是 MPSAFE（多处理器安全）的。
 
 新增 [ng_pred1(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_pred1&sektion=4&format=html) NetGraph 节点类型，用于实现 Predictor-1 PPP 压缩。
 
@@ -148,7 +148,7 @@ unionfs 文件系统已重新实现。与先前的实现相比，此版本解决
 
 #### 2.3.1 `/etc/rc.d` 脚本
 
-可以指示 `sendmail` 脚本：当别名数据库缺失或比别名文件旧时，不重建该数据库。如有需要，可将新的 rc.conf 选项 `sendmail_rebuild_aliases` 设为“NO”以关闭该功能。
+可以指示 `sendmail` 脚本在别名数据库缺失或比别名文件旧时不要重建该数据库。如有需要，可将新的 rc.conf 选项 `sendmail_rebuild_aliases` 设为“NO”以关闭该功能。
 
 **/etc/rc.d/nfslocking** 脚本已弃用，并将在未来的发行版中移除。它已由 **/etc/rc.d/lockd** 和 **/etc/rc.d/statd** 脚本取代。
 

@@ -32,7 +32,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，支持 DEC/Compaq/HP Alph
 
 ### 1.2 目标受众
 
-本 FreeBSD 发行版适合所有用户。它经过了为期不短的测试和质量保证检查，以确保最高的可靠性和稳定性。
+本 FreeBSD 发行版适合所有用户。它经过了一段时间的测试和质量保证检查，以确保最高的可靠性和稳定性。
 
 ## 2 获取 FreeBSD
 
@@ -46,11 +46,11 @@ FreeBSD -RELEASE 发行版可向多家出版商订购 CDROM 或 DVD。对于全�
 
 ### 2.2 FTP
 
-你可以使用 FTP 从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/)（FreeBSD 官方发行站点）或其任何“镜像”站点获取 FreeBSD 及其全部或部分可选软件包。
+你可以使用 FTP 从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/)（FreeBSD 官方发行站点）或其任何“镜像”站点获取 FreeBSD 及其任意或全部可选软件包。
 
 FreeBSD 镜像站点的列表可见手册的 [FTP 站点](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)一节，或 [http://mirrorlist.FreeBSD.org/](http://mirrorlist.FreeBSD.org/) 网页。强烈建议选择一个（从网络角度而言）较近的镜像站点来下载发行版。
 
-我们始终欢迎新的镜像站点。有关成为官方镜像站点的详情，请联系 <[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)>。你还可以在[镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
+我们始终欢迎新的镜像站点。有关成为官方镜像站点的详情，请联系 [freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)。你还可以在[镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
 
 镜像站点通常包含开始安装所需的软盘映像，以及安装过程本身所需的发行文件。许多镜像还包含制作 FreeBSD 发行版 CDROM 所需的 ISO 映像。
 
@@ -112,7 +112,7 @@ FreeBSD 项目主要由志愿者推动，始终欢迎愿意伸出援手的人加
 
 ### 4.3 书籍和文章
 
-FreeBSD 项目维护的两个极有用的 FreeBSD 信息集合是 FreeBSD 手册和 FreeBSD FAQ（常见问题文档）。[手册](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/)和 [FAQ](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/faq/) 的在线版本始终可从 [FreeBSD 文档页面](http://www.FreeBSD.org/docs.html)或其镜像获取。如果你安装了 `doc` 发行版集，就可以使用 Web 浏览器在本地阅读手册和 FAQ。
+FreeBSD 项目维护的两个非常有用的 FreeBSD 信息集合是 FreeBSD 手册和 FreeBSD FAQ（常见问题文档）。[手册](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/)和 [FAQ](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/faq/) 的在线版本始终可从 [FreeBSD 文档页面](http://www.FreeBSD.org/docs.html)或其镜像获取。如果你安装了 `doc` 发行版集，就可以使用 Web 浏览器在本地阅读手册和 FAQ。
 
 FreeBSD 项目还维护着许多涵盖更专业 FreeBSD 主题的在线书籍和文章。这些材料涉及广泛的主题，从高效使用邮件列表，到 FreeBSD 与其他操作系统的双启动，再到新提交者的指南。与手册和 FAQ 一样，这些文档可从 FreeBSD 文档页面或 `doc` 发行版集中获取。
 
@@ -128,6 +128,6 @@ FreeBSD 代表着来自世界各地成百上千（甚至数以千计）个人累
 
 本文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

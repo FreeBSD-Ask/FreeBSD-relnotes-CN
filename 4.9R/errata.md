@@ -52,12 +52,12 @@ FreeBSD 4-STABLE 的源代码和二进制快照也包含本文档的最新副本
 
 （2003 年 11 月 10 日）对 [termcap(5)](https://man.freebsd.org/cgi/man.cgi?query=termcap&sektion=5&format=html) 数据库中的 `xterm` 条目进行了更新，其中除其他内容外，移除了（早已弃用的）`bs` 退格功能。[hack(6)](https://man.freebsd.org/cgi/man.cgi?query=hack&sektion=6&format=html) 游戏似乎依赖此功能，因此当在终端类型为 `xterm` 的窗口中运行时就会失败。
 
-（2003 年 11 月 10 日）[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动程序中的标记队列功能已损坏，似乎会导致内核恐慌。
+（2003 年 11 月 10 日）[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动程序中的标记队列功能已损坏，似乎会导致内核 panic。
 
 本文档及其他与发行相关的文档可从 [http://snapshots.jp.FreeBSD.org/](http://snapshots.jp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-FreeBSD 4-STABLE 的所有用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+FreeBSD 4-STABLE 的所有用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

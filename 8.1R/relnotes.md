@@ -28,6 +28,6 @@
 - 支持的 **GNOME** 桌面环境（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）版本已更新至 2.28.2。
 - 支持的 **KDE** 桌面环境（[x11/kde4](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/kde4/pkg-descr)）版本已更新至 4.4.3。
 
-更多细节，请参阅[详细发行说明](https://www.freebsd.org/releases/8.1R/relnotes-detailed/)。
+更多细节，请参阅[详细发行说明](relnotes-detailed.md)。
 
 当前正在开发的所有平台列表可以在[支持的平台](https://www.freebsd.org/platforms/index.html)页面找到。

@@ -1,8 +1,8 @@
 # FreeBSD 2.2.8-RELEASE 勘误
 
-文件 **ERRATA.TXT** 包含 2.2.8 的发布后勘误，在报告此版本的问题之前，应始终**首先**查阅此文件。此文件也会随着新问题的报告而定期更新，因此即使你最近查阅过，在提交漏洞报告前请再次检查。对此文件的任何更改也会自动发送邮件至：
+文件 `ERRATA.TXT` 包含 2.2.8 的发布后勘误，在报告此版本的问题之前，应始终**首先**查阅此文件。此文件也会随着新问题的报告而定期更新，因此即使你最近查阅过，在提交漏洞报告前请再次检查。对此文件的任何更改也会自动发送邮件至：
 
-[freebsd-stable@FreeBSD.org](mailto:freebsd-stable@FreeBSD.org)
+<freebsd-stable@FreeBSD.org>
 
 2.2.8 的安全公告请参见：
 
@@ -41,3 +41,5 @@
   修复：如果传入的字符串长度超过用户名允许的最大长度，`getpwnam` 会错误地返回用户条目，该用户名与字符串开头到最大允许长度之间的字符匹配。要纠正此行为，需要对 libc 打补丁并重新编译。相应的补丁可从以下地址获取：
 
   `http://cvsweb.FreeBSD.org/src/lib/libc/gen/getpwent.c.diff?r1="1".35.2.2&r2="1".35.2.3`
+
+[发行版首页](https://www.freebsd.org/releases/)

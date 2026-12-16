@@ -2,15 +2,15 @@
 
 ## 摘要
 
-FreeBSD 12.4-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的安全公告，以及 FreeBSD 内核和用户空间的重大变更，并简要说明升级时需要注意的事项。
+FreeBSD 12.4-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的适用安全公告，以及 FreeBSD 内核和用户空间的重大变更，并简要说明升级时需要注意的事项。
 
 ## 引言
 
 本文档包含 FreeBSD 12.4-RELEASE 的发行说明，介绍 FreeBSD 近期新增、修改或删除的功能，并提供从旧版 FreeBSD 升级的说明。
 
-这些发行说明所适用的发行版，是 12-STABLE 开发分支自创建以来的最新节点。有关该分支上预构建二进制发行版的信息，请访问 [https://www.FreeBSD.org/releases/](https://www.FreeBSD.org/releases/)。
+这些发行说明所适用的发行版，代表 12-STABLE 开发分支自创建以来的最新节点。有关该分支上预构建二进制发行版的信息，请访问 [https://www.FreeBSD.org/releases/](https://www.FreeBSD.org/releases/)。
 
-这些发行说明所适用的发行版，是 12-STABLE 开发分支上自 12.3-RELEASE 以来的一个节点。12.4-RELEASE 预计是 12-STABLE 分支的最后一个发行版。有关该分支上预构建二进制发行版的信息，请访问 [https://www.FreeBSD.org/releases/](https://www.FreeBSD.org/releases/)。
+这些发行说明所适用的发行版，代表 12-STABLE 开发分支上自 12.3-RELEASE 以来的一个节点。12.4-RELEASE 预计是 12-STABLE 分支的最后一个发行版。有关该分支上预构建二进制发行版的信息，请访问 [https://www.FreeBSD.org/releases/](https://www.FreeBSD.org/releases/)。
 
 FreeBSD 12.4-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/releases/](https://www.FreeBSD.org/releases/) 或其任一镜像站获取。有关获取此发行版（或其他发行版）的更多信息，请参阅 [FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/)中的[获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/mirrors)。
 
@@ -18,17 +18,17 @@ FreeBSD 12.4-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/
 
 本文档介绍自 12.3-RELEASE 以来 FreeBSD 中最值得用户注意的新增或变更功能。一般而言，除非特别标注为已合并（MERGED）的特性，此处所述的变更仅存在于 12-STABLE 分支。
 
-典型的发行说明条目会记录 12.3-RELEASE 之后发布的安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复，或第三方软件升级，也可能列出主要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间的每一项变更；本文档主要关注安全公告、用户可见的变更和重大架构改进。
+典型的发行说明条目会记录 12.3-RELEASE 之后发布的近期安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复，或第三方软件升级，也可能列出主要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间的每一项变更；本文档主要关注安全公告、用户可见的变更和重大架构改进。
 
 ## 从旧版 FreeBSD 升级
 
 使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具，可在各 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为 FreeBSD 官方发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机能够连接互联网。
 
-支持从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统），操作说明见 **/usr/src/UPDATING**。
+也支持从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统），请按照 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**：
 >
-> 只有在备份**所有**数据和配置文件后，才应尝试升级 FreeBSD。
+> 只有在备份**所有**数据和配置文件之后，才应尝试升级 FreeBSD。
 
 ## 安全与勘误
 
@@ -47,7 +47,7 @@ FreeBSD 12.4-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/
 | [FreeBSD-SA-22:08.zlib](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:08.zlib.asc) | 2022 年 4 月 6 日 | zlib 压缩越界写入 |
 | [FreeBSD-SA-22:09.elf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:09.elf.asc) | 2022 年 8 月 9 日 | `elf_note_prpsinfo()` 中的越界读取 |
 | [FreeBSD-SA-22:10.aio](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:10.aio.asc) | 2022 年 8 月 9 日 | AIO 凭据引用计数泄漏 |
-| [FreeBSD-SA-22:11.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:11.vm.asc) | 2022 年 8 月 9 日 | 过时虚拟内存映射导致内存信息泄露 |
+| [FreeBSD-SA-22:11.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:11.vm.asc) | 2022 年 8 月 9 日 | 过时的虚拟内存映射导致内存信息泄露 |
 | [FreeBSD-SA-22:13.zlib](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:13.zlib.asc) | 2022 年 8 月 30 日 | zlib 堆缓冲区溢出 |
 | [FreeBSD-SA-22:14.heimdal](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:14.heimdal.asc) | 2022 年 11 月 29 日（修订） | Heimdal 中的多个漏洞 |
 | [FreeBSD-SA-22:15.ping](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-22:15.ping.asc) | 2022 年 11 月 29 日 | **ping(8)** 中的栈溢出 |
@@ -61,7 +61,7 @@ FreeBSD 12.4-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/
 | [FreeBSD-EN-22:04.pcid](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:04.pcid.asc) | 2022 年 1 月 11 日 | PCID 模式失效处理不正确 |
 | [FreeBSD-EN-22:06.libalias](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:06.libalias.asc) | 2022 年 1 月 11 日 | libalias 中 IPv4 分片数据包处理不正确 |
 | [FreeBSD-EN-22:08.i386](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:08.i386.asc) | 2022 年 2 月 1 日 | i386 TLB 失效逻辑中的回归 |
-| [FreeBSD-EN-22:09.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:09.freebsd-update.asc) | 2022 年 3 月 15 日 | freebsd-update 创建了错误的引导环境 |
+| [FreeBSD-EN-22:09.freebsd-update](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:09.freebsd-update.asc) | 2022 年 3 月 15 日 | freebsd-update 创建了错误的启动环境 |
 | [FreeBSD-EN-22:14.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:14.tzdata.asc) | 2022 年 3 月 22 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-22:17.cam](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:17.cam.asc) | 2022 年 8 月 9 日 | SCSI 错误恢复期间的内核内存损坏 |
 | [FreeBSD-EN-22:20.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-22:20.tzdata.asc) | 2022 年 8 月 30 日 | 时区数据库信息更新 |
@@ -76,23 +76,23 @@ FreeBSD 12.4-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/
 
 [ar(1)](https://man.freebsd.org/cgi/man.cgi?query=ar&sektion=1&format=html) 工具不再覆盖标准输出流指针，以兼容 musl 库；同时弃用了 `-T` 选项。[21a6c9bd6f2f](https://cgit.freebsd.org/src/commit/?id=21a6c9bd6f2f962ce22e17b99e2c1d6afa15a5e3)（由 FreeBSD 基金会赞助）
 
-[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 工具现在能检测 `-R` 选项导致的无限递归并将其终止。[b57954717ddf](https://cgit.freebsd.org/src/commit/?id=b57954717ddfe52be9e18591d302c61e50db0aa6) [a605ca25ef68](https://cgit.freebsd.org/src/commit/?id=a605ca25ef681452e25622a44917cbb5033eaae4)（由 Klara, Inc. 赞助）
+[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 工具现在能检测由 `-R` 选项导致的无限递归并将其终止。[b57954717ddf](https://cgit.freebsd.org/src/commit/?id=b57954717ddfe52be9e18591d302c61e50db0aa6) [a605ca25ef68](https://cgit.freebsd.org/src/commit/?id=a605ca25ef681452e25622a44917cbb5033eaae4)（由 Klara, Inc. 赞助）
 
-[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 工具现在会正确遵循 `-H`、`-L` 和 `-P` 选项。值得注意的是，当指定 `-H` 或 `-P` 时，遍历过程中遇到的符号链接不会再被解析。[1d9f60b05128](https://cgit.freebsd.org/src/commit/?id=1d9f60b0512802806d3dea3c5fcc6a0d8780259f)（由 Klara, Inc. 赞助）
+[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 工具现在会正确遵循 `-H`、`-L` 和 `-P` 选项。尤其值得注意的是，当指定 `-H` 或 `-P` 时，遍历过程中遇到的符号链接不再被解析。[1d9f60b05128](https://cgit.freebsd.org/src/commit/?id=1d9f60b0512802806d3dea3c5fcc6a0d8780259f)（由 Klara, Inc. 赞助）
 
-按照 POSIX 的规定，[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 工具现在允许在没有 `-R` 的情况下使用 `-P`。[19413ce66cc0](https://cgit.freebsd.org/src/commit/?id=19413ce66cc02d676e0778eb9519284e47d7d8e1)
+按照 POSIX 的规定，[cp(1)](https://man.freebsd.org/cgi/man.cgi?query=cp&sektion=1&format=html) 工具现在允许在未指定 `-R` 时使用 `-P`。[19413ce66cc0](https://cgit.freebsd.org/src/commit/?id=19413ce66cc02d676e0778eb9519284e47d7d8e1)
 
-[df(1)](https://man.freebsd.org/cgi/man.cgi?query=df&sektion=1&format=html) 工具现在支持同时使用 `-l` 和 `-t`。若两者都指定，`-t` 选项的参数列表将应用于本地文件系统的选择结果之上。[741b90dc69ee](https://cgit.freebsd.org/src/commit/?id=741b90dc69ee9e9f3bbd2b0548ea214030c4ea34)
+[df(1)](https://man.freebsd.org/cgi/man.cgi?query=df&sektion=1&format=html) 工具现在支持同时使用 `-l` 和 `-t` 选项。若两者都指定，`-t` 选项的参数列表将应用于本地文件系统的选择结果之上。[741b90dc69ee](https://cgit.freebsd.org/src/commit/?id=741b90dc69ee9e9f3bbd2b0548ea214030c4ea34)
 
 若未做任何更改，[elfctl(1)](https://man.freebsd.org/cgi/man.cgi?query=elfctl&sektion=1&format=html) 工具将不再改动文件。[e048bd5c0954](https://cgit.freebsd.org/src/commit/?id=e048bd5c0954814f72e04df8b7b7ff183da45a19)（由 FreeBSD 基金会赞助）
 
-[elfctl(1)](https://man.freebsd.org/cgi/man.cgi?query=elfctl&sektion=1&format=html) 工具现在会检测主机字节序是否与目标字节序不同；若不同，则交换 ELF note 字段的字节序，而不是直接失败。[c7d961a39893](https://cgit.freebsd.org/src/commit/?id=c7d961a398937a851e3b28fe35f6effda5993405)（由 Stormshield 赞助）
+[elfctl(1)](https://man.freebsd.org/cgi/man.cgi?query=elfctl&sektion=1&format=html) 工具现在会检测主机字节序是否与目标字节序不同；若不同，则交换 ELF note 字段的字节顺序，而不是直接失败。[c7d961a39893](https://cgit.freebsd.org/src/commit/?id=c7d961a398937a851e3b28fe35f6effda5993405)（由 Stormshield 赞助）
 
 [elfctl(1)](https://man.freebsd.org/cgi/man.cgi?query=elfctl&sektion=1&format=html) 工具的手册页得到若干改进。[f3cdcf235966](https://cgit.freebsd.org/src/commit/?id=f3cdcf235966b9c39a0ce8147e4148ecc6bf272e)（由 FreeBSD 基金会赞助）
 
-[elfctl(1)](https://man.freebsd.org/cgi/man.cgi?query=elfctl&sektion=1&format=html) 工具修复了若干缺陷，涉及同时对多个文件操作多个特性、多次指定 `-e`，以及 `-e` 选项的错误处理。[bbb92ab05fa2](https://cgit.freebsd.org/src/commit/?id=bbb92ab05fa2d039905ef988ca31b4356b01d964) [a528bad95e0c](https://cgit.freebsd.org/src/commit/?id=a528bad95e0c80fe612051076d53b8bc8283e239) [d3cbb4745a13](https://cgit.freebsd.org/src/commit/?id=d3cbb4745a13d5155597e66281efa05cb6a7c72a)（由 FreeBSD 基金会赞助）
+[elfctl(1)](https://man.freebsd.org/cgi/man.cgi?query=elfctl&sektion=1&format=html) 工具修复了若干缺陷，涉及对多个文件执行多项功能操作、多次指定 `-e`，以及 `-e` 选项的错误处理。[bbb92ab05fa2](https://cgit.freebsd.org/src/commit/?id=bbb92ab05fa2d039905ef988ca31b4356b01d964) [a528bad95e0c](https://cgit.freebsd.org/src/commit/?id=a528bad95e0c80fe612051076d53b8bc8283e239) [d3cbb4745a13](https://cgit.freebsd.org/src/commit/?id=d3cbb4745a13d5155597e66281efa05cb6a7c72a)（由 FreeBSD 基金会赞助）
 
-[fsck_ufs(8)](https://man.freebsd.org/cgi/man.cgi?query=fsck_ufs&sektion=8&format=html) 工具修复了与 [gjournal(8)](https://man.freebsd.org/cgi/man.cgi?query=gjournal&sektion=8&format=html) 一起使用时发生的段错误。[f8145bd4bcc0](https://cgit.freebsd.org/src/commit/?id=f8145bd4bcc025fbb1750d9daf75e92916db4192)
+[fsck_ufs(8)](https://man.freebsd.org/cgi/man.cgi?query=fsck_ufs&sektion=8&format=html) 工具修复了与 [gjournal(8)](https://man.freebsd.org/cgi/man.cgi?query=gjournal&sektion=8&format=html) 一起使用时发生段错误的缺陷。[f8145bd4bcc0](https://cgit.freebsd.org/src/commit/?id=f8145bd4bcc025fbb1750d9daf75e92916db4192)
 
 若文件系统已达到请求的大小，[growfs(8)](https://man.freebsd.org/cgi/man.cgi?query=growfs&sektion=8&format=html) 工具将不再报错。[11f45b8f8009](https://cgit.freebsd.org/src/commit/?id=11f45b8f800975e0484940430b988b2006caf1e4)（由 FreeBSD 基金会赞助）
 
@@ -132,13 +132,13 @@ LLVM 工具链套件已更新至 13.0.0 版。[838e2fa19531](https://cgit.freebs
 
 [mandoc(1)](https://man.freebsd.org/cgi/man.cgi?query=mandoc&sektion=1&format=html) 工具已更新至 1.14.6 版。[6ec92eb155fb](https://cgit.freebsd.org/src/commit/?id=6ec92eb155fbdd860c824cf6478554d08b74d160)
 
-OpenBSM 修复了 `au_read_rec` 错误处理路径中调用 `free()` 的一个缺陷。[990aa6476eec](https://cgit.freebsd.org/src/commit/?id=990aa6476eec17339c170ac12f75fc253e8ec4c8)
+OpenBSM 修复了 `au_read_rec` 错误处理路径中调用 `free()` 的缺陷。[990aa6476eec](https://cgit.freebsd.org/src/commit/?id=990aa6476eec17339c170ac12f75fc253e8ec4c8)
 
 OpenSSL 已更新至 1.1.1q。[c83325e95a98](https://cgit.freebsd.org/src/commit/?id=c83325e95a98991ec46e0c881559d3dbfaf36081)
 
 OpenSSH 已更新至 9.1p1。[50cb877af1fb](https://cgit.freebsd.org/src/commit/?id=50cb877af1fb6de40baa305dca93afdbd4de6568)（由 FreeBSD 基金会赞助）
 
-[sendmail(8)](https://man.freebsd.org/cgi/man.cgi?query=sendmail&sektion=8&format=html) 邮件传输代理修复了使用 cyrus-sasl-2.1.28 进行认证时的一个缺陷。[1ccfac2381c3](https://cgit.freebsd.org/src/commit/?id=1ccfac2381c3a8a399be260377bb9181d4590a6c)（由 FreeBSD 基金会赞助）
+[sendmail(8)](https://man.freebsd.org/cgi/man.cgi?query=sendmail&sektion=8&format=html) 邮件传输代理修复了使用 cyrus-sasl-2.1.28 进行认证时的缺陷。[1ccfac2381c3](https://cgit.freebsd.org/src/commit/?id=1ccfac2381c3a8a399be260377bb9181d4590a6c)（由 FreeBSD 基金会赞助）
 
 [sqlite3(1)](https://man.freebsd.org/cgi/man.cgi?query=sqlite3&sektion=1&format=html) 工具已更新至 3.39.3 版。[25fd07c106d8](https://cgit.freebsd.org/src/commit/?id=25fd07c106d82b13f6c618d129cb850a6b366228)
 
@@ -218,7 +218,7 @@ DVD 安装镜像修复了符号链接，以便更轻松地使用光盘上的软�
 
 [igc(4)](https://man.freebsd.org/cgi/man.cgi?query=igc&sektion=4&format=html) 以太网控制器修复了一个缺陷，该缺陷会导致更改过滤器时无法正确更新 RCTL。[73e1138208a5](https://cgit.freebsd.org/src/commit/?id=73e1138208a5888aaabfc44d8e48aa04554c9146)
 
-[ixl(4)](https://man.freebsd.org/cgi/man.cgi?query=ixl&sektion=4&format=html) 驱动修复了 VLAN 硬件过滤相关的问题。[83ca71099913](https://cgit.freebsd.org/src/commit/?id=83ca71099913c3524d66cbc4ed45d840ade29a5a)
+[ixl(4)](https://man.freebsd.org/cgi/man.cgi?query=ixl&sektion=4&format=html) 驱动修复了 VLAN 硬件过滤相关的若干问题。[83ca71099913](https://cgit.freebsd.org/src/commit/?id=83ca71099913c3524d66cbc4ed45d840ade29a5a)
 
 [ixl(4)](https://man.freebsd.org/cgi/man.cgi?query=ixl&sektion=4&format=html) 驱动修复了若干 panic。[749c7da9b9b4](https://cgit.freebsd.org/src/commit/?id=749c7da9b9b45949c2aae76bffafb626e7316b06)
 
@@ -260,7 +260,7 @@ DVD 安装镜像修复了符号链接，以便更轻松地使用光盘上的软�
 
 用户空间文件系统 [fusefs(5)](https://man.freebsd.org/cgi/man.cgi?query=fusefs&sektion=5&format=html) 修复了一处竞争条件。[c85846ea3ea5](https://cgit.freebsd.org/src/commit/?id=c85846ea3ea531affb80edb2c982017d35b5a40f)
 
-用户空间文件系统 [fusefs(5)](https://man.freebsd.org/cgi/man.cgi?query=fusefs&sektion=5&format=html) 修复了 VOP_RECLAIM 相关的几个缺陷。[4d5fb17274aa](https://cgit.freebsd.org/src/commit/?id=4d5fb17274aa868561e99d714b75f0ddee446948)
+用户空间文件系统 [fusefs(5)](https://man.freebsd.org/cgi/man.cgi?query=fusefs&sektion=5&format=html) 修复了 VOP_RECLAIM 相关的若干缺陷。[4d5fb17274aa](https://cgit.freebsd.org/src/commit/?id=4d5fb17274aa868561e99d714b75f0ddee446948)
 
 [fusefs(5)](https://man.freebsd.org/cgi/man.cgi?query=fusefs&sektion=5&format=html) 文件系统修复了一处未定义变量访问。[20004b265add](https://cgit.freebsd.org/src/commit/?id=20004b265add4425851a0ee3bbef0139b0baae6d)（由 Axcient 赞助）
 

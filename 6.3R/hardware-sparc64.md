@@ -4,25 +4,50 @@
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005, 2006 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#INTRO)
+- [2 支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SUPPORT-SYS)
+  - [2.1 完全支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#AEN28)
+  - [2.2 部分支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#AEN84)
+  - [2.3 不支持的系统](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#AEN92)
+- [3 支持的设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#DISK)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#ETHERNET)
+  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#TOKENRING)
+  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#FDDI)
+  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#ATM)
+  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#WLAN)
+  - [3.7 其他网络接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#MISC-NETWORK)
+  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#ISDN)
+  - [3.9 串行接口](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SERIAL)
+  - [3.10 声音设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#SOUND)
+  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#CAMERA)
+  - [3.12 USB 设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#USB)
+  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#FIREWIRE)
+  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#BLUETOOTH)
+  - [3.15 加密加速器](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#CRYPTO-ACCEL)
+  - [3.16 杂项](https://www.freebsd.org/releases/6.3R/hardware-sparc64.html#MISC)
+
 ## 1 引言
 
-本文档包含 FreeBSD 6.3-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 6.3-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 6.3-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 6.3-RELEASE）上的硬件兼容性说明。文中列出了已知可在该平台上工作的设备，并附有一些引导时内核定制说明，这些说明在尝试为新设备配置支持时可能有用。
 
 > **注意**
 >
-> 本文档包含特定于 UltraSPARC 硬件平台的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
+> 本文档包含 UltraSPARC 硬件平台特有的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
 
 ## 2 支持的系统
 
 本节描述目前已知 FreeBSD 在 UltraSPARC 平台上支持的系统。有关各种硬件设计的背景信息，请参阅 [Sun 系统手册](http://sunsolve.sun.com/handbook_pub/)。
 
-所有处理器超过 1 个的系统均支持 SMP。
+所有处理器数量多于 1 的系统均支持 SMP。
 
 如果你有此处未列出的系统，它可能尚未经过 FreeBSD 6.3-RELEASE 的测试。我们鼓励你尝试，并将结果（包括哪些设备可用、哪些不可用）发送至 [FreeBSD SPARC 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-sparc64)。
 
 ### 2.1 完全支持的系统
 
-以下系统受到 FreeBSD 的完全支持。
+FreeBSD 完全支持以下系统。
 
 - Blade 100
 - Blade 150
@@ -53,14 +78,14 @@
 
 ### 2.2 部分支持的系统
 
-以下系统受到 FreeBSD 的部分支持。特别是 sbus 系统中的板载 SCSI 控制器不受支持。
+FreeBSD 部分支持以下系统。尤其是 sbus 系统中的板载 SCSI 控制器不受支持。
 
 - Enterprise 3500
 - Enterprise 4500
 
 ### 2.3 不支持的系统
 
-以下系统不受 FreeBSD 支持。原因可能是缺乏处理器支持（UltraSPARC III）、系统设计中的某个怪癖导致 FreeBSD 不稳定，或缺乏对足够板载设备的支持而使 FreeBSD 无法普遍实用。
+FreeBSD 不支持以下系统。原因可能是缺少对处理器的支持（UltraSPARC III），也可能是系统设计中的某些特殊之处导致 FreeBSD 不稳定，或缺乏足够的板载设备支持，使 FreeBSD 总体上不具备实用性。
 
 - 所有包含 UltraSPARC III 处理器的系统。
 
@@ -72,11 +97,11 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.17 
 
 本节描述目前已知 FreeBSD 在 UltraSPARC 平台上支持的设备。其他配置也可能工作，只是尚未经过测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，列出了适用于每个设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备型号、控制器等的详细信息，可在手册页中找到。
+文中尽可能列出适用于各设备或各类设备的驱动。如果该驱动在 FreeBSD 基本发行版中配有手册页（大多数应当如此），此处会给出引用。有关特定设备型号、控制器等的受支持情况，可查阅手册页。
 
 > **注意**
 >
-> 本文档中的设备列表是从 FreeBSD 手册页自动生成的。这意味着某些受多个驱动支持的设备可能会出现多次。
+> 本文档中的设备列表由 FreeBSD 手册页自动生成。因此，受多个驱动支持的设备可能会重复出现。
 
 ### 3.1 磁盘控制器
 
@@ -228,12 +253,12 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - LSI Logic FC949X（双通道 4Gb/s 光纤通道）
 - LSI Logic FC949ES（双通道 4Gb/s 光纤通道 PCI-Express）
 
-[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动支持的 Ultra 320 SCSI 控制器芯片可见于许多系统的板载设备中，包括：
+[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动支持的 Ultra 320 SCSI 控制器芯片常见于许多系统的板载设备中，包括：
 
 - Dell PowerEdge 1750 至 2850
 - IBM eServer xSeries 335
 
-这些系统还包含 Integrated Raid Mirroring 和 Integrated Raid Mirroring Enhanced，此驱动也支持它们。SAS 控制器芯片也出现在许多基于 AMD/Opteron 的新系统中，例如 Sun 4100。请注意，此控制器可以同时驱动 SAS 和 SATA 磁盘，或两者的混合。这些控制器可用的 Integrated Raid Mirroring 至多只能算支持不佳。光纤通道控制器芯片组在多种速度和系统上受到支持。Apple Fibre Channel HBA 实际上就是 FC949ES 卡。此驱动还支持光纤通道卡的目标模式。可以通过 LSI Logic 固件工具设置核心所需角色来启用此支持，该工具确定卡可以承担的角色——不需要单独编译。
+这些系统还带有 Integrated Raid Mirroring 与 Integrated Raid Mirroring Enhanced，本驱动同样支持。SAS 控制器芯片也见于许多基于 AMD/Opteron 的新系统，例如 Sun 4100。注意，该控制器可同时驱动 SAS 与 SATA 磁盘，也可混用两者。这些控制器提供的 Integrated Raid Mirroring 支持至多只能算不完善。光纤通道控制器芯片组在多种速率和各种系统中均受支持。Apple Fibre Channel HBA 实际上就是 FC949ES 卡。本驱动还支持光纤通道卡的目标模式。启用该支持时，可通过 LSI Logic 固件工具设定核心所需的角色，该工具决定卡能承担哪些角色，无需单独编译。
 
 [ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 驱动为以下 NCR/Symbios SCSI 控制器芯片提供支持：
 
@@ -289,9 +314,9 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Tekram DC390W、390U、390F、390U2B、390U2W、390U3D 和 390U3W
 - Tyan S1365
 
-对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外围设备，包括硬盘、光盘、磁带驱动器（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+所有受支持的 SCSI 控制器均完整支持 SCSI-I、SCSI-II 和 SCSI-III 外围设备，包括硬盘、光盘、磁带驱动器（含 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
-目前支持以下 CD-ROM 类型系统：
+目前支持以下类型的 CD-ROM 系统：
 
 - SCSI 接口（还包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
@@ -460,7 +485,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B 和 3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
-3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都带有内置的专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何驱动都不支持此调制解调器。
+3C656 系列 CardBus 卡与 3C556 系列 MiniPCI 卡均内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动及其他任何驱动都不支持该调制解调器。
 
 ### 3.3 令牌环接口
 
@@ -513,7 +538,7 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 - Ensoniq AudioPCI ES1373-B
 - Ensoniq AudioPCI ES1373-8
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 

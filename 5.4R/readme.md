@@ -52,7 +52,7 @@ FreeBSD -RELEASE 发行版可以从多家出版商处订购 CDROM 或 DVD。对�
 
 镜像 FreeBSD 的站点列表可在手册的 [FTP 站点](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html) 一节中找到，也可在 [http://mirrorlist.FreeBSD.org/](http://mirrorlist.FreeBSD.org/) 网页上找到。强烈建议找一个（在网络意义上）较近的镜像来下载发行版。
 
-我们随时欢迎更多镜像站点。有关成为官方镜像站点的详细信息，请联系 `<[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)>`。你还可以在 [镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
+我们随时欢迎更多镜像站点。有关成为官方镜像站点的详细信息，请联系 `[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)`。你还可以在 [镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
 
 镜像通常包含开始安装所需的软盘镜像，以及安装过程本身所需的发行版文件。许多镜像还包含制作 FreeBSD 发行版 CDROM 所需的 ISO 镜像。
 
@@ -131,6 +131,6 @@ FreeBSD 代表了全世界成百上千（若非数以千计）个人的累积工
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

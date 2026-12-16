@@ -41,7 +41,7 @@ FreeBSD 7.2 可以从可引导 ISO 镜像安装，也可以通过网络安装；
 
 支持使用 CDROM 驱动器引导机器，但不包含从 CD 本身安装 FreeBSD 的支持。从 CD 引导后，你需要进行基于网络的安装（例如从 FTP 服务器）。
 
-**注意：** 在测试周期的后期发现，部分机器无法将 i386 disc1 识别为可引导介质（它们会直接落到下一个引导设备）。所有受影响的机器都能将其他光盘识别为可引导。如果你的机器存在此问题，可从 bootonly 或 livefs 引导，然后在 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 启动后换入 disc1，这样应该可行。
+> **注意：** 在测试周期的后期发现，部分机器无法将 i386 disc1 识别为可引导介质（它们会直接落到下一个引导设备）。所有受影响的机器都能将其他光盘识别为可引导。如果你的机器存在此问题，可从 bootonly 或 livefs 引导，然后在 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 启动后换入 disc1，这样应该可行。
 
 FreeBSD 7.2-RELEASE 也可以从多家供应商处购买 CD-ROM 或 DVD。其中一家将提供基于 FreeBSD 7.2 的产品的供应商是：
 

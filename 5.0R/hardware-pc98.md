@@ -4,6 +4,27 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#INTRO)
+- [2 支持的系统](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#SUPPORT-SYS)
+- [3 支持的设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN26)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1520)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1530)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1572)
+  - [3.6 其他网络设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1700)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1721)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1785)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN1945)
+  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN2071)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN2370)
+  - [3.15 其他](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#AEN2395)
+
 ## 1 引言
 
 本文档包含 NEC PC-98x1 硬件平台上 FreeBSD 5.0-RELEASE 的硬件兼容说明（也称为 FreeBSD/pc98 5.0-RELEASE）。它列出了已知可在该平台上工作的设备，以及一些引导时内核定制的说明，这些说明在尝试为新设备配置支持时可能有用。
@@ -20,7 +41,7 @@ EPSON PC-x86 机器（兼容 NEC PC-98x1）
 
 ## 3 支持的设备
 
-$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.119.2.3 2003/01/14 18:12:50 roam Exp $
+`$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.119.2.3 2003/01/14 18:12:50 roam Exp $`
 
 本节介绍目前已知在 NEC PC-98x1 平台上受 FreeBSD 支持的设备。其他配置也可能正常工作，只是尚未测试。欢迎对本列表提供反馈、更新和更正。
 
@@ -64,18 +85,47 @@ Adaptec SCSI 控制器
 
 NEC PC-9801-55、92 及其兼容的 C-Bus SCSI 接口（bs 驱动）
 
-- NEC PC-9801-55、92 及其兼容产品 ICM IF-2660 Midori-Denshi MDC-554NA Logitec LHA-N151 **注意：** DMA 传输模式需要在内核配置中设置 "flags 0x00000"。
-- I-O DATA SC-98II **注意：** DMA 传输模式需要在内核配置中设置 "flags 0x10000"。
-- TEXA HA-55BS2 及之后的 Midori-Denshi MDC-926Rs **注意：** 总线主控传输模式需要在内核配置中设置 "flags 0x20000"。
-- ELECOM 总线主控 SCSI 接口 **注意：** 总线主控传输模式需要在内核配置中设置 "flags 0x30000"。
-- 所有 SMIT 传输类型的 SCSI 接口 **注意：** SMIT 传输模式需要在内核配置中设置 "flags 0x40000"。
-- Logitec LHA-20x 系列 ICM IF-2766、IF-2766ET、IF-2767 和 IF-2769 **注意：** 总线主控传输模式需要在内核配置中设置 "flags 0x50000"。
+- NEC PC-9801-55、92 及其兼容产品，包括 ICM IF-2660、Midori-Denshi MDC-554NA 和 Logitec LHA-N151
+
+  > **注意**
+  >
+  > 在内核配置中，DMA 传输模式需要使用 `flags 0x00000`。
+
+- I-O DATA SC-98II
+
+  > **注意**
+  >
+  > 在内核配置中，DMA 传输模式需要使用 `flags 0x10000`。
+
+- TEXA HA-55BS2 及之后的产品，以及 Midori-Denshi MDC-926Rs
+
+  > **注意**
+  >
+  > 在内核配置中，总线主控传输模式需要使用 `flags 0x20000`。
+
+- ELECOM 总线主控 SCSI 接口
+
+  > **注意**
+  >
+  > 在内核配置中，总线主控传输模式需要使用 `flags 0x30000`。
+
+- 所有 SMIT 传输类型的 SCSI 接口
+
+  > **注意**
+  >
+  > 在内核配置中，SMIT 传输模式需要使用 `flags 0x40000`。
+
+- Logitec LHA-20x 系列，包括 ICM IF-2766、IF-2766ET、IF-2767 和 IF-2769
+
+  > **注意**
+  >
+  > 在内核配置中，总线主控传输模式需要使用 `flags 0x50000`。
 
 AdvanSys SCSI 控制器（所有型号，[adv(4)](https://man.freebsd.org/cgi/man.cgi?query=adv&sektion=4&format=html) 和 [adw(4)](https://man.freebsd.org/cgi/man.cgi?query=adw&sektion=4&format=html) 驱动）
 
 - MELCO IFC-USP、RATOC REX-PCI30 和 @Nifty FNECHARD IFC-USUP-TX（[adv(4)](https://man.freebsd.org/cgi/man.cgi?query=adv&sektion=4&format=html) 驱动）
 
-LSI/SymBios（原 NCR）53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，板载于主板或位于附加板卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
+LSI/SymBios（原 NCR）53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，板载于主板或位于附加卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - I-O DATA SC-98/PCI 和 SC-PCI（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 驱动）
 - I-O DATA SC-UPCI 和 Logitec LHA-521UA（[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
@@ -117,7 +167,7 @@ LSI Logic Fusion/MP 架构光纤通道控制器（mpt 驱动）
 - LSI FC909, FC929
 - LSI 53c1020, 53c1030
 
-对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -582,37 +632,37 @@ NEC PC-9801-120（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion
 
 > **注意**
 >
-> 内核配置中需要 "flags 0x11000000"。
+> 内核配置中需要使用 `flags 0x11000000`。
 
 Microcore MC-16550、MC-16550II、MC-RS98（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意**
 >
-> 内核配置中需要 "flags 0x14000?01"。
+> 内核配置中需要使用 `flags 0x14000?01`。
 
 Media Intelligent RSB-2000、RSB-3000 和 AIWA B98-02（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意**
 >
-> 内核配置中需要 "flags 0x15000?01"。
+> 内核配置中需要使用 `flags 0x15000?01`。
 
 Media Intelligent RSB-384（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意**
 >
-> 内核配置中需要 "flags 0x16000001"。
+> 内核配置中需要使用 `flags 0x16000001`。
 
 I-O DATA RSA-98III（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意**
 >
-> 内核配置中需要 "flags 0x18000?01"。
+> 内核配置中需要使用 `flags 0x18000?01`。
 
 Hayes ESP98（[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动）
 
 > **注意**
 >
-> 内核配置中需要 "options COM_ESP" 和 "flags 0x19000000"。
+> 内核配置中需要使用 `options COM_ESP` 和 `flags 0x19000000`。
 
 ### 3.9 音频设备
 
@@ -635,7 +685,7 @@ MPU-401 及兼容接口（mpu 驱动）
 
 SoundBlaster(98) 的游戏杆端口（[joy(4)](https://man.freebsd.org/cgi/man.cgi?query=joy&sektion=4&format=html) 驱动）
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的图像采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -653,11 +703,11 @@ SoundBlaster(98) 的游戏杆端口（[joy(4)](https://man.freebsd.org/cgi/man.c
 
 > **注意**
 >
-> USB 以太网适配器可在列出[以太网接口](https://www.freebsd.org/releases/5.0R/hardware-i386.html#ETHERNET)的一节中找到。
->
+> USB 以太网适配器可在列出[以太网接口](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#ETHERNET)的一节中找到。
+
 > **注意**
 >
-> USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/5.0R/hardware-i386.html#BLUETOOTH)一节中找到。
+> USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/5.0R/hardware-pc98.html#BLUETOOTH)一节中找到。
 
 主机控制器（[ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 和 [uhci(4)](https://man.freebsd.org/cgi/man.cgi?query=uhci&sektion=4&format=html) 驱动）
 
@@ -820,8 +870,8 @@ PHS 数据通信卡/PCCARD
 
 NEC PC-98 Note 的电源管理控制器（pmc 驱动）
 
-本文件及其他与发行相关的文档可从 ftp://ftp.FreeBSD.org/ 下载。
+本文件及其他与发行版相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

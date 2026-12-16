@@ -16,13 +16,13 @@
 
 FreeBSD/i386 可在多种“IBM PC 兼容”机器上运行。由于此架构可用的硬件范围广泛，无法详尽列出 FreeBSD 支持的所有设备组合。尽管如此，此处仍提供一些通用指南。
 
-几乎所有带有浮点单元的 i386 兼容处理器都受支持。所有从 80486 开始的 Intel 处理器都受支持，包括 80486、Pentium、Pentium Pro、Pentium II、Pentium III、Pentium 4 及其变体（如 Xeon 和 Celeron 处理器）。所有 i386 兼容的 AMD 处理器也受支持，包括 Am486、Am5x86、K5、K6（及变体）、Athlon（包括 Athlon-MP、Athlon-XP、Athlon-4 和 Athlon Thunderbird）和 Duron 处理器。支持 AMD Élan SC520 嵌入式处理器。支持 Transmeta Crusoe 的识别和使用，以及 Cyrix 和 NexGen 的 i386 兼容处理器。
+几乎所有带有浮点单元的 i386 兼容处理器都受支持。所有从 80486 开始的 Intel 处理器都受支持，包括 80486、Pentium、Pentium Pro、Pentium II、Pentium III、Pentium 4 及其变体（如 Xeon 和 Celeron 处理器）。所有 i386 兼容的 AMD 处理器也受支持，包括 Am486、Am5x86、K5、K6（及变体）、Athlon（包括 Athlon-MP、Athlon-XP、Athlon-4 和 Athlon Thunderbird）和 Duron 处理器。支持 AMD Élan SC520 嵌入式处理器。FreeBSD 可识别并支持 Transmeta Crusoe，也支持 Cyrix 和 NexGen 的 i386 兼容处理器。
 
 此架构有多种主板可用。使用 ISA、VLB、EISA、AGP 和 PCI 扩展总线的主板受良好支持。对 IBM PS/2 系列 PC 中使用的 MCA（“MicroChannel”）扩展总线提供有限的支持。
 
 对称多处理器（SMP）系统通常受 FreeBSD 支持，但在某些情况下，BIOS 或主板缺陷可能会产生一些问题。查阅 [FreeBSD 对称多处理邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-smp) 的存档可能会提供一些线索。
 
-FreeBSD 会利用支持此功能的 Intel CPU 上的 HyperThreading（HTT）支持。启用了 `options SMP` 功能的内核会自动检测附加的逻辑处理器。默认的 FreeBSD 调度程序将逻辑处理器与附加物理处理器相同对待；换句话说，不会尝试针对同一 CPU 内逻辑处理器之间共享的资源优化调度决策。由于这种朴素调度可能导致次优性能，在某些情况下，使用 `machdep.hlt_logical_cpus` sysctl 变量禁用逻辑处理器可能有用。还可以使用 `machdep.hlt_cpus` sysctl 变量在空闲循环中暂停任何 CPU。[smp(4)](https://man.freebsd.org/cgi/man.cgi?query=smp&sektion=4&format=html) 手册页有更多详细信息。
+FreeBSD 会利用支持此功能的 Intel CPU 上的 HyperThreading（HTT）支持。启用了 `options SMP` 功能的内核会自动检测额外的逻辑处理器。默认的 FreeBSD 调度程序将逻辑处理器与额外的物理处理器相同对待；换句话说，不会尝试针对同一 CPU 内逻辑处理器之间共享的资源优化调度决策。由于这种朴素调度可能导致次优性能，在某些情况下，使用 `machdep.hlt_logical_cpus` sysctl 变量禁用逻辑处理器可能有用。还可以使用 `machdep.hlt_cpus` sysctl 变量在空闲循环中暂停任何 CPU。[smp(4)](https://man.freebsd.org/cgi/man.cgi?query=smp&sektion=4&format=html) 手册页有更多详细信息。
 
 FreeBSD 会利用支持此功能的 CPU 上的物理地址扩展（PAE）支持。启用了 `PAE` 功能的内核会检测 4 GB 以上的内存并允许系统使用。此功能对设备驱动程序和 FreeBSD 的其他功能有约束；请参阅 [pae(4)](https://man.freebsd.org/cgi/man.cgi?query=pae&sektion=4&format=html) 手册页了解更多详情。
 
@@ -701,13 +701,13 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外围设备，包括硬盘、光盘、磁带驱动器（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
-目前支持以下 CD-ROM 类型系统：
+目前支持以下类型的 CD-ROM 系统：
 
 - SCSI 接口（还包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - Sony 专有接口（所有型号）（[scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html)）
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
 
-以下设备已无人维护：
+以下设备无人维护：
 
 - Mitsumi 专有 CD-ROM 接口（所有型号）（[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)）
 
@@ -877,7 +877,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Danpex EN-6200P2
 - D-Link DE-298、DE-298P（flags 0x500000）（PC-98）
 - D-Link DE-650/660
-- D-Link IC-CARD/IC-CARD+ Ethernet
+- D-Link IC-CARD/IC-CARD+ 以太网卡
 - ELECOM LD-98P（flags 0x500000）（PC-98）
 - ELECOM LD-BDN、LD-NW801G（flags 0x200000）（PC-98）
 - ELECOM Laneed LD-CDL/TX、LD-CDF、LD-CDS、LD-10/100CD、LD-CDWA（DP83902A）
@@ -890,7 +890,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - Kansai KLA-98C/T（flags 0x900000）（PC-98）
 - Kingston KNE-PC2、CIO10T、KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100、PCMLM56
-- Linksys EtherFast 10/100 PC Card、Combo PCMCIA Ethernet Card（PCMPC100 V2）
+- Linksys EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Logitec LAN-98T（flags 0xb00000）（PC-98）
 - MACNICA Ethernet ME1 for JEIDA
 - MACNICA ME98（flags 0x900000）（PC-98）
@@ -1229,11 +1229,11 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com Megahertz X-Jack Ethernet PC-Card XJ10BC
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card（8020BT）
 - SMC EZEther PC Card（8020T）
 
@@ -1611,7 +1611,7 @@ Granch SBNI16 SHDSL 调制解调器（[sbsh(4)](https://man.freebsd.org/cgi/man.
 
 - SMC90c26
 - SMC90c56
-- SMC90c66（‘56 兼容模式）
+- SMC90c66（56 兼容模式）
 
 ### 3.8 ISDN 接口
 
@@ -1933,7 +1933,7 @@ DigiBoard 智能串行卡（digi 驱动）
 
 - S3 SonicVibes
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频采集卡，以及 Pinnacle PCTV 卡，包括：
 
@@ -1968,11 +1968,11 @@ Connectix QuickCam
 
 > **注意**
 >
-> USB 以太网适配器可在[以太网接口](#ETHERNET)一节中找到。
+> USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.3R/hardware-i386.html#ETHERNET)一节中找到。
 
 > **注意**
 >
-> USB 蓝牙适配器可在[蓝牙](#BLUETOOTH)一节中找到。
+> USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.3R/hardware-i386.html#BLUETOOTH)一节中找到。
 
 [ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动支持所有符合 OHCI v1.0 的控制器，包括：
 
@@ -2116,7 +2116,7 @@ Connectix QuickCam
 - ADTEC Stick Drive AD-UST32M、64M、128M、256M
 - Denno FireWire/USB2 Removable 2.5-inch HDD Case MIFU-25CB20
 - FujiFilm Zip USB Drive ZDR100 USB A
-- GREEN HOUSE USB Flash Memory "PicoDrive" GH-UFD32M、64M、128M
+- GREEN HOUSE USB Flash Memory “PicoDrive” GH-UFD32M、64M、128M
 - IBM 32MB USB Memory Key（P/N 22P5296）
 - IBM 256MB USB Drive（MSYSTEM DiskOnKey2）
 - IBM ThinkPad USB Portable CD-ROM Drive（P/N 33L5151）
@@ -2133,9 +2133,9 @@ Connectix QuickCam
 - Logitec USB1.1/2.0 HDD Unit SHD-E60U2
 - Logitec USB Double-Speed Floppy Drive LFD-31U2
 - Logitec USB/IEEE1394 DVD-RAM/R/RW Unit LDR-N21FU2（仅 CDROM）
-- MELCO USB Flash Disk "ClipDrive"，RUF-C32M、-C64M、-C128M、-C256M、-C512M
-- MELCO USB Flash Disk "PetitDrive"，RUF-32M、-64M、-128M、-256Mm
-- MELCO USB2.0 Flash Disk "PetitDrive2"，RUF-256M/U2、-512M/U2
+- MELCO USB Flash Disk “ClipDrive”，RUF-C32M、-C64M、-C128M、-C256M、-C512M
+- MELCO USB Flash Disk “PetitDrive”，RUF-32M、-64M、-128M、-256Mm
+- MELCO USB2.0 Flash Disk “PetitDrive2”，RUF-256M/U2、-512M/U2
 - MELCO USB2.0 MO Drive MO-CH640U2
 - Matshita CF-VFDU03 软驱
 - Merlin SM300 MP3/WMA 播放器（256Mb）

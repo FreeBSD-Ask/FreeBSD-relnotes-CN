@@ -24,6 +24,42 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc 在美
 
 FreeBSD 5.5-RELEASE 的发行说明包含自 5.4-RELEASE 以来对 FreeBSD 基本系统所做变更的摘要。本文档列出了自上次发布以来发布的适用安全公告，以及对 FreeBSD 内核和用户空间的重大变更，还给出了关于升级的一些简要说明。
 
+**目录**
+
+**1 [引言](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#INTRO)**
+
+**2 [新特性](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#NEW)**
+
+**2.1 [安全公告](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#SECURITY)**
+
+**2.2 [内核变更](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#KERNEL)**
+
+**2.2.1 [引导加载程序变更](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#BOOT)**
+
+**2.2.2 [硬件支持](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#PROC)**
+
+**2.2.3 [网络协议](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#NET-PROTO)**
+
+**2.2.4 [磁盘和存储](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#DISKS)**
+
+**2.2.5 [文件系统](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#FS)**
+
+**2.2.6 [第三方软件](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#AEN229)**
+
+**2.3 [用户空间变更](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#USERLAND)**
+
+**2.3.1 [/etc/rc.d 脚本](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#RC-SCRIPTS)**
+
+**2.4 [第三方软件](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#CONTRIB)**
+
+**2.5 [Ports/软件包集合基础设施](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#PORTS)**
+
+**2.6 [发布工程与集成](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#RELENG)**
+
+**2.7 [文档](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#DOC)**
+
+**3 [从之前版本的 FreeBSD 升级](https://www.freebsd.org/releases/5.5R/relnotes-sparc64.html#UPGRADE)**
+
 ## 1 引言
 
 本文档包含 FreeBSD 5.5-RELEASE 在 UltraSPARC 硬件平台上的发行说明。它介绍了 FreeBSD 最近新增、修改或删除的功能，并提供了一些从早期版本 FreeBSD 升级的注意事项。
@@ -154,7 +190,7 @@ FreeBSD 5.5-RELEASE 是 5.5-STABLE 分支上计划中的最后一个发行版。
 
 #### 2.3.1 /etc/rc.d 脚本
 
-新增了 `bluetooth` 脚本。该脚本由 [devd(8)](https://man.freebsd.org/cgi/man.cgi?query=devd&sektion=8&format=html) 在设备连接/断开事件时调用，也用于在不手动拔插的情况下停止/启动特定设备。配置参数位于 `/etc/defaults/bluetooth.device.conf`，可以通过 `/etc/bluetooth/$device.conf` 覆盖（其中 `$device` 为 `ubt0`、`btcc0` 等）。更多细节请参见 [bluetooth.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=bluetooth.conf&sektion=5&format=html)。
+新增了 `bluetooth` 脚本。该脚本由 [devd(8)](https://man.freebsd.org/cgi/man.cgi?query=devd&sektion=8&format=html) 在设备连接/断开事件时调用，也用于在不手动拔插的情况下停止/启动特定设备。配置参数位于 **/etc/defaults/bluetooth.device.conf**，可以通过 **/etc/bluetooth/$device.conf** 覆盖（其中 `$device` 为 `ubt0`、`btcc0` 等）。更多细节请参见 [bluetooth.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=bluetooth.conf&sektion=5&format=html)。
 
 `rc.d/jail` 启动脚本现在支持 `jail_name_flags` 变量，可用于指定 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 的标志。
 
@@ -180,7 +216,7 @@ FreeBSD 5.5-RELEASE 是 5.5-STABLE 分支上计划中的最后一个发行版。
 
 [portsnap(8)](https://man.freebsd.org/cgi/man.cgi?query=portsnap&sektion=8&format=html) 工具（`sysutils/portsnap`）已加入 FreeBSD 基本系统。这是一种安全、易用、快速、轻量且总体上良好的方式，可供用户保持其 Ports 树为最新状态。
 
-已移除 Ports 集合中启动脚本的后缀。这意味着 `foo.sh` 被重命名为 `foo`，而且像 `foo.ORG` 这样命名的脚本现在也会被调用。建议你重新安装会安装此类脚本的软件包，并删除 `local_startup` 目录中的多余文件。
+移除了 Ports 集合中启动脚本的后缀。这意味着 `foo.sh` 被重命名为 `foo`，而且像 `foo.ORG` 这样命名的脚本现在也会被调用。建议你重新安装会安装此类脚本的软件包，并删除 `local_startup` 目录中的多余文件。
 
 新增了 `rc.conf` 变量 `ldconfig_local_dirs` 和 `ldconfig_local32_dirs`，用于保存本地 [ldconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ldconfig&sektion=8&format=html) 目录的列表。
 
@@ -203,10 +239,10 @@ FreeBSD 5.5-RELEASE 是 5.5-STABLE 分支上计划中的最后一个发行版。
 如果你正在从旧版本的 FreeBSD 升级，通常有三种选择：
 
 - 使用 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 的二进制升级方式。这可能是最快的方式，不过它假设你的 FreeBSD 安装没有使用特殊的编译选项。
-- 完全重新安装 FreeBSD。严格来说，这并不是一种升级方法，而且通常不如二进制升级方便，因为它需要你手动备份并恢复 `/etc` 目录的内容。不过，在你想要（或需要）更改磁盘分区的情况下，它可能很有用。
-- 从 `/usr/src` 中的源代码升级。这种方式更灵活，但需要更多的磁盘空间、时间和技术专长。更多信息请参阅[《FreeBSD 手册》](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/)中的[“使用 `make world`”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/makeworld.html)一节。从非常旧的 FreeBSD 版本升级可能会遇到问题；在这种情况下，通常执行二进制升级或完全重新安装更为有效。
+- 完全重新安装 FreeBSD。严格来说，这并不是一种升级方法，而且通常不如二进制升级方便，因为它需要你手动备份并恢复 **/etc** 目录的内容。不过，在你想要（或需要）更改磁盘分区的情况下，它可能很有用。
+- 从 **/usr/src** 中的源代码升级。这种方式更灵活，但需要更多的磁盘空间、时间和技术专长。更多信息请参阅[《FreeBSD 手册》](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/)中的[“使用 `make world`”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/makeworld.html)一节。从非常旧的 FreeBSD 版本升级可能会遇到问题；在这种情况下，通常执行二进制升级或完全重新安装更为有效。
 
-请阅读 `INSTALL.TXT` 文件以获取更多信息，最好在开始升级**之前**阅读。如果你从源代码升级，请务必同时阅读 `/usr/src/UPDATING` 文件。
+请阅读 `INSTALL.TXT` 文件以获取更多信息，最好在开始升级**之前**阅读。如果你从源代码升级，请务必同时阅读 **/usr/src/UPDATING** 文件。
 
 最后，如果你想使用各种方式跟踪 FreeBSD 的 -STABLE 或 -CURRENT 分支，请务必查阅[《FreeBSD 手册》](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/)中的[“-CURRENT 与 -STABLE”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/current-stable.html)一节。
 

@@ -6,6 +6,38 @@
 
 本文简要介绍如何安装 FreeBSD/ia64 5.0-RELEASE，重点说明如何获取 FreeBSD 发行版，并给出一些故障排除说明和常见问题解答。
 
+**目录**
+
+- [1 安装 FreeBSD](https://www.freebsd.org/releases/5.0R/installation-ia64.html#INSTALL)
+  - [1.1 开始之前](https://www.freebsd.org/releases/5.0R/installation-ia64.html#GETTING-STARTED)
+  - [1.2 硬件要求](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN36)
+  - [1.3 软盘镜像说明](https://www.freebsd.org/releases/5.0R/installation-ia64.html#FLOPPIES)
+  - [1.4 从 CDROM 或互联网安装 FreeBSD](https://www.freebsd.org/releases/5.0R/installation-ia64.html#START-INSTALLATION)
+  - [1.5 各种安装类型的详细说明](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN209)
+    - [1.5.1 从网络 CDROM 安装](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN248)
+    - [1.5.2 从软盘安装](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN280)
+    - [1.5.4 从 QIC/SCSI 磁带安装](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN350)
+    - [1.5.5 通过 FTP 或 NFS 从网络安装](https://www.freebsd.org/releases/5.0R/installation-ia64.html#FTPNFS)
+      - [1.5.5.1 串行端口](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN375)
+      - [1.5.5.2 并行端口](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN381)
+      - [1.5.5.3 以太网](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN392)
+      - [1.5.5.4 NFS 安装提示](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN403)
+      - [1.5.5.5 FTP 安装提示](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN420)
+  - [1.6 IA-64 架构用户问答](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN463)
+- [2 发行版格式](https://www.freebsd.org/releases/5.0R/installation-ia64.html#LAYOUT)
+- [3 升级 FreeBSD](https://www.freebsd.org/releases/5.0R/installation-ia64.html#UPGRADING)
+  - [3.1 引言](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN664)
+    - [3.1.1 升级概述](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN668)
+  - [3.2 步骤](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN743)
+    - [3.2.1 备份](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN746)
+    - [3.2.2 挂载文件系统](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN749)
+    - [3.2.3 选择发行版](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN754)
+    - [3.2.4 安装之后](https://www.freebsd.org/releases/5.0R/installation-ia64.html#FSTAB)
+  - [3.3 从源代码升级](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN764)
+- [4 故障排除](https://www.freebsd.org/releases/5.0R/installation-ia64.html#TROUBLE)
+  - [4.1 修复现有的 FreeBSD 安装](https://www.freebsd.org/releases/5.0R/installation-ia64.html#REPAIRING)
+  - [4.2 IA-64 架构用户的常见安装问题](https://www.freebsd.org/releases/5.0R/installation-ia64.html#AEN785)
+
 ## 1 安装 FreeBSD
 
 本节记录安装新 FreeBSD 发行版的过程。这些说明特别强调获取 FreeBSD 5.0-RELEASE 发行版以及开始安装过程。[FreeBSD 手册](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/)中的[“安装 FreeBSD”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/install.html)一章更深入地介绍了安装程序本身，包括带截图的引导式演练。
@@ -48,7 +80,27 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 #### 1.5.1 从网络 CDROM 安装
 
-在运行安装的机器上，进入 Options 菜单并将 Release Name 设置为 `any`。然后在 ftp 站点菜单中选择“URL”，选择 `FTP` 介质类型并输入 `ftp://machine`。
+如果你只想从本机的 CDROM 驱动器安装，请参阅[第 1.4 节](https://www.freebsd.org/releases/5.0R/installation-ia64.html#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想通过网络使用另一台机器 CDROM 驱动器中的 FreeBSD 发行光盘，也有几种做法：
+
+- 如果能够从某台 FreeBSD 机器的 CDROM 驱动器直接进行 FTP 安装，那就很简单：只需使用 [vipw(8)](https://man.freebsd.org/cgi/man.cgi?query=vipw&sektion=8&format=html) 命令向密码文件添加以下一行：
+
+  ```sh
+  ftp:*:99:99::0:0:FTP:/cdrom:/sbin/nologin
+  ```
+
+  在运行安装的机器上，进入 Options 菜单并将 Release Name 设置为 `any`。然后在 ftp 站点菜单中选择“URL”，选择 `FTP` 介质类型并输入 `ftp://machine`。
+
+  > **警告**
+  >
+  > 这可能会允许本地网络（或互联网）上的任何人以“匿名 FTP”方式连接到该机器，可能并非你所愿。
+
+- 如果你更愿意用 NFS 把 CDROM 直接导出给要安装的机器，需要先在（装有 CDROM 驱动器的）机器上向 **/etc/exports** 文件添加一条记录。下面的例子允许主机 `ziggy.foo.com` 在安装期间通过 NFS 直接挂载该 CDROM：
+
+  ```sh
+  /cdrom          -ro             ziggy.foo.com
+  ```
+
+  当然，装有 CDROM 的机器还必须配置为 NFS 服务器；如果你不确定该怎么做，NFS 安装大概不是最佳选择，除非你愿意研读 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 并正确配置。假设这一步顺利完成，安装目标机时你就可以输入 `cdrom-host:/cdrom` 作为 NFS 安装路径，例如 `wiggy:/cdrom`。
 
 - 如果你能直接从某台 FreeBSD 机器的 CDROM 驱动器通过 FTP 安装 FreeBSD，那就很简单：只需将以下行添加到密码文件（使用 [vipw(8)](https://man.freebsd.org/cgi/man.cgi?query=vipw&sektion=8&format=html) 命令）：`ftp:*:99:99::0:0:FTP:/cdrom:/sbin/nologin` 在运行安装程序的机器上，进入 Options 菜单，将 Release Name 设为 `any`。然后可以选择介质类型 `FTP`，在 ftp 站点菜单中选择“URL”后输入 `ftp://machine`。**警告：** 这可能会允许本地网络（或互联网）上的任何人以“匿名 FTP”方式连接此机器，这可能并非你所愿。
 - 如果你更愿意用 NFS 将 CDROM 直接导出给要安装的机器，需要先在（装有 CDROM 驱动器的机器上的）**/etc/exports** 文件中添加条目。下面的示例允许机器 `ziggy.foo.com` 在安装期间通过 NFS 直接挂载 CDROM：/cdrom -ro ziggy.foo.com 当然，装有 CDROM 的机器还必须配置为 NFS 服务器；如果你不确定如何操作，那么除非你愿意阅读 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 并适当配置，否则 NFS 安装可能不是最佳选择。假设这部分顺利进行，在安装目标机器时，你可以输入 `cdrom-host:/cdrom` 作为 NFS 安装的路径，例如 `wiggy:/cdrom`。

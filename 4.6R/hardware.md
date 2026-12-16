@@ -7,4 +7,4 @@ FreeBSD 的硬件兼容列表针对不同平台分别定制，因为对 FreeBSD 
 - [i386](https://www.freebsd.org/releases/4.6R/hardware-i386/)
 - [Alpha](https://www.freebsd.org/releases/4.6R/hardware-alpha/)
 
-当前正在开发的所有平台列表可在[支持的平台](https://www.freebsd.org/platforms/)页面上找到。
+当前正在开发的所有平台清单，可在[支持的平台](https://www.freebsd.org/platforms/)页面找到。

@@ -2,137 +2,137 @@
 
 日期：2021 年 12 月 7 日
 
-FreeBSD 发布工程团队很高兴地宣布 FreeBSD 12.3-RELEASE 现已发布。这是 stable/12 分支的第四个版本。
+FreeBSD 发布工程团队欣然宣布 FreeBSD 12.3-RELEASE 正式发布。这是 stable/12 分支的第四个发行版。
 
-部分亮点如下：
+亮点包括：
 
 - 多项网络驱动更新。
 - 多项上游贡献软件更新。
 - 多项用户空间应用程序改进和内核缺陷修复。
-- 以及更多……
+- 还有更多内容……
 
-完整的新功能与已知问题列表，请参阅在线发行说明和勘误列表，地址如下：
+有关新功能和已知问题的完整列表，请参阅在线发行说明和勘误列表：
 
 - [https://www.FreeBSD.org/releases/12.3R/relnotes/](https://www.FreeBSD.org/releases/12.3R/relnotes/)
 - [https://www.FreeBSD.org/releases/12.3R/errata/](https://www.FreeBSD.org/releases/12.3R/errata/)
 
-关于 FreeBSD 发布工程活动的更多信息，请参阅：
+有关 FreeBSD 发布工程活动的更多信息，请参阅：
 
 - [https://www.FreeBSD.org/releng/](https://www.FreeBSD.org/releng/)
 
 ## 献词
 
-FreeBSD 项目将 FreeBSD 12.3-RELEASE 献给 Ian Lepore 以示纪念。
+FreeBSD 项目谨以 FreeBSD 12.3-RELEASE 纪念 Ian Lepore。
 
 ## 获取途径
 
-FreeBSD 12.3-RELEASE 现已支持 amd64、i386、powerpc、powerpc64、sparc64、armv6、armv7 和 aarch64 架构。
+FreeBSD 12.3-RELEASE 现已可用于 amd64、i386、powerpc、powerpc64、sparc64、armv6、armv7 和 aarch64 架构。
 
-FreeBSD 12.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架构还支持从 USB 闪存盘安装。所需文件可按以下说明下载。
+FreeBSD 12.3-RELEASE 可从可启动 ISO 镜像安装，也可通过网络安装。部分架构还支持从 USB 存储棒安装。所需文件可按下一节所述下载。
 
-本消息底部包含发行版 ISO、闪存盘和 SD 卡镜像的 SHA512 和 SHA256 哈希值。
+本公告末尾附有发行版 ISO、存储棒和 SD 卡镜像的 SHA512 与 SHA256 哈希值。
 
-发行版镜像的 PGP 签名校验和也可从以下地址获取：
+发行镜像的 PGP 签名校验和也可从以下地址获取：
 
 - [https://www.FreeBSD.org/releases/12.3R/signatures/](https://www.FreeBSD.org/releases/12.3R/signatures/)
 
-本公告的 PGP 签名版本可在以下地址获取：
+本公告的 PGP 签名版本可从以下地址获取：
 
 - [https://www.FreeBSD.org/releases/12.3R/announce.asc](https://www.FreeBSD.org/releases/12.3R/announce.asc)
 
-发行版所提供镜像的用途如下：
+发行版所提供的各镜像用途如下：
 
 **dvd1**
 
-包含安装 FreeBSD 基本系统、文档、调试发行版和少量预构建软件包（旨在启动图形工作站）所需的全部内容。还支持启动到基于“livefs”的救援模式。若你能刻录并使用 DVD 介质，这应是你所需的全部。
+包含安装 FreeBSD 基本操作系统、文档和调试发行版集所需的全部内容，以及少量旨在让图形工作站运行起来的预构建软件包。它还支持启动进入基于“livefs”的救援模式。如果你能刻录并使用 DVD 大小的介质，这应当就是所需的全部内容。
 
-此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。
+此外，该镜像可写入 USB 存储棒（闪存盘）用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。
 
-作为使用 dvd1 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.3-RELEASE-amd64-dvd1.iso \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **disc1**
 
-包含 FreeBSD 基本系统。还支持启动到基于“livefs”的救援模式。不含预构建的软件包。
+包含 FreeBSD 基本操作系统。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。不含预构建的软件包。
+此外，该镜像可写入 USB 存储棒（闪存盘）用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 disc1 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.3-RELEASE-amd64-disc1.iso \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **bootonly**
 
-支持使用 CDROM 驱动器启动机器，但不包含从 CD 本身安装 FreeBSD 所需的安装发行版。从 CD 启动后，需要执行基于网络的安装（例如从 HTTP 或 FTP 服务器）。
+支持使用 CDROM 驱动器启动机器，但不包含从 CD 本身安装 FreeBSD 所需的安装发行版集。从 CD 启动后，你需要执行基于网络的安装（例如从 HTTP 或 FTP 服务器）。
 
-此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。不含预构建的软件包。
+此外，该镜像可写入 USB 存储棒（闪存盘）用于 amd64 架构，并可在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 bootonly 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.3-RELEASE-amd64-bootonly.iso \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **memstick**
 
-可写入 USB 闪存盘（U 盘），用于在可从 USB 启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。不含预构建的软件包。
+该镜像可写入 USB 存储棒（闪存盘），并在支持从 USB 驱动器启动的机器上执行安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该存储棒镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.3-RELEASE-amd64-memstick.img \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **mini-memstick**
 
-可写入 USB 闪存盘（U 盘）用于启动机器，但介质本身不包含安装发行版，与 bootonly 镜像类似。还支持启动到基于“livefs”的救援模式。不含预构建的软件包。
+该镜像可写入 USB 存储棒（闪存盘），用于启动机器，但介质本身不包含安装发行版集，与 bootonly 镜像类似。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 mini-memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该 mini-memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似下面的命令应可正常工作：
 
 ```sh
 # dd if=FreeBSD-12.3-RELEASE-amd64-mini-memstick.img \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
 **FreeBSD/arm SD 卡镜像**
 
-可写入 SD 卡并用于启动受支持的 arm 系统。SD 卡镜像包含完整的 FreeBSD 安装，可安装到小至 512Mb 的 SD 卡上。
+这些镜像可写入 SD 卡，用于启动受支持的 arm 系统。SD 卡镜像包含完整的 FreeBSD 安装，可安装到容量小至 512 MB 的 SD 卡上。
 
-为方便没有控制台访问权限的用户，默认提供 `freebsd` 用户（密码为 `freebsd`）用于 `ssh(1)` 访问。此外，`root` 用户密码设置为 `root`，强烈建议在获得系统访问权限后立即更改这两个用户的密码。
+为方便无法通过控制台访问系统的用户，默认提供用户 `freebsd`、密码 `freebsd`，可通过 **ssh(1)** 访问。此外，`root` 用户的密码被设为 `root`，强烈建议在获得系统访问权限后更改这两个用户的密码。
 
-要将 FreeBSD/arm 镜像写入 SD 卡，请使用 `dd(1)` 工具，并将 *KERNEL* 替换为系统对应的内核配置名。
+要将 FreeBSD/arm 镜像写入 SD 卡，请使用 **dd(1)** 工具，并将 `KERNEL` 替换为系统对应的内核配置名称。
 
 ```sh
 # dd if=FreeBSD-12.3-RELEASE-arm-armv6-KERNEL.img \
     of=/dev/da0 bs=1m conv=sync
 ```
 
-务必确保目标（`of=`）正确。
+请务必确认目标（`of=`）正确无误。
 
-FreeBSD 12.3-RELEASE 也可从多家供应商处购买 CD-ROM 或 DVD。将提供基于 FreeBSD 12.3 产品的供应商之一是：
+还可从多家供应商购买 FreeBSD 12.3-RELEASE 的 CD-ROM 或 DVD。将提供基于 FreeBSD 12.3 产品的供应商之一是：
 
-- FreeBSD Mall, Inc. [https://www.freebsdmall.com](https://www.freebsdmall.com)
+- [FreeBSD Mall, Inc.](https://www.freebsdmall.com)
 
-amd64（x86_64）、i386（x86_32）和 AArch64（arm64）架构还提供预安装的虚拟机镜像，格式包括 `QCOW2`、`VHD` 和 `VMDK` 磁盘镜像，以及 raw（未格式化）镜像。
+此外还提供适用于 amd64（x86_64）、i386（x86_32）和 AArch64（arm64）架构的预装虚拟机镜像，格式包括 `QCOW2`、`VHD` 和 `VMDK` 磁盘镜像，以及原始（未格式化）镜像。
 
 FreeBSD 12.3-RELEASE amd64 还可在以下云托管平台上获取：
 
@@ -170,7 +170,7 @@ FreeBSD 12.3-RELEASE amd64 还可在以下云托管平台上获取：
   	/aws/service/freebsd/amd64/base/ufs/12.3/RELEASE
   ```
 
-- FreeBSD/arm64 Amazon EC2(TM)：AMI 可在以下区域获取：
+**FreeBSD/arm64 Amazon EC2(TM)**：AMI 可在以下区域获取：
 
   ```sh
     af-south-1 region: ami-0bafdb11f21d34857
@@ -240,7 +240,7 @@ FreeBSD 12.3-RELEASE 虚拟机镜像可从以下地址下载：
 
 ## 支持
 
-根据新的 FreeBSD 支持模式，FreeBSD 12 系列将至少支持至 2024 年 6 月 30 日。本点版本 FreeBSD 12.3-RELEASE 将至少支持至 FreeBSD 12.4-RELEASE 发布后三个月。更多支持信息可在以下地址找到：
+根据新的 FreeBSD 支持模式，FreeBSD 12 系列将至少支持至 2024 年 6 月 30 日。本点发行版 FreeBSD 12.3-RELEASE 将至少支持至 FreeBSD 12.4-RELEASE 发布后三个月。更多支持信息可在以下地址找到：
 
 - [https://www.FreeBSD.org/security/](https://www.FreeBSD.org/security/)
 
@@ -271,19 +271,19 @@ FreeBSD 12.3-RELEASE 虚拟机镜像可从以下地址下载：
 
 | 成员 | 角色 |
 | :--- | :--- |
-| Glen Barber <gjb@FreeBSD.org> | 发布工程负责人、12.3-RELEASE 发布工程师 |
-| Konstantin Belousov <kib@FreeBSD.org> | 发布工程 |
-| Antoine Brodin <antoine@FreeBSD.org> | 软件包构建 |
-| Bryan Drewery <bdrewery@FreeBSD.org> | 发布工程、软件包构建 |
-| Marc Fonvieille <blackend@FreeBSD.org> | 发布工程、文档 |
-| Xin Li <delphij@FreeBSD.org> | 发布工程、安全团队联络 |
-| Ed Maste <emaste@FreeBSD.org> | 安全官副手 |
-| Colin Percival <cperciva@FreeBSD.org> | 发布工程副负责人 |
-| Hiroki Sato <hrs@FreeBSD.org> | 发布工程、文档 |
-| Gleb Smirnoff <glebius@FreeBSD.org> | 发布工程 |
-| Gordon Tetlow <gordon@FreeBSD.org> | 安全官 |
+| Glen Barber（[gjb@FreeBSD.org](mailto:gjb@FreeBSD.org)） | 发布工程负责人、12.3-RELEASE 发布工程师 |
+| Konstantin Belousov（[kib@FreeBSD.org](mailto:kib@FreeBSD.org)） | 发布工程 |
+| Antoine Brodin（[antoine@FreeBSD.org](mailto:antoine@FreeBSD.org)） | 软件包构建 |
+| Bryan Drewery（[bdrewery@FreeBSD.org](mailto:bdrewery@FreeBSD.org)） | 发布工程、软件包构建 |
+| Marc Fonvieille（[blackend@FreeBSD.org](mailto:blackend@FreeBSD.org)） | 发布工程、文档 |
+| Xin Li（[delphij@FreeBSD.org](mailto:delphij@FreeBSD.org)） | 发布工程、安全团队联络 |
+| Ed Maste（[emaste@FreeBSD.org](mailto:emaste@FreeBSD.org)） | 安全官副手 |
+| Colin Percival（[cperciva@FreeBSD.org](mailto:cperciva@FreeBSD.org)） | 发布工程副负责人 |
+| Hiroki Sato（[hrs@FreeBSD.org](mailto:hrs@FreeBSD.org)） | 发布工程、文档 |
+| Gleb Smirnoff（[glebius@FreeBSD.org](mailto:glebius@FreeBSD.org)） | 发布工程 |
+| Gordon Tetlow（[gordon@FreeBSD.org](mailto:gordon@FreeBSD.org)） | 安全官 |
 
-特别感谢 Tom Rhodes <trhodes@FreeBSD.org> 在发行说明方面所做的工作。
+特别感谢 Tom Rhodes（[trhodes@FreeBSD.org](mailto:trhodes@FreeBSD.org)）在发行说明方面所做的工作。
 
 ## 商标
 

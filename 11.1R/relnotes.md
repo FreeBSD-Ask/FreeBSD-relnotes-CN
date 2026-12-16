@@ -6,6 +6,48 @@
 
 FreeBSD 11.0-RELEASE 的发行说明包含了在 11.0-STABLE 开发线上对 FreeBSD 基本系统所做的变更摘要。本文档列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重大变更。文中还简要说明了升级的相关事项。
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/11.1R/relnotes.html#intro)
+- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.1R/relnotes.html#upgrade)
+- [安全与勘误](https://www.freebsd.org/releases/11.1R/relnotes.html#security-errata)
+  - [安全公告](https://www.freebsd.org/releases/11.1R/relnotes.html#security)
+  - [勘误通知](https://www.freebsd.org/releases/11.1R/relnotes.html#errata)
+- [用户空间](https://www.freebsd.org/releases/11.1R/relnotes.html#userland)
+  - [用户空间配置变更](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-config)
+  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-programs)
+  - [第三方软件](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-contrib)
+  - [安装和配置工具](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-installer)
+  - [`/etc/rc.d` 脚本](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-rc)
+  - [`/etc/periodic` 脚本](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-periodic)
+  - [运行时库和 API](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-libraries)
+  - [ABI 兼容性](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-abi)
+  - [用户空间调试](https://www.freebsd.org/releases/11.1R/relnotes.html#userland-debug)
+- [内核](https://www.freebsd.org/releases/11.1R/relnotes.html#kernel)
+  - [内核通用变更](https://www.freebsd.org/releases/11.1R/relnotes.html#kernel-general)
+  - [内核错误修复](https://www.freebsd.org/releases/11.1R/relnotes.html#kernel-bugfix)
+  - [内核配置](https://www.freebsd.org/releases/11.1R/relnotes.html#kernel-config)
+  - [内核模块](https://www.freebsd.org/releases/11.1R/relnotes.html#kernel-modules)
+  - [系统调优与控制](https://www.freebsd.org/releases/11.1R/relnotes.html#kernel-sysctl)
+- [设备与驱动](https://www.freebsd.org/releases/11.1R/relnotes.html#drivers)
+  - [设备驱动程序](https://www.freebsd.org/releases/11.1R/relnotes.html#drivers-device)
+  - [存储驱动程序](https://www.freebsd.org/releases/11.1R/relnotes.html#drivers-storage)
+  - [网络驱动程序](https://www.freebsd.org/releases/11.1R/relnotes.html#drivers-network)
+- [硬件支持](https://www.freebsd.org/releases/11.1R/relnotes.html#hardware)
+  - [硬件支持](https://www.freebsd.org/releases/11.1R/relnotes.html#hardware-support)
+  - [虚拟化支持](https://www.freebsd.org/releases/11.1R/relnotes.html#hardware-virtualization)
+  - [ARM 支持](https://www.freebsd.org/releases/11.1R/relnotes.html#hardware-arm)
+- [存储](https://www.freebsd.org/releases/11.1R/relnotes.html#storage)
+  - [网络存储](https://www.freebsd.org/releases/11.1R/relnotes.html#storage-net)
+  - [ZFS](https://www.freebsd.org/releases/11.1R/relnotes.html#storage-zfs)
+- [引导加载程序变更](https://www.freebsd.org/releases/11.1R/relnotes.html#boot)
+  - [引导加载程序变更](https://www.freebsd.org/releases/11.1R/relnotes.html#boot-loader)
+- [网络](https://www.freebsd.org/releases/11.1R/relnotes.html#network)
+  - [通用网络变更](https://www.freebsd.org/releases/11.1R/relnotes.html#network-general)
+  - [网络协议](https://www.freebsd.org/releases/11.1R/relnotes.html#network-protocols)
+- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/11.1R/relnotes.html#ports)
+  - [软件包变更](https://www.freebsd.org/releases/11.1R/relnotes.html#ports-packages)
+
 ## 引言
 
 本文档包含 FreeBSD 11.1-RELEASE 的发行说明，介绍了 FreeBSD 最近新增、变更或移除的功能，并提供了从以前版本的 FreeBSD 升级的一些说明。
@@ -45,7 +87,7 @@ FreeBSD 11.1-RELEASE 是一个发行版。它可在 `https://www.FreeBSD.org/rel
 | [FreeBSD-SA-17:01.openssh](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:01.openssh.asc) | 2017 年 1 月 10 日 | 多个漏洞 |
 | [FreeBSD-SA-17:02.openssl](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:02.openssl.asc) | 2017 年 2 月 23 日 | 多个漏洞 |
 | [FreeBSD-SA-17:03.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:03.ntp.asc) | 2017 年 4 月 12 日 | 多个漏洞 |
-| [FreeBSD-SA-17:04.ipfilter](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:04.ipfilter.asc) | 2017 年 4 月 27 日 | 修复分片处理导致的恐慌 |
+| [FreeBSD-SA-17:04.ipfilter](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:04.ipfilter.asc) | 2017 年 4 月 27 日 | 修复分片处理导致的内核 panic |
 | [FreeBSD-SA-17:05.heimdal](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-17:05.heimdal.asc) | 2017 年 7 月 12 日 | 修复 KDC-REP 服务名称校验漏洞 |
 
 ### 勘误通知
@@ -56,7 +98,7 @@ FreeBSD 11.1-RELEASE 是一个发行版。它可在 `https://www.FreeBSD.org/rel
 | [FreeBSD-EN-16:19.tzcode](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-16:19.tzcode.asc) | 2016 年 12 月 6 日 | 修复有关无效时区缩写的警告 |
 | [FreeBSD-EN-16:20.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-16:20.tzdata.asc) | 2016 年 12 月 6 日 | 更新时区数据库信息 |
 | [FreeBSD-EN-16:21.localedef](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-16:21.localedef.asc) | 2016 年 12 月 6 日 | 修复错误定义的 Unicode 字符 |
-| [FreeBSD-EN-17:01.pcie](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:01.pcie.asc) | 2017 年 2 月 23 日 | 修复启用 PCI-express 热插拔时引导导致的系统挂起 |
+| [FreeBSD-EN-17:01.pcie](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:01.pcie.asc) | 2017 年 2 月 23 日 | 修复启用 PCI-express 热插拔时引导过程中的系统挂起 |
 | [FreeBSD-EN-17:02.yp](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:02.yp.asc) | 2017 年 2 月 23 日 | 修复 NIS 主服务器的更新未推送到 NIS 从服务器的问题 |
 | [FreeBSD-EN-17:03.hyperv](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:03.hyperv.asc) | 2017 年 2 月 23 日 | 修复安装 KB3172614 或 KB3179574 后与 Hyper-V/存储的兼容性 |
 | [FreeBSD-EN-17:04.mandoc](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-17:04.mandoc.asc) | 2017 年 2 月 23 日 | 使 [makewhatis(1)](https://man.freebsd.org/cgi/man.cgi?query=makewhatis&sektion=1&format=html) 的输出可重现 |
@@ -296,7 +338,7 @@ GNU `__nonnull__` 属性的用法已被更温和的 Clang 可空性属性取代�
 
 [devctl(8)](https://man.freebsd.org/cgi/man.cgi?query=devctl&sektion=8&format=html) 现在支持“clear driver”命令，作为“set driver”的补充。[(r306533)](http://svn.freebsd.org/viewvc/base?view=revision&revision=306533)（由 Chelsio Communications 赞助）
 
-[digi(4)](https://man.freebsd.org/cgi/man.cgi?query=digi&sektion=4&format=html)、[ie(4)](https://man.freebsd.org/cgi/man.cgi?query=ie&sektion=4&format=html)、[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)、[scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html)、[si(4)](https://man.freebsd.org/cgi/man.cgi?query=si&sektion=4&format=html)、[spic(4)](https://man.freebsd.org/cgi/man.cgi?query=spic&sektion=4&format=html) 和 [wl(4)](https://man.freebsd.org/cgi/man.cgi?query=wl&sektion=4&format=html) 驱动已被标记为弃用，并在 FreeBSD 12.0 中移除。相关的 [sicontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=sicontrol&sektion=8&format=html) 和 [wlconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=wlconfig&sektion=8&format=html) 工具也已被弃用。[(r320954)](http://svn.freebsd.org/viewvc/base?view=revision&revision=320954)
+[digi(4)](https://man.freebsd.org/cgi/man.cgi?query=digi&sektion=4&format=html)、[ie(4)](https://man.freebsd.org/cgi/man.cgi?query=ie&sektion=4&format=html)、[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)、[scd(4)](https://man.freebsd.org/cgi/man.cgi?query=scd&sektion=4&format=html)、[si(4)](https://man.freebsd.org/cgi/man.cgi?query=si&sektion=4&format=html)、[spic(4)](https://man.freebsd.org/cgi/man.cgi?query=spic&sektion=4&format=html) 和 [wl(4)](https://man.freebsd.org/cgi/man.cgi?query=wl&sektion=4&format=html) 驱动已被标记为弃用，并将于 FreeBSD 12.0 中移除。相关的 [sicontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=sicontrol&sektion=8&format=html) 和 [wlconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=wlconfig&sektion=8&format=html) 工具也已被弃用。[(r320954)](http://svn.freebsd.org/viewvc/base?view=revision&revision=320954)
 
 ### 存储驱动程序
 
@@ -414,9 +456,9 @@ TCP 栈已改为使用估算的 RTT 而非时间戳来进行接收缓冲区自�
 
 已移除对 `UDP_ENCAP_ESPINUDP_NON_IKE` 封装类型的支持。[(r315514)](http://svn.freebsd.org/viewvc/base?view=revision&revision=315514)（由 Yandex LLC 赞助）
 
-## Ports 和软件包基础设施
+## Ports 集合与软件包基础设施
 
-本节涉及 FreeBSD Ports、软件包基础设施，以及软件包维护和安装工具的变更。
+本节涉及 FreeBSD Ports 集合、软件包基础设施，以及软件包维护和安装工具的变更。
 
 ### 软件包变更
 

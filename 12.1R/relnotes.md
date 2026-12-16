@@ -14,9 +14,9 @@ FreeBSD 12.1-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 
 本次 FreeBSD 12.1-RELEASE 发行属于正式发行版本，可从 [https://www.FreeBSD.org/releases/](https://www.freebsd.org/releases/) 或其任一镜像站点获取。有关获取此（或其他）FreeBSD 发行版本的更多信息，请参阅 [FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/) 中的 [获取 FreeBSD 附录](https://docs.freebsd.org/en/books/handbook/#mirrors)。
 
-建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会随时更新在发行周期后期或发行后发现的“最新”信息，通常包括已知缺陷、安全公告和文档更正。FreeBSD 12.1-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
+建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会收录在发行周期后期或发行后发现的“最新”信息，通常包括已知缺陷、安全公告和文档更正。FreeBSD 12.1-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
 
-本文档介绍了自 12.0-RELEASE 以来 FreeBSD 中最显著的新增或变更功能。一般来说，除非明确标记为已合并（MERGED）的特性，此处描述的变更均为 12-STABLE 分支所独有。
+本文档介绍了自 12.0-RELEASE 以来 FreeBSD 中最值得用户注意的新增或变更功能。一般来说，除非明确标记为已合并（MERGED）的特性，此处描述的变更均为 12-STABLE 分支所独有。
 
 典型的发行说明条目记录了 12.0-RELEASE 之后发布的安全公告、新增的驱动或硬件支持、新增的命令或选项、重大缺陷修复，或随附软件的升级。它们也可能列出主要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 的每一项变更；本文档主要关注安全公告、用户可见的变更和重大架构改进。
 
@@ -43,7 +43,7 @@ FreeBSD 12.1-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 | [FreeBSD-SA-19:02.fd](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:02.fd.asc) | 2019 年 2 月 5 日 | 文件描述引用计数泄漏 |
 | [FreeBSD-SA-19:03.wpa](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:03.wpa.asc) | 2019 年 5 月 14 日 | 多个漏洞 |
 | [FreeBSD-SA-19:04.ntp](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:04.ntp.asc) | 2019 年 5 月 14 日 | [ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 中的已认证拒绝服务 |
-| [FreeBSD-SA-19:05.pf](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:05.pf.asc) | 2019 年 5 月 14 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中 IPv6 分片重组导致的内核崩溃 |
+| [FreeBSD-SA-19:05.pf](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:05.pf.asc) | 2019 年 5 月 14 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中 IPv6 分片重组导致的内核 panic |
 | [FreeBSD-SA-19:06.pf](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:06.pf.asc) | 2019 年 5 月 14 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中的 ICMP/ICMP6 数据包过滤绕过 |
 | [FreeBSD-SA-19:07.mds](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:07.mds.asc) | 2019 年 5 月 14 日 | 微架构数据采样 |
 | [FreeBSD-SA-19:08.rack](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:08.rack.asc) | 2019 年 6 月 19 日 | 非默认 RACK TCP 协议栈中的资源耗尽 |
@@ -60,7 +60,7 @@ FreeBSD 12.1-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 | [FreeBSD-SA-19:20.bsnmp](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:20.bsnmp.asc) | 2019 年 8 月 6 日 | 消息长度验证不足 |
 | [FreeBSD-SA-19:21.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:21.bhyve.asc) | 2019 年 8 月 6 日 | 对客户机提供的数据验证不足 |
 | [FreeBSD-SA-19:22.mbuf](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:22.mbuf.asc) | 2019 年 8 月 20 日 | IPv6 远程拒绝服务 |
-| [FreeBSD-SA-19:23.midi](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:23.midi.asc) | 2019 年 8 月 20 日 | 内核内存泄漏 |
+| [FreeBSD-SA-19:23.midi](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:23.midi.asc) | 2019 年 8 月 20 日 | 内核内存泄露 |
 | [FreeBSD-SA-19:24.mqueuefs](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:24.mqueuefs.asc) | 2019 年 8 月 20 日 | 引用计数溢出 |
 
 ### 勘误通知
@@ -252,7 +252,7 @@ KDE 桌面环境更新至 5.16.5.19.08.1 版本。
 
 这意味着默认生成的二进制文件将要求 686 级 CPU，包括但不限于 FreeBSD 发布工程团队提供的二进制文件。FreeBSD 13.0 将继续支持较旧的 CPU，但需要此功能的用户必须自行构建发行版才能获得官方支持。
 
-由于 i486 和 i586 CPU 的主要用途通常是在嵌入式市场，对普通最终用户的影响预计很小：这类 CPU 的新硬件早已淡出，从统计上看，此类系统的已部署基数也大多接近退役年限。
+由于 i486 和 i586 CPU 的主要用途通常是在嵌入式市场，对普通最终用户的影响预计很小：这类 CPU 的新硬件早已淡出，从统计上看，此类系统的部署基数也大多接近退役年限。
 
 此项变更考虑了多个因素。例如，i486 不支持 64 位原子操作；虽然可以在内核中模拟，却无法在用户空间中模拟。此外，32 位 amd64 库自诞生起就是 i686。
 

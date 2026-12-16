@@ -2,7 +2,7 @@
 
 **FreeBSD 项目**
 
-版权所有 © 2000, 2001, 2002，FreeBSD 文档项目
+版权所有 © 2000, 2001, 2002 FreeBSD 文档项目
 
 ```ini
 $FreeBSD: src/release/doc/en_US.ISO8859-1/errata/article.sgml,v 1.1.2.82 2002/09/16 23:08:45 bmah Exp $
@@ -126,8 +126,8 @@ ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-4.6.2-release/Latest/
 
 本文件及其他发行相关文档可从 [http://snapshots.jp.FreeBSD.org/](http://snapshots.jp.freebsd.org/) 下载。
 
-有关 FreeBSD 的问题，请在联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)> 之前先阅读[文档](http://www.freebsd.org/docs.html)。
+有关 FreeBSD 的问题，请在联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org) 之前先阅读[文档](http://www.freebsd.org/docs.html)。
 
-所有 FreeBSD 4-STABLE 的用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 4-STABLE 的用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

@@ -4,23 +4,47 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#INTRO)
+- [2 支持的系统](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#SUPPORT-SYS)
+  - [2.1 完全支持的系统](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN25)
+  - [2.2 部分支持的系统](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN75)
+  - [2.3 不支持的系统](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN87)
+- [3 支持的设备](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN103)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN824)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN834)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN853)
+  - [3.6 其他网络](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN879)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN902)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN966)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN1139)
+  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN1261)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN1489)
+  - [3.15 其他](https://www.freebsd.org/releases/5.2R/hardware-sparc64.html#AEN1507)
+
 ## 1 引言
 
-本文档包含 FreeBSD 5.2-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 5.2-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 5.2-RELEASE 在 UltraSPARC 硬件平台（也称为 FreeBSD/sparc64 5.2-RELEASE）上的硬件兼容说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
-> **注意：** 本文档包含特定于 UltraSPARC 硬件平台的信息。其他架构的硬件兼容性说明在某些细节上会有所不同。
+> **注意：** 本文档包含特定于 UltraSPARC 硬件平台的信息。其他架构的硬件兼容说明在某些细节上会有所不同。
 
 ## 2 支持的系统
 
-本节介绍目前在 UltraSPARC 平台上已知受 FreeBSD 支持的系统。有关各种硬件设计的背景信息，请参阅 [Sun System Handbook](http://sunsolve.sun.com/handbook_pub/)。
+本节介绍目前在 UltraSPARC 平台上已知受 FreeBSD 支持的系统。有关各种硬件设计的背景信息，请参见 [Sun System Handbook](http://sunsolve.sun.com/handbook_pub/)。
 
-在所有处理器数量超过 1 的系统上都支持 SMP。
+处理器数量超过 1 的所有系统均支持 SMP。
 
-如果你有未列出的系统，它可能尚未经过 FreeBSD 5.2-RELEASE 的测试。我们鼓励你尝试，并将结果（包括哪些设备可用、哪些不可用）发送至 [FreeBSD SPARC 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-sparc64)。
+如果你使用的系统未列在此处，它可能尚未经过 FreeBSD 5.2-RELEASE 测试。我们鼓励你尝试，并将结果（包括哪些设备可用、哪些不可用）发送到 [FreeBSD SPARC 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-sparc64)。
 
 ### 2.1 完全支持的系统
 
-以下系统受到 FreeBSD 的完全支持。
+FreeBSD 完全支持以下系统。
 
 - Blade 100
 - Blade 150
@@ -48,7 +72,7 @@
 
 ### 2.2 部分支持的系统
 
-以下系统受到 FreeBSD 的部分支持。特别是 sbus 系统上的板载 SCSI 控制器不受支持。
+FreeBSD 部分支持以下系统。特别是 sbus 系统上的板载 SCSI 控制器不受支持。
 
 - Enterprise 3500
 - Enterprise 4500
@@ -57,7 +81,7 @@
 
 ### 2.3 不支持的系统
 
-以下系统不受 FreeBSD 支持。原因可能是缺少处理器支持（UltraSPARC III）、系统设计中的某个怪癖导致 FreeBSD 不稳定，或缺少足够的板载设备支持而使 FreeBSD 不具备普遍实用性。
+以下系统不受 FreeBSD 支持。原因可能是缺少处理器支持（UltraSPARC III）、系统设计上的某一怪异之处令 FreeBSD 不稳定，或板载设备的支持不足以让 FreeBSD 普遍可用。
 
 - 所有包含 UltraSPARC III 处理器的系统。
 - Ultra 1
@@ -68,11 +92,11 @@
 $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.209 2003/12/07 00:54:22 bmah Exp $
 ```
 
-本节介绍目前在 UltraSPARC 平台上已知受 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。我们欢迎对此列表的反馈、更新和更正。
+本节介绍目前在 UltraSPARC 平台上已知受 FreeBSD 支持的设备。其他配置也可能正常工作，只是尚未测试。我们欢迎对此列表提出反馈、更新和更正。
 
-在可能的情况下，会列出适用于每个设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），会在此引用。有关受支持设备、控制器等的具体型号信息，可在手册页中找到。
+在可能的情况下，会列出适用于每种设备或每类设备的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），此处会给出引用。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
 
-> **注意：** 为了减少文档中包含的重复（且可能过时）信息，具体受支持设备的列表正逐渐从本文档中移除。此过程完成后，应查阅每个驱动的手册页，以获取该驱动所支持设备的权威列表。
+> **注意：** 为了减少本文档中包含的重复（且可能过时）的信息，具体受支持设备的列表正逐步从本文档中移除。此过程完成后，应查阅各驱动的手册页，以获取该驱动所支持设备的权威列表。
 
 ### 3.1 磁盘控制器
 
@@ -112,7 +136,7 @@ Qlogic 控制器及变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?query=i
 
 LSI Logic Fusion/MP 架构光纤通道控制器（[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动）
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可通过 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -123,7 +147,7 @@ LSI Logic Fusion/MP 架构光纤通道控制器（[mpt(4)](https://man.freebsd.o
 
 RealTek 8129/8139 快速以太网 NIC（[rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) 驱动）
 
-DEC/Intel 21143 快速以太网 NIC 及其克隆，适用于 PCI、MiniPCI 和 CardBus（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
+DEC/Intel 21143 快速以太网 NIC 及其克隆产品，适用于 PCI、MiniPCI 和 CardBus（[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动）
 
 基于 Intel 82557、82258、82559、82550 或 82562 的快速以太网 NIC（[fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动）
 
@@ -131,7 +155,7 @@ DEC/Intel 21143 快速以太网 NIC 及其克隆，适用于 PCI、MiniPCI 和 C
 - Intel PRO/100+ 管理适配器
 - Intel Pro/100 VE 台式机适配器
 - Intel Pro/100 M 台式机适配器
-- Intel Pro/100 S 台式机、服务器和双端口服务器适配器
+- Intel Pro/100 S 台式机、服务器及双端口服务器适配器
 
 基于 3Com Etherlink XL 的 NIC（[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动）
 
@@ -149,7 +173,7 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 
 ### 3.5 无线网络接口
 
-### 3.6 其他网络设备
+### 3.6 其他网络
 
 ### 3.7 ISDN 接口
 
@@ -161,7 +185,7 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 
 ### 3.9 音频设备
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
@@ -181,6 +205,6 @@ OpenFirmware 控制台（ofwcons 驱动）
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请通过电子邮件发送至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

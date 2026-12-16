@@ -26,9 +26,9 @@ FreeBSD 14.4-RELEASE 属于正式发行版。可以在 [https://www.FreeBSD.org/
 
 ## 从旧版 FreeBSD 升级
 
-RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。请参阅特定版本的升级流程，[FreeBSD 14.4-RELEASE 升级信息](https://www.freebsd.org/releases/14.4R/installation/#upgrade-binary)，以及 FreeBSD 手册中的 [二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade) 获取更多详细信息。此操作将更新未修改的用户空间实用程序，以及随官方 FreeBSD 发布的一部分来分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求升级的主机具有互联网连接。
+RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。请参阅本发行版专用的升级流程，[FreeBSD 14.4-RELEASE 升级信息](https://www.freebsd.org/releases/14.4R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册中的 [二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。此操作将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具有互联网连接。
 
-基于源码的升级（即通过源代码重新编译 FreeBSD 基本系统从旧版本进行的升级）也受支持，请参照 **/usr/src/UPDATING** 中的说明操作。
+从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源代码）也受支持，请参照 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**
 >

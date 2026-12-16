@@ -46,7 +46,7 @@ FreeBSD 10.1-RELEASE 的发行说明汇总了 10.1-STABLE 开发分支上对 Fre
 | [SA-14:14.openssl](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:14.openssl.asc) | 2014 年 6 月 5 日 | 多个漏洞 |
 | [SA-14:15.iconv](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:15.iconv.asc) | 2014 年 6 月 24 日 | 空指针解引用和数组越界访问 |
 | [SA-14:16.file](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:16.file.asc) | 2014 年 6 月 24 日 | 多个漏洞 |
-| [SA-14:17.kmem](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:17.kmem.asc) | 2014 年 7 月 8 日 | 控制消息和 SCTP 通知中的内核内存泄漏 |
+| [SA-14:17.kmem](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:17.kmem.asc) | 2014 年 7 月 8 日 | 控制消息和 SCTP 通知中的内核内存泄露 |
 | [SA-14:18.openssl](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:18.openssl.asc) | 2014 年 9 月 9 日 | 多个漏洞 |
 | [SA-14:19.tcp](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:19.tcp.asc) | 2014 年 9 月 16 日 | TCP 数据包处理中的拒绝服务。 |
 | [SA-14:20.rtsold](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:20.rtsold.asc) | 2014 年 10 月 21 日 | 远程缓冲区溢出漏洞。 |
@@ -66,7 +66,7 @@ FreeBSD 10.1-RELEASE 的发行说明汇总了 10.1-STABLE 开发分支上对 Fre
 
 [iicbus(4)](https://man.freebsd.org/cgi/man.cgi?query=iicbus&sektion=4&format=html) 驱动新增对较新 PowerBook™ 和 iBook™ 中 ADT7460 和 ADT7467 风扇控制器的支持。[(r263197)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263197)
 
-修复了移除 [urtwn(4)](https://man.freebsd.org/cgi/man.cgi?query=urtwn&sektion=4&format=html) 设备时触发的崩溃。[(r263256)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263256)
+修复了移除 [urtwn(4)](https://man.freebsd.org/cgi/man.cgi?query=urtwn&sektion=4&format=html) 设备时触发的内核 panic。[(r263256)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263256)
 
 修复了 [usb(4)](https://man.freebsd.org/cgi/man.cgi?query=usb&sektion=4&format=html) 协议栈中一处潜在死锁，该死锁由分离会创建字符设备的 USB 设备而触发。[(r263799)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263799)
 
@@ -172,7 +172,7 @@ C++ 异常处理现在可与 GCC 配合工作。
 
 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 新增内核选择菜单。如果启用了“beastie 菜单”，可从内核选择菜单选择要启动的内核。其他内核可在 [loader.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=loader.conf&sektion=5&format=html) 中以逗号或空格分隔的列表列出。默认列出 `kernel` 和 `kernel.old`。[(r262701)](http://svn.freebsd.org/viewvc/base?view=revision&revision=262701)
 
-`sys/boot/` 源已重新整理，将 [libstand(3)](https://man.freebsd.org/cgi/man.cgi?query=libstand&sektion=3&format=html) 移到一个表示该库以 32 位构建的目录。[(r271130)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271130)（由 FreeBSD 基金会赞助）
+**sys/boot/** 源已重新整理，将 [libstand(3)](https://man.freebsd.org/cgi/man.cgi?query=libstand&sektion=3&format=html) 移到一个表示该库以 32 位构建的目录。[(r271130)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271130)（由 FreeBSD 基金会赞助）
 
 [libstand(3)](https://man.freebsd.org/cgi/man.cgi?query=libstand&sektion=3&format=html) 库已更新，为 FreeBSD/amd64 和 FreeBSD/powerpc64 架构生成 64 位共享库。[(r271135)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271135)（由 FreeBSD 基金会赞助）
 
@@ -225,7 +225,7 @@ T4 和 T5 网卡随附的 [cxgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=c
 [ixgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=ixgbe&sektion=4&format=html) 的可调参数已重命名，以与其 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 对应项保持一致：[(r269975)](http://svn.freebsd.org/viewvc/base?view=revision&revision=269975)
 
 | 旧名称 | 新名称 |
-| :----- | :----- |
+| :----: | :----: |
 | `hw.ixgbe.enable_aim` | `hw.ix.enable_aim` |
 | `hw.ixgbe.max_interrupt_rate` | `hw.ix.max_interrupt_rate` |
 | `hw.ixgbe.rx_process_limit` | `hw.ix.rx_process_limit` |
@@ -274,15 +274,15 @@ iSCSI [ctld(8)](https://man.freebsd.org/cgi/man.cgi?query=ctld&sektion=8&format=
 
 [geom(4)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=4&format=html) 子系统已更新，支持 I/O 直接派发。在满足安全要求时，可避免将 I/O 请求传递给 GEOM 的 `g_up`/`g_down` 线程，而在调用方上下文中直接执行，从而避免 `g_up`/`g_down` 线程中的 CPU 瓶颈，并避免每次 I/O 的多次上下文切换。[(r260385)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260385)（由 iXsystems 赞助）
 
-[geom(4)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=4&format=html) RAID 驱动已更新，支持非映射 I/O。[(r260385)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260385)（由 iXsystems 赞助）
+[geom(4)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=4&format=html) RAID 驱动已更新，支持未映射 I/O。[(r260385)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260385)（由 iXsystems 赞助）
 
 [cam(4)](https://man.freebsd.org/cgi/man.cgi?query=cam&sektion=4&format=html) 子系统已更新，支持更细粒度的锁定、直接派发和多队列，与 [geom(4)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=4&format=html) 的直接派发相结合，可减少锁拥塞并提升 SCSI/ATA 协议栈的 SMP 可伸缩性。[(r260387)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260387)（由 iXsystems 赞助）
 
 [geom(8)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=8&format=html) 的 `GEOM_MULTIPATH` 类已更新，支持自动实时调整分区大小。[(r260478)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260478)
 
-[virtio_blk(4)](https://man.freebsd.org/cgi/man.cgi?query=virtio_blk&sektion=4&format=html) 驱动已更新，支持非映射 I/O。[(r260857)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260857)
+[virtio_blk(4)](https://man.freebsd.org/cgi/man.cgi?query=virtio_blk&sektion=4&format=html) 驱动已更新，支持未映射 I/O。[(r260857)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260857)
 
-[virtio_scsi(4)](https://man.freebsd.org/cgi/man.cgi?query=virtio_scsi&sektion=4&format=html) 驱动已更新，支持非映射 I/O。[(r260858)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260858)
+[virtio_scsi(4)](https://man.freebsd.org/cgi/man.cgi?query=virtio_scsi&sektion=4&format=html) 驱动已更新，支持未映射 I/O。[(r260858)](http://svn.freebsd.org/viewvc/base?view=revision&revision=260858)
 
 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html) 驱动已移除对基于 LUN 的 CD 换片器的支持。[(r264522)](http://svn.freebsd.org/viewvc/base?view=revision&revision=264522)
 
@@ -304,11 +304,11 @@ iSCSI [ctld(8)](https://man.freebsd.org/cgi/man.cgi?query=ctld&sektion=8&format=
 
 [gstat(8)](https://man.freebsd.org/cgi/man.cgi?query=gstat&sektion=8&format=html) 工具现在有 `-o` 选项，用于显示“其他”操作，如 `BIO_FLUSH`。[(r266610)](http://svn.freebsd.org/viewvc/base?view=revision&revision=266610)
 
-[mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 驱动已更新，加入非映射 I/O 支持。[(r267084)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267084)
+[mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 驱动已更新，加入未映射 I/O 支持。[(r267084)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267084)
 
 [hpt27xx(4)](https://man.freebsd.org/cgi/man.cgi?query=hpt27xx&sektion=4&format=html) 驱动已更新，加入厂商提供的各种缺陷修复。[(r267457)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267457)
 
-[xen(4)](https://man.freebsd.org/cgi/man.cgi?query=xen&sektion=4&format=html) 的 `blkfront` 驱动新增非映射 I/O 支持。[(r270130)](http://svn.freebsd.org/viewvc/base?view=revision&revision=270130)（由 Citrix Systems R&D 赞助）
+[xen(4)](https://man.freebsd.org/cgi/man.cgi?query=xen&sektion=4&format=html) 的 `blkfront` 驱动新增未映射 I/O 支持。[(r270130)](http://svn.freebsd.org/viewvc/base?view=revision&revision=270130)（由 Citrix Systems R&D 赞助）
 
 [geom(8)](https://man.freebsd.org/cgi/man.cgi?query=geom&sektion=8&format=html) 的 `label` 类现在能识别已调整大小的分区。这修正了一个问题：`geom resize` 会调整分区大小，但 **/dev/gptid/** 中的 label 提供者不会随之调整。[(r259328)](http://svn.freebsd.org/viewvc/base?view=revision&revision=259328)（由 FreeBSD 基金会赞助）
 
@@ -428,13 +428,13 @@ FreeBSD 安装程序 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=b
 
 [realpath(1)](https://man.freebsd.org/cgi/man.cgi?query=realpath&sektion=1&format=html) 工具已更新，对于路径组件 `.` 和 `..` 不是目录的情况（例如 **/dev/null/.** 或 **/dev/null/..**），将返回 `ENOTDIR`。[(r267161)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267161)
 
-**/etc/ttys** 新增标志“onifconsole”。这允许系统在设备为活动内核控制台时通过串行控制台提供登录提示，否则等同于 `off`。[(r267236)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267236)
+**/etc/ttys** 新增标志 `onifconsole`。这允许系统在设备为活动内核控制台时通过串行控制台提供登录提示，否则等同于 `off`。[(r267236)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267236)
 
 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 已移除对传统 PCI 设备的支持。[(r267341)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267341)
 
 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 用户空间工具已更新，加入 SMBIOS 支持。新增标志 `-U`，可用于在系统信息结构中指定客户机的 UUID。[(r267450)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267450)
 
-FreeBSD 项目已从 GNATS 缺陷跟踪系统迁移到 Bugzilla。用于提交问题报告的 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 工具已替换为一个存根 shell 脚本，提示使用 Bugzilla Web 界面。[(r267734)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267734)
+FreeBSD 项目已从 GNATS 缺陷跟踪系统迁移到 Bugzilla。用于提交问题报告的 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 工具已替换为一个占位 shell 脚本，提示使用 Bugzilla Web 界面。[(r267734)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267734)
 
 [patch(1)](https://man.freebsd.org/cgi/man.cgi?query=patch&sektion=1&format=html) 工具已更新，加入 `--dry-run` 标志，等同于 `--check` 和 `-C`。[(r267747)](http://svn.freebsd.org/viewvc/base?view=revision&revision=267747)
 
@@ -501,7 +501,7 @@ FreeBSD 项目已从 GNATS 缺陷跟踪系统迁移到 Bugzilla。用于提交�
 [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 工具已更新，加入三个用于打印 [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 自身信息的选项：[(r273098)](http://svn.freebsd.org/viewvc/base?view=revision&revision=273098)
 
 | 选项 | 输出 |
-| :--- | :--- |
+| :--: | :--: |
 | `--version` | [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 工具的当前版本 |
 | `--formats` | [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 支持的磁盘镜像文件格式 |
 | `--schemes` | [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 支持的分区方案 |
@@ -577,9 +577,9 @@ OpenSSL 已更新至 1.0.1j 版本。[(r273399)](http://svn.freebsd.org/viewvc/b
 
 `release/scripts/pkg-stage.sh` 脚本已更新，在 DVD 安装程序的 `packages/` 结构中添加指向光盘版 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 的符号链接。当 `REPOS_DIR` 设为 `/dist/packages/repos` 时，这使 [pkg(7)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7&format=html) 引导工具能够正确定位 DVD 中的 `Latest/pkg.txz` 软件包，无需网络连接，也无需显式提供 DVD 安装介质上所含版本的路径。[(r271943)](http://svn.freebsd.org/viewvc/base?view=revision&revision=271943)（由 FreeBSD 基金会赞助）
 
-FreeBSD 发行工程构建工具已更新，支持使用 [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 作为发行构建过程的一部分来构建虚拟机磁盘镜像。目前支持的磁盘镜像格式包括 QCOW2、VHD、VMDK 和原始格式。更多信息请参阅 [release(7)](https://man.freebsd.org/cgi/man.cgi?query=release&sektion=7&format=html)。[(r273101)](http://svn.freebsd.org/viewvc/base?view=revision&revision=273101)（由 FreeBSD 基金会赞助）
+FreeBSD 发布工程构建工具已更新，支持使用 [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 作为发布构建过程的一部分来构建虚拟机磁盘镜像。目前支持的磁盘镜像格式包括 QCOW2、VHD、VMDK 和原始格式。更多信息请参阅 [release(7)](https://man.freebsd.org/cgi/man.cgi?query=release&sektion=7&format=html)。[(r273101)](http://svn.freebsd.org/viewvc/base?view=revision&revision=273101)（由 FreeBSD 基金会赞助）
 
-FreeBSD 发行工程构建工具已更新，支持为 Microsoft Azure 云托管平台构建 FreeBSD 虚拟机磁盘镜像。此功能并未直接连接到默认的 `release` [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 目标，但可通过直接指定 `vm-azure` 目标来调用。[(r273199)](http://svn.freebsd.org/viewvc/base?view=revision&revision=273199)（由 FreeBSD 基金会赞助）
+FreeBSD 发布工程构建工具已更新，支持为 Microsoft Azure 云托管平台构建 FreeBSD 虚拟机磁盘镜像。此功能并未直接连接到默认的 `release` [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 目标，但可通过直接指定 `vm-azure` 目标来调用。[(r273199)](http://svn.freebsd.org/viewvc/base?view=revision&revision=273199)（由 FreeBSD 基金会赞助）
 
 ## 从旧版 FreeBSD 升级
 

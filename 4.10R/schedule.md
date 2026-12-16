@@ -18,7 +18,7 @@
 | `RELENG_4_10` 分支 | 2004 年 4 月 20 日 | 2004 年 4 月 21 日 | 创建发布分支。 |
 | 解冻代码树 | 2004 年 4 月 20 日 | 2004 年 4 月 22 日 | 向 `developers@` 发送公告，说明对 `RELENG_4` 的提交不再需要批准。同时说明对 `RELENG_4_10` 分支的提交策略。 |
 | `4.10-RC` | 2004 年 4 月 20 日 | 2004 年 4 月 24 日 | 更新 `newvers.sh` 和 `release.ent`。 |
-| 第一个发布候选版本 | 2004 年 4 月 21 日 | 2004 年 4 月 22 日 | 发布 x86 和 Alpha 架构的第一个发布候选版本。ISO 镜像应上传至 `ftp-master.FreeBSD.org`。网络安装目录应上传至 `ftp-master.FreeBSD.org`。`packages/` 目录应为相对符号链接，如发布工程文章所述。构建开始时，向 [mirror-announce@FreeBSD.org](mailto:mirror-announce@FreeBSD.org) 发送通知，说明“正常发布周期”即将开始，RC ISO 和安装目录将在未来几周内陆续上传。 |
+| 第一个发布候选版本 | 2004 年 4 月 21 日 | 2004 年 4 月 22 日 | 发布 x86 和 Alpha 架构的第一个发布候选版本。ISO 镜像应上传至 `ftp-master.FreeBSD.org`。网络安装目录应上传至 `ftp-master.FreeBSD.org`。`packages/` 目录应为**相对**符号链接，如发布工程文章所述。构建开始时，向 [mirror-announce@FreeBSD.org](mailto:mirror-announce@FreeBSD.org) 发送通知，说明“正常发布周期”即将开始，RC ISO 和安装目录将在未来几周内陆续上传。 |
 | 提醒 `-stable` | 2004 年 4 月 21 日 | 2004 年 4 月 23 日 | 第一个快照上传后，应向 `qa@FreeBSD.org` 和 `stable@FreeBSD.org` 发送消息。 |
 | 第二个发布候选版本 | 2004 年 4 月 27 日 | 2004 年 5 月 2 日 | 注意：此候选版本的发布日期取决于用户对 RC1 的体验。 |
 | 提醒 `-stable` | 2004 年 4 月 28 日 | 2004 年 5 月 3 日 | 第二个快照上传后，应向 `qa@FreeBSD.org` 和 `stable@FreeBSD.org` 发送消息。 |

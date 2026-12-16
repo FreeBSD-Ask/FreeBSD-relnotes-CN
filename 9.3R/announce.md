@@ -15,7 +15,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 9.3-RELEASE 现已可用。
 - 从 head/ 合并了 [etcupdate(8)](https://man.freebsd.org/cgi/man.cgi?query=etcupdate&sektion=8&format=html) 工具，用于管理 **/etc** 中文件的更新。
 - 新增共享库目录 **/usr/lib/private**，用于存放内部使用的共享库。
 - OpenPAM 已更新至 Nummularia（20130907）。
-- **/etc/ttys** 新增了标志“onifconsole”。如果设备是活动的内核控制台，这允许系统通过串行控制台提供登录提示，否则等同于 off。
+- **/etc/ttys** 新增了标志 `onifconsole`。如果设备是活动的内核控制台，这允许系统通过串行控制台提供登录提示，否则等同于 `off`。
 - Sendmail 已更新至 8.14.9 版。
 - BIND 已更新至 9.9.5 版。
 - [xz(1)](https://man.freebsd.org/cgi/man.cgi?query=xz&sektion=1&format=html) 工具已更新至 5.0.5 之后的快照。
@@ -47,7 +47,7 @@ FreeBSD 9.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架�
 
 **dvd1**
 
-包含安装 FreeBSD 基本操作系统、文档以及一小套预构建软件包所需的全部内容，后者旨在让图形工作站启动并运行。还支持启动到基于“livefs”的救援模式。如果你能刻录并使用 DVD 大小的介质，这应是你所需的全部。
+包含安装 FreeBSD 基本操作系统和文档所需的全部内容，以及一小套旨在让图形工作站启动并运行的预构建软件包。还支持启动到基于“livefs”的救援模式。如果你能刻录并使用 DVD 大小的介质，这应是你所需的全部。
 
 **disc1**
 
@@ -124,8 +124,8 @@ FreeBSD 9.3-RELEASE 将支持至 2017 年 1 月 1 日。终止支持（End-of-Li
 9.3-RELEASE 的发布工程团队包括：
 
 | 成员 | 角色 |
-| :--- | :--- |
-| Glen Barber <gjb@FreeBSD.org> | 发布工程负责人，9.3-RELEASE 发行工程师 |
+| :--: | :--: |
+| Glen Barber <gjb@FreeBSD.org> | 发布工程负责人，9.3-RELEASE 发布工程师 |
 | Konstantin Belousov <kib@FreeBSD.org> | 发布工程 |
 | Joel Dahl <joel@FreeBSD.org> | 发布工程 |
 | Baptiste Daroussin <bapt@FreeBSD.org> | 软件包构建 |

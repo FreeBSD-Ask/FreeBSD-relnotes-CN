@@ -52,7 +52,7 @@ FreeBSD 采用的开发模型依赖源代码仓库中的多个分支。主分支
 
 来自 CURRENT 的下一个发行版可能是 6.0-RELEASE，将从 CVS `HEAD` 创建。截至 5.3 发行日，6.0 没有确定的日期，但预计在 2006 年的某个时候。
 
-4-STABLE 开发分支上将继续有限数量的开发，计划在 5.3-RELEASE 之后的某个时候至少再发布一个版本（4.11）。对于特别保守的用户，继续使用 4.*X* 发行版一段时间可能是合理的。安全官团队 <[security-officer@FreeBSD.org](mailto:security-officer@FreeBSD.org)> 将根据其已发布的策略继续支持从 4-STABLE 分支制作的发行版，相关策略可在 FreeBSD 网站上的[安全页面](http://www.freebsd.org/security/index.html)找到。
+4-STABLE 开发分支上将继续有限数量的开发，计划在 5.3-RELEASE 之后的某个时候至少再发布一个版本（4.11）。对于特别保守的用户，继续使用 4.*X* 发行版一段时间可能是合理的。安全官团队 [security-officer@FreeBSD.org](mailto:security-officer@FreeBSD.org) 将根据其已发布的策略继续支持从 4-STABLE 分支制作的发行版，相关策略可在 FreeBSD 网站上的[安全页面](http://www.freebsd.org/security/index.html)找到。
 
 有关 FreeBSD 发布工程过程的更多信息，可在[发布工程网页](http://www.freebsd.org/releng/index.html)和[“FreeBSD 发布工程”](http://www.freebsd.org/doc/en_US.ISO8859-1/articles/releng/index.html)文章中找到。
 

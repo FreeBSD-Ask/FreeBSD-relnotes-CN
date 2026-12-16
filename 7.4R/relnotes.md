@@ -20,13 +20,15 @@ SPARC、SPARC64、SPARCengine 和 UltraSPARC 是 SPARC 国际公司在美国及�
 
 许多制造商和销售商用于区分其产品的标识被声明为商标。本文档中出现这些标识时，如果 FreeBSD 项目已知该商标声明，这些标识后面会加上“™”或“®”符号。
 
+## 摘要
+
 FreeBSD 7.4-RELEASE 的发行说明汇总了 7.4-STABLE 开发线上对 FreeBSD 基本系统所做的更改。本文档列出上次发行以来发布的适用安全公告，以及 FreeBSD 内核和用户空间的重大更改，并简要说明升级相关事项。
 
 ## 1 引言
 
 本文档包含 FreeBSD 7.4-RELEASE 的发行说明。它介绍 FreeBSD 最近新增、更改或删除的功能，并提供一些关于从早期版本升级 FreeBSD 的说明。
 
-本发行版即 FreeBSD 7.4-RELEASE。它可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 或其任一镜像获取。关于获取此发行版（或其他 FreeBSD 发行版）的更多信息，请参阅 [FreeBSD 手册](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/)中的[“获取 FreeBSD”附录](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors.html)。
+本 FreeBSD 7.4-RELEASE 发行版是正式发行版，可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 或其任一镜像获取。关于获取此发行版（或其他 FreeBSD 发行版）的更多信息，请参阅 [FreeBSD 手册](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/)中的[“获取 FreeBSD”附录](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors.html)。
 
 建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会更新发行周期后期或发行后发现的“最新”信息。通常，它包含已知错误、安全公告以及文档修正的信息。FreeBSD 7.4-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
 
@@ -273,13 +275,13 @@ GNU [cpio(1)](https://man.freebsd.org/cgi/man.cgi?query=cpio&sektion=1&format=ht
 
 支持从先前版本进行基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统），具体说明见 `/usr/src/UPDATING`。
 
-> **重要**：升级 FreeBSD 时，当然应仅在备份**所有**数据和配置文件之后进行。
+> **重要：** 升级 FreeBSD 当然只应在备份**所有**数据和配置文件之后尝试。
 
 ---
 
-此文件及其他与发行版相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
+此文件及其他与发行版相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-关于 FreeBSD 的问题，请在联系 <questions@FreeBSD.org> 之前阅读[文档](http://www.freebsd.org/docs.html)。
+关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <questions@FreeBSD.org>。
 
 所有 FreeBSD 7.4-STABLE 的用户应订阅 <stable@FreeBSD.org> 邮件列表。
 

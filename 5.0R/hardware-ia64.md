@@ -6,6 +6,27 @@
 
 本文档处于非常初步的状态。它并不完整，而且几乎可以肯定不能准确反映实际情况。
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#PROC-IA64)
+- [3 支持的设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN27)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN1521)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN1531)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN1573)
+  - [3.6 其他网络设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN1701)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN1722)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN1786)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN1946)
+  - [3.10 摄像头与视频采集设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN2072)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN2371)
+  - [3.15 其他设备](https://www.freebsd.org/releases/5.0R/hardware-ia64.html#AEN2396)
+
 ## 1 引言
 
 本文档包含 IA-64 硬件平台上 FreeBSD 5.0-RELEASE 的硬件兼容说明（也称为 FreeBSD/ia64 5.0-RELEASE）。它列出了已知可在该平台上工作的设备，以及一些引导时内核定制的说明，这些说明在尝试为新设备配置支持时可能有用。
@@ -117,7 +138,7 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 
 ### 3.9 音频设备
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
@@ -138,8 +159,8 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - PS/2 鼠标（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
 - 串行鼠标
 
-本文件及其他与发行相关的文档可从 ftp://ftp.FreeBSD.org/ 下载。
+本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

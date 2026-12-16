@@ -4,6 +4,28 @@
 
 版权所有 © 2000, 2001, 2002, 2003 FreeBSD 文档项目
 
+**目录**
+
+- [1 引言](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#PROC-IA64)
+  - [2.1 支持的设备概述](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN38)
+- [3 支持的设备](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN92)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#ETHERNET)
+  - [3.3 FDDI 接口](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN1658)
+  - [3.4 ATM 接口](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN1668)
+  - [3.5 无线网络接口](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN1712)
+  - [3.6 其他网络](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN1840)
+  - [3.7 ISDN 接口](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN1871)
+  - [3.8 串行接口](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN1935)
+  - [3.9 音频设备](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN2130)
+  - [3.10 摄像和视频采集设备](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN2253)
+  - [3.11 USB 设备](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#USB)
+  - [3.12 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#FIREWIRE)
+  - [3.13 蓝牙设备](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#BLUETOOTH)
+  - [3.14 加密加速器](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN2633)
+  - [3.15 杂项](https://www.freebsd.org/releases/5.1R/hardware-ia64.html#AEN2658)
+
 本文档为初步文档。它并不完整，仍需补充内容。请将有关 IA-64 处理器、主板以及在 FreeBSD 上工作的各种设备的更多信息发送至 [FreeBSD IA64 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-ia64)。
 
 ## 1 引言
@@ -20,25 +42,25 @@
 
 支持的芯片组包括：
 
-- HP zx1 (only on development branch, see the [Perforce repository](http://perforce.FreeBSD.org/))
+- HP zx1（仅开发分支，参见 [Perforce 仓库](http://perforce.FreeBSD.org/)）
 - HP i2000
 - Intel 460GX
 - Intel E8870
 
-单处理器（UP）和对称多处理器（SMP）配置都在积极开发中。目前，启用 SMP 的系统被认为较不稳定。当前优先事项是修复 UP 以提高稳定性。
+单处理器（UP）和对称多处理器（SMP）配置都在积极开发中。目前，启用 SMP 的系统被认为较不稳定。当前的首要任务是修复 UP 相关问题，以提高稳定性。
 
 ### 2.1 支持的设备概述
 
 本节包含有关 FreeBSD/ia64 可能支持或不支持哪些设备的附加信息。
 
-除 PC 芯片组内嵌的 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 控制器外，大多数应该开箱即用。最终，所有 ia64 兼容的 ATA 控制器预计都会得到完全支持。有关各种磁盘控制器及其当前状态，请参阅以下各节。
+除 PC 芯片组内嵌的 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 控制器外，大多数设备应该开箱即用。最终，所有 ia64 兼容的 ATA 控制器预计都会得到完全支持。有关各种磁盘控制器及其当前状态，请参阅以下各节。
 
-一般来说，[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动支持的“PC 标准”串口预计可在 Intel legacy 机器上工作，但不能在 PA legacy 机器上工作。原因是 HP 机器上的所有设备都是内存映射的，并且除 PCI 规定的 VGA legacy 外*没有* ISA 设备支持。
+一般来说，[sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 驱动支持的“PC 标准”串口预计可在 Intel legacy 机器上工作，但不能在 PA legacy 机器上工作。原因在于 HP 机器上的所有设备都是内存映射的，并且除 PCI 规定的 VGA legacy 外*没有* ISA 设备支持。
 
-除 [sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 设备外，以下设备在非 Intel legacy 机器上会失败（但在具有 Intel legacy 的机器上应该可以工作），因为它们的驱动做出了不成立的 ISA 特定假设：
+除 [sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 设备外，以下设备在非 Intel legacy 机器上会失败（但在具有 Intel legacy 的机器上应该可以工作），因为这些设备的驱动做出了不成立的 ISA 特定假设：
 
 | 驱动 | 说明 |
-| :--- | :--- |
+| :--: | :--: |
 | [sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) | 不支持内存映射 I/O |
 | [syscons(4)](https://man.freebsd.org/cgi/man.cgi?query=syscons&sektion=4&format=html) | 预期会有 BIOS、VGA 探测等 |
 | [pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&sektion=4&format=html) | 无休止地探测 MSS ISA 端口 |
@@ -46,10 +68,11 @@
 
 ## 3 支持的设备
 
-$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.157 2003/05/30 11:24:00 nyan Exp $
+`$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.157 2003/05/30 11:24:00 nyan Exp $`
+
 本节描述当前已知 FreeBSD 在 IA-64 平台上支持的设备。其他配置也可能工作，但尚未经过测试。欢迎提供对此列表的反馈、更新和更正。
 
-在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。
+在可能的情况下，列出了适用于每个设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。
 
 ### 3.1 磁盘控制器
 
@@ -96,16 +119,16 @@ LSI Logic Fusion/MP 架构光纤通道控制器（mpt 驱动）
 
 - LSI 53c1020, 53c1030
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Ports 的一部分。
+对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
-- SCSI interface (also includes ProAudio Spectrum and SoundBlaster SCSI) ([cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html))
-- ATAPI IDE interface ([acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html))
+- SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
+- ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
 
 ### 3.2 以太网接口
 
-Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) driver)
+基于 Intel 82557、82258、82559、82550 或 82562 的快速以太网网卡（[fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动）
 
 - Intel EtherExpress Pro/100B PCI Fast Ethernet
 - Intel InBusiness 10/100 PCI Network Adapter
@@ -113,15 +136,15 @@ Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)]
 - Intel Pro/100 VE Desktop Adapter
 - Intel Pro/100 M Desktop Adapter
 - Intel Pro/100 S Desktop, Server and Dual-Port Server Adapters
-- On-board Ethernet NICs on many Intel motherboards.
+- 许多 Intel 主板上的板载以太网网卡。
 
-Gigabit Ethernet NICs based on the Broadcom BCM570x ([bge(4)](https://man.freebsd.org/cgi/man.cgi?query=bge&sektion=4&format=html) driver)
+基于 Broadcom BCM570x 的千兆以太网网卡（[bge(4)](https://man.freebsd.org/cgi/man.cgi?query=bge&sektion=4&format=html) 驱动）
 
 - 3Com 3c996-SX, 3c996-T
 - Netgear GA302T
 - SysKonnect SK-9D21 and 9D41
 
-Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4)](https://man.freebsd.org/cgi/man.cgi?query=gx&sektion=4&format=html) and [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) drivers), plus NICs supported by the Intel 82540EM, 82544, 82545EM, and 82546EB controller chips ([em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) driver only)
+基于 Intel 82542 和 82543 控制芯片的千兆以太网网卡（[gx(4)](https://man.freebsd.org/cgi/man.cgi?query=gx&sektion=4&format=html) 和 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动），以及由 Intel 82540EM、82544、82545EM 和 82546EB 控制芯片支持的网卡（仅 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动）
 
 - Intel PRO/1000 Gigabit Ethernet
 
@@ -143,7 +166,7 @@ Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4
 
 基于 PCI 的多端口串行板（[puc(4)](https://man.freebsd.org/cgi/man.cgi?query=puc&sektion=4&format=html) 驱动）
 
-- Diva Serial (GSP) Multiport UART (development branch only)
+- Diva Serial (GSP) Multiport UART（仅开发分支）
 
 ### 3.9 音频设备
 
@@ -153,7 +176,7 @@ Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4
 
 主机控制器（[ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 和 [uhci(4)](https://man.freebsd.org/cgi/man.cgi?query=uhci&sektion=4&format=html) 驱动）
 
-- UHCI or OHCI compliant motherboard chipsets (no exceptions known)
+- 符合 UHCI 或 OHCI 的主板芯片组（未发现例外）
 
 使用 EHCI 接口的 USB 2.0 控制器（[ehci(4)](https://man.freebsd.org/cgi/man.cgi?query=ehci&sektion=4&format=html) 驱动）
 
@@ -171,19 +194,21 @@ Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4
 
 键盘包括：
 
-- PS/2 keyboards ([atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) driver)
+- PS/2 键盘（[atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html) 驱动）
 
 指针设备包括：
 
-- PS/2 mice and compatible devices, including many laptop pointing devices ([psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) driver)
-- Serial mice and compatible devices
+- PS/2 鼠标及兼容设备，包括许多笔记本电脑指针设备（[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) 驱动）
+- 串行鼠标及兼容设备
 
 > **注意：** [moused(8)](https://man.freebsd.org/cgi/man.cgi?query=moused&sektion=8&format=html) 提供了有关在 FreeBSD 中使用指针设备的更多信息。有关在 **XFree86** 中使用指针设备的信息，可在 [http://www.xfree86.org/](http://www.xfree86.org/) 找到。
 
-本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
+---
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-所有 FreeBSD 5-CURRENT 用户都应订阅 <[current@FreeBSD.org](mailto:current@FreeBSD.org)> 邮件列表。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+所有 FreeBSD 5-CURRENT 用户都应订阅 [current@FreeBSD.org](mailto:current@FreeBSD.org) 邮件列表。
+
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

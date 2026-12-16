@@ -4,9 +4,17 @@
 
 本文档简要介绍 FreeBSD 9.3-RELEASE。内容包括如何获取 FreeBSD、联系 FreeBSD 项目的各种途径，以及其他信息来源的指引。
 
+## 目录
+
+- [引言](#引言)
+- [获取 FreeBSD](#获取-freebsd)
+- [联系 FreeBSD 项目](#联系-freebsd-项目)
+- [延伸阅读](#延伸阅读)
+- [致谢](#致谢)
+
 ## 引言
 
-本发行版是 FreeBSD 9.3-RELEASE，即 9.3-STABLE 分支上的最新节点。
+本发行版是 FreeBSD 9.3-RELEASE，即 9.3-STABLE 分支上的最新版本。
 
 ## 关于 FreeBSD
 
@@ -14,7 +22,7 @@ FreeBSD 是基于 4.4 BSD Lite 的操作系统，运行于 AMD64 和 Intel EM64T
 
 本版本 FreeBSD 包含运行此类系统所需的全部内容，包括内核和基本系统中所有实用程序的完整源代码。安装源代码发行版后，可通过一条命令从零开始重新编译整个系统，非常适合学生、研究人员或希望了解系统运作原理的用户。
 
-FreeBSD 还提供大量第三方移植软件（“Ports 集合”），便于获取和安装各类经典 UNIX 实用程序。每个“Port”由一组脚本组成，通过一条命令即可获取、配置、编译并安装软件。超过 24,000 个 Port，涵盖编辑器、编程语言、图形应用等，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。多数 Port 还提供预编译的“软件包”，可从安装程序快速安装。
+FreeBSD 还提供大量第三方移植软件（“Ports Collection”），便于获取和安装各类经典 UNIX 实用程序。每个 Port 由一组脚本组成，通过一条命令即可获取、配置、编译并安装软件。超过 24,000 个 Port，涵盖编辑器、编程语言、图形应用等，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。多数 Port 还提供预编译的“软件包”，可从安装程序快速安装。
 
 ## 目标受众
 
@@ -26,15 +34,15 @@ FreeBSD 还提供大量第三方移植软件（“Ports 集合”），便于获
 
 ## CDROM 和 DVD
 
-FreeBSD 发行版可从多家发行商订购 CDROM 或 DVD。对于全新安装，这通常是最便捷的获取方式，因为必要时可方便地快速重装系统。部分发行版还包含 FreeBSD Ports 集合中的一些可选预编译“软件包”或其他额外材料。
+FreeBSD 发行版可从多家发行商订购 CDROM 或 DVD。对于全新安装，这通常是最便捷的获取方式，因为必要时可方便地快速重装系统。部分发行版还包含 FreeBSD Ports Collection 中的一些可选预编译“软件包”或其他额外材料。
 
-项目已知的 CDROM 和 DVD 发行商列表见手册的 [“获取 FreeBSD”](https://docs.freebsd.org/en/books/handbook/#mirrors) 附录。
+项目已知的 CDROM 和 DVD 发行商列表见 FreeBSD 手册的 [“获取 FreeBSD”](https://docs.freebsd.org/en/books/handbook/#mirrors) 附录。
 
 ## FTP
 
 你可以使用 FTP 从 `ftp://ftp.FreeBSD.org/`（FreeBSD 官方发行站点）或其任一“镜像站点”获取 FreeBSD 及其全部或部分可选软件包。
 
-镜像 FreeBSD 的站点列表见手册的 [FTP 站点](https://docs.freebsd.org/en/books/handbook/#mirrors-ftp) 一节。强烈建议选择一个（网络意义上）较近的镜像站点下载发行版。
+镜像 FreeBSD 的站点列表见 FreeBSD 手册的 [FTP 站点](https://docs.freebsd.org/en/books/handbook/#mirrors-ftp) 一节。强烈建议选择一个（网络意义上）较近的镜像站点下载发行版。
 
 始终欢迎新增镜像站点。如需了解成为官方镜像站点的详细信息，请联系 <freebsd-admin@FreeBSD.org>。你也可在 [镜像 FreeBSD](https://docs.freebsd.org/en/articles/hubs/) 一文中找到对镜像站点有用的信息。
 
@@ -64,7 +72,7 @@ FreeBSD 项目主要由志愿者推动，始终欢迎有意协助的人士加入
 
 在有互联网邮件连接的机器上，提交缺陷报告的方式是使用 [Bugzilla 网页界面](https://bugs.freebsd.org/submit/)。“问题报告”（PR）以此方式提交后将被归档并跟踪其进展；FreeBSD 开发者会尽快响应所有报告的缺陷。还提供 [所有活跃 PR 的搜索界面](https://bugs.freebsd.org/search/)；该列表有助于了解其他用户遇到的潜在问题。
 
-注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 是一个存根 shell 脚本，会提示使用 Bugzilla 界面。
+注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 是一个占位 shell 脚本，会提示使用 Bugzilla 界面。
 
 更多信息请参阅 FreeBSD 网站上的 [《编写 FreeBSD 问题报告》](https://docs.freebsd.org/en/articles/problem-reports/)，其中包含编写和提交有效问题报告的诸多实用建议。
 
@@ -87,7 +95,7 @@ FreeBSD 项目主要由志愿者推动，始终欢迎有意协助的人士加入
 
 ## 手册页
 
-与几乎所有 UNIX 类操作系统一样，FreeBSD 附带一组在线手册页，可通过 man 命令或 FreeBSD 网站上的 [超文本手册页网关](http://www.FreeBSD.org/cgi/man.cgi) 访问。一般而言，手册页提供 FreeBSD 用户可用的各类命令和 API 的信息。
+与几乎所有 UNIX 类操作系统一样，FreeBSD 附带一组在线手册页，可通过 **man(1)** 命令或 FreeBSD 网站上的 [超文本手册页网关](http://www.FreeBSD.org/cgi/man.cgi) 访问。一般而言，手册页提供 FreeBSD 用户可用的各类命令和 API 的信息。
 
 部分手册页专门介绍特定主题。典型示例包括 [tuning(7)](https://man.freebsd.org/cgi/man.cgi?query=tuning&sektion=7&format=html)（性能调优指南）、[security(7)](https://man.freebsd.org/cgi/man.cgi?query=security&sektion=7&format=html)（FreeBSD 安全简介）和 [style(9)](https://man.freebsd.org/cgi/man.cgi?query=style&sektion=9&format=html)（内核编码风格指南）。
 
@@ -97,7 +105,7 @@ FreeBSD 项目维护的两套极其实用的 FreeBSD 相关信息是 FreeBSD Han
 
 FreeBSD 项目还维护了许多涵盖更专业化 FreeBSD 主题的在线书籍和文章。这些材料涉及广泛主题，从邮件列表的有效使用，到 FreeBSD 与其他操作系统的双系统启动，再到新提交者的指南。与手册和 FAQ 一样，这些文档可从 FreeBSD 文档页面或 `doc` 发行集获取。
 
-关于 FreeBSD 的其他书籍和文档列表可在 FreeBSD 手册的 [参考文献](https://docs.freebsd.org/en/books/handbook/#bibliography) 中找到。由于 FreeBSD 深植于 UNIX 传统，许多为 UNIX 系统编写的其他文章和书籍同样适用，其中部分也列于参考文献中。
+关于 FreeBSD 的其他书籍和文档列表可在 FreeBSD 手册的 [参考书目](https://docs.freebsd.org/en/books/handbook/#bibliography) 中找到。由于 FreeBSD 深植于 UNIX 传统，许多为 UNIX 系统编写的其他文章和书籍同样适用，其中部分也列于参考书目中。
 
 ## 致谢
 

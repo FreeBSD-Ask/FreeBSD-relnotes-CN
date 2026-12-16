@@ -4,7 +4,7 @@
 
 这是 FreeBSD 7.4 的发布计划。关于发布工程流程的更多信息，请参阅网站的 [发布工程](https://www.freebsd.org/releng/) 部分。
 
-关于即将发布的版本和已知问题的一般讨论，请发送至公开的 [freebsd-stable](mailto:FreeBSD-stable@FreeBSD.org) 邮件列表。MFC 请求请发送至 [re@FreeBSD.org](mailto:re@FreeBSD.org)。
+关于即将发布的版本和已知问题的一般讨论，请发送至公开的 [freebsd-stable](mailto:FreeBSD-stable@FreeBSD.org) 邮件列表。[MFC](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/freebsd-glossary.html#mfc-glossary) 请求请发送至 [re@FreeBSD.org](mailto:re@FreeBSD.org)。
 
 ## 计划
 
@@ -24,9 +24,9 @@
 
 ## 状态 / 待办事项
 
-<https://wiki.freebsd.org/Releng/7.4TODO>
+<http://wiki.FreeBSD.org/Releng/7.4TODO>
 
 ## 补充信息
 
-- [FreeBSD 7.4 发布工程 wiki 页面](https://wiki.freebsd.org/Releng/7.4TODO/)，其中包含待办事项列表、计划信息、二进制兼容性信息等。
+- [FreeBSD 7.4 发布工程 wiki 页面](http://wiki.FreeBSD.org/Releng/7.4TODO/)，其中包含待办事项列表、计划信息、二进制兼容性信息等。
 - [FreeBSD 发布工程网站](https://www.freebsd.org/releng/)

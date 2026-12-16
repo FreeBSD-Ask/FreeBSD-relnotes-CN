@@ -1,8 +1,8 @@
 # FreeBSD 6.0-RELEASE 硬件兼容列表
 
-FreeBSD 的硬件说明针对不同平台进行了定制，因为许多设备仅在特定处理器或架构上受支持（或仅与特定处理器或架构相关）。
+FreeBSD 的硬件说明针对不同平台分别定制，因为许多设备仅在特定的处理器或架构上受支持（或仅与特定的处理器或架构相关）。
 
-FreeBSD 6.0-RELEASE 的硬件说明可在以下平台获取：
+FreeBSD 6.0-RELEASE 的硬件说明适用于以下平台：
 
 - [alpha](hardware-alpha.md)
 - [amd64](hardware-amd64.md)

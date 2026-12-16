@@ -259,7 +259,7 @@ FTP 安装可以从任何包含相当新版本 FreeBSD 的镜像站点进行。�
 
 **1.6.4.** 我能在 FreeBSD 下运行 DOS 二进制程序吗？
 
-在多数情况下，持续开发中的 BSDI [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具已经够用，尽管它仍有一些粗糙之处。如果你有兴趣参与这项工作，请给 FreeBSD 仿真邮件列表 <[freebsd-emulation@FreeBSD.org](mailto:freebsd-emulation@FreeBSD.org)> 发邮件，并说明你愿意加入这项持续进行的工作！
+在多数情况下，持续开发中的 BSDI [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具已经够用，尽管它仍有一些粗糙之处。如果你有兴趣参与这项工作，请给 FreeBSD 仿真邮件列表 [freebsd-emulation@FreeBSD.org](mailto:freebsd-emulation@FreeBSD.org) 发邮件，并说明你愿意加入这项持续进行的工作！
 
 FreeBSD Ports 集合中的 [emulators/pcemu](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可以仿真 8088 以及足以运行 DOS 文本模式应用程序的 BIOS 服务。它需要 X Window 系统（XFree86）才能运行。
 
@@ -433,7 +433,7 @@ FreeBSD 位于 BIOS 磁盘 1 上，类型为 `wd`，FreeBSD 磁盘号为 2，因
 
 ## 4.3 已知硬件问题问答
 
-> **注意：** 请将本节的硬件提示发送给 Jordan K. Hubbard `<[jkh@FreeBSD.org](mailto:jkh@FreeBSD.org)>`。
+> **注意：** 请将本节的硬件提示发送给 Jordan K. Hubbard [jkh@FreeBSD.org](mailto:jkh@FreeBSD.org)。
 
 - [4.3.1. mcd(4) 驱动一直认为它找到了设备，导致我的 Intel EtherExpress 卡无法工作。](https://www.freebsd.org/releases/4.7R/installation-i386.html#Q4.3.1.)
 - [4.3.2. FreeBSD 声称支持 3Com PCMCIA 卡，但我的卡插到笔记本电脑上时却不被识别。](https://www.freebsd.org/releases/4.7R/installation-i386.html#Q4.3.2.)
@@ -592,6 +592,6 @@ Mylex 驱动中存在错误，导致它忽略 BIOS 中的“8GB”几何参数�
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

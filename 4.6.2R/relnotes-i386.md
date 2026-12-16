@@ -89,7 +89,7 @@ options HZ=1000 # 非必需，但强烈建议
 
 新增了 [ng_etf(4)](http://www.freebsd.org/cgi/man.cgi?query=ng_etf&sektion=4&manpath=FreeBSD+4.6-RELEASE) netgraph 节点，该节点允许根据以太网类型过滤数据包到不同的挂钩。
 
-修复了 [tcp(4)](http://www.freebsd.org/cgi/man.cgi?query=tcp&sektion=4&manpath=FreeBSD+4.6-RELEASE) SYN 缓存实现中的一个错误，该错误可能导致内核崩溃。
+修复了 [tcp(4)](http://www.freebsd.org/cgi/man.cgi?query=tcp&sektion=4&manpath=FreeBSD+4.6-RELEASE) SYN 缓存实现中的一个错误，该错误可能导致内核 panic。
 
 TCP 实现现在可正确忽略发送到 IP 层广播地址的数据包。
 
@@ -270,7 +270,7 @@ TCP 实现现在可正确忽略发送到 IP 层广播地址的数据包。
 - 引入了“特权分离”功能，使用非特权进程来限制和约束未来的安全入侵或编程错误的影响。
 - 修复了几个 bug，包括修复了一个可能导致整数溢出和非预期的特权提升的安全漏洞。
 
->**注意**
+> **注意**
 >
 >与 FreeBSD 4.6-RELEASE 一样，`Protocol 1,2` 仍然是 **/etc/ssh/ssh_config** 中的默认协议设置。在 FreeBSD -CURRENT（以及写作时的 FreeBSD 4-STABLE）中，默认设置为 `Protocol 2,1`。
 
@@ -292,7 +292,7 @@ TCP 实现现在可正确忽略发送到 IP 层广播地址的数据包。
 
 [4.6.2] 已修复一个潜在的 DNS 映射缓冲区溢出漏洞（此漏洞所在代码在默认配置中未使用）。
 
->**注意**
+> **注意**
 >
 > 该 bug 已通过导入新版 **sendmail** 在 FreeBSD 4.6-STABLE 中修复。
 
@@ -322,7 +322,7 @@ Ports 基础设施现在使用 **XFree86** 4.2.0 作为默认版本的 X Window 
 
 最后，如果你希望使用各种方式跟踪 FreeBSD 的 -STABLE 或 -CURRENT 分支，请务必查阅 [“-CURRENT 与 -STABLE”](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/current-stable.html) 部分的 [FreeBSD 手册](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/)。
 
->**重要**
+> **重要**
 >
 > 升级 FreeBSD 之前，务必先备份 **所有** 数据和配置文件。
 

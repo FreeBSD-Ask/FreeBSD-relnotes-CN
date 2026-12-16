@@ -68,9 +68,9 @@ Adaptec SCSI 控制器
 - NEC PC-9801-100 and Adaptec AHA-1030P, 1030B([aic(4)](https://man.freebsd.org/cgi/man.cgi?query=aic&sektion=4&format=html) driver)
 - NEC PC-9821Xt13 and RvII26 internal, NEC PC-9821X-B02L/B09, NEC SV-98/2-B03, Adaptec AHA-2940J, AHA-2940AU and AHA-2940N ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
 
-NEC PC-9801-55, 92 and their compatible C-Bus SCSI interfaces (ct driver)
+NEC PC-9801-55、92 及其兼容 C-Bus SCSI 接口（ct 驱动）
 
-- NEC PC-9801-55, 92 and their compatibles
+- NEC PC-9801-55、92 及其兼容产品
 ICM IF-2660
 Midori-Denshi MDC-554NA
 Logitec LHA-N151
@@ -99,9 +99,9 @@ ICM IF-2766, IF-2766ET, IF-2767 and IF-2769
 
 > **注意：** 在内核配置中，Bus-master 传输模式需要使用 `flags 0x50000`。
 
-NEC PC-9801-55, 92 and their compatible C-Bus SCSI interfaces (bs driver)
+NEC PC-9801-55、92 及其兼容 C-Bus SCSI 接口（bs 驱动）
 
-- NEC PC-9801-55, 92 and their compatibles
+- NEC PC-9801-55、92 及其兼容产品
 ICM IF-2660
 Midori-Denshi MDC-554NA
 Logitec LHA-N151
@@ -139,7 +139,7 @@ LSI/SymBios (formerly NCR) 53C810, 53C810a, 53C815, 53C825, 53C825a, 53C860, 53C
 - I-O DATA SC-98/PCI and SC-PCI ([ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) driver)
 - I-O DATA SC-UPCI and Logitec LHA-521UA ([sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) driver)
 
-NCR 53C500 based PC-Card SCSI host adapters (ncv driver)
+基于 NCR 53C500 的 PC 卡 SCSI 主机适配器（ncv 驱动）
 
 - IO DATA PCSC-DV
 - KME KXLC002 (TAXAN ICD-400PN, etc.), KXLC004
@@ -150,7 +150,7 @@ NCR 53C500 based PC-Card SCSI host adapters (ncv driver)
 - Qlogic Fast SCSI
 - RATOC REX-9530, REX-5572 (as SCSI only)
 
-TMC 18C30, 18C50 based ISA/PC-Card SCSI host adapters (stg driver)
+基于 TMC 18C30、18C50 的 ISA/PC 卡 SCSI 主机适配器（stg 驱动）
 
 - Future Domain SCSI2GO
 - IBM SCSI PCMCIA Card
@@ -166,7 +166,7 @@ Tekram DC390 and DC390T controllers, maybe other cards based on the AMD 53c974 a
 
 - MELCO IFC-DP
 
-Workbit Ninja SCSI-3 based PC-Card SCSI host adapters (nsp driver)
+基于 Workbit Ninja SCSI-3 的 PC 卡 SCSI 主机适配器（nsp 驱动）
 
 - Alpha-Data AD-PCS201
 - IO DATA CBSC16
@@ -282,9 +282,9 @@ NE2000 compatible PC-Card (PCMCIA) Ethernet and FastEthernet cards ([ed(4)](http
 - Elecom Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A), MACNICA Ethernet ME1 for JEIDA
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
-- Linksys EC2T/PCMPC100/PCM100, PCMLM56, EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - MELCO LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
 - NDC Ethernet Instant-Link
 - National Semiconductor InfoMover NE4100
@@ -493,7 +493,7 @@ Intel 82557-, 82258-, 82559-, 82550- or 82562-based Fast Ethernet NICs ([fxp(4)]
 - 3C590 Etherlink III (PCI)
 - 3C595 Fast Etherlink III (PCI)
 
-National Semiconductor DP8393X (SONIC) Ethernet cards (snc driver)
+National Semiconductor DP8393X（SONIC）以太网卡（snc 驱动）
 
 - NEC PC-9801-83, -84, -103, and -104
 - NEC PC-9801N-25 and -J02R
@@ -526,8 +526,8 @@ Gigabit Ethernet NICs based on the Intel 82542 and 82543 controller chips ([gx(4
 
 Myson Ethernet NICs (my driver)
 
-- Myson MTD80X Based Fast Ethernet Card
-- Myson MTD89X Based Gigabit Ethernet Card
+- 基于 Myson MTD80X 的快速以太网卡
+- 基于 Myson MTD89X 的千兆以太网卡
 
 ### 3.3 FDDI 接口
 
@@ -609,8 +609,8 @@ Lucent Technologies WaveLAN/IEEE 802.11 PCMCIA and ISA standard speed (2Mbps) an
 
 Aironet 802.11 wireless adapters ([an(4)](https://man.freebsd.org/cgi/man.cgi?query=an&sektion=4&format=html) driver)
 
-- Aironet 4500/4800 series (PCMCIA, PCI, and ISA adapters are all supported)
-- Cisco Systems Aironet 340 and 350 series (PCMCIA, PCI, Mini-PCI, and ISA adapters are all supported)
+- Aironet 4500/4800 系列（PCMCIA、PCI 和 ISA 适配器均受支持）
+- Cisco Systems Aironet 340 与 350 系列（PCMCIA、PCI、Mini-PCI 和 ISA 适配器均受支持）
 - Xircom Wireless Ethernet adapter (rebadged Aironet)
 
 Raytheon Raylink 2.4GHz wireless adapters ([ray(4)](https://man.freebsd.org/cgi/man.cgi?query=ray&sektion=4&format=html) driver)
@@ -671,7 +671,7 @@ Hayes ESP98 ([sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&fo
 
 ### 3.9 音频设备
 
-NEC PC-9801-73, 86 and compatibles (nss driver)
+NEC PC-9801-73、86 及其兼容产品（nss 驱动）
 
 - NEC A-MATE internal sound
 - Q-Vision WaveStar, WaveMaster
@@ -682,9 +682,9 @@ Creative Technologies SoundBlaster(98) ([sb(4)](https://man.freebsd.org/cgi/man.
 
 I-O DATA CD-BOX ([sb(4)](https://man.freebsd.org/cgi/man.cgi?query=sb&sektion=4&format=html) driver)
 
-Software PCM using beep (pca driver)
+使用 beep 的软件 PCM（pca 驱动）
 
-MPU-401 and compatible interfaces (mpu driver)
+MPU-401 及兼容接口（mpu 驱动）
 
 - Q-Vision WaveStar
 
@@ -693,7 +693,7 @@ MPU-401 and compatible interfaces (mpu driver)
 Brooktree Bt848/849/878/879-based frame grabbers ([bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) driver)
 
 - AverMedia cards
-- Hauppauge Wincast TV and WinTV boards (PCI)
+- Hauppauge Wincast TV 与 WinTV 卡（PCI）
 - Intel Smart Video Recorder III
 - Miro PC TV
 - STB TV PCI
@@ -770,7 +770,7 @@ USB 主机控制器（PCI）
 
 串行设备
 
-- Belkin F5U103 and F5U120 (ubsa driver)
+- Belkin F5U103 和 F5U120（ubsa 驱动）
 - e-Tek Labs Kwik232 (ubsa driver)
 - GoHubs GoCOM232 (ubsa driver)
 - HP USB-Serial adapter ([uftdi(4)](https://man.freebsd.org/cgi/man.cgi?query=uftdi&sektion=4&format=html) driver)
@@ -898,12 +898,12 @@ PHS Data Communication Card/PCCARD
 - Panasonic KX-PH405
 - SII MC-P200
 
-Power Management Controller of NEC PC-98 Note (pmc driver)
+NEC PC-98 Note 的电源管理控制器（pmc 驱动）
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 5-CURRENT 用户都应订阅 <[current@FreeBSD.org](mailto:current@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 5-CURRENT 用户都应订阅 [current@FreeBSD.org](mailto:current@FreeBSD.org) 邮件列表。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

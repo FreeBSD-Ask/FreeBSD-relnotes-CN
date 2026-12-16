@@ -1,6 +1,6 @@
 # FreeBSD 9.1-RELEASE 详细发行说明（2012 年 12 月 30 日）
 
-- 原文链接：[FreeBSD 9.1-RELEASE Release Notes](https://www.freebsd.org/releases/9.1R/relnotes-detailed/)
+原文链接：[FreeBSD 9.1-RELEASE Release Notes](https://www.freebsd.org/releases/9.1R/relnotes-detailed/)
 
 FreeBSD 9.1-RELEASE 的发行说明概述了 9.1-STABLE 开发线上对 FreeBSD 基本系统所做的更改。本文档列出上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户态的重要更改。文中还给出了一些关于升级的简要说明。
 
@@ -480,4 +480,4 @@ GNU [gperf(1)](https://man.freebsd.org/cgi/man.cgi?query=gperf&sektion=1&format=
 
 ### 用户可见的不兼容性
 
-FreeBSD 9.0 及更高版本在系统配置上有若干不兼容之处，你在升级系统之前可能想先了解。*在提交问题报告和/或在 FreeBSD 邮件列表上提问之前，请仔细阅读本节以及 [9.0-RELEASE 发行说明中的升级部分](http://www.freebsd.org/releases/9.0R/relnotes-detailed/#UPGRADE)。*
+FreeBSD 9.0 及更高版本在系统配置上有若干不兼容之处，你在升级系统之前可能想先了解。*在提交问题报告和/或在 FreeBSD 邮件列表上提问之前，请仔细阅读本节以及 [9.0-RELEASE 发行说明中的升级部分](http://www.freebsd.org/releases/9.0R/relnotes-detailed.html#UPGRADE)。*

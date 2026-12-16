@@ -19,7 +19,7 @@ FreeBSD 发行工程团队很高兴地宣布 FreeBSD 7.1-RELEASE 现已可用。
 
 关于 FreeBSD 发行工程活动的更多信息，请参阅：
 
-- <http://www.FreeBSD.org/releng/>
+<http://www.FreeBSD.org/releng/>
 
 ## 可用性
 
@@ -51,7 +51,7 @@ FreeBSD 7.1-RELEASE 也可以从多家供应商购买 CD-ROM 或 DVD。其中一
 
 7.1-RELEASE ISO 可通过 BitTorrent 下载。下载镜像的 torrent 文件集合位于：
 
-- <http://torrents.freebsd.org:8080/>
+<http://torrents.freebsd.org:8080/>
 
 ## FTP
 
@@ -79,17 +79,17 @@ FreeBSD 7.1-RELEASE 也可以从多家供应商购买 CD-ROM 或 DVD。其中一
 
 但在尝试这些站点之前，请先访问以下地址查看你所在地区的镜像：
 
-- `ftp://ftp.<yourdomain>.FreeBSD.org/pub/FreeBSD`
+`ftp://ftp.<yourdomain>.FreeBSD.org/pub/FreeBSD`
 
 任何额外的镜像站点将标记为 **ftp2**、**ftp3** 等。
 
 关于 FreeBSD 镜像站点的更多信息，请参阅：
 
-- <http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html>
+<http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html>
 
 关于安装 FreeBSD 的说明，请参阅 FreeBSD 手册第 2 章。它为新用户提供完整的安装指南，可在以下网址在线获取：
 
-- <http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/install.html>
+<http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/install.html>
 
 ## 更新现有系统
 
@@ -139,13 +139,13 @@ FreeBSD 7.1-RELEASE 也可以从多家供应商购买 CD-ROM 或 DVD。其中一
 
 更多信息请参阅：
 
-- <http://www.daemonology.net/blog/2007-11-11-freebsd-major-version-upgrade.html>
+<http://www.daemonology.net/blog/2007-11-11-freebsd-major-version-upgrade.html>
 
 ## 支持
 
 FreeBSD 安全团队目前计划支持 FreeBSD 7.1 至 2011 年 1 月 31 日。关于安全团队及其对各种 FreeBSD 分支支持的更多信息，请参阅：
 
-- <http://www.freebsd.org/security/>
+<http://www.freebsd.org/security/>
 
 ## 致谢
 

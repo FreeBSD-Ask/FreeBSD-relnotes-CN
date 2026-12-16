@@ -36,7 +36,7 @@ FreeBSD 5-STABLE 的源代码和二进制快照也包含本文档的最新副本
 
 | 公告 | 日期 | 主题 |
 | :--- | :--- | :--- |
-| [06:07.pf](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:07.pf.asc) | 2006 年 1 月 25 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中 IP 分片处理导致恐慌 |
+| [06:07.pf](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:07.pf.asc) | 2006 年 1 月 25 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中 IP 分片处理导致panic |
 | [06:03.cpio](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:03.cpio.asc) | 2006 年 1 月 11 日 | [cpio(1)](https://man.freebsd.org/cgi/man.cgi?query=cpio&sektion=1&format=html) 中的多个漏洞 |
 | [06:02.eex](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:02.ee.asc) | 2006 年 1 月 11 日 | [ee(1)](https://man.freebsd.org/cgi/man.cgi?query=ee&sektion=1&format=html) 临时文件权限提升 |
 | [06:01.texindex](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-06:01.texindex.asc) | 2006 年 1 月 11 日 | Texindex 临时文件权限提升 |
@@ -111,14 +111,14 @@ FreeBSD 5-STABLE 的源代码和二进制快照也包含本文档的最新副本
   device          uart
   ```
 
-  这将为任何图形控制台硬件提供有限的间接支持，但性能较差，且 VTY 切换和 X Window System 都无法使用。请注意，**ofw_console(4)** 并非真正的 MPSAFE，因此在某些情况下可能导致恐慌。
+  这将为任何图形控制台硬件提供有限的间接支持，但性能较差，且 VTY 切换和 X Window System 都无法使用。请注意，**ofw_console(4)** 并非真正的 MPSAFE，因此在某些情况下可能导致panic。
 
 有关如何重新编译内核或更新到 FreeBSD 6.0 的更多细节，请分别参见 FreeBSD 手册中的 [配置 FreeBSD 内核](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/kernelconfig.html) 和 [The Cutting Edge](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/cutting-edge.html) 章节。
 
 本文件及其他与发行相关的文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 
-有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 5-STABLE 用户都应订阅 <[stable@FreeBSD.org](mailto:stable@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 5-STABLE 用户都应订阅 [stable@FreeBSD.org](mailto:stable@FreeBSD.org) 邮件列表。
 
-有关本文档的问题，请发送邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

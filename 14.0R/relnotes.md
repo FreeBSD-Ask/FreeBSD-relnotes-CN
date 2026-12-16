@@ -337,7 +337,7 @@ FreeBSD 现在重新启动更快。添加了 sysctl `kern.reboot_wait_time` 以�
 
 在使用默认的 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台时，默认情况下不再启用可听的响铃。可以使用以下命令启用它：`sysctl kern.vt.enable_bell=1` 和 `kbdcontrol -b normal`。[225639e7db68](https://cgit.freebsd.org/src/commit/?id=225639e7db68)
 
-在 DPAA2（第二代数据路径加速架构，出现在一些 NXP SoC 中的硬件级网络架构）中有所改进。它运行由 NXP 提供的固件，该固件提供 DPAA2 对象作为抽象层，并提供 `dpni` 网络接口。DPAA2 通道之间的分离已经显著改进，以隔离对 DMA 资源和清理操作的访问，并在网络负载较重（1 Gbit/s 链接）时避免内核崩溃。其他改进包括 FDT / ACPI MDIO 支持，通过 DPAA2 进行网络启动以及单独的命令门户（DPMCP）支持。
+在 DPAA2（第二代数据路径加速架构，出现在一些 NXP SoC 中的硬件级网络架构）中有所改进。它运行由 NXP 提供的固件，该固件提供 DPAA2 对象作为抽象层，并提供 `dpni` 网络接口。DPAA2 通道之间的分离已经显著改进，以隔离对 DMA 资源和清理操作的访问，并在网络负载较重（1 Gbit/s 链接）时避免内核 panic。其他改进包括 FDT / ACPI MDIO 支持，通过 DPAA2 进行网络启动以及单独的命令门户（DPMCP）支持。
 
 已添加对 Arm Corelink DMC-620 内存控制器和 CMN-600 一致性网格网络控制器的支持，已添加到 [hwpmc(4)](https://man.freebsd.org/cgi/man.cgi?query=hwpmc&sektion=4&format=html) 和 `libpmc`。请参阅 [pmc.dmc-620(3)](https://man.freebsd.org/cgi/man.cgi?query=pmc.dmc-620&sektion=3&format=html) 和 [pmc.cmn-600(3)](https://man.freebsd.org/cgi/man.cgi?query=pmc.cmn-600&sektion=3&format=html)。[1459a22787ea](https://cgit.freebsd.org/src/commit/?id=1459a22787ea) [59191f3573f6](https://cgit.freebsd.org/src/commit/?id=59191f3573f6)（由 ARM 赞助）（由 Ampere Computing 赞助）
 

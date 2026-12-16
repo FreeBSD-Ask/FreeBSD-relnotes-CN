@@ -54,7 +54,7 @@ FreeBSD RELEASE 发行版可从多家出版商处订购 CDROM 或 DVD。对于�
 
 如果你在跟踪 12-STABLE 的开发工作，必须加入 [freebsd-current 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-current)，以便及时了解可能影响系统使用和维护方式的最新开发动态与变更。
 
-FreeBSD 项目主要由志愿者推动，始终欢迎愿意提供帮助的人手——期望实现的增强功能远多于实现它们所需的时间。如需就技术问题联系开发者或表示愿意提供帮助，请发送邮件至 [freebsd-hackers 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-hackers)。
+FreeBSD 项目主要由志愿者推动，始终欢迎愿意提供帮助的人手——人们期望的增强功能，早已远多于实现它们所需的时间。如需就技术问题联系开发者或表示愿意提供帮助，请发送邮件至 [freebsd-hackers 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-hackers)。
 
 请注意，这些邮件列表的流量可能很大。如果你的邮件访问速度较慢或费用较高，或只关注 FreeBSD 的重大事件，订阅 [freebsd-announce 邮件列表](https://lists.freebsd.org/mailman/listinfo/freebsd-announce)可能更合适。
 
@@ -72,7 +72,7 @@ FreeBSD 项目主要由志愿者推动，始终欢迎愿意提供帮助的人手
 
 请注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 已弃用。
 
-更多信息请参阅 FreeBSD 网站上的[《编写 FreeBSD 问题报告》](https://docs.freebsd.org/en/articles/problem-reports/)，其中包含许多关于编写和提交有效问题报告的实用提示。
+更多信息请参阅 FreeBSD 网站上的[“编写 FreeBSD 问题报告”](https://docs.freebsd.org/en/articles/problem-reports/)，其中包含许多关于编写和提交有效问题报告的实用提示。
 
 ## 延伸阅读
 

@@ -68,13 +68,13 @@ FreeBSD 还可通过以下国家的匿名 FTP 镜像站点获取：阿根廷、�
 
 | 姓名 | 职责 |
 | :--- | :--- |
-| Bruce Mah <[bmah@FreeBSD.org](mailto:bmah@FreeBSD.org)> | 发布工程，文档 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发布工程，安全 |
-| John Baldwin <[jhb@FreeBSD.org](mailto:jhb@FreeBSD.org)> | 发布工程，alpha 构建 |
-| Brian Somers <[brian@FreeBSD.org](mailto:brian@FreeBSD.org)> | 发布工程 |
-| Steve Price <[steve@FreeBSD.org](mailto:steve@FreeBSD.org)> | 软件包拆分 |
-| Will Andrews <[will@FreeBSD.org](mailto:will@FreeBSD.org)> | 软件包拆分 |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
+| Bruce Mah [bmah@FreeBSD.org](mailto:bmah@FreeBSD.org) | 发布工程，文档 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发布工程，安全 |
+| John Baldwin [jhb@FreeBSD.org](mailto:jhb@FreeBSD.org) | 发布工程，alpha 构建 |
+| Brian Somers [brian@FreeBSD.org](mailto:brian@FreeBSD.org) | 发布工程 |
+| Steve Price [steve@FreeBSD.org](mailto:steve@FreeBSD.org) | 软件包拆分 |
+| Will Andrews [will@FreeBSD.org](mailto:will@FreeBSD.org) | 软件包拆分 |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
 
 请与我一同感谢他们为制作此发行版所付出的辛勤努力。同时还要感谢 FreeBSD 提交者（<committers@FreeBSD.org>），没有他们就没有可发行的内容；以及全球数以千计的 FreeBSD 用户，他们贡献了 bug 修复、功能和建议。
 

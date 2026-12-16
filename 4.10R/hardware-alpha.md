@@ -22,7 +22,7 @@
 
 信息结构如下：
 
-- general hardware requirements to run FreeBSD on alpha;
+- 在 alpha 上运行 FreeBSD 的一般硬件要求；
 - 每个 FreeBSD 支持的系统/主板的系统专门信息；
 - 关于 FreeBSD 扩展板的信息，包括与通用支持硬件列表不同的地方。
 
@@ -74,7 +74,7 @@ Alpha 机器可以在图形控制台或串行控制台上运行 SRM。如有需�
 
 大多数基于 PCI 的 Alpha 可以使用普通的 PC 型 VGA 卡。SRM 足够聪明，能让它们工作。但这并不意味着市面上每一块 PCI VGA 卡都能在 Alpha 机器上使用。S3 Trio64、Mach64 和 Matrox Millennium 之类的卡一般可用。旧的基于 ET4000 的 ISA 卡在我这里也能用。不过购买前请先打听一下。
 
-大多数来自 PC 世界的 PCI 设备在基于 PCI 的 FreeBSD 机器上也能工作。请查看 `/sys/alpha/conf/GENERIC` 文件了解最新情况。如果你想使用带有 PCI 桥接芯片的 PCI 卡，请查看相应机型的讨论。某些情况下，PCI 卡未能正确处理 PCI 奇偶校验会引发问题，可能导致内核恐慌。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
+大多数来自 PC 世界的 PCI 设备在基于 PCI 的 FreeBSD 机器上也能工作。请查看 `/sys/alpha/conf/GENERIC` 文件了解最新情况。如果你想使用带有 PCI 桥接芯片的 PCI 卡，请查看相应机型的讨论。某些情况下，PCI 卡未能正确处理 PCI 奇偶校验会引发问题，可能导致内核panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -106,9 +106,9 @@ NoName 是基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板。NoNa
 
 特性：
 
-- 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz. 21068 CPUs are also possible, but are even slower.
+- 166 MHz 的 21066 Alpha CPU 或 233MHz 的 21066A CPU。也可以使用 21068 CPU，但速度更慢。
 - 板载 Bcache / L2 缓存：0、256k 或 1 Mbyte（使用 DIL 芯片）
-- PS/2 mouse & keyboard port OR 5pin DIN keyboard (2 mainboard models)
+- PS/2 鼠标和键盘端口，或 5 针 DIN 键盘（两种主板型号）
 - memory:
 
   - 总线宽度：64 位
@@ -117,7 +117,7 @@ NoName 是基于 21066 LCA（Low Cost Alpha）处理器的 baby-AT 主板。NoNa
   - 成对（2 条一组）安装
   - 4 个 SIMM 插槽
   - 使用 ECC
-- 512kB Flash ROM for the console code.
+- 512 KB 控制台代码用 Flash ROM。
 - 2 16550A serial ports
 - 1 parallel port
 - 软盘接口
@@ -179,7 +179,7 @@ Multia 是一种小型桌面机箱，算是一种个人工作站。它有相当�
 
 特性：
 
-- 21066 Alpha CPU at 166 MHz or 21066A CPU at 233MHz
+- 166 MHz 的 21066 Alpha CPU 或 233MHz 的 21066A CPU
 - 板载 Bcache / L2 缓存：类似 COAST 的 256 kByte 缓存模块；233MHz 型号有 512kByte 缓存；166MHz 型号焊有 256kB 缓存
 - PS/2 mouse & keyboard port
 - memory:
@@ -410,7 +410,7 @@ DEC3000/500 级由于内存设计出色，速度相当快（考虑到它们的�
 
 特性：
 
-- 21064 CPU (100 to 200 MHz) or 21064A CPU (225 to 275 MHz)
+- 21064 CPU（100 至 200 MHz）或 21064A CPU（225 至 275 MHz）
 - memory DEC3000/500 class:
 
   - 总线宽度：256 位，带 ECC
@@ -574,7 +574,7 @@ SRM 固件版本 5.8 或更高的 164LX 和 164SX 可以从 Adaptec 2940 系列�
 
 164SX 上最多可有 1 Gbyte RAM。据报道 4 条普通的 256MB PC133 ECC DIMM 可以正常工作。512MB DIMM 是否也能工作目前未知。
 
-164SX 有时不欢迎 PCI 桥接芯片，这种情况下会导致 SRM 错误和内核恐慌。这似乎取决于卡是否被 SRM 控制台识别并因而正确初始化。164SX 的板载 IDE 接口相当慢，用一块 Promise 卡可提升 3-4 倍速度。
+164SX 有时不欢迎 PCI 桥接芯片，这种情况下会导致 SRM 错误和内核panic。这似乎取决于卡是否被 SRM 控制台识别并因而正确初始化。164SX 的板载 IDE 接口相当慢，用一块 Promise 卡可提升 3-4 倍速度。
 
 PC164 上的 SRM 有时似乎会丢失其变量设置。“对于 PC164，目前的迷信说法是：为避免丢失设置，应先降级到 SRM 4.x，再升级到 5.x。”观察到的一个示例错误是：
 
@@ -617,7 +617,7 @@ Digital AlphaStation 200 和 400 系列系统是早期低端基于 PCI 的工作
 
 特性：
 
-- 21064 or 21064A CPU at speeds of 166 up to 333 MHz
+- 166 至 333 MHz 的 21064 或 21064A CPU
 - DECchip 21071-AA 核心逻辑芯片组
 - Bcache / L2 缓存：512 Kbytes（200 和 400 系列）或 2048KBytes（250 系列）
 - memory:
@@ -637,7 +637,7 @@ Digital AlphaStation 200 和 400 系列系统是早期低端基于 PCI 的工作
 - 嵌入式基于 21040 的以太网（200 和 250 系列）
 - 嵌入式 Symbios 53c810 快速 SCSI-2 芯片
 - Intel 82378IB（“Saturn”）PCI-ISA 桥接芯片
-- graphics is embedded TGA or PCI VGA (model dependent)
+- 图形为嵌入式 TGA 或 PCI VGA（取决于型号）
 - 16 位声音（200 和 250 系列）
 
 这些系统使用奇偶校验内存 SIMM，但不需要 36 位宽的 SIMM。33 位宽的 SIMM 就足够，36 位 SIMM 也可以。EDO 或 32 位 SIMM 无法工作。支持 4、8、16、32 和 64 Mbyte 的 SIMM。
@@ -675,7 +675,7 @@ AS500 和 600 是高端基于 EV5/PCI 的工作站。在此期间，基于 EV6 �
 
 特性：
 
-- 21164 EV5 CPU at 266, 300, 333, 366, 400, 433, 466, or 500 MHz (AS500) or at 266, 300 or 333 MHz (AS600)
+- 266、300、333、366、400、433、466 或 500 MHz（AS500）的 21164 EV5 CPU，或 266、300 或 333 MHz（AS600）的 21164 EV5 CPU
 - 21171（Alcor）或 21172（Alcor2）核心逻辑芯片组
 - Cache:
 
@@ -775,7 +775,7 @@ AlphaServer 800 的迷你塔式机箱小得多，没有 StorageWorks SCSI 热插
 
 特性：
 
-- 21064 EV4[5] CPU at 200, 233 or 266 MHz 21164 EV5[6] CPU at 300, 333 or 400 MHz (or 500 MHz for AS800 only)
+- 200、233 或 266 MHz 的 21064 EV4[5] CPU，或 300、333 或 400 MHz（仅 AS800 另有 500 MHz）的 21164 EV5[6] CPU
 - memory:
 
   - 总线宽度：128 位，带 ECC
@@ -830,7 +830,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 
 - 21264 EV6 CPU at 466 MHz
 - L2 / Bcache: 2MB, ECC protected
-- memory bus: 128 bit via crossbar, 1.3GB/sec memory bandwidth
+- 内存总线：128 位，经交叉开关，内存带宽 1.3GB/秒
 - memory:
 
   - 工业标准 200 针 83 MHz 带缓冲 ECC SDRAM DIMM
@@ -843,7 +843,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 控制器
 - embedded dual EIDE
-- expansion: 3 64-bit PCI slots and 1 32-bit PCI slot. DS10L has a single 64bit PCI slot
+- 扩展插槽：3 个 64 位 PCI 插槽和 1 个 32 位 PCI 插槽。DS10L 只有一个 64 位 PCI 插槽
 - 2 16550A serial ports
 - 1 parallel port
 - 2 USB
@@ -881,13 +881,13 @@ cpu EV5
 - 500 MHz 的 21264 EV6、500 或 667 MHz 的 21264 EV67（XP1000G，代号 Brisbane）CPU 装在可现场升级的子卡上
 - L2 / Bcache: 4MB, ECC protected
 - memory bus: 256 bit
-- memory: 128 or 256 Mbytes 100 MHz (PC100) 168 pin JEDEC standard, registered ECC SDRAM DIMMs
+- 内存：128 或 256 Mbytes 的 100 MHz（PC100）168 针 JEDEC 标准带寄存器 ECC SDRAM DIMM
 - 21271 核心逻辑芯片组（“Tsunami”）
 - 1 个板载 21143 以太网控制器
 - Cypress 82C693 USB 控制器
 - Cypress 82C693 PCI-ISA bridge
 - Cypress 82C693 控制器
-- expansion: 2 independent PCI buses, driven by high-speed I/O channels called “hoses”:
+- 扩展插槽：2 条独立 PCI 总线，由称为“hose”的高速 I/O 通道驱动：
 
   - hose 0：（上面 3 个插槽）2 个 64 位 PCI 插槽、1 个 32 位 PCI 插槽
   - hose 1：（下面 2 个插槽）2 个 32 位 PCI 插槽（位于 21154 PCI-PCI 桥之后）
@@ -939,7 +939,7 @@ cpu EV5
 - 21264 EV6 CPU at 500 or 670 MHz
 - dual CPU capable machine
 - L2 / Bcache: 4 Mbytes per CPU
-- memory bus: dual 256 bit wide with crossbar switch
+- 内存总线：双 256 位宽，带交叉开关
 - memory:
 
   - SDRAM DIMM
@@ -1001,7 +1001,7 @@ UP2000 由 Alpha Processor Inc. 制造。
 - dual CPU capable
 - L2 / Bcache: 4 Mbytes per CPU
 - memory bus: 256 bit
-- memory: SDRAM DIMMs installed in sets of 4, uses ECC, 16 DIMM slots, max. 4GB
+- 内存：SDRAM DIMM 以 4 条为一组安装，使用 ECC，16 个 DIMM 插槽，最大 4GB
 - 21272 核心逻辑芯片组（“Tsunami”）
 - 2 个嵌入式 Adaptec AIC7890/91 Wide Ultra2 SCSI 芯片
 - 2 个嵌入式基于 Cypress 82C693 芯片的 IDE
@@ -1031,8 +1031,8 @@ cpu EV5
 
 AlphaServer 2[01]00 机器是作为部门级服务器设计的。这是中等规模的机器。它们是多 CPU 机器，最多可安装 2 个 CPU（AS2000）或 4 个 CPU（2100[A]）。有落地式和 19 英寸机架式两种机箱。机架式变体的 I/O 扩展插槽数量、最大 CPU 数和最大内存容量各不相同。有些机箱带一体式 StorageWorks 架，用于安置热插拔 SCSI 磁盘。曾有一个升级计划，通过更换 I/O 背板（C-bus 背板保留）把 Sable 机器改装成 Lynx。也提供过 CPU 升级。
 
-- 21064 EV4[5] CPU[s] at 200, 233, 275 MHz or 21164 EV5[6] CPU[s]s at 250, 300, 375, 400 MHz
-- cache: varies in size with the CPU model; 1, 4 or 8Mbyte per CPU
+- 200、233、275 MHz 的 21064 EV4[5] CPU，或 250、300、375、400 MHz 的 21164 EV5[6] CPU
+- 缓存：大小随 CPU 型号而异；每个 CPU 1、4 或 8Mbyte
 - 嵌入式软盘控制器，驱动一台 2.88 Mbytes 驱动器
 - embedded 10Mbit 21040 Ethernet [AS2100 only]
 - 2 serial ports
@@ -1130,8 +1130,8 @@ AlphaServer 4x00 机器是作为小型企业服务器设计的。预期是 30 �
 
 特性：
 
-- 21164 EV5 CPUs at 266, 300, 333 MHz or 21164A EV56 CPUs at 400, 466, 533, 600 Mhz
-- cache: 4 Mbytes per CPU. EV5 300 MHz was also available cache-less. 8 Mbytes for EV56 600Mhz
+- 266、300、333 MHz 的 21164 EV5 CPU，或 400、466、533、600 MHz 的 21164A EV56 CPU
+- 缓存：每个 CPU 4 Mbytes。EV5 300 MHz 也有无缓存版本。EV56 600MHz 为 8 Mbytes
 - memory bus: 128 bit with ECC
 - 嵌入式软盘控制器
 - 2 serial ports
@@ -1200,12 +1200,12 @@ AlphaServer 8200 和 8400 机器是企业级服务器。预期是高大的 19 �
 
 特性：
 
-- 21164 EV5/EV56 CPUs at up to 467 MHz or 21264 EV67 CPUs at up to 625 MHz
+- 最高 467 MHz 的 21164 EV5/EV56 CPU，或最高 625 MHz 的 21264 EV67 CPU
 - one or two CPUs per CPU module
 - cache: 4Mbytes B-cache per CPU
 - memory bus: 256 bit with ECC
-- memory: big memory modules that plug into the TLSB, which in turn hold special SIMM modules. Memory modules come in varying sizes, up to 4 GBytes a piece. Uses ECC (8 bits per 64 bits of data) 7 memory modules max for AS8400, 3 modules max for AS8200. Maximum memory is 28 GBytes.
-- expansion: 3 system “I/O ports” that allow up to 12 I/O channels each I/O channel can connect to XMI, Futurebus+ or PCI boxes
+- 内存：插在 TLSB 上的大容量内存模块，TLSB 再承载专用的 SIMM 模块。内存模块有各种容量，单条最高 4 GBytes。使用 ECC（每 64 位数据 8 位校验）。AS8400 最多 7 个内存模块，AS8200 最多 3 个模块。最大内存 28 GBytes。
+- 扩展插槽：3 个系统“I/O 端口”，每个最多允许 12 条 I/O 通道；每条 I/O 通道可连接到 XMI、Futurebus+ 或 PCI 机箱
 
 FreeBSD 在 TurboLaser 上支持（并经过测试）最多 2 GBytes 内存。在内存模块和 CPU 模块占用的 TLSB 插槽之间需要权衡。例如，你可以有 28GBytes 内存但只能同时有 2 个 CPU（1 个模块）。
 
@@ -1250,13 +1250,13 @@ UP1000 是基于 21264a CPU 的 ATX 主板，CPU 本身装在 Slot B 模块中�
 
 特性：
 
-- 21264a Alpha CPU at 600 or 700 MHz in a Slot B module (includes cooling fans)
-- memory bus: 128 bits to the L2 cache, 64 bits from Slot B to the AMD-751
+- 600 或 700 MHz 的 21264a Alpha CPU，位于 Slot B 模块中（含散热风扇）
+- 内存总线：到 L2 缓存 128 位，从 Slot B 到 AMD-751 为 64 位
 - 板载 Bcache / L2 缓存：2MB（600Mhz）或 4MB（700Mhz）
 - AMD AMD-751（“Irongate”）系统控制器芯片
 - Acer Labs M1543C PCI-ISA 桥控制器 / super-IO 芯片
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽，支持的 DIMM 容量为 64、128 或 256 Mb
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - 软盘接口
@@ -1296,12 +1296,12 @@ UP1100 是基于 21264a CPU、运行频率 600 MHz 的 ATX 主板。它通常装
 特性：
 
 - 21264a Alpha EV6 CPU at 600 or 700 MHz
-- memory bus: 100MHz 64-bit (PC-100 SDRAM), 800 MB/s memory bandwidth
+- 内存总线：100MHz 64 位（PC-100 SDRAM），内存带宽 800 MB/s
 - 板载 Bcache / L2 缓存：2Mb
 - AMD AMD-751（“Irongate”）系统控制器芯片
 - Acer Labs M1535D PCI-ISA 桥控制器 / super-IO 芯片
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 unbuffered SDRAM DIMMS, 3 DIMM slots DIMM sizes supported are 64, 128 or 256 Mb in size
+- 内存：168 针 PC100 无缓冲 SDRAM DIMM，3 个 DIMM 插槽，支持的 DIMM 容量为 64、128 或 256 Mb
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - 软盘接口
@@ -1338,12 +1338,12 @@ CS20 是基于 21264[ab] CPU 的 19 英寸、1U 高机架式服务器。它最�
 
 特性：
 
-- 21264a Alpha CPU at 667 MHz or 21264b 833 MHz (max. 2 CPUs)
+- 667 MHz 的 21264a Alpha CPU 或 833 MHz 的 21264b（最多 2 个 CPU）
 - memory bus: 100MHz 256-bit wide
 - 21271 Core Logic chipset (“Tsunami”)
 - Acer Labs M1533 PCI-ISA 桥控制器 / super-IO 芯片
 - PS/2 mouse & keyboard port
-- memory: 168-pin PC100 PLL buffered/registered SDRAM DIMMS, 8 DIMM slots, uses ECC memory, min 256 Mbytes / max 2 GBytes of memory
+- 内存：168 针 PC100 PLL 带缓冲/寄存器 SDRAM DIMM，8 个 DIMM 插槽，使用 ECC 内存，最小 256 Mbytes / 最大 2 GBytes
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - ALI M1543C Ultra DMA66 IDE 接口
@@ -1380,11 +1380,11 @@ ES40 是 SMP 系统，可有 1 - 4 个 21264 Alpha CPU。在最大配置 32GB �
 
 特性：
 
-- 21264 Alpha CPU at 500 (EV6), 667 (EV67) or 833 MHz (EV68) (max. 4 CPUs)
+- 500（EV6）、667（EV67）或 833 MHz（EV68）的 21264 Alpha CPU（最多 4 个 CPU）
 - memory bus: 256-bit wide
 - 21272 Core Logic chipset
 - PS/2 mouse & keyboard port
-- memory: 200-pin JEDEC standard SDRAM DIMMS, max 32 GBytes of memory
+- 内存：200 针 JEDEC 标准 SDRAM DIMM，最大内存 32 GBytes
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - ALI M1543C Ultra DMA66 IDE 接口
@@ -1441,11 +1441,11 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 帮我完成本节的人士：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1604,7 +1604,7 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - RealTek 8029
 - SMC Elite 16 WD8013 以太网接口
 - SMC Elite Ultra
-- SMC WD8003E, WD8003EBT, WD8003W, WD8013W, WD8003S, WD8003SBT and WD8013EBT and clones
+- SMC WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 及克隆品
 - Surecom NE-34
 - VIA VT86C926
 - Winbond W89C940
@@ -1798,7 +1798,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - SoundBlaster AWE-64 GOLD
 - SoundBlaster ViBRA-16
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 ### 3.11 USB 设备
 
@@ -1822,7 +1822,7 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 - OPTi 82C861 (FireLink)
 - SiS 5571
 - VIA 83C572 USB
-- UHCI or OHCI compliant motherboard chipsets (no exceptions known)
+- 兼容 UHCI 或 OHCI 的主板芯片组（未发现例外）
 
 集线器
 
@@ -1901,6 +1901,6 @@ Creative Technologies SoundBlaster 系列（[sbc(4)](https://man.freebsd.org/cgi
 
 本文档及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

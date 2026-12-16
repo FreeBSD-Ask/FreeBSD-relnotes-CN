@@ -72,7 +72,7 @@ FreeBSD Linux ABI 兼容层中的 [sendmsg(2)](https://man.freebsd.org/cgi/man.c
 
 [open(2)](https://man.freebsd.org/cgi/man.cgi?query=open&sektion=2&format=html) 和 [fhopen(2)](https://man.freebsd.org/cgi/man.cgi?query=fhopen&sektion=2&format=html) 系统调用现在支持 `O_CLOEXEC` 标志，该标志允许为新创建的文件描述符设置 `FD_CLOEXEC` 标志。这在 IEEE Std 1003.1-2008（POSIX，Single UNIX Specification 第 4 版）中已标准化。[[r219999](http://svn.freebsd.org/viewvc/base?view=revision&revision=219999)]
 
-已实现 [posix_fallocate(2)](https://man.freebsd.org/cgi/man.cgi?query=posix_fallocate&sektion=2&format=html) 系统调用。这是 POSIX 中的一项函数，用于确保常规文件数据的某部分存储在文件系统存储介质上完成分配。[[r220791](http://svn.freebsd.org/viewvc/base?view=revision&revision=220791)]
+已实现 [posix_fallocate(2)](https://man.freebsd.org/cgi/man.cgi?query=posix_fallocate&sektion=2&format=html) 系统调用。这是 POSIX 中的一个函数，用于确保在文件系统存储介质上为常规文件数据的部分存储空间完成分配。[[r220791](http://svn.freebsd.org/viewvc/base?view=revision&revision=220791)]
 
 新增了两个系统调用 `setloginclass(2)` 和 `getloginclass(2)`。这使内核能够跟踪进程所属的登录类，这是 `RCTL` 资源限制框架所需要的。[[r219304](http://svn.freebsd.org/viewvc/base?view=revision&revision=219304)]
 
@@ -297,7 +297,7 @@ V4: /
 
 关于 NFSv4 及其配置的更多信息，请参阅 [nfsv4(4)](https://man.freebsd.org/cgi/man.cgi?query=nfsv4&sektion=4&format=html) 和 [exports(5)](https://man.freebsd.org/cgi/man.cgi?query=exports&sektion=5&format=html) 手册页。
 
-FreeBSD NFS 子系统现在支持 `nocto` 挂载选项。它会禁用打开时的一致性检查（close-to-open cache coherency check）。此选项可能提高只读挂载的性能，但仅在服务器上的数据很少变化时才应使用。[mount_nfs(8)](https://man.freebsd.org/cgi/man.cgi?query=mount_nfs&sektion=8&format=html) 工具现在也支持此标志关键字。[[r221436](http://svn.freebsd.org/viewvc/base?view=revision&revision=221436)]
+FreeBSD NFS 子系统现在支持 `nocto` 挂载选项。它会禁用打开时的关闭到打开（close-to-open）缓存一致性检查。此选项可能提高只读挂载的性能，但仅在服务器上的数据很少变化时才应使用。[mount_nfs(8)](https://man.freebsd.org/cgi/man.cgi?query=mount_nfs&sektion=8&format=html) 工具现在也支持此标志关键字。[[r221436](http://svn.freebsd.org/viewvc/base?view=revision&revision=221436)]
 
 新增了 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 可调参数 `vfs.typenumhash`，默认设置为 `1`。这使内核内部使用的文件系统标识号采用哈希计算。这修复了在 NFS 服务器上升级或重新构建内核时，由于这些标识号值意外变化而导致 NFS 客户端出现“Stale NFS file handle”错误的问题。[[r225537](http://svn.freebsd.org/viewvc/base?view=revision&revision=225537)]
 
@@ -305,7 +305,7 @@ FreeBSD ZFS 子系统已更新至 SPA（Storage Pool Allocator，亦称 zpool）
 
 ### 用户态更改
 
-新增了复数指数函数 [cexp(3)](https://man.freebsd.org/cgi/man.cgi?query=cexp&sektion=3&format=html) 和 [cexpf(3)](https://man.freebsd.org/cgi/man.cgi?query=cexpf&sektion=3&format=html)，以及立方根函数 [cbrtl(3)](https://man.freebsd.org/cgi/man.cgi?query=cbrtl&sektion=3&format=html) 到 **libm**。[[r219359](http://svn.freebsd.org/viewvc/base?view=revision&revision=219359), [r219571](http://svn.freebsd.org/viewvc/base?view=revision&revision=219571)]
+**libm** 中新增了复数指数函数 [cexp(3)](https://man.freebsd.org/cgi/man.cgi?query=cexp&sektion=3&format=html) 和 [cexpf(3)](https://man.freebsd.org/cgi/man.cgi?query=cexpf&sektion=3&format=html)，以及立方根函数 [cbrtl(3)](https://man.freebsd.org/cgi/man.cgi?query=cbrtl&sektion=3&format=html)。[[r219359](http://svn.freebsd.org/viewvc/base?view=revision&revision=219359), [r219571](http://svn.freebsd.org/viewvc/base?view=revision&revision=219571)]
 
 [bsdtar(1)](https://man.freebsd.org/cgi/man.cgi?query=bsdtar&sektion=1&format=html) 和 [cpio(1)](https://man.freebsd.org/cgi/man.cgi?query=cpio&sektion=1&format=html) 工具现在基于 **libarchive** 2.8.4 版。[[r224152](http://svn.freebsd.org/viewvc/base?view=revision&revision=224152), [r224153](http://svn.freebsd.org/viewvc/base?view=revision&revision=224153), [r224154](http://svn.freebsd.org/viewvc/base?view=revision&revision=224154)]
 
@@ -447,7 +447,7 @@ FreeBSD ZFS 子系统已更新至 SPA（Storage Pool Allocator，亦称 zpool）
 
 #### 分区元数据完整性检查
 
-FreeBSD 现在当磁盘上发现分区表时，会通过 GEOM **PART** 子系统检查分区元数据的完整性。此检测在磁盘设备就绪时自动执行。内核中的 GEOM **PART** 类会验证从磁盘元数据获得的所有通用分区参数，如果检测到某些不一致，分区表将被拒绝，并给出以下诊断消息：
+FreeBSD 现在会在磁盘上发现分区表时，通过 GEOM **PART** 子系统检查分区元数据的完整性。此检测在磁盘设备就绪时自动执行。内核中的 GEOM **PART** 类会验证从磁盘元数据获得的所有通用分区参数，如果检测到某些不一致，分区表将被拒绝，并给出以下诊断消息：
 
 ```sh
 GEOM_PART: Integrity check failed
@@ -563,7 +563,7 @@ kern.geom.part.check_integrity="0"
   ipv6_enable="YES"
   ipv6_ifconfig_em0="2001:db8:1::1 prefixlen 64"
   ipv6_ifconfig_em0_alias0="2001:db8:2::1 prefixlen 64"
-  # em1 uses SLAAC for IPv6 address configuration
+  # em1 使用 SLAAC 进行 IPv6 地址配置
   ```
 
   在 9.0-RELEASE 中应为：

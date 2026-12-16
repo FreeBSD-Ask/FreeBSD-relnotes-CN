@@ -6,25 +6,25 @@
 
 **目录**
 
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-amd64/#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-amd64/#PROC)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-amd64/#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#SOUND)
-  - [3.11 摄像头和视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-amd64/#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-amd64/#MISC)
+- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#PROC)
+- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#DISK)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#ETHERNET)
+  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#TOKENRING)
+  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#FDDI)
+  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#ATM)
+  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#WLAN)
+  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#MISC-NETWORK)
+  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#ISDN)
+  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#SERIAL)
+  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#SOUND)
+  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#CAMERA)
+  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#USB)
+  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#FIREWIRE)
+  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#BLUETOOTH)
+  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#CRYPTO-ACCEL)
+  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#MISC)
 
 ## 1 引言
 
@@ -875,11 +875,11 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com Megahertz X-Jack Ethernet PC-Card XJ10BC
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card (8020BT)
 - SMC EZEther PC Card (8020T)
 
@@ -1004,7 +1004,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
@@ -1039,6 +1039,10 @@ Cisco/Aironet 802.11b 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.
 
 - Xircom CreditCard Netwave
 - NetWave AirSurfer
+
+### 3.7 其他网络设备
+
+### 3.8 ISDN 接口
 
 ### 3.9 串行接口
 
@@ -1231,15 +1235,15 @@ Specialix SI/XIO/SX 多端口串行卡，同时支持较旧的 SIHOST2.x 和新�
 
 - S3 SonicVibes
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
 支持多种 USB 外设；本节列出已知可用的设备。由于大多数 USB 设备的通用性，除少数例外，某一类别的任何设备都会受支持，即使此处未明确列出。
 
-> **注意：** USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.0R/hardware-amd64/#ETHERNET)一节中找到。
+> **注意：** USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#ETHERNET)一节中找到。
 
-> **注意：** USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.0R/hardware-amd64/#BLUETOOTH)一节中找到。
+> **注意：** USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.0R/hardware-amd64.html#BLUETOOTH)一节中找到。
 
 [ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动程序支持所有符合 OHCI v1.0 的控制器，包括：
 
@@ -1331,7 +1335,7 @@ Specialix SI/XIO/SX 多端口串行卡，同时支持较旧的 SIHOST2.x 和新�
 - PLANEX USB-RS232 URS-03
 - RATOC REX-USB60
 - Sandberg USB to Serial Link (model number 133-08)
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Sony Ericsson USB Cable (Susteen USB Data Cable)
 
 [umct(4)](https://man.freebsd.org/cgi/man.cgi?query=umct&sektion=4&format=html) 驱动程序支持以下适配器：
@@ -1624,10 +1628,6 @@ PC 兼容操纵杆（[joy(4)](https://man.freebsd.org/cgi/man.cgi?query=joy&sekt
 
 本文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
-
-### 3.7 其他网络设备
-
-### 3.8 ISDN 接口
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

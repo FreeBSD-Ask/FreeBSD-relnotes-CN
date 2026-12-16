@@ -27,7 +27,7 @@
 
 Intel EM64T 是 IA-32（x86）的扩展版本，不同于 FreeBSD/ia64 所支持的 Intel IA-64（Itanium）架构。Intel 的一些旧文档将 Intel EM64T 称为“64 位扩展技术”或“IA-32e”。
 
-迄今为止测试过的最大内存配置为 8GB。SMP 支持最近已经完成，并且相当健壮。
+迄今为止测试过的最大内存配置为 8GB。SMP 支持最近刚刚完成，并且相当健壮。
 
 在许多方面，就所支持的驱动而言，FreeBSD/amd64 与 FreeBSD/i386 相似。某些（尤其是较旧的）驱动可能在 64 位兼容性方面存在一些问题。一般来说，已经在其他 64 位平台上正常工作的驱动应该可以工作。
 
@@ -607,7 +607,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外围设备，包括硬盘、光盘、磁带驱动器（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
-目前支持以下 CD-ROM 类型系统：
+目前支持以下类型的 CD-ROM 系统：
 
 - SCSI 接口（还包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
@@ -1014,11 +1014,11 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com Megahertz X-Jack Ethernet PC-Card XJ10BC
 - Farallon EtherMac PC Card 595a
 - Motorola Mariner Ethernet/Modem PC Card
-- Ositech Seven of Diamonds Ethernet PC Card
-- Ositech Jack of Hearts Ethernet/Modem PC Card
-- Psion Gold Card Netglobal Ethernet PC Card
-- Psion Gold Card Netglobal 10/100 Fast Ethernet PC Card
-- Psion Gold Card Netglobal 56k+10Mb Ethernet PC Card
+- Ositech Seven of Diamonds 以太网 PC 卡
+- Ositech Jack of Hearts 以太网/调制解调器 PC 卡
+- Psion Gold Card Netglobal 以太网 PC 卡
+- Psion Gold Card Netglobal 10/100 快速以太网 PC 卡
+- Psion Gold Card Netglobal 56k+10Mb 以太网 PC 卡
 - SMC EZEther PC Card（8020BT）
 - SMC EZEther PC Card（8020T）
 
@@ -1517,7 +1517,7 @@ Cisco/Aironet 802.11b 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.
 
 - S3 SonicVibes
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -1525,11 +1525,11 @@ Cisco/Aironet 802.11b 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.
 
 > **注意**
 >
-> USB 以太网适配器可在[以太网接口](#ETHERNET)一节中找到。
+> USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.3R/hardware-amd64.html#ETHERNET)一节中找到。
 
 > **注意**
 >
-> USB 蓝牙适配器可在[蓝牙](#BLUETOOTH)一节中找到。
+> USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.3R/hardware-amd64.html#BLUETOOTH)一节中找到。
 
 [ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动支持所有符合 OHCI v1.0 的控制器，包括：
 
@@ -1673,7 +1673,7 @@ Cisco/Aironet 802.11b 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.
 - ADTEC Stick Drive AD-UST32M、64M、128M、256M
 - Denno FireWire/USB2 Removable 2.5-inch HDD Case MIFU-25CB20
 - FujiFilm Zip USB Drive ZDR100 USB A
-- GREEN HOUSE USB Flash Memory "PicoDrive" GH-UFD32M、64M、128M
+- GREEN HOUSE USB Flash Memory “PicoDrive” GH-UFD32M、64M、128M
 - IBM 32MB USB Memory Key（P/N 22P5296）
 - IBM 256MB USB Drive（MSYSTEM DiskOnKey2）
 - IBM ThinkPad USB Portable CD-ROM Drive（P/N 33L5151）
@@ -1690,9 +1690,9 @@ Cisco/Aironet 802.11b 无线适配器（[an(4)](https://man.freebsd.org/cgi/man.
 - Logitec USB1.1/2.0 HDD Unit SHD-E60U2
 - Logitec USB Double-Speed Floppy Drive LFD-31U2
 - Logitec USB/IEEE1394 DVD-RAM/R/RW Unit LDR-N21FU2（仅 CDROM）
-- MELCO USB Flash Disk "ClipDrive"，RUF-C32M、-C64M、-C128M、-C256M、-C512M
-- MELCO USB Flash Disk "PetitDrive"，RUF-32M、-64M、-128M、-256Mm
-- MELCO USB2.0 Flash Disk "PetitDrive2"，RUF-256M/U2、-512M/U2
+- MELCO USB Flash Disk “ClipDrive”，RUF-C32M、-C64M、-C128M、-C256M、-C512M
+- MELCO USB Flash Disk “PetitDrive”，RUF-32M、-64M、-128M、-256Mm
+- MELCO USB2.0 Flash Disk “PetitDrive2”，RUF-256M/U2、-512M/U2
 - MELCO USB2.0 MO Drive MO-CH640U2
 - Matshita CF-VFDU03 软驱
 - Merlin SM300 MP3/WMA 播放器（256Mb）

@@ -6,7 +6,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 11.0-RELEASE 现已发布�
 
 部分亮点如下：
 
-- 默认禁用 OpenSSH 的 `DSA` 密钥生成。升级前更新 OpenSSH 密钥非常重要。此外，已移除对协议 1 的支持。
+- 默认禁用 OpenSSH 的 `DSA` 密钥生成。升级前更新 OpenSSH 密钥非常重要。此外，移除了对协议 1 的支持。
 - OpenSSH 已更新至 7.2p2。
 - 多个驱动新增对 802.11n 的无线支持。
 - 默认情况下，[ifconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ifconfig&sektion=8&format=html) 工具会将无线接口的默认管制域设置为 FCC。因此，使用默认设置新建的无线接口违反各国法规的可能性更小。

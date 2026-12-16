@@ -8,11 +8,11 @@ FreeBSD 14.1-RELEASE 的勘误文档将维护至 FreeBSD 14.2-RELEASE 发布为�
 
 ## 目录
 
-- [引言](#引言)
-- [安全公告](#安全公告)
-- [勘误通知](#勘误通知)
-- [未决问题](#未决问题)
-- [最新消息](#最新消息)
+- [引言](https://www.freebsd.org/releases/14.1R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/14.1R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/14.1R/errata.html#errata)
+- [未决问题](https://www.freebsd.org/releases/14.1R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/14.1R/errata.html#late-news)
 
 ## 引言
 

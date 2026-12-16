@@ -62,7 +62,7 @@
 
 让事情更复杂一点：Digital 曾经有所谓的“白盒”Alpha 机器，面向仅支持 NT 的市场，以及“蓝盒”Alpha 机器，面向 OpenVMS 和 Digital Unix。这些名称来自机柜的颜色，分别为“FrostWhite”和“TopGunBlue”。虽然你可以在白盒机器上安装 SRM 控制台固件，但 OpenVMS 和 Digital Unix 会拒绝在其上引导。4.0-RELEASE 之后的 FreeBSD 可以在白盒和蓝盒两种变体上运行。在有人问之前先说明：白色机器的 Digital 价格标签相当不同（读作：更便宜）。
 
-作为 SRM 的一部分，你将获得所谓的 OSF/1 PAL 代码（OSF/1 是 Digital 在 Alpha 上的 UNIX 产品最初的名字）。PAL 代码可以被视为硬件与操作系统之间的软件抽象层。它使用普通 CPU 指令以及少量专用于 PAL 的特权指令。PAL 不是微码。ARC 控制台固件包含不同的 PAL 代码，面向 WinNT，绝不适合 FreeBSD（或更笼统地说，Unix 或 OpenVMS）使用。在有人问之前先说明：Linux/alpha 自带 PAL 代码，使其能够在 ARC 和 AlphaBIOS 上引导。在 *BSD 人士看来，这之所以不是一个很好的主意，有各种原因。我不想在这里详述。如果你对细节感兴趣，请搜索 FreeBSD 和 NetBSD 网站。
+作为 SRM 的一部分，你将获得所谓的 OSF/1 PAL 代码（OSF/1 是 Digital 在 Alpha 上的 UNIX 产品最初的名字）。PAL 代码可以被视为硬件与操作系统之间的软件抽象层。它使用普通 CPU 指令以及少量专用于 PAL 的特权指令。PAL 不是微码。ARC 控制台固件包含不同的 PAL 代码，面向 WinNT，绝不适合 FreeBSD（或更笼统地说，Unix 或 OpenVMS）使用。在有人问之前先说明：Linux/alpha 自带 PAL 代码，使其能够在 ARC 和 AlphaBIOS 上引导。在 *BSD 人士看来，这并非好主意，原因有多种。我不想在这里详述。如果你对细节感兴趣，请搜索 FreeBSD 和 NetBSD 网站。
 
 前方还有一个陷阱：你需要一块 SRM 控制台固件能够识别的磁盘适配器，才能从磁盘引导。遗憾的是，SRM 可接受哪种引导适配器高度依赖于系统和 SRM 版本。对于较旧的基于 PCI 的机器，这意味着你需要基于 NCR/Symbios 53C810 的适配器，或基于 Qlogic 1020/1040 的适配器。有些机器主板上带有 SCSI 芯片。较新的机器设计和 SRM 版本能够支持更现代的 SCSI 芯片/适配器。请查看下面的机器特定信息。请注意，本讨论的其余部分只提到 Symbios 芯片，这也包括那些仍印有 NCR 名称的较旧芯片。Symbios 在某个时候收购了 NCR。
 
@@ -70,7 +70,7 @@
 
 大多数无法引导的适配器用于纯数据磁盘时都工作正常。SRM 与 ARC 之间的差异也可能让你在某些（原 WindowsNT）系统中遇到预装的 IDE CDROM 和硬盘问题。存在能够从 IDE 磁盘和 CDROM 引导的 SRM 版本（取决于机器类型）。详情请查看机器特定章节。
 
-为了能够引导，根分区（分区 a）必须位于磁盘驱动器的偏移 0 处。这意味着你必须使用安装程序的分区菜单，从在偏移 0 处将分区 a 分配给根分区开始。然后按你的喜好布局其余分区。如果你不遵守此规则，安装会顺利进行，但系统无法从刚安装的磁盘引导。请注意，在运行于 Alpha 的 FreeBSD 上不使用 fdisk，磁盘直接使用 disklabel 进行标记。
+为了能够引导，根分区（分区 a）必须位于磁盘驱动器的偏移 0 处。这意味着你必须使用安装程序的分区菜单，从在偏移 0 处将分区 a 分配给根分区开始。然后按你的喜好布局其余分区。如果你不遵守此规则，安装会顺利进行，但系统无法从刚安装的磁盘引导。请注意，在运行于 Alpha 的 FreeBSD 上不使用 `fdisk`，磁盘直接使用 `disklabel` 进行标记。
 
 如果你没有/不想要本地磁盘驱动器，可以通过以太网引导。这假设有 SRM 控制台能够识别的以太网适配器/芯片。一般来说，这归结为基于 21040、21142 或 21143 的以太网接口。较旧的机器或 SRM 版本可能无法识别 21142 / 21143 快速以太网芯片，此时你只能使用 10Mbit 以太网对这些机器进行网络引导。基于上述芯片的非 DEC 卡通常（但不保证）可以工作。请注意，Intel 在收购 Digital Semiconductor 时接管了 21x4x 芯片。所以如今你可能会在这些芯片上看到 Intel 标志。较新的机器设计对 Intel 8255x 以太网芯片提供 SRM 支持。
 
@@ -80,7 +80,7 @@ Alpha 机器可以在图形控制台或串口控制台上运行 SRM。如有需�
 
 大多数基于 PCI 的 Alpha 可以使用普通的 PC 型 VGA 卡。SRM 包含足够的智能来使其工作。然而，这并不意味着市面上每一块 PCI VGA 卡都能在 Alpha 机器上工作。S3 Trio64、Mach64 和 Matrox Millennium 之类通常可以工作。基于 ET4000 的旧 ISA 卡对我来说也工作过。但购买前请先打听一下。
 
-大多数来自 PC 世界的 PCI 设备也可以在基于 FreeBSD PCI 的机器上工作。请查看 `/sys/alpha/conf/GENERIC` 文件以了解最新情况。如果你想使用带有 PCI 桥接芯片的 PCI 卡，请查看相应机器类型的讨论。在某些情况下，你可能会遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题。这可能导致恐慌。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
+大多数来自 PC 世界的 PCI 设备也可以在基于 FreeBSD PCI 的机器上工作。请查看 **/sys/alpha/conf/GENERIC** 文件以了解最新情况。如果你想使用带有 PCI 桥接芯片的 PCI 卡，请查看相应机器类型的讨论。在某些情况下，你可能会遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题。这可能导致内核 panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -100,7 +100,7 @@ Alpha 机器可以在图形控制台或串口控制台上运行 SRM。如有需�
 
 ### 2.3 系统特定信息
 
-以下是 FreeBSD 运行的硬件概览。这个列表肯定会增长，查看 `/sys/alpha/conf/GENERIC` 可能会有启发。
+以下是 FreeBSD 运行的硬件概览。这个列表肯定会增长，查看 **/sys/alpha/conf/GENERIC** 可能会有启发。
 
 Alpha 机器通常以其项目代号最为人熟知。在已知的情况下，这些代号列在下方括号中。
 
@@ -177,7 +177,7 @@ cpu EV4
 
 #### 2.3.2 Personal Workstation（“Miata”）
 
-Miata 是一台打算放在桌下的小型塔式机器。Miata 有多个变体。最初的 Miata 是 MX5 型号。由于它存在若干硬件设计缺陷，进行了重新设计，产生了 MiataGL。遗憾的是，从机箱外面乍看之下很难区分这些变体。一个简单的检查方法是看机器背面是否有两个 USB 连接器。如果有，那就是 MiataGL。MX5 型号在二手系统市场上往往更常见。
+Miata 是一台打算放在桌下的小型塔式机器。Miata 有多个变体。最初的 Miata 是 MX5 型号。由于它存在若干硬件设计缺陷，进行了重新设计，产生了 MiataGL。遗憾的是，从机箱外面乍看之下很难区分这些变体。简单的检查方法是看机器背面是否有两个 USB 连接器。如果有，那就是 MiataGL。MX5 型号在二手系统市场上往往更常见。
 
 系统名称看起来像“Personal Workstation 433a”。Personal Workstation 说起来有点拗口，常缩写为 PWS。这意味着它有一个 433 MHz 的 CPU，最初是作为 WinNT 工作站出厂的（末尾的“a”）。从第一天起就指定运行 Tru64 Unix 或 OpenVMS 的系统会带有“433au”。WinNT-Miata 很可能预装了 IDE CDROM 驱动器。因此，系统一般命名为 PWS[433,500,600]a[u]。
 
@@ -331,7 +331,7 @@ Aspen Alpine 略有不同，但足够接近 EB64+，可以运行 EB64+ 的 SRM E
 
 EB64+ 的 SRM 控制台代码存放在一个紫外线可擦除的 EPROM 中。EB64+ 没有轻松的闪存式 SRM 升级。反正 EB64+ 可用的最新 SRM 版本也相当古老。
 
-EB64+ 的 SRM 可以从 53C810 和 Qlogic1040 SCSI 适配器引导。Qlogic 的一个陷阱是 SRM 下载到 Qlogic 芯片上的固件非常旧。EB64+ 的 SRM 没有可用更新。因此你也只能停留在旧的 Qlogic 位上。当我想在 Alpine 上用 Qlogic 使用 Ultra-SCSI 驱动器时，遇到了不少问题。FreeBSD 内核可以编译包含更新得多的 Qlogic 固件版本。这不是默认设置，因为它会给内核增加数百 kB 的体积。在 FreeBSD 4.1 及更高版本中，isp 固件包含在内核可加载模块中。所有这些可能意味着你需要使用非 Qlogic 适配器来引导。
+EB64+ 的 SRM 可以从 53C810 和 Qlogic1040 SCSI 适配器引导。Qlogic 的陷阱在于，SRM 下载到 Qlogic 芯片上的固件非常旧。EB64+ 的 SRM 没有可用更新。因此你也只能沿用旧的 Qlogic 固件。当我想在 Alpine 上用 Qlogic 使用 Ultra-SCSI 驱动器时，遇到了不少问题。FreeBSD 内核可以编译包含更新得多的 Qlogic 固件版本。这不是默认设置，因为它会给内核增加数百 kB 的体积。在 FreeBSD 4.1 及更高版本中，isp 固件包含在内核可加载模块中。所有这些可能意味着你需要使用非 Qlogic 适配器来引导。
 
 AlphaPC64 板通常带有 ARC 控制台固件。SRM 控制台代码可以从软盘加载到闪存 ROM 中。
 
@@ -390,9 +390,9 @@ SRM 固件版本 5.8 或更高版本的 164LX 和 164SX 可以从 Adaptec 2940 �
 
 在 164SX 上，最多可以有 1 GB RAM。据报道 4 条普通的（PC100 或 PC133）256MB DIMM 可以正常工作。512MB DIMM 是否也能工作目前未知。你可以使用 ECC 或非 ECC DIMM。非 ECC DIMM 与 PC 中常见的相同。遗憾的是，164SX 对它所喜欢的 DIMM 相当挑剔，因此请做好测试和试验的准备。
 
-164SX 有时无法接受 PCI 桥接芯片，这会导致 SRM 错误和内核恐慌。这似乎取决于卡是否被 SRM 控制台识别并因此正确初始化。164SX 的板载 IDE 接口相当慢，Promise 卡可将速度提高 3-4 倍。
+164SX 有时无法接受 PCI 桥接芯片，这会导致 SRM 错误和内核 panic。这似乎取决于卡是否被 SRM 控制台识别并因此正确初始化。164SX 的板载 IDE 接口相当慢，Promise 卡可将速度提高 3-4 倍。
 
-在 PC164 上，SRM 有时似乎会丢失其变量设置。“For PC164, current superstition says that, to avoid losing settings, you want to first downgrade to SRM 4.x and then upgrade to 5.x.”观察到的一个示例错误是：
+在 PC164 上，SRM 有时似乎会丢失其变量设置。“据目前流传的说法，为避免丢失设置，PC164 用户应先将 SRM 降级到 4.x，再升级到 5.x。”观察到的一个示例错误是：
 
 ```sh
 ERROR: ISA table corrupt!
@@ -440,8 +440,8 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端基于 PCI 的工
   - 64 位总线宽度
   - 8 至 384 MB RAM
   - 70 ns 或更快的快速页 DRAM
-  - 每 3 条一组（200 和 400 系列）
-  - 每两组四条，即每 bank 四条（250 系列）
+  - 按 3 对安装（200 和 400 系列）
+  - 按两组四条安装，即每 bank 四条（250 系列）
   - 内存子系统使用奇偶校验
 - PS/2 键盘和鼠标端口
 - 两个 16550 串口
@@ -463,7 +463,7 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端基于 PCI 的工
 device pcm
 ```
 
-声音设备使用端口 0x530、IRQ 10 和 drq 0。你还需要在 `device.hints` 文件中指定 flags 0x10011。
+声音设备使用端口 0x530、IRQ 10 和 drq 0。你还需要在 `device.hints` 文件中指定 `flags 0x10011`。
 
 AlphaStation 200 和 250 系列有自动 SCSI 终端器。这意味着一旦你将线缆插入外部 SCSI 连接器，系统的内部终端器就会被禁用。这也意味着你不应将未端接的线缆留在机器上。
 
@@ -488,7 +488,7 @@ cpu EV4
 
 #### 2.3.6 AlphaStation 500 和 600（EV5 的“Alcor”和“Maverick”，EV56 的“Bret”）
 
-AS500 和 600 是高端 EV5 / PCI 工作站。与此同时，基于 EV6 的机器已经取代它们成为领先者。AS500 是深蓝色机箱（TopGun 蓝）的台式机，AS600 是坚固的桌边机箱。AS600 有一个漂亮的 LCD 面板，可观察 SRM 启动的早期阶段。
+AS500 和 600 是高端 EV5 / PCI 工作站。与此同时，基于 EV6 的机器已经取代它们成为领先者。AS500 是深蓝色机箱（TopGun 蓝）的台式机，AS600 是坚固的桌边机箱。AS600 配有漂亮的 LCD 面板，可观察 SRM 启动的早期阶段。
 
 特性：
 
@@ -543,7 +543,7 @@ cd0: 250.000MB/s transfers (250.000MHz, offset 12)
 
 就该升级 SRM 控制台固件了。
 
-AS600 有一个 Qlogic SCSI 芯片专用于内部设备，而另一个 Qlogic SCSI 芯片专用于外部 SCSI 设备。请将卡（顺便说一句，除了两个 SCSI 接口外它还带有以太网芯片）插在 DEC 推荐的、最上面的 32 位 PCI 插槽中。如果插到某个 64 位插槽中，你会遇到机器检查。
+AS600 有一个 Qlogic SCSI 芯片专用于内部设备，而另一个 Qlogic SCSI 芯片专用于外部 SCSI 设备。请将卡（顺便说一句，除了两个 SCSI 接口外它还带有以太网芯片）插在 DEC 推荐的、最上面的 32 位 PCI 插槽中。如果插到某个 64 位插槽中，你会遇到机器检查异常。
 
 在 AS500 中，DIMM 每 4 条一组安装，采用“物理交错”布局。因此，一组 4 条 DIMM *不是*物理上相邻的 4 条 DIMM。请注意，这些 DIMM *不是* SDRAM DIMM。
 
@@ -557,9 +557,9 @@ AS500 的板载声音可以通过在内核配置文件中添加如下一行来�
 device pcm
 ```
 
-使用 ECU，我将 AS500 配置为使用 IRQ 10、端口 0x530、drq 0。相应条目连同 flags 0x10011 必须写入 `device.hints` 文件。请注意，flags 值相当不标准。
+使用 ECU，我将 AS500 配置为使用 IRQ 10、端口 0x530、drq 0。相应条目连同 `flags 0x10011` 必须写入 `device.hints` 文件。请注意，`flags` 值相当不标准。
 
-AS600 的 PCI 插槽有一个特殊之处。AS600（或者说包含 SCSI 适配器的 PCI 扩展卡）不允许 I/O 端口映射，因此其后的所有设备都必须使用内存映射。如果你在让 Qlogic SCSI 适配器工作时遇到问题，请将以下选项添加到 `/boot/loader.rc`：
+AS600 的 PCI 插槽有一个特殊之处。AS600（或者说包含 SCSI 适配器的 PCI 扩展卡）不允许 I/O 端口映射，因此其后的所有设备都必须使用内存映射。如果你在让 Qlogic SCSI 适配器工作时遇到问题，请将以下选项添加到 **/boot/loader.rc**：
 
 ```sh
 set isp_mem_map=0xff
@@ -627,8 +627,8 @@ AS1000/800 在串口控制台方面有些固执。它们需要
 
 ```sh
 options    DEC_1000A
-cpu EV4     # depends on the CPU model installed
-cpu EV5     # depends on the CPU model installed
+cpu EV4     # 取决于所安装的 CPU 型号
+cpu EV5     # 取决于所安装的 CPU 型号
 ```
 
 #### 2.3.8 DS10/VS10/XP900（“Webbrick”）/ XP1000（“Monet”）/ DS10L（“Slate”）
@@ -667,7 +667,7 @@ DS10 有 4 个 DIMM 插槽。DIMM 成对安装。请注意，DIMM 对不是安�
 
 安装 2 对相同大小的 DIMM 时，DS10 将使用内存交错以提高性能。只有 2 个 DIMM 插槽的 DS10L 无法进行交错。
 
-从 SRM 固件版本 5.9 开始，除通常的 Qlogic 和 Symbios/NCR 适配器外，你还可以从 Adaptec 2940 系列适配器引导。KZPEA 即 Adaptech 39160 为你提供双通道 LVD U160 SCSI，可由 SRM 引导。
+从 SRM 固件版本 5.9 开始，除通常的 Qlogic 和 Symbios/NCR 适配器外，你还可以从 Adaptec 2940 系列适配器引导。KZPEA 即 Adaptec 39160 为你提供双通道 LVD U160 SCSI，可由 SRM 引导。
 
 基本型号附带一块 FUJITSU 9.5GB ATA 磁盘作为引导设备。FreeBSD 在 Webbrick 上使用 EIDE 磁盘完全可以正常工作。DS10 主板上有 2 个 IDE 接口。面向 Tru64 Unix 或 VMS 的机器标配由 Qlogic 驱动的 Ultra-SCSI 磁盘。
 
@@ -939,8 +939,8 @@ DemiSable 有 7 个 EISA 插槽和 3 个 PCI 插槽。Sable 有 8 个 EISA 和 3
 
 ```sh
 options    DEC_2100_A500
-cpu EV4 #dependent on CPU model installed
-cpu EV5 #dependent on CPU model installed
+cpu EV4 # 取决于所安装的 CPU 型号
+cpu EV5 # 取决于所安装的 CPU 型号
 ```
 
 #### 2.3.12 AlphaServer 4x00（“Rawhide”）
@@ -973,7 +973,7 @@ Rawhide 有带 8 个 64 位 PCI / 3 个 EISA 插槽扩展背板（称为“Saddl
 
 Rawhide 采用基于 I2C 的电源控制系统。如果你想确保系统完全断电，请拔下所有电源线。
 
-Rawhide 具有 RCM 功能，这意味着你可以远程开机/关机、重置等。另请参阅本文档 DS10 一节中对 RMC 的描述。RCM 与 RMC 并非笔误，我查阅的各种文档互换使用这两个缩写。请注意，若要让远程开/关机功能生效，你需要为机器连接一个小型直流适配器，以为 RCM 逻辑供电。你需要向键盘连接器旁边的小接口提供 9-12V 直流电。
+Rawhide 具有 RCM 功能，这意味着你可以远程开机/关机、重置等。另请参阅本文档 DS10 一节中对 RMC 的描述。RCM 与 RMC 的差别并非笔误，我查阅的各种文档互换使用这两个缩写。请注意，若要让远程开/关机功能生效，你需要为机器连接一个小型直流适配器，以为 RCM 逻辑供电。你需要向键盘连接器旁边的小接口提供 9-12V 直流电。
 
 内核配置文件必须包含：
 
@@ -1061,7 +1061,7 @@ cpu EV5
 
 #### 2.3.15 Alpha Processor Inc. UP1100
 
-UP1100 是一块基于运行于 600 MHz 的 21264a CPU 的 ATX 主板。它通常装在 ATX 塔式机箱中。
+UP1100 是一块 ATX 主板，采用运行于 600 MHz 的 21264a CPU。它通常装在 ATX 塔式机箱中。
 
 特性：
 
@@ -1164,7 +1164,7 @@ SRM 控制台代码随 ES40 标配。
 
 ES40 附带 ATA CDROM 驱动器，但使用 SCSI 硬盘。通常的 Symbios 和 Qlogic 适配器可以引导，KZPEA 即 Adaptec 39160 双通道 LVD U160 适配器也可以。
 
-内存分为 4 个内存阵列，每个阵列包含一组 4 条 SDRAM DIMM。每条 DIMM 为 72 位宽，速度为 100MHz 变体。一个阵列可以包含 2 组，因此每个阵列最多 8 条 DIMM。DIMM 位于内存母板（MMB）上。有 2 种 MMB 型号，分别有 4 个和 8 个 DIMM 插槽。每块 MMB 向 CPU 提供 256 位内存总线宽度的一半。鉴于内存配置的众多选项，建议查阅系统文档以了解最佳内存配置。
+内存分为 4 个内存阵列，每个阵列包含一组 4 条 SDRAM DIMM。每条 DIMM 为 72 位宽，均为 100 MHz 速度规格。一个阵列可以包含 2 组，因此每个阵列最多 8 条 DIMM。DIMM 位于内存母板（MMB）上。有 2 种 MMB 型号，分别有 4 个和 8 个 DIMM 插槽。每块 MMB 向 CPU 提供 256 位内存总线宽度的一半。鉴于内存配置的众多选项，建议查阅系统文档以了解最佳内存配置。
 
 取决于型号变体，ES40 有 6 个或 10 个 64 位 PCI 插槽。这基本上只是同一背板安装了较少的连接器。
 
@@ -1181,11 +1181,11 @@ cpu     EV5
 
 ### 2.4 受支持硬件概览
 
-一句提醒：FreeBSD 的装机量远不及 FreeBSD/Intel。这意味着市面上种类繁多的 PCI/ISA 扩展卡在 alpha 上经过测试的机会要小得多。这并不是说它们注定会失败，只是遇到从未测试过的东西的几率要高得多。`GENERIC` 只包含已知在 Alpha 上工作的东西。
+需要提醒的是：FreeBSD 的装机量远不及 FreeBSD/Intel。这意味着市面上种类繁多的 PCI/ISA 扩展卡在 alpha 上经过测试的机会要小得多。这并不是说它们注定会失败，只是遇到从未测试过的东西的几率要高得多。`GENERIC` 只包含已知在 Alpha 上工作的东西。
 
 PCI 和 ISA 扩展总线受到完全支持。Turbo Channel 不在 `GENERIC` 中，支持有限（见相关机器型号信息）。不支持 MCA 总线。EISA 总线不支持用于 EISA 扩展卡，因为缺少 EISA 支持代码。据报道 EISA 插槽中的 ISA 卡可以工作。Compaq Qvision EISA VGA 卡以 ISA 模式驱动，作为控制台工作正常。
 
-支持 1.44 MB 和 1.2 MB 软盘驱动器。Alpha 机器中有时见到的 2.88 MB 驱动器最高支持到 1.44MB。
+支持 1.44 MB 和 1.2 MB 软盘驱动器。Alpha 机器中有时见到的 2.88 MB 驱动器最高支持到 1.44 MB。
 
 ATA 和 ATAPI（IDE）设备通过 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动框架支持。由于大多数人用 SCSI 磁盘运行 Alpha，它不像 SCSI 那样经过充分测试。请注意 IDE 磁盘的可引导性限制。请参阅机器特定信息。
 
@@ -1225,7 +1225,7 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 - Peter van Dijk
 - Peter Jeremy
 - Dolf de Waal
-- Wim Lemmers，前 Compaq
+- Wim Lemmers，前 Compaq 员工
 - Wouter Brackman，Compaq
 - Lodewijk van den Berg，Compaq
 
@@ -1475,7 +1475,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 
 对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外围设备，包括硬盘、光盘、磁带驱动器（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
-目前支持以下 CD-ROM 类型系统：
+目前支持以下类型的 CD-ROM 系统：
 
 - SCSI 接口（还包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
@@ -1502,7 +1502,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Accton EN2242 MiniPCI
 - Adico AE310TX（98715A）
 - Alfa Inc GFC2204（ASIX AX88140A）
-- Compaq Presario 7900 系列台式机上的内置仅 10Mbps 以太网（21143，非 MII）
+- Compaq Presario 7900 系列台式机内置的仅支持 10Mbps 的以太网（21143，非 MII）
 - DEC Alpha 工作站上的内置 DE500-BA（21143，非 MII）
 - Sun Netra X1 和 Sun Fire V100 上的内置 Sun DMFE 10/100 Mbps 以太网（DM9102A，MII）
 - LinkSys EtherFast 10/100 Instant GigaDrive 上的内置以太网（DM9102，MII）
@@ -1584,7 +1584,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持的卡包括：
 
 - Sun PCI SunSwift Adapter
-- Sun SBus SunSwift Adapter “( hme”和“SUNW,hme”）
+- Sun SBus SunSwift Adapter “（ hme”和“SUNW,hme”）
 - Sun PCI Sun100BaseT Adapter 2.0
 - Sun SBus Sun100BaseT 2.0
 - Sun PCI Quad FastEthernet Controller
@@ -1626,7 +1626,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 
 [rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) 驱动支持的适配器包括：
 
-- Accton“Cheetah”EN1207D（MPX 5030/5038；RealTek 8139 兼容）
+- Accton “Cheetah” EN1207D（MPX 5030/5038；RealTek 8139 兼容）
 - Allied Telesyn AT2550
 - Allied Telesyn AT2500TX
 - Belkin F5D5000
@@ -1826,7 +1826,7 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 - ESS ES1879
 - ESS ES1888
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -1834,11 +1834,11 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 > **注意**
 >
-> USB 以太网适配器可在[以太网接口](#ETHERNET)一节中找到。
+> USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.3R/hardware-alpha.html#ETHERNET)一节中找到。
 
 > **注意**
 >
-> USB 蓝牙适配器可在[蓝牙](#BLUETOOTH)一节中找到。
+> USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.3R/hardware-alpha.html#BLUETOOTH)一节中找到。
 
 [ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动支持所有符合 OHCI v1.0 的控制器，包括：
 
@@ -1887,7 +1887,7 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 - ADTEC Stick Drive AD-UST32M、64M、128M、256M
 - Denno FireWire/USB2 Removable 2.5-inch HDD Case MIFU-25CB20
 - FujiFilm Zip USB Drive ZDR100 USB A
-- GREEN HOUSE USB Flash Memory "PicoDrive" GH-UFD32M、64M、128M
+- GREEN HOUSE USB Flash Memory “PicoDrive” GH-UFD32M、64M、128M
 - IBM 32MB USB Memory Key（P/N 22P5296）
 - IBM 256MB USB Drive（MSYSTEM DiskOnKey2）
 - IBM ThinkPad USB Portable CD-ROM Drive（P/N 33L5151）
@@ -1904,9 +1904,9 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 - Logitec USB1.1/2.0 HDD Unit SHD-E60U2
 - Logitec USB Double-Speed Floppy Drive LFD-31U2
 - Logitec USB/IEEE1394 DVD-RAM/R/RW Unit LDR-N21FU2（仅 CDROM）
-- MELCO USB Flash Disk "ClipDrive"，RUF-C32M、-C64M、-C128M、-C256M、-C512M
-- MELCO USB Flash Disk "PetitDrive"，RUF-32M、-64M、-128M、-256Mm
-- MELCO USB2.0 Flash Disk "PetitDrive2"，RUF-256M/U2、-512M/U2
+- MELCO USB Flash Disk “ClipDrive”，RUF-C32M、-C64M、-C128M、-C256M、-C512M
+- MELCO USB Flash Disk “PetitDrive”，RUF-32M、-64M、-128M、-256Mm
+- MELCO USB2.0 Flash Disk “PetitDrive2”，RUF-256M/U2、-512M/U2
 - MELCO USB2.0 MO Drive MO-CH640U2
 - Matshita CF-VFDU03 软驱
 - Merlin SM300 MP3/WMA 播放器（256Mb）

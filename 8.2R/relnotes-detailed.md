@@ -43,7 +43,7 @@ FreeBSD 8.2-RELEASE 的发行说明总结了 8.2-STABLE 开发线上对 FreeBSD 
 以下安全公告中描述的问题已修复。更多信息请查阅 <http://security.FreeBSD.org/> 上提供的各条公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-10:08.bzip2](http://security.freebsd.org/advisories/FreeBSD-SA-10:08.bzip2.asc) | 2010 年 9 月 20 日 | bzip2 解压缩中的整数溢出 |
 | [SA-10:10.openssl](http://security.freebsd.org/advisories/FreeBSD-SA-10:10.openssl.asc) | 2010 年 11 月 29 日 | OpenSSL 多个漏洞 |
 
@@ -63,7 +63,7 @@ FreeBSD 8.2-RELEASE 的发行说明总结了 8.2-STABLE 开发线上对 FreeBSD 
 
 [sparc64] FreeBSD/sparc64 现在支持基于预留的物理内存分配，可提供更好的性能。[r215598](http://svn.freebsd.org/viewvc/base?view=revision&revision=215598)
 
-[amd64] FreeBSD/amd64 现在始终将 KVA 空间设置为等于或大于物理内存大小。默认大小原先由源自 i386 的代码按物理内存大小的三分之一计算。之所以更改，是因为 amd64 上内存空间的限制并不严格，且此更改有助于防止使用 ZFS 时经常出现的“kmem_map too small”内核恐慌（panic）。[r214620](http://svn.freebsd.org/viewvc/base?view=revision&revision=214620)
+[amd64] FreeBSD/amd64 现在始终将 KVA 空间设置为等于或大于物理内存大小。默认大小原先由源自 i386 的代码按物理内存大小的三分之一计算。之所以更改，是因为 amd64 上内存空间的限制并不严格，且此更改有助于防止使用 ZFS 时经常出现的“kmem_map too small”内核panic（panic）。[r214620](http://svn.freebsd.org/viewvc/base?view=revision&revision=214620)
 
 [amd64, i386] 针对 Intel CPU 的 CPU 拓扑检测得到改进。[r214621](http://svn.freebsd.org/viewvc/base?view=revision&revision=214621)
 

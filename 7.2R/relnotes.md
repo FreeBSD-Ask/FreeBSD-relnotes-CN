@@ -23,6 +23,6 @@
 - 支持的 **GNOME** 桌面环境（[`x11/gnome2`](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）版本已从 2.22 更新至 2.26。
 - 支持的 **KDE** 桌面环境版本已从 3.5.10（[`x11/kde3`](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/kde3/pkg-descr)）更新至 4.2.2（[`x11/kde4`](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/kde4/pkg-descr)）。
 
-更多详细信息，请参阅[详细发行说明](https://www.freebsd.org/releases/7.2R/relnotes-detailed/)。
+更多详细信息，请参阅[详细发行说明](relnotes-detailed.md)。
 
 当前正在开发的所有平台列表可在[支持的平台](https://www.freebsd.org/platforms/)页面找到。

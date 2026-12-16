@@ -2584,7 +2584,7 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 
 - Q-Vision WaveStar
 
-### 3.9 摄像头和视频捕获设备
+### 3.9 摄像头与视频采集设备
 
 [i386,pc98] [bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动支持基于 Brooktree Bt848/849/878/879 芯片的视频捕获卡，以及 Pinnacle PCTV 卡，包括：
 

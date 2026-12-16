@@ -58,7 +58,7 @@ SPARC、SPARC64、SPARCengine 和 UltraSPARC 是 SPARC 国际公司在美国及�
 # freebsd-update install
 ```
 
-此时，从 FreeBSD 7.4-RELEASE 或更早版本升级的系统用户，会被 freebsd-update 提示重新构建所有第三方应用程序（例如从 Ports 树安装的 Port），因为系统库已更新。
+此时，freebsd-update 会提示从 FreeBSD 7.4-RELEASE 或更早版本升级的系统用户重新构建所有第三方应用程序（例如从 Ports 树安装的 Port），因为系统库已更新。
 
 更新已安装的第三方应用程序后（同样，仅在 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 输出消息表明需要这样做时），再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html)，以便删除旧的（不再使用的）系统库：
 

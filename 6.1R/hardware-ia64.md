@@ -8,7 +8,7 @@
 
 ## 1 引言
 
-本文档包含 FreeBSD 6.1-RELEASE 在 IA-64 硬件平台（也称为 FreeBSD/ia64 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核自定义说明。
+本文档包含 FreeBSD 6.1-RELEASE 在 IA-64 硬件平台（也称为 FreeBSD/ia64 6.1-RELEASE）上的硬件兼容性说明。它列出了已知在此平台上工作的设备，以及一些在尝试为新设备配置支持时可能有用的引导时内核定制说明。
 
 > **注意**
 >
@@ -30,7 +30,7 @@
 
 ### 2.1 支持的设备概述
 
-ia64 机器中常见或与之兼容的大多数设备都受到完全支持。显著的例外是 VGA 控制台。FreeBSD 对 VGA 控制台的支持目前过多地依赖 PC 硬件，而并非所有 ia64 机器都有能提供足够 PC 传统支持的芯片组。因此，[syscons(4)](https://man.freebsd.org/cgi/man.cgi?query=syscons&sektion=4&format=html) 无法启用，必须使用串行控制台。
+ia64 机器中常见或与之兼容的大多数设备都受到完全支持。显著的例外是 VGA 控制台。FreeBSD 对 VGA 控制台的支持目前过多依赖 PC 硬件，而并非所有 ia64 机器都有能提供足够 PC 遗留支持的芯片组。因此，[syscons(4)](https://man.freebsd.org/cgi/man.cgi?query=syscons&sektion=4&format=html) 无法启用，必须使用串行控制台。
 
 ## 3 支持的设备
 
@@ -40,7 +40,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.9.2
 
 本节描述当前已知 FreeBSD 在 IA-64 平台上支持哪些设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备、控制器等型号的信息，可在手册页中找到。
+在可能的情况下，列出了适用于每个设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中有手册页（大多数应该有），则在此处引用。有关受支持的特定设备、控制器等型号的信息，可在手册页中找到。
 
 > **注意**
 >
@@ -475,7 +475,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动支持的卡包括：
 
 - Sun PCI SunSwift Adapter
-- Sun SBus SunSwift Adapter “( hme”和“SUNW,hme”）
+- Sun SBus SunSwift Adapter “( hme”和“SUNW,hme”)
 - Sun PCI Sun100BaseT Adapter 2.0
 - Sun SBus Sun100BaseT 2.0
 - Sun PCI Quad FastEthernet Controller
@@ -635,7 +635,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 ### 3.10 声音设备
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 

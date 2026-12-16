@@ -380,7 +380,7 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - RealTek 8029
 - SMC Elite 16 WD8013 以太网接口
 - SMC Elite Ultra
-- SMC WD8003E, WD8003EBT, WD8003W, WD8013W, WD8003S, WD8003SBT and WD8013EBT and clones
+- SMC WD8003E、WD8003EBT、WD8003W、WD8013W、WD8003S、WD8003SBT 和 WD8013EBT 及克隆品
 - Surecom NE-34
 - VIA VT86C926
 - Winbond W89C940
@@ -401,7 +401,7 @@ AMD PCnet NIC（[lnc(4)](https://man.freebsd.org/cgi/man.cgi?query=lnc&sektion=4
 - Elecom Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A), MACNICA Ethernet ME1 for JEIDA
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
 - Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Melco LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
@@ -666,7 +666,7 @@ Xircom CreditCard 适配器（16 位）及同类产品（xe 驱动）
 - Xircom 10/100 网络 PC 卡适配器
 - Xircom Realport 卡 + 调制解调器（以太网部分）
 - Xircom CreditCard Ethernet 10/100
-- Xircom CreditCard 10Base-T“CreditCard Ethernet Adapter IIps”（PS-CE2-10）
+- Xircom CreditCard 10Base-T “CreditCard Ethernet Adapter IIps”（PS-CE2-10）
 - Xircom CreditCard Ethernet 10/100 + 调制解调器（以太网部分）
 
 National Semiconductor DP8393X（SONIC）以太网卡（snc 驱动）
@@ -730,12 +730,12 @@ FreeBSD 中的 ATM 支持支持以下信令协议：
 
 还提供了对 IETF“Classical IP and ARP over ATM”模型的支持，符合以下 RFC 和 Internet Draft：
 
-- RFC 1483, “Multiprotocol Encapsulation over ATM Adaptation Layer 5”
-- RFC 1577, “Classical IP and ARP over ATM”
-- RFC 1626, “Default IP MTU for use over ATM AAL5”
+- RFC 1483，“Multiprotocol Encapsulation over ATM Adaptation Layer 5”
+- RFC 1577，“Classical IP and ARP over ATM”
+- RFC 1626，“Default IP MTU for use over ATM AAL5”
 - RFC 1755，“ATM Signaling Support for IP over ATM”
-- RFC 2225, “Classical IP and ARP over ATM”
-- RFC 2334, “Server Cache Synchronization Protocol (SCSP)”
+- RFC 2225，“Classical IP and ARP over ATM”
+- RFC 2334，“Server Cache Synchronization Protocol (SCSP)”
 - Internet Draft `draft-ietf-ion-scsp-atmarp-00.txt`, “A Distributed ATMARP Service Using SCSP”
 
 还提供了对 ATM 套接字接口的支持。
@@ -826,7 +826,7 @@ Raytheon Raylink 2.4GHz 无线适配器（[ray(4)](https://man.freebsd.org/cgi/m
 
 Granch SBNI12 点对点通信适配器（[sbni(4)](https://man.freebsd.org/cgi/man.cgi?query=sbni&sektion=4&format=html) 驱动）
 
-- SBNI12-XX and SBNI12D-XX ISA and PCI
+- SBNI12-XX 和 SBNI12D-XX ISA 与 PCI
 
 Granch SBNI16 SHDSL 调制解调器（[sbsh(4)](https://man.freebsd.org/cgi/man.cgi?query=sbsh&sektion=4&format=html) 驱动）
 
@@ -1032,7 +1032,7 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的图像采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -1074,7 +1074,7 @@ Matrox Meteor Video 图像采集卡（[meteor(4)](https://man.freebsd.org/cgi/ma
 - OPTi 82C861 (FireLink)
 - SiS 5571
 - VIA 83C572 USB
-- UHCI or OHCI compliant motherboard chipsets (no exceptions known)
+- 兼容 UHCI 或 OHCI 的主板芯片组（未发现例外）
 
 USB 主机控制器（PCI）
 
@@ -1242,6 +1242,6 @@ X-10 电源控制器（[tw(4)](https://man.freebsd.org/cgi/man.cgi?query=tw&sekt
 
 本文档及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

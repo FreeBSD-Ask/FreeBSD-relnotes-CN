@@ -6,7 +6,7 @@
 
 **收件人：** <announce@FreeBSD.org>
 
-**主题：** 4.1-RELEASE now available from ftp.freebsd.org
+**主题：** 4.1-RELEASE 现已可从 ftp.freebsd.org 获取
 
 我非常高兴地宣布 FreeBSD 4.1-RELEASE 发布，这是 4.x-STABLE 分支技术的最新成果。在 2000 年 3 月 FreeBSD 4.0 发布之后，我们修复了许多错误、处理了重要的安全问题，并新增了不少功能。更多信息请参阅发行说明。
 

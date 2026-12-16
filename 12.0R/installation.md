@@ -10,13 +10,13 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 
 ## 升级 FreeBSD
 
-如果要从旧版 FreeBSD 升级，请仔细阅读发行说明中的升级部分，了解值得注意的不兼容性。
+如果你要从旧版 FreeBSD 升级，请仔细阅读发行说明中的升级部分，了解值得注意的不兼容性。
 
 ## 从源码升级
 
-基于源代码的更新步骤请参阅“从源码更新 FreeBSD”。
+基于源代码的更新步骤，请参阅“从源码更新 FreeBSD”。
 
-使用 SVN 时请使用 `releng/12.0` 分支，后续的安全公告或勘误通知都将应用在该分支上。
+使用 SVN 时，请使用 `releng/12.0` 分支，后续的安全公告或勘误通知都将应用在该分支上。
 
 ## 使用 FreeBSD Update 升级
 
@@ -27,14 +27,14 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 # freebsd-update install
 ```
 
-现在，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可以获取属于 12.0-RELEASE 的文件。在此过程中，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 会请求协助合并配置文件。
+现在，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可以获取属于 12.0-RELEASE 的文件。在此过程中，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 会询问你如何合并配置文件。
 
 ```sh
 # freebsd-update upgrade -r 12.0-RELEASE
 # freebsd-update install
 ```
 
-在更新非内核组件之前，必须重启系统以使用新安装的内核。
+此时必须先使用新安装的内核重启系统，然后才能更新非内核组件。
 
 ```sh
 # shutdown -r now
@@ -46,7 +46,7 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 # freebsd-update install
 ```
 
-此时，从旧版 FreeBSD 升级的系统用户会被 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 提示重新编译所有第三方应用程序（例如从 Ports 树安装的 Port），因为系统库已更新。
+此时，对于从旧版 FreeBSD 升级的系统，由于系统库已更新，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 会提示用户重新构建所有第三方应用程序（例如从 Ports 树安装的 Ports）。
 
 在更新已安装的第三方应用程序后（同样，仅在 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 输出消息表明需要这样做时），再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html)，以便删除旧的（不再使用的）系统库：
 
@@ -58,4 +58,10 @@ FreeBSD 手册的“安装 FreeBSD”章节提供了关于安装程序本身的�
 
 ```sh
 # shutdown -r now
+```
+
+重启后，建议重新生成 pkg 二进制工具，以免日后使用 pkg 工具安装某些应用程序时出现问题。
+
+```sh
+# pkg-static install -f pkg
 ```

@@ -1,10 +1,10 @@
 # FreeBSD 9.1-RELEASE 发行说明（2012 年 12 月 30 日）
 
-- 原文链接：[FreeBSD 9.1-RELEASE Release Notes](https://www.freebsd.org/releases/9.1R/relnotes/)
+原文链接：[FreeBSD 9.1-RELEASE Release Notes](https://www.freebsd.org/releases/9.1R/relnotes/)
 
 这是 FreeBSD 9.1-RELEASE 发行说明的简化版本。
 
-> **重要**：如果你要从之前的 FreeBSD 版本升级，请仔细阅读[发行说明中的升级部分](http://www.FreeBSD.org/releases/9.1R/relnotes-detailed/#upgrade)，了解值得注意的不兼容性。
+> **重要**：如果你要从之前的 FreeBSD 版本升级，请仔细阅读[发行说明中的升级部分](http://www.FreeBSD.org/releases/9.1R/relnotes-detailed.html#upgrade)，了解值得注意的不兼容性。
 
 ## 发行亮点
 

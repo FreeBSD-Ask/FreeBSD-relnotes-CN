@@ -6,26 +6,26 @@
 
 **目录**
 
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-ia64/#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-ia64/#PROC-IA64)
-  - [2.1 支持的设备概览](https://www.freebsd.org/releases/6.0R/hardware-ia64/#AEN40)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-ia64/#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-ia64/#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-ia64/#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64/#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64/#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-ia64/#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64/#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-ia64/#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#SOUND)
-  - [3.11 摄像头和视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-ia64/#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-ia64/#MISC)
+- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#PROC-IA64)
+  - [2.1 支持的设备概览](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#AEN40)
+- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#DISK)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#ETHERNET)
+  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#TOKENRING)
+  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#FDDI)
+  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#ATM)
+  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#WLAN)
+  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#MISC-NETWORK)
+  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#ISDN)
+  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#SERIAL)
+  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#SOUND)
+  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#CAMERA)
+  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#USB)
+  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#FIREWIRE)
+  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#BLUETOOTH)
+  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#CRYPTO-ACCEL)
+  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-ia64.html#MISC)
 
 本文档为初步文档，尚不完整，仍需补充内容。请将有关 IA-64 处理器、主板以及各种在 FreeBSD 上工作的设备的补充信息发送到 [FreeBSD IA64 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-ia64)。
 
@@ -60,10 +60,12 @@
 
 除 [sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) 设备外，以下设备在非 Intel 传统机器上也会失败（但在具有 Intel 传统支持的机器上应该可以工作），因为它们的驱动程序做出了不成立的 ISA 特定假设：
 
-- [sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html)：不支持内存映射 I/O。
-- [syscons(4)](https://man.freebsd.org/cgi/man.cgi?query=syscons&sektion=4&format=html)：期望 BIOS、VGA 探测等。
-- [pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&sektion=4&format=html)：无休止地探测 MSS ISA 端口。
-- [atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html)、[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html)：固定的 ISA 端口位置。
+| 设备 | 问题 |
+| :--: | :--: |
+| [sio(4)](https://man.freebsd.org/cgi/man.cgi?query=sio&sektion=4&format=html) | 不支持内存映射 I/O。 |
+| [syscons(4)](https://man.freebsd.org/cgi/man.cgi?query=syscons&sektion=4&format=html) | 期望 BIOS、VGA 探测等。 |
+| [pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&sektion=4&format=html) | 无休止地探测 MSS ISA 端口。 |
+| [atkbd(4)](https://man.freebsd.org/cgi/man.cgi?query=atkbd&sektion=4&format=html)、[psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) | 固定的 ISA 端口位置。 |
 
 ## 3 支持的设备
 
@@ -633,7 +635,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
@@ -660,7 +662,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 ### 3.10 声音设备
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -751,6 +753,6 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 本文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

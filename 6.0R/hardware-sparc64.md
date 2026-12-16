@@ -6,28 +6,28 @@
 
 **目录**
 
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#INTRO)
-- [2 支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#SUPPORT-SYS)
-  - [2.1 完全支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#AEN27)
-  - [2.2 部分支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#AEN81)
-  - [2.3 不支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#AEN89)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#SOUND)
-  - [3.11 摄像头和视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64/#MISC)
+- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#INTRO)
+- [2 支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#SUPPORT-SYS)
+  - [2.1 完全支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#AEN27)
+  - [2.2 部分支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#AEN81)
+  - [2.3 不支持的系统](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#AEN89)
+- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#DISK)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#ETHERNET)
+  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#TOKENRING)
+  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#FDDI)
+  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#ATM)
+  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#WLAN)
+  - [3.7 其他网络](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#MISC-NETWORK)
+  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#ISDN)
+  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#SERIAL)
+  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#SOUND)
+  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#CAMERA)
+  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#USB)
+  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#FIREWIRE)
+  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#BLUETOOTH)
+  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#CRYPTO-ACCEL)
+  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-sparc64.html#MISC)
 
 ## 1 引言
 
@@ -37,15 +37,15 @@
 
 ## 2 支持的系统
 
-本节描述目前在 UltraSPARC 平台上已知 FreeBSD 支持的系统。有关各种硬件设计的背景信息，请参见 [Sun System Handbook](http://sunsolve.sun.com/handbook_pub/)。
+本节描述目前在 UltraSPARC 平台上已知受 FreeBSD 支持的系统。有关各种硬件设计的背景信息，请参见 [Sun 系统手册](http://sunsolve.sun.com/handbook_pub/)。
 
-SMP 在所有多于 1 个处理器的系统上都受支持。
+所有处理器数量超过 1 的系统都支持 SMP。
 
-如果你有此处未列出的系统，它可能尚未用 FreeBSD 6.0-RELEASE 测试过。我们鼓励你尝试，并将结果（包括哪些设备可用、哪些不可用）发送到 [FreeBSD SPARC 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-sparc64)。
+如果你的系统未列在此处，它可能尚未经过 FreeBSD 6.0-RELEASE 的测试。我们鼓励你尝试，并将结果（包括哪些设备可用、哪些不可用）发送至 [FreeBSD SPARC 移植邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-sparc64)。
 
 ### 2.1 完全支持的系统
 
-以下系统由 FreeBSD 完全支持。
+以下系统受 FreeBSD 完全支持。
 
 - Blade 100
 - Blade 150
@@ -75,7 +75,7 @@ SMP 在所有多于 1 个处理器的系统上都受支持。
 
 ### 2.2 部分支持的系统
 
-以下系统由 FreeBSD 部分支持。特别是 sbus 系统上的板载 scsi 控制器不受支持。
+以下系统受 FreeBSD 部分支持。特别是 sbus 系统上的板载 scsi 控制器不受支持。
 
 - Enterprise 3500
 - Enterprise 4500
@@ -91,9 +91,9 @@ SMP 在所有多于 1 个处理器的系统上都受支持。
 
 `$FreeBSD: src/release/doc/en_US.ISO8859-1/hardware/common/dev.sgml,v 1.282.2.3 2005/09/24 10:46:38 brueffer Exp $`
 
-本节描述目前在 UltraSPARC 平台上已知 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
+本节描述目前在 UltraSPARC 平台上已知受 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，会列出适用于每个设备或设备类别的驱动程序。如果相关驱动程序在 FreeBSD 基本发行版中有手册页（大多数应该有），这里会引用它。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
+在可能的情况下，会列出适用于每个设备或设备类别的驱动程序。如果相关驱动程序在 FreeBSD 基本系统发行版中有手册页（大多数应该有），这里会引用它。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
 
 > **注意：** 本文档中的设备列表是从 FreeBSD 手册页自动生成的。这意味着某些由多个驱动程序支持的设备可能会出现多次。
 
@@ -213,7 +213,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel RAID Controller SRCS16
 - Intel RAID Controller SRCU42X
 
-[esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动程序为各种系统和外设板上常见的 Qlogic FAS216 和 FAS408 SCSI 控制器芯片提供支持。这包括大多数 Sun Ultra 1e 和 Ultra 2 机器中的 Qlogic SCSI 卡。对于 Qlogic PCI SCSI 主机适配器，应使用 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 驱动程序代替 [esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动程序。
+[esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动程序为各种系统和外设板上常见的 Qlogic FAS216 和 FAS408 SCSI 控制器芯片提供支持。这包括大多数 Sun Ultra 1e 和 Ultra 2 机器中的 Qlogic SCSI 卡。对于 Qlogic PCI SCSI 主机适配器，应使用 **isp(4)** 驱动程序代替 [esp(4)](https://man.freebsd.org/cgi/man.cgi?query=esp&sektion=4&format=html) 驱动程序。
 
 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 驱动程序支持的卡包括：
 
@@ -238,7 +238,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - PTI SBS470
 - Antares P-0033
 
-[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动程序支持以下控制器：
+以下控制器受 [mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动程序支持：
 
 - LSI Logic 53c1030 (Dual Ultra320 SCSI)
 - LSI Logic FC909 (1Gb/s Fibre Channel)
@@ -246,7 +246,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - LSI Logic FC919 (2Gb/s Fibre Channel)
 - LSI Logic FC929, LSI Logic FC929X (Dual 2Gb/s Fibre Channel)
 
-[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动程序支持的 SCSI 控制器芯片可见于许多系统的板载设备中，包括：
+受 [mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动程序支持的 SCSI 控制器芯片可见于许多系统的板载设备中，包括：
 
 - Dell PowerEdge 1750
 - IBM eServer xSeries 335
@@ -292,7 +292,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 53C1010-66
 - 53C1510D
 
-[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器既可以嵌入主板，也可以位于以下附加卡上：
+受 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器既可以嵌入主板，也可以位于以下附加卡上：
 
 - ASUS SC-200, SC-896
 - Data Technology DTC3130（所有变体）
@@ -305,12 +305,11 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Tekram DC390W, 390U, 390F, 390U2B, 390U2W, 390U3D 和 390U3W
 - Tyan S1365
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
 - SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
-
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
 
 ### 3.2 以太网接口
@@ -327,7 +326,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Macronix 98713, 98713A, 98715, 98715A, 98715AEC-C, 98725, 98727 and 98732
 - Xircom X3201 (cardbus only)
 
-以下网卡目前已知可与 [dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动程序配合工作：
+目前已知以下网卡可与 [dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动程序配合工作：
 
 - 3Com OfficeConnect 10/100B (ADMtek AN985 Centaur-P)
 - Abocom FE2500
@@ -379,20 +378,20 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel PRO/100 M Desktop Adapter
 - Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
 - Contec C-NET(PI)-100TX (PC-98)
-- NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
+- NEC PC-9821Ra20, Rv20, Xv13, Xv20 内置 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- Intel 主板上的许多板载网络接口
 
 [gem(4)](https://man.freebsd.org/cgi/man.cgi?query=gem&sektion=4&format=html) 驱动程序支持的卡包括：
 
-- Sun GEM gigabit Ethernet
-- Sun ERI 10/100 Mbps Ethernet
+- Sun GEM 千兆以太网
+- Sun ERI 10/100 Mbps 以太网
 - Apple GMAC
 
 [hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持的卡包括：
 
 - Sun PCI SunSwift Adapter
-- Sun SBus SunSwift Adapter “( hme” and “SUNW,hme”)
+- Sun SBus SunSwift 适配器“( hme”和“SUNW,hme”)
 - Sun PCI Sun100BaseT Adapter 2.0
 - Sun SBus Sun100BaseT 2.0
 - Sun PCI Quad FastEthernet Controller
@@ -457,12 +456,12 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 3Com 3c905B-FX
 - 3Com 3c905B-COMBO
 - 3Com 3c905C-TX
-- 3Com 3c980, 3c980B, and 3c980C server adapters
-- 3Com 3cSOHO100-TX OfficeConnect adapters
-- 3Com 3c450 HomeConnect adapters
-- 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c980, 3c980B, and 3c980C 服务器适配器
+- 3Com 3cSOHO100-TX OfficeConnect 适配器
+- 3Com 3c450 HomeConnect 适配器
+- 3Com 3c555, 3c556 and 3c556B mini-PCI 适配器
+- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus 适配器
+- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
 
@@ -478,7 +477,7 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 
 ### 3.6 无线网络接口
 
-### 3.7 其他网络设备
+### 3.7 其他网络
 
 ### 3.8 ISDN 接口
 
@@ -492,10 +491,10 @@ FORE Systems, Inc. HE155 和 HE622 ATM 接口（[hatm(4)](https://man.freebsd.or
 
 [snd_audiocs(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_audiocs&sektion=4&format=html) 驱动程序支持以下音频设备：
 
-- CS4231 on SBus based UltraSPARC
-- CS4231 on PCI/EBus based UltraSPARC
+- 基于 SBus 的 UltraSPARC 上的 CS4231
+- 基于 PCI/EBus 的 UltraSPARC 上的 CS4231
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -556,6 +555,6 @@ OpenFirmware 控制台（ofwcons 驱动程序）
 
 本文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

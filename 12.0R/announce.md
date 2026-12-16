@@ -15,7 +15,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 12.0-RELEASE 现已发布�
 - **bsdinstall(8)** 工具现支持 UEFI+GELI 作为安装选项。
 - `VIMAGE` 内核配置选项现已默认启用。
 - amd64 `GENERIC` 和 `MINIMAL` 内核配置中已默认启用 `NUMA` 选项。
-- 新增 **netdump(4)** 驱动，提供一种在系统 panic 后将内核崩溃转储传输到远程主机的机制。
+- 新增 **netdump(4)** 驱动，提供一种在系统发生 panic后将内核崩溃转储传输到远程主机的机制。
 - **vt(4)** 驱动已更新，性能得到改进，绘制文本的速度提高到原来的 2 至 6 倍。
 - 当前一代硬件的图形支持有多项改进。
 - armv6 和 armv7 上已默认启用 **capsicum(4)** 支持。
@@ -39,11 +39,11 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 12.0-RELEASE 现已发布�
 
 ## 获取途径
 
-FreeBSD 12.0-RELEASE 现已支持 amd64、i386、powerpc、powerpc64、powerpcspe、sparc64、armv6、armv7 和 aarch64 架构。
+FreeBSD 12.0-RELEASE 现已在 amd64、i386、powerpc、powerpc64、powerpcspe、sparc64、armv6、armv7 和 aarch64 架构上提供。
 
 FreeBSD 12.0-RELEASE 可从可启动 ISO 镜像安装，也可通过网络安装。部分架构还支持从 USB 闪存盘安装。所需文件可按以下说明下载。
 
-本消息底部包含发行版 ISO、U 盘和 SD 卡镜像的 SHA512 和 SHA256 哈希值。
+本消息底部包含发行版 ISO、USB 闪存盘和 SD 卡镜像的 SHA512 和 SHA256 哈希值。
 
 发行版镜像的 PGP 签名校验和也可从以下地址获取：
 
@@ -57,7 +57,7 @@ FreeBSD 12.0-RELEASE 可从可启动 ISO 镜像安装，也可通过网络安装
 
 **dvd1**
 
-包含安装 FreeBSD 基本操作系统、文档所需的全部内容，以及一小组旨在让图形工作站启动并运行的预构建软件包。还支持启动到基于“livefs”的救援模式。如果你能刻录并使用 DVD 尺寸的介质，这应是你所需的全部。
+包含安装 FreeBSD 基本操作系统和文档所需的全部内容，以及一小组旨在让图形工作站启动并运行的预构建软件包。还支持启动到基于“livefs”的救援模式。如果你能刻录并使用 DVD 尺寸的介质，这应是你所需的全部。
 
 **disc1**
 
@@ -105,7 +105,7 @@ FreeBSD 12.0-RELEASE 可从可启动 ISO 镜像安装，也可通过网络安装
 
 务必确保目标（`of=`）正确。
 
-FreeBSD 12.0-RELEASE 还可从多家供应商购买 CD-ROM 或 DVD。其中将提供基于 FreeBSD 12.0 产品的一家供应商是：
+FreeBSD 12.0-RELEASE 还可从多家供应商购买 CD-ROM 或 DVD。将提供基于 FreeBSD 12.0 产品的供应商之一是：
 
 - FreeBSD Mall, Inc. <https://www.freebsdmall.com>
 

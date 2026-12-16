@@ -18,9 +18,9 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/readme/article.sgml,v 1.26 2003/05/06 
 
 FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、Cyrix 或 NexGen“x86”架构 PC 硬件（i386）、NEC PC-9801/9821 系列 PC 及兼容机（pc98）、DEC/Compaq/HP Alpha 计算机（alpha）和 UltraSPARC 机器（sparc64）。适用于 IA64（ia64）、PowerPC（powerpc）和 AMD“Hammer”（amd64）架构的版本目前也在开发中。FreeBSD 兼容各种外设和配置，可用于从软件开发到游戏，再到互联网服务提供的各种用途。
 
-此 FreeBSD 发行版包含运行此类系统所需的所有内容，包括内核和基本发行版中所有工具的完整源代码。安装源代码发行版后，你只需一条命令即可从零开始重新编译整个系统，使其非常适合学生、研究人员或仅想了解其工作原理的用户。
+此 FreeBSD 发行版包含运行此类系统所需的一切，包括内核和基本发行版中所有工具的完整源代码。安装源代码发行版后，你只需一条命令即可从零开始重新编译整个系统，因此它非常适合学生、研究人员，或只想了解其工作原理的用户。
 
-还提供了大型第三方移植软件集合（“Ports 集合”），使你能轻松获取并安装所有喜爱的传统 UNIX® 工具到 FreeBSD。每个“port”由一组脚本组成，可通过一条命令检索、配置、编译和安装软件。超过 8,500 个 Ports，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为一个强大而全面的操作系统环境，远超许多商业 UNIX® 版本所提供的功能。大多数 Ports 还提供预编译的“软件包”，可从安装程序快速安装。
+还提供了大型第三方移植软件集合（“Ports 集合”），使你能轻松获取并安装所有喜爱的传统 UNIX® 工具到 FreeBSD。每个“Port”由一组脚本组成，可通过一条命令检索、配置、编译和安装软件。超过 8,500 个 Ports，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为一个强大而全面的操作系统环境，远超许多商业 UNIX® 版本所提供的功能。大多数 Ports 还提供预编译的“软件包”，可从安装程序快速安装。
 
 ### 1.2 目标受众
 
@@ -42,7 +42,7 @@ FreeBSD -RELEASE 发行版可从多家出版商处订购 CDROM 或 DVD。这通�
 
 镜像 FreeBSD 的站点列表可在手册的 [FTP 站点](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)一节中找到，也可在 [http://mirrorlist.FreeBSD.org/](http://mirrorlist.FreeBSD.org/) 网页上找到。强烈建议找一个（从网络角度）较近的镜像来下载发行版。
 
-始终欢迎更多镜像站点。如要了解成为官方镜像站点的更多详情，请联系 <[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)>。你还可以在[镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
+始终欢迎更多镜像站点。如要了解成为官方镜像站点的更多详情，请联系 [freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)。你还可以在[镜像 FreeBSD](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/hubs/) 一文中找到对镜像站点有用的信息。
 
 镜像通常包含开始安装所需的软盘镜像，以及安装过程本身所需的发行文件。许多镜像还包含创建 FreeBSD 发行版 CDROM 所需的 ISO 镜像。
 
@@ -85,13 +85,13 @@ FreeBSD -RELEASE 发行版可从多家出版商处订购 CDROM 或 DVD。这通�
 - `RELNOTES.TXT`：发行说明，展示 FreeBSD 5.1-RELEASE 与上一发行版（FreeBSD 5.0-RELEASE）相比的新增和不同之处。
 - `HARDWARE.TXT`：硬件兼容列表，展示 FreeBSD 已测试并已知可用的设备。
 - `INSTALL.TXT`：从发行介质安装 FreeBSD 的安装说明。
-- `ERRATA.TXT`：发行勘误。最新的、发布后的信息可在此文件中找到，它主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前查阅此文件很重要，因为它包含自发行版创建以来发现并修复的问题的最新信息。
+- `ERRATA.TXT`：发行勘误。最新的、发行后的信息可在此文件中找到，它主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前查阅此文件很重要，因为它包含自发行版创建以来发现并修复的问题的最新信息。
 
 > **注意：** 其中若干文档（特别是 `RELNOTES.TXT`、`HARDWARE.TXT` 和 `INSTALL.TXT`）包含特定硬件架构的信息。例如，alpha 发行说明包含不适用于 i386 的信息，反之亦然。每个文档适用的架构将在该文档的标题中列出。
 
 在支持 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 的平台（目前为 alpha、i386、ia64、pc98 和 sparc64）上，这些文档通常可在安装期间通过 Documentation 菜单获取。系统安装完成后，你可以重新运行 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 工具再次访问该菜单。
 
-> **注意：** 在安装任何发行版之前，阅读其勘误极为重要，以了解任何“最新消息”或发布后的问题。每个发行版附带的勘误文件（很可能就在本文件旁边）从定义上说已经过时，但其他副本会在互联网上保持更新，应作为此发行版的“当前勘误”查阅。这些勘误副本位于 [http://www.FreeBSD.org/releases/](http://www.FreeBSD.org/releases/)（以及任何保持该位置最新镜像的站点）。
+> **注意：** 在安装任何发行版之前，阅读其勘误极为重要，以了解任何“最新消息”或发行后的问题。每个发行版附带的勘误文件（很可能就在本文件旁边）按定义已经过时，但其他副本会在互联网上保持更新，应作为此发行版的“当前勘误”查阅。这些勘误副本位于 [http://www.FreeBSD.org/releases/](http://www.FreeBSD.org/releases/)（以及任何保持该位置最新镜像的站点）。
 
 ### 4.2 手册页
 
@@ -113,10 +113,10 @@ FreeBSD 代表着来自世界各地成百上千（甚至数千）个人累计的
 
 还要特别感谢遍布全球的数千名 FreeBSD 用户和测试者，没有他们，此发行版根本不可能实现。
 
-本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
+本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 5-CURRENT 用户都应订阅 <[current@FreeBSD.org](mailto:current@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 5-CURRENT 用户都应订阅 [current@FreeBSD.org](mailto:current@FreeBSD.org) 邮件列表。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

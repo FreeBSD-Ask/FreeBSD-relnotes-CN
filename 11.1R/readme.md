@@ -4,6 +4,24 @@
 
 本文简要介绍 FreeBSD 11.1-RELEASE，包括如何获取 FreeBSD、联系 FreeBSD 项目的各种方式，以及指向其他信息来源的指引。
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/11.1R/readme.html#intro)
+  - [关于 FreeBSD](https://www.freebsd.org/releases/11.1R/readme.html#about)
+  - [目标受众](https://www.freebsd.org/releases/11.1R/readme.html#audience)
+- [获取 FreeBSD](https://www.freebsd.org/releases/11.1R/readme.html#obtain)
+  - [CDROM 和 DVD](https://www.freebsd.org/releases/11.1R/readme.html#cdromdvd)
+  - [HTTPS](https://www.freebsd.org/releases/11.1R/readme.html#https)
+  - [FTP](https://www.freebsd.org/releases/11.1R/readme.html#ftp)
+- [联系 FreeBSD 项目](https://www.freebsd.org/releases/11.1R/readme.html#contacting)
+  - [电子邮件和邮件列表](https://www.freebsd.org/releases/11.1R/readme.html#emailmailinglists)
+  - [提交问题报告](https://www.freebsd.org/releases/11.1R/readme.html#pr)
+- [进一步阅读](https://www.freebsd.org/releases/11.1R/readme.html#seealso)
+  - [发行版文档](https://www.freebsd.org/releases/11.1R/readme.html#release-docs)
+  - [手册页](https://www.freebsd.org/releases/11.1R/readme.html#manpages)
+  - [书籍和文章](https://www.freebsd.org/releases/11.1R/readme.html#booksarticles)
+- [致谢](https://www.freebsd.org/releases/11.1R/readme.html#acknowledgements)
+
 ## 引言
 
 本发行版是 FreeBSD 11.1-RELEASE，是 11.1-STABLE 分支上的最新点版本。
@@ -24,17 +42,17 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 AMD64 和 Intel
 
 FreeBSD 可通过多种方式获取。本节重点介绍主要用于获取完整 FreeBSD 发行版的方式，而非更新现有安装。
 
-### CDROM 和 DVD
+## CDROM 和 DVD
 
 FreeBSD -RELEASE 发行版可从多家发行商订购 CDROM 或 DVD。这通常是新安装时获取 FreeBSD 最便捷的方式，因为它提供了在必要时快速重装系统的便利手段。部分发行版包含 FreeBSD Ports 中的一些可选预编译“软件包”，或其他附加材料。
 
 项目已知的 CDROM 和 DVD 发行商列表见手册的 [获取 FreeBSD](https://docs.freebsd.org/en/books/handbook/#mirrors) 附录。
 
-### HTTPS
+## HTTPS
 
 FreeBSD 发行版可通过 HTTPS 从 <https://download.FreeBSD.org/> 下载，该站点是 FreeBSD 的官方发行站点。
 
-### FTP
+## FTP
 
 你可以使用 FTP 从 `ftp://ftp.FreeBSD.org/` 或其任何“镜像”检索 FreeBSD 及其任何或全部可选软件包。
 
@@ -46,7 +64,7 @@ FreeBSD 发行版可通过 HTTPS 从 <https://download.FreeBSD.org/> 下载，�
 
 ## 3. 联系 FreeBSD 项目
 
-### 3.1. 电子邮件和邮件列表
+## 3.1. 电子邮件和邮件列表
 
 如有任何问题或一般技术支持事项，请发送邮件至 [FreeBSD 一般问题邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-questions)。
 
@@ -62,7 +80,7 @@ FreeBSD 发行版可通过 HTTPS 从 <https://download.FreeBSD.org/> 下载，�
 >
 > *不要* 向邮件列表发送要求订阅的邮件。请改用 Mailman 界面。
 
-### 提交问题报告
+## 提交问题报告
 
 建议、缺陷报告和代码贡献始终受到重视——请随时报告你发现的任何问题。附带修复的缺陷报告当然更受欢迎。
 
@@ -76,7 +94,7 @@ FreeBSD 发行版可通过 HTTPS 从 <https://download.FreeBSD.org/> 下载，�
 
 关于 FreeBSD 的信息来源很多；一些包含在本发行版中，另一些则可在线获取或见于印刷版本。
 
-### 发行版文档
+## 发行版文档
 
 若干其他文件提供了关于本发行版的更具体信息。这些文件以多种格式提供。大多数发行版同时包含 ASCII 文本（`.TXT`）和 HTML（`.HTM`）版本。部分发行版还可能包含其他格式，如可移植文档格式（`.PDF`）。
 
@@ -91,13 +109,13 @@ FreeBSD 发行版可通过 HTTPS 从 <https://download.FreeBSD.org/> 下载，�
 >
 > 在安装任何发行版之前，阅读其勘误以了解任何“最新消息”或发布后问题极为重要。随每个发行版附带的勘误文件（很可能就在本文件旁边）按定义已经过时，但其他副本在互联网上保持更新，应作为本发行版的“当前勘误”查阅。这些其他勘误副本位于 FreeBSD 11.1-RELEASE 页面（以及任何保持该位置最新镜像的站点）。
 
-### 手册页
+## 手册页
 
 与几乎所有类 UNIX 操作系统一样，FreeBSD 附带一套联机手册页，可通过 [man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html) 命令或 FreeBSD 网站上的 [超文本手册页网关](https://man.freebsd.org/cgi/man.cgi) 访问。通常，手册页提供有关 FreeBSD 用户可用的各种命令和 API 的信息。
 
 在某些情况下，手册页是为特定主题编写的。此类手册页的著名示例包括 [tuning(7)](https://man.freebsd.org/cgi/man.cgi?query=tuning&sektion=7&format=html)（性能调优指南）、[security(7)](https://man.freebsd.org/cgi/man.cgi?query=security&sektion=7&format=html)（FreeBSD 安全简介）和 [style(9)](https://man.freebsd.org/cgi/man.cgi?query=style&sektion=9&format=html)（内核编码风格指南）。
 
-### 书籍和文章
+## 书籍和文章
 
 FreeBSD 项目维护的两个非常实用的 FreeBSD 相关信息集合是 FreeBSD 手册和 FreeBSD FAQ（常见问题解答）。[手册](https://docs.freebsd.org/en/books/handbook/) 和 [FAQ](https://docs.freebsd.org/en/books/faq/) 的在线版本始终可从 [FreeBSD 文档页面](https://docs.freebsd.org/) 或其镜像获取。如果安装了 `doc` 发行版集，你可以使用 Web 浏览器在本地阅读手册和 FAQ。特别地，手册包含安装 FreeBSD 的分步指南。
 

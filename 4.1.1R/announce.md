@@ -6,11 +6,11 @@
 
 **收件人：** <announce@FreeBSD.org>
 
-**主题：** 4.1.1-RELEASE now available from ftp.freebsd.org
+**主题：** 4.1.1-RELEASE 现已可从 ftp.freebsd.org 获取
 
 一如既往，我非常高兴地宣布 FreeBSD 4.1.1-RELEASE 发布，这是 4.1-RELEASE 的修正版本更新，当然也是 4.x-STABLE 分支技术的最新成果。
 
-自 2000 年 8 月 4.1-RELEASE 发布以来，RSA 将其代码放入公共领域，而 FreeBSD 项目获得从美国出口加密代码的许可，也使若干其他安全增强得以实现。这些更改已完全体现在 4.1.1-RELEASE 中，使其成为我们做过的“开箱即用”安全性最高的 FreeBSD 发行版之一。
+自 2000 年 8 月 4.1-RELEASE 发布以来，RSA 将其代码放入公有领域，而 FreeBSD 项目获得从美国出口加密代码的许可，也使若干其他安全增强得以实现。这些更改已完全体现在 4.1.1-RELEASE 中，使其成为我们做过的“开箱即用”安全性最高的 FreeBSD 发行版之一。
 
 我们还借此机会加入了对新功能的支持，如 IDE ATA100、更多千兆以太网卡的驱动以及 gdb 中的硬件观察点。更多信息请参阅发行说明。
 

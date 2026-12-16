@@ -6,13 +6,13 @@
 
 **收件人：** <announce@FreeBSD.org>
 
-**主题：** 4.0-RELEASE is now available
+**主题：** 4.0-RELEASE 现已发布
 
 嗯，虽然稍晚了一些，但愿因此更加完善，它终于来了。我非常高兴地宣布 FreeBSD 4.0-RELEASE 发布。这是 4.x-stable（RELENG_4）分支上的第一个发行版，相较 FreeBSD 3.4 包含许多重大改进。新功能列表太长，无法在此一一列举，更多信息请参阅发行说明。
 
 FreeBSD 4.0-RELEASE 可从 ftp.FreeBSD.org 以及全球各地的 FTP 镜像站点获取。也可向 [The FreeBSD Mall](http://www.freebsdmall.com/) 订购 CD，不久后将以 4 CD 套装形式发货。4.0 还将提供两套这样的 CD：一套包含 x86 架构的安装文件（以及大量对程序员和终端用户都颇具价值的其他资料），另一套面向 DEC Alpha 架构机器。
 
-与往常一样，Walnut Creek CDROM 官方发行版（两种架构）的第 1 张光盘在最终编译完成后，也将通过匿名 FTP 提供。请关注主 FTP 站点了解详情。我们也无法保证所有镜像站点都会提供这个相当大的（660MB）安装镜像，但至少（在准备就绪后）可从以下地址获取：
+与往常一样，Walnut Creek CDROM 官方发行版（两种架构）的第 1 张光盘在最终版本制作完成后，也将通过匿名 FTP 提供。请关注主 FTP 站点了解详情。我们也无法保证所有镜像站点都会提供这个相当大的（660MB）安装镜像，但至少（在准备就绪后）可从以下地址获取：
 
 - <ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/i386/ISO-IMAGES/4.0-install.iso>
 - <ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/alpha/ISO-IMAGES/4.0-install.iso>
@@ -71,4 +71,4 @@ FreeBSD（2.0C 及以后版本）受出口限制的代码（eBones 和 secure）
 
 - Jordan
 
-[返回发行版首页](../../)
+[发行版首页](https://www.freebsd.org/releases/)

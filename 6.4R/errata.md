@@ -14,38 +14,38 @@ Intel、Celeron、EtherExpress、i386、i486、Itanium、Pentium 和 Xeon 是 In
 
 Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc. 在美国及其他国家的商标。带有 SPARC 商标的产品基于 Sun Microsystems, Inc. 开发的架构。
 
-许多制造商和销售商用于区分其产品的名称被声明为商标。当这些名称出现在本文档中，且 FreeBSD 项目知晓该商标声明时，名称后会带有“™”或“®”符号。
+许多制造商和销售商用来区分其产品的名称都声称是商标。当这些名称出现在本文档中，且 FreeBSD 项目知晓该商标声明时，名称之后会附上“™”或“®”符号。
 
-本文档列出了 FreeBSD 6.4-RELEASE 的勘误条目，包含发布后发现的、或在发布周期中太晚才发现而无法以其他方式纳入发布文档的重要信息。这些信息包括安全公告，以及与软件或文档相关、可能影响其运行或可用性的消息。在安装此版本的 FreeBSD 之前，应始终查阅本文档的最新版本。
+本文档列出了 FreeBSD 6.4-RELEASE 的勘误条目，其中包含发布之后才发现的、或在发布周期中太晚而无法以其他方式纳入发布文档的重要信息。这些信息包括安全公告，以及可能影响软件或文档运行或可用性的相关消息。在安装此版本的 FreeBSD 之前，应始终查阅本文档的最新版本。
 
-本 FreeBSD 6.4-RELEASE 勘误文档将维护至 6.4-STABLE 开发线支持结束。
+本 FreeBSD 6.4-RELEASE 勘误文档将一直维护到 6.4-STABLE 开发线支持结束为止。
 
 ## 1 引言
 
-本勘误文档包含关于 FreeBSD 6.4-RELEASE 的“最新消息”。在安装此版本之前，务必查阅本文档，了解任何发布后才发现的、可能已被发现并修复的问题。
+本勘误文档包含关于 FreeBSD 6.4-RELEASE 的“最新消息”。在安装此版本之前，务必查阅本文档，了解发布后发现的问题，或可能已被发现并修复的问题。
 
-随发行版实际分发的任何勘误文档副本（例如 CDROM 发行版上的副本）按定义都会过时，但其他副本在互联网上保持更新，应作为此版本的“当前勘误”查阅。这些勘误副本位于 [http://www.FreeBSD.org/releases/](http://www.FreeBSD.org/releases/)，以及任何保持该位置最新镜像的站点。
+随发行版实际分发的任何勘误文档副本（例如 CDROM 发行版上的副本）按定义必然过时，但其他副本会在互联网上持续更新，应作为此版本的“当前勘误”查阅。这些勘误副本位于 [http://www.FreeBSD.org/releases/](http://www.FreeBSD.org/releases/)，以及任何保持该位置最新镜像的站点。
 
-FreeBSD 6-STABLE 的源代码和二进制快照也包含本文档的最新副本（截至制作快照时）。
+FreeBSD 6-STABLE 的源代码和二进制快照也包含本文档的最新副本（截至快照制作之时）。
 
 有关所有 FreeBSD CERT 安全公告的列表，请参见 [http://security.FreeBSD.org/](http://security.FreeBSD.org/) 或 [ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/)。
 
 ## 2 最新消息和更正
 
-无消息。
+暂无消息。
 
 ## 3 安全公告
 
-以下安全公告适用于 FreeBSD 6.4-RELEASE。更多信息请查阅 [http://security.FreeBSD.org/](http://security.FreeBSD.org/) 上提供的各个公告。
+以下安全公告适用于 FreeBSD 6.4-RELEASE。更多信息，请查阅 [http://security.FreeBSD.org/](http://security.FreeBSD.org/) 上提供的各个公告。
 
 | 公告 | 日期 | 主题 |
 | :--- | :--- | :--- |
-| [SA-08:12.ftpd](http://security.freebsd.org/advisories/FreeBSD-SA-08:12.ftpd.asc) | 2008 年 12 月 23 日 | [ftpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ftpd&sektion=8&format=html) 中的跨站请求伪造 |
+| [SA-08:12.ftpd](http://security.freebsd.org/advisories/FreeBSD-SA-08:12.ftpd.asc) | 2008 年 12 月 23 日 | [ftpd(8)](http://www.FreeBSD.org/cgi/man.cgi?query=ftpd&sektion=8&manpath=FreeBSD+6.4-stable) 中的跨站请求伪造 |
 | [SA-08:13.protosw](http://security.freebsd.org/advisories/FreeBSD-SA-08:13.protosw.asc) | 2008 年 12 月 23 日 | netgraph / bluetooth 权限提升 |
 
 ## 4 已知问题和解决方案
 
-无消息。
+暂无消息。
 
 ---
 

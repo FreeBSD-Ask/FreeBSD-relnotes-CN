@@ -2,7 +2,7 @@
 
 **日期：** 2006 年 5 月 8 日 18:40:04 -0700
 
-**发件人：** Scott Long <[scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)>
+**发件人：** Scott Long [scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)
 
 **收件人：** [freebsd-announce@FreeBSD.org](mailto:freebsd-announce@FreeBSD.org)
 
@@ -91,21 +91,21 @@ FreeBSD 还可通过以下国家的镜像站点以匿名 FTP 获取：阿根廷�
 6.1-RELEASE 的发布工程团队包括：
 
 | 姓名 | 职责 |
-| :--- | :--- |
-| Scott Long <[scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)> | 发布工程 |
-| Ken Smith <[kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org)> | I386、AMD64、Sparc64 发布构建，镜像站点协调 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发布工程，安全 |
-| Doug White <[dwhite@FreeBSD.org](mailto:dwhite@FreeBSD.org)> | 发布工程 |
-| Maxime Henrion <[mux@FreeBSD.org](mailto:mux@FreeBSD.org)> | 发布工程 |
-| Hiroki Sato <[hrs@FreeBSD.org](mailto:hrs@FreeBSD.org)> | 发布工程，文档 |
-| Murray Stokely <[murray@FreeBSD.org](mailto:murray@FreeBSD.org)> | 发布工程 |
-| Marcel Moolenaar <[marcel@FreeBSD.org](mailto:marcel@FreeBSD.org)> | IA64 发布构建 |
-| Takahashi Yoshihiro <[nyan@FreeBSD.org](mailto:nyan@FreeBSD.org)> | PC98 发布构建 |
-| Wilko Bulte <[wilko@FreeBSD.org](mailto:wilko@FreeBSD.org)> | Alpha 发布构建 |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
-| Joe Marcus Clarke <[marcus@FreeBSD.org](mailto:marcus@FreeBSD.org)> | 软件包构建 |
-| Kiril Ponomarew <[krion@FreeBSD.org](mailto:krion@FreeBSD.org)> | 软件包构建 |
-| Colin Percival <[cperciva@FreeBSD.org](mailto:cperciva@FreeBSD.org)> | 安全官 |
+| :--: | :--: |
+| Scott Long [scottl@FreeBSD.org](mailto:scottl@FreeBSD.org) | 发布工程 |
+| Ken Smith [kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org) | I386、AMD64、Sparc64 发布构建，镜像站点协调 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发布工程，安全 |
+| Doug White [dwhite@FreeBSD.org](mailto:dwhite@FreeBSD.org) | 发布工程 |
+| Maxime Henrion [mux@FreeBSD.org](mailto:mux@FreeBSD.org) | 发布工程 |
+| Hiroki Sato [hrs@FreeBSD.org](mailto:hrs@FreeBSD.org) | 发布工程，文档 |
+| Murray Stokely [murray@FreeBSD.org](mailto:murray@FreeBSD.org) | 发布工程 |
+| Marcel Moolenaar [marcel@FreeBSD.org](mailto:marcel@FreeBSD.org) | IA64 发布构建 |
+| Takahashi Yoshihiro [nyan@FreeBSD.org](mailto:nyan@FreeBSD.org) | PC98 发布构建 |
+| Wilko Bulte [wilko@FreeBSD.org](mailto:wilko@FreeBSD.org) | Alpha 发布构建 |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
+| Joe Marcus Clarke [marcus@FreeBSD.org](mailto:marcus@FreeBSD.org) | 软件包构建 |
+| Kiril Ponomarew [krion@FreeBSD.org](mailto:krion@FreeBSD.org) | 软件包构建 |
+| Colin Percival [cperciva@FreeBSD.org](mailto:cperciva@FreeBSD.org) | 安全官 |
 
 ## CD 镜像校验和
 

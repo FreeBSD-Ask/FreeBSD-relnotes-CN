@@ -4,6 +4,24 @@
 
 本文简要介绍 FreeBSD 11.3-RELEASE。包括如何获取 FreeBSD 的相关信息、联系 FreeBSD 项目的各种方式，以及其他信息来源的指引。
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/11.3R/readme.html#intro)
+  - [关于 FreeBSD](https://www.freebsd.org/releases/11.3R/readme.html#about)
+  - [目标受众](https://www.freebsd.org/releases/11.3R/readme.html#audience)
+- [获取 FreeBSD](https://www.freebsd.org/releases/11.3R/readme.html#obtain)
+  - [CDROM 和 DVD](https://www.freebsd.org/releases/11.3R/readme.html#cdromdvd)
+  - [HTTPS](https://www.freebsd.org/releases/11.3R/readme.html#https)
+  - [FTP](https://www.freebsd.org/releases/11.3R/readme.html#ftp)
+- [联系 FreeBSD 项目](https://www.freebsd.org/releases/11.3R/readme.html#contacting)
+  - [电子邮件和邮件列表](https://www.freebsd.org/releases/11.3R/readme.html#emailmailinglists)
+  - [提交问题报告](https://www.freebsd.org/releases/11.3R/readme.html#pr)
+- [延伸阅读](https://www.freebsd.org/releases/11.3R/readme.html#seealso)
+  - [发行版文档](https://www.freebsd.org/releases/11.3R/readme.html#release-docs)
+  - [手册页](https://www.freebsd.org/releases/11.3R/readme.html#manpages)
+  - [书籍和文章](https://www.freebsd.org/releases/11.3R/readme.html#booksarticles)
+- [致谢](https://www.freebsd.org/releases/11.3R/readme.html#acknowledgements)
+
 ## 引言
 
 本发行版是 FreeBSD 11.3-RELEASE，位于 11.3-STABLE 分支的最新节点。
@@ -78,12 +96,12 @@ FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。这通常�
 
 ## 发行版文档
 
-还有其他一些文件提供关于本发行版的更具体信息。这些文件以多种格式提供。大多数发行版同时包含 ASCII 文本（**.TXT**）和 HTML（**.HTM**）版本。部分发行版还可能包含其他格式，例如便携式文档格式（**.PDF**）。
+还有其他一些文件提供关于本发行版的更具体信息。这些文件以多种格式提供。大多数发行版同时包含 ASCII 文本（`.TXT`）和 HTML（`.HTM`）版本。部分发行版还可能包含其他格式，例如便携式文档格式（`.PDF`）。
 
-- **README.TXT**：本文件，提供关于 FreeBSD 的一些一般信息以及获取发行版的简要说明。
-- **RELNOTES.TXT**：发行说明，介绍 FreeBSD 11.3-RELEASE 相较于上一发行版（FreeBSD 11.2-RELEASE）的新增与不同之处。
-- **HARDWARE.TXT**：硬件兼容列表，列出 FreeBSD 已测试并已知可正常工作的设备。
-- **ERRATA.TXT**：发行勘误。本文件包含最新的发行后信息，主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前务必查阅本文件，因为它包含自发行版创建以来发现并修复的问题的最新信息。
+- `README.TXT`：本文件，提供关于 FreeBSD 的一些一般信息以及获取发行版的简要说明。
+- `RELNOTES.TXT`：发行说明，介绍 FreeBSD 11.3-RELEASE 相较于上一发行版（FreeBSD 11.2-RELEASE）的新增与不同之处。
+- `HARDWARE.TXT`：硬件兼容列表，列出 FreeBSD 已测试并已知可正常工作的设备。
+- `ERRATA.TXT`：发行勘误。本文件包含最新的发行后信息，主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前务必查阅本文件，因为它包含自发行版创建以来发现并修复的问题的最新信息。
 
 在支持 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 的平台上（目前为 amd64、i386、ia64、pc98 和 sparc64），这些文档通常可在安装过程中通过“文档”菜单获取。系统安装完成后，可重新运行 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 工具再次访问该菜单。
 

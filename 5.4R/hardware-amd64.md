@@ -1,8 +1,8 @@
 # FreeBSD 5.4-RELEASE amd64 硬件兼容列表
 
-- 原文链接：[FreeBSD/amd64 5.4-RELEASE Hardware Notes](https://www.freebsd.org/releases/5.4R/hardware-amd64/)
+原文链接：[FreeBSD/amd64 5.4-RELEASE Hardware Notes](https://www.freebsd.org/releases/5.4R/hardware-amd64/)
 
-**The FreeBSD Documentation Project**
+**FreeBSD 文档项目**
 
 版权所有 © 2000, 2001, 2002, 2003, 2004, 2005 FreeBSD 文档项目
 
@@ -26,8 +26,8 @@
 
 - AMD Athlon64 (“Clawhammer”).
 - AMD Opteron (“Sledgehammer”).
-- Intel 64-bit Xeon (“Nacona”). This processor is fabricated on 90nm process technology, and operates with 2.80 to 3.60 GHz (FSB 800MHz) and Intel E7520/E7525/E7320 chipsets.
-- Intel Pentium 4 Processor supporting Intel EM64T (“Prescott”). This is fabricated on 90nm process technology, uses FC-LGA775 package, and operates with 3.20F/3.40F/3.60F GHz and Intel 925X Express chipsets. The corresponding S-Spec numbers are SL7L9, SL7L8, SL7LA, SL7NZ, SL7PZ, and SL7PX. Note that processors marked as 5xx numbers do not support EM64T.
+- Intel 64 位 Xeon（“Nacona”）。此处理器采用 90 nm 工艺制造，工作频率 2.80 至 3.60 GHz（FSB 800 MHz），搭配 Intel E7520/E7525/E7320 芯片组。
+- 支持 Intel EM64T 的 Intel Pentium 4 处理器（“Prescott”）。它采用 90 nm 工艺制造，使用 FC-LGA775 封装，工作频率 3.20F/3.40F/3.60F GHz，搭配 Intel 925X Express 芯片组。对应的 S-Spec 编号为 SL7L9、SL7L8、SL7LA、SL7NZ、SL7PZ 和 SL7PX。请注意，标为 5xx 编号的处理器不支持 EM64T。
 
 Intel EM64T 是 IA-32（x86）的扩展版本，与 FreeBSD/ia64 所支持的 Intel IA-64（Itanium）架构不同。Intel 的一些旧文档将 Intel EM64T 称为“64-bit extension technology”或“IA-32e”。
 
@@ -119,7 +119,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - NEC RvII26 (PC-98)
 - NEC PC-9821X-B02L/B09 (PC-98)
 - NEC SV-98/2-B03 (PC-98)
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [ahd(4)](https://man.freebsd.org/cgi/man.cgi?query=ahd&sektion=4&format=html) 驱动程序支持以下内容：
 
@@ -128,7 +128,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Adaptec AIC7902 host adapter chip
 - Adaptec 29320 host adapter
 - Adaptec 39320 host adapter
-- Many motherboards with on-board SCSI support
+- 许多带板载 SCSI 支持的主板
 
 [aac(4)](https://man.freebsd.org/cgi/man.cgi?query=aac&sektion=4&format=html) 驱动程序支持的控制器包括：
 
@@ -457,7 +457,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel Server RAID Controller U3-l (SRCU31a)
 - Intel Server RAID Controller U3-1L (SRCU31La)
 - Intel Server RAID Controller U3-2 (SRCU32)
-- All past and future releases of Intel and ICP RAID Controllers.
+- Intel 与 ICP RAID 控制器的过去和未来所有发行版本。
 
 - Intel RAID Controller SRCU21 (discontinued)
 - Intel RAID Controller SRCU31 (older revision, not compatible)
@@ -489,7 +489,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 
 - Tekram DC-315 PCI Ultra SCSI adapter without BIOS and internal SCSI connector
 - Tekram DC-315U PCI Ultra SCSI adapter without BIOS
-- Tekram DC-395F PCI Ultra-Wide SCSI adapter with flash BIOS and 68-pin external SCSI connector
+- Tekram DC-395F PCI Ultra-Wide SCSI 适配器，带 Flash BIOS 与 68 针外置 SCSI 接头
 - Tekram DC-395U PCI Ultra SCSI adapter with flash BIOS
 - Tekram DC-395UW PCI Ultra-Wide SCSI adapter with flash BIOS
 - Tekram DC-395U2W PCI Ultra2-Wide SCSI adapter with flash BIOS
@@ -682,7 +682,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -717,7 +717,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - HP hn210e
 - I-O Data USB ETTX
 - Kingston KNU101TX
-- LinkSys USB10T adapters that contain the AN986 Pegasus chipset, USB10TA, USB10TX, USB100TX, USB100H1
+- 包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，以及 USB10TA、USB10TX、USB100TX、USB100H1
 - MELCO LUA-TX, LUA2-TX
 - Planex UE-200TX
 - Sandberg USB to Network Link (model number 133-06)
@@ -856,7 +856,7 @@ SRCU31 和 SRCU31L 可以通过 Intel 提供的固件更新进行升级。
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
@@ -1082,7 +1082,7 @@ Specialix SI/XIO/SX 多端口串口卡，包括较旧的 SIHOST2.x 和新的“�
 
 [snd_es137x(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_es137x&sektion=4&format=html) 驱动程序支持以下声卡：
 
-- All cards with ES1370/1371 chipset (including SoundBlaster PCI128)
+- 所有使用 ES1370/1371 芯片组的卡（包括 SoundBlaster PCI128）
 
 [snd_ess(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_ess&sektion=4&format=html) 驱动程序支持以下声卡：
 
@@ -1159,7 +1159,7 @@ Trident 4DWave DX/NX（[pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&se
 - NVIDIA nForce4
 - SiS 7012
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
@@ -1258,7 +1258,7 @@ Trident 4DWave DX/NX（[pcm(4)](https://man.freebsd.org/cgi/man.cgi?query=pcm&se
 - PLANEX USB-RS232 URS-03
 - RATOC REX-USB60
 - Sandberg USB to Serial Link (model number 133-08)
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Sony Ericsson USB Cable (Susteen USB Data Cable)
 
 [umct(4)](https://man.freebsd.org/cgi/man.cgi?query=umct&sektion=4&format=html) 驱动程序支持以下适配器：
@@ -1552,6 +1552,6 @@ FAX-Modem/PCCARD
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读 [文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

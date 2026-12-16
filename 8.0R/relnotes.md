@@ -1,7 +1,5 @@
 # FreeBSD 8.0-RELEASE 发行说明（2009 年 11 月 25 日）
 
-原文链接：[FreeBSD 8.0-RELEASE Release Notes](https://www.freebsd.org/releases/8.0R/relnotes/)
-
 ## 发行亮点
 
 8.0-RELEASE 的亮点如下：
@@ -42,6 +40,6 @@
 
 - 支持的 **KDE** 桌面环境版本（`x11/kde4`）已更新至 4.3.1。
 
-更多详情，请参阅[详细发行说明](https://www.freebsd.org/releases/8.0R/relnotes-detailed/)。
+更多详情，请参阅[详细发行说明](relnotes-detailed.md)。
 
 当前正在开发的所有平台列表可以在[支持的平台](https://www.freebsd.org/platforms/index.html)页面找到。

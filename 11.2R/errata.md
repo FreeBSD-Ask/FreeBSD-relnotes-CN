@@ -8,11 +8,11 @@
 
 ### 目录
 
-- [引言](https://www.freebsd.org/releases/11.2R/errata/#intro)
-- [安全公告](https://www.freebsd.org/releases/11.2R/errata/#security)
-- [勘误通知](https://www.freebsd.org/releases/11.2R/errata/#errata)
-- [未解决问题](https://www.freebsd.org/releases/11.2R/errata/#open-issues)
-- [最新消息](https://www.freebsd.org/releases/11.2R/errata/#late-news)
+- [引言](https://www.freebsd.org/releases/11.2R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/11.2R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/11.2R/errata.html#errata)
+- [未解决问题](https://www.freebsd.org/releases/11.2R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/11.2R/errata.html#late-news)
 
 ## 引言
 

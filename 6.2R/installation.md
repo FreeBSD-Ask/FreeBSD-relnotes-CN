@@ -1,14 +1,14 @@
 # FreeBSD 6.2-RELEASE 安装说明
 
-FreeBSD 的安装说明针对不同平台进行了定制，因为安装 FreeBSD 的步骤高度依赖于硬件平台。
+FreeBSD 的安装说明针对不同的平台分别定制，因为安装 FreeBSD 的步骤在很大程度上取决于硬件平台。
 
-FreeBSD 6.2-RELEASE 的安装说明可在以下平台获取：
+FreeBSD 6.2-RELEASE 的安装说明适用于以下平台：
 
-- [alpha](https://www.freebsd.org/releases/6.2R/installation-alpha/)
-- [amd64](https://www.freebsd.org/releases/6.2R/installation-amd64/)
-- [i386](https://www.freebsd.org/releases/6.2R/installation-i386/)
-- [ia64](https://www.freebsd.org/releases/6.2R/installation-ia64/)
-- [pc98](https://www.freebsd.org/releases/6.2R/installation-pc98/)
-- [sparc64](https://www.freebsd.org/releases/6.2R/installation-sparc64/)
+- [alpha](installation-alpha.md)
+- [amd64](installation-amd64.md)
+- [i386](installation-i386.md)
+- [ia64](installation-ia64.md)
+- [pc98](installation-pc98.md)
+- [sparc64](installation-sparc64.md)
 
-当前所有正在开发中的平台列表可在[支持的平台](https://www.freebsd.org/platforms/)页面查看。
+当前仍在开发中的全部平台列表，可在[支持的平台](https://www.freebsd.org/platforms/)页面找到。

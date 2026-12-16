@@ -4,6 +4,14 @@
 
 本文档简要介绍 FreeBSD 14.5-RELEASE。内容包括如何获取 FreeBSD、联系 FreeBSD 项目的各种途径，以及其他信息来源的指引。
 
+## 目录
+
+- [引言](#引言)
+- [获取 FreeBSD](#获取-freebsd)
+- [联系 FreeBSD 项目](#联系-freebsd-项目)
+- [延伸阅读](#延伸阅读)
+- [致谢](#致谢)
+
 ## 引言
 
 本发行版是 FreeBSD 14.5-RELEASE，即 14-STABLE 分支上的最新版本。
@@ -16,7 +24,7 @@ FreeBSD 兼容多种外设和配置，可用于软件开发、游戏、互联网
 
 本版本 FreeBSD 包含运行此类系统所需的全部内容，包括内核和基本系统中所有实用程序的完整源代码。安装源代码发行版后，可通过一条命令从零开始重新编译整个系统，非常适合学生、研究人员或希望了解系统运作原理的用户。
 
-FreeBSD 还提供大量第三方移植软件（Ports），便于获取和安装各类经典 UNIX 实用程序。每个 Port 由一组脚本组成，通过一条命令即可获取、配置、编译并安装软件。从编辑器到编程语言再到图形应用，超过 37,000 个 Port 使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。多数 Port 还提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 实用程序快速安装。
+FreeBSD 还提供大量第三方移植软件（Ports 集合），便于获取和安装各类经典 UNIX 实用程序。每个 Port 由一组脚本组成，通过一条命令即可获取、配置、编译并安装软件。从编辑器到编程语言再到图形应用，超过 37,000 个 Port 使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。多数 Port 还提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 实用程序快速安装。
 
 ## 目标受众
 
@@ -56,10 +64,10 @@ FreeBSD 项目主要由志愿者推动，始终欢迎有意协助的人士加入
 
 另有若干文件提供关于本发行版的更具体信息。这些文件以多种格式提供。多数发行版会同时包含 ASCII 文本（**.TXT**）和 HTML（**.HTM**）版本。部分发行版还可能包含其他格式，如便携文档格式（**.PDF**）。
 
-* **README.TXT**：本文件，提供 FreeBSD 的概览以及获取发行版的简要说明。
-* **RELNOTES.TXT**：发行说明，展示 FreeBSD 14.5-RELEASE 相对于上一版本（FreeBSD 14.4-RELEASE）的新增内容和变更。
-* **HARDWARE.TXT**：硬件兼容列表，展示已测试并确认可用的设备。
-* **ERRATA.TXT**：发行勘误。发行后期的最新信息可在此文件中找到，主要适用于发行版（而非快照）。在安装 FreeBSD 发行版前，务必查阅此文件，因为它包含自发行版创建以来发现并修复的问题的最新信息。
+- **README.TXT**：本文件，提供 FreeBSD 的概览以及获取发行版的简要说明。
+- **RELNOTES.TXT**：发行说明，展示 FreeBSD 14.5-RELEASE 相对于上一版本（FreeBSD 14.4-RELEASE）的新增内容和变更。
+- **HARDWARE.TXT**：硬件兼容列表，展示已测试并确认可用的设备。
+- **ERRATA.TXT**：发行勘误。发行后期的最新信息可在此文件中找到，主要适用于发行版（而非快照）。在安装 FreeBSD 发行版前，务必查阅此文件，因为它包含自发行版创建以来发现并修复的问题的最新信息。
 
 安装过程中，可通过文档菜单查阅这些文档。系统安装完成后，可重新运行 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 实用程序再次访问该菜单。
 

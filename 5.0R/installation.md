@@ -1,8 +1,8 @@
 # FreeBSD 5.0-RELEASE 安装说明
 
-FreeBSD 的安装说明针对不同平台进行了定制，因为安装 FreeBSD 的过程高度依赖于硬件平台。
+FreeBSD 的安装说明针对不同平台分别定制，因为安装 FreeBSD 的步骤高度依赖硬件平台。
 
-FreeBSD 5.0-RELEASE 的安装说明可在以下平台获取：
+FreeBSD 5.0-RELEASE 的安装说明适用于以下平台：
 
 - [alpha](https://www.freebsd.org/releases/5.0R/installation-alpha/)
 - [i386](https://www.freebsd.org/releases/5.0R/installation-i386/)

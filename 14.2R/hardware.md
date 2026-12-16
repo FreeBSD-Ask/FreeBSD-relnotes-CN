@@ -846,7 +846,7 @@ Emulex 64/32G FC GEN 7 HBAS
 
 - HPE Gen10 Smart Array Controller Family
 - Adaptec SmartRaid and SmartHBA Controllers
-- OEM Controllers based on the Microchip Technology Inc. SmartROC and SmartIOC Chipsets
+- 基于 Microchip Technology Inc. SmartROC 与 SmartIOC 芯片组的 OEM 控制器
 
 **sym** 驱动为以下 Symbios/LSI Logic PCI SCSI 控制器提供支持：
 
@@ -956,7 +956,7 @@ Emulex 64/32G FC GEN 7 HBAS
 - HP hn210e
 - I-O Data USB ETTX
 - Kingston KNU101TX
-- LinkSys USB10T adapters that contain the AN986 Pegasus chipset, USB10TA, USB10TX, USB100TX, USB100H1
+- 包含 AN986 Pegasus 芯片组的 LinkSys USB10T 适配器，以及 USB10TA、USB10TX、USB100TX、USB100H1
 - MELCO LUA-TX, LUA2-TX
 - Netgear FA101
 - Planex UE-200TX
@@ -1243,7 +1243,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
-- Intel PRO/100 Mobile Cardbus (versions that use the X3201 chipset)
+- Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
 - Jaton XpressNet (Davicom DM9102)
 - Kingston KNE100TX (21143, MII)
 - Kingston KNE110TX (PNIC 82c169)
@@ -1392,10 +1392,10 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 **jme** 设备驱动为以下以太网控制器提供支持：
 
-- JMicron JMC250 PCI Express Gigabit Ethernet controller
-- JMicron JMC251 PCI Express Gigabit Ethernet with Card Read Host controller
-- JMicron JMC260 PCI Express Fast Ethernet controller
-- JMicron JMC261 PCI Express Gigabit Ethernet with Card Read Host controller
+- JMicron JMC250 PCI Express 千兆以太网控制器
+- JMicron JMC251 PCI Express 千兆以太网，带读卡主机控制器
+- JMicron JMC260 PCI Express 快速以太网控制器
+- JMicron JMC261 PCI Express 千兆以太网，带读卡主机控制器
 
 **kue** 驱动支持基于 Kawasaki LSI KL5KLUSB101B 的 USB 以太网适配器，包括：
 
@@ -1509,7 +1509,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 - Microchip LAN7800 USB 3.1 Gigabit Ethernet controller with PHY
 - Microchip LAN7850 USB 2.0 Gigabit Ethernet controller with PHY
-- Microchip LAN7515 USB 2 hub and Gigabit Ethernet controller with PHY
+- Microchip LAN7515，USB 2 集线器与带 PHY 的千兆以太网控制器
 
 **mxge** 驱动支持基于 Myricom LANai Z8E 芯片的 10 千兆以太网适配器：
 
@@ -1673,8 +1673,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 以下设备受 **smsc** 驱动支持：
 
-- LAN9500, LAN9500A, LAN9505 and LAN9505A based Ethernet adapters
-- LAN89530, LAN9530 and LAN9730 based Ethernet adapters
+- 基于 LAN9500、LAN9500A、LAN9505 和 LAN9505A 的以太网适配器
+- 基于 LAN89530、LAN9530 和 LAN9730 的以太网适配器
 - LAN951x Ethernet adapters with integrated USB hub
 
 **ste** 驱动支持基于 Sundance Technologies ST201 的快速以太网适配器和嵌入式控制器，包括：
@@ -1781,7 +1781,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - 3Com 3cSOHO100-TX OfficeConnect adapters
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 - 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。**xl** 驱动和其他任何 FreeBSD 驱动都不支持此调制解调器。
@@ -2469,7 +2469,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Vodafone Mobile Connect Card 3G
 - Vodafone Mobile Broadband K3772-Z
 - Qualcomm Inc. CDMA MSM
-- Qualcomm Inc. GOBI 1000, 2000 and 3000 devices with MDM1000 or MDM2000 chipsets
+- Qualcomm Inc. GOBI 1000、2000 和 3000 设备，采用 MDM1000 或 MDM2000 芯片组
 - QUECTEL BGX, ECX, EGX, EMX, EPX, RGX series.
 - Quectel EM160R (see CAVEATS)
 - Huawei B190, E180v, E220, E3372, E3372v153, E5573Cs322, ('<Huawei Mobile>')
@@ -2489,7 +2489,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 **uart** 驱动支持以下各类 UART：
 
-- NS8250: standard hardware based on the 8250, 16450, 16550, 16650, 16750 or the 16950 UARTs.
+- NS8250：基于 8250、16450、16550、16650、16750 或 16950 UART 的标准硬件。
 - SCC：由 [scc(4)](https://man.freebsd.org/cgi/man.cgi?query=scc&sektion=4&format=html) 设备驱动支持的串行通信控制器。
 
 **scc** 驱动支持以下各类 SCC：
@@ -2952,7 +2952,7 @@ Sharp W-ZERO3 ES Spart Phone
 - Sony QN3 Phone Cable
 - Sony Ericsson Datapilot
 - Sony Ericsson DCU-10 and DCU-11 (Susteen) USB Cables
-- SOURCENEXT KeikaiDenwa 8 (with and without charger)
+- SOURCENEXT KeikaiDenwa 8（带充电器与不带充电器）
 - Speed Dragon USB-Serial Cable
 - Syntech CPT-8001C Barcode Scanner
 - TDK UHA6400 and UPA9664 USB-PHS Adapters
@@ -2981,7 +2981,7 @@ Sharp W-ZERO3 ES Spart Phone
 
 以下设备应可与 **uslcom** 驱动配合工作：
 
-- AC-Services CAN, CIS-IBUS, IBUS and OBD interfaces
+- AC-Services CAN、CIS-IBUS、IBUS 与 OBD 接口
 - Aerocomm Radio
 - AKTACOM ACE-1001 cable
 - AMBER Wireless AMB2560
@@ -3047,7 +3047,7 @@ Sharp W-ZERO3 ES Spart Phone
 - VStabi Controller
 - WAGO 750-923 USB Service Cable
 - WaveSense Jazz Blood Glucose Meter
-- WIENER Plein & Baus CML Data Logger, RCM Remote, and PL512 and MPOD PSUs
+- WIENER Plein & Baus CML 数据记录器、RCM Remote，以及 PL512 与 MPOD 电源
 - WMR RIGblaster Plug&Play and RIGtalk RT1
 - Zephyr Bioharness
 

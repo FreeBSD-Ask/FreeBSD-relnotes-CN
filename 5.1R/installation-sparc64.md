@@ -10,7 +10,7 @@
 
 本节记录安装新 FreeBSD 发行版的过程。这些说明特别强调获取 FreeBSD 5.1-RELEASE 发行版以及开始安装过程。FreeBSD 手册的[“安装 FreeBSD”](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/install.html)一章提供了有关安装程序本身的更深入信息，包括带截图的引导式操作步骤。
 
-如果你要从 FreeBSD 的先前版本升级，请参见[第 3 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#UPGRADING)了解升级说明。
+如果你要从 FreeBSD 的先前版本升级，有关升级说明，请参见[升级 FreeBSD](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#UPGRADING)。
 
 ### 1.1 入门
 
@@ -20,7 +20,7 @@
 
 这组文档可能看起来令人生畏，但花时间阅读它们很可能为你节省多得多的时间。熟悉可用的资源也有助于在安装过程中遇到问题时应对。
 
-计划再好有时也会出错，因此如果遇到麻烦，请查看[第 4 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#TROUBLE)，其中包含有价值的故障排除信息。你还应在安装前阅读更新过的 `ERRATA.TXT`，因为它会提醒你此发行版期间报告的任何问题。
+计划再好有时也会出错，因此如果遇到麻烦，请查看[故障排除](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#TROUBLE)，其中包含有价值的故障排除信息。你还应在安装前阅读更新过的 `ERRATA.TXT`，因为它会提醒你此发行版期间报告的任何问题。
 
 > **重要：** 尽管 FreeBSD 会尽力防止意外数据丢失，但在本次安装中如果操作失误，仍然完全可能*抹掉你整个磁盘的数据*。除非你先充分备份了重要数据，否则请不要进入最终的 FreeBSD 安装菜单。
 
@@ -71,7 +71,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 #### 1.5.1 从网络 CDROM 安装
 
-如果你只想从本地 CDROM 驱动器安装，请参见[第 1.4 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台有网络连接的机器上的 FreeBSD 发行 CD，也有几种方法：
+如果你只想从本地 CDROM 驱动器安装，请参见[从 CDROM 或互联网安装 FreeBSD](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#START-INSTALLATION)。如果你的系统没有 CDROM 驱动器，而想使用另一台有网络连接的机器上的 FreeBSD 发行 CD，也有几种方法：
 
 - 如果你能从某台 FreeBSD 机器的 CDROM 驱动器直接 FTP 安装 FreeBSD，那就很容易：只需使用 [vipw(8)](https://man.freebsd.org/cgi/man.cgi?query=vipw&sektion=8&format=html) 命令将以下行添加到密码文件：
 
@@ -79,7 +79,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
   ftp:*:99:99::0:0:FTP:/cdrom:/sbin/nologin
   ```
 
-  在运行安装程序的机器上，进入 Options 菜单并将 Release Name 设置为 `any`。然后你可以在 ftp 站点菜单中选择“URL”，选择媒体类型 `FTP`，并输入 `ftp://machine`。
+  在运行安装程序的机器上，进入 Options 菜单并将 Release Name 设置为 `any`。然后你可以在 FTP 站点菜单中选择“URL”，选择媒体类型 `FTP`，并输入 `ftp://machine`。
 
   > **警告：** 这可能允许本地网络（或互联网）上的任何人对此机器进行“匿名 FTP”连接，这可能并不理想。
 
@@ -95,9 +95,9 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 如果你必须从软盘安装（无论是因为硬件不受支持，还是仅仅因为你喜欢用困难的方式做事），你必须先准备一些软盘用于安装。
 
-首先，按照[第 1.3 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)所述制作引导软盘。
+首先，按照[软盘镜像说明](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)所述制作引导软盘。
 
-其次，仔细阅读[第 2 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#LAYOUT)并特别注意“发行格式”一节，因为它说明了需要复制到软盘上的文件以及可以安全跳过的文件。
+其次，仔细阅读[发行格式](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#LAYOUT)，因为它说明了需要复制到软盘上的文件以及可以安全跳过的文件。
 
 接下来，你至少需要足够多的 1.44MB 软盘来容纳 `bin`（二进制发行版）目录中的所有文件。如果你在 DOS 下准备这些软盘，那么这些软盘*必须*使用 MS-DOS 的 `FORMAT` 命令格式化。如果你使用 Windows，请使用 Windows 文件管理器的格式化命令。
 
@@ -130,7 +130,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
 > **注意：** 进行安装时，磁带必须在从引导软盘引导*之前*就放入驱动器。否则安装程序的“探测”可能找不到它。
 
-现在按照[第 1.3 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)所述创建引导软盘，然后继续安装。
+现在按照[软盘镜像说明](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)所述创建引导软盘，然后继续安装。
 
 #### 1.5.5 使用 FTP 或 NFS 通过网络安装
 
@@ -194,7 +194,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/sparc64/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*port* 是代理 FTP 服务器的端口号。
+  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
 
 ### 1.6 UltraSPARC 架构用户的问答部分
 
@@ -212,7 +212,7 @@ INSTALL.TXT     catpages        compat4x        games           src
 README.HTM      cdrom.inf       crypto          info            tools
 ```
 
-如果你想从此发行目录进行 CDROM、FTP 或 NFS 安装，只需从 floppies 目录制作 1.44MB 引导软盘（制作方法参见[第 1.3 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)），引导它们并按照说明操作。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，还应阅读本文档（安装说明）的全部内容。
+如果你想从此发行目录进行 CDROM、FTP 或 NFS 安装，只需从 floppies 目录制作 1.44MB 引导软盘（制作方法参见[软盘镜像说明](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)），引导它们并按照说明操作。安装期间所需的其余数据将根据你的选择自动获取。如果你以前从未安装过 FreeBSD，还应阅读本文档（安装说明）的全部内容。
 
 如果你要进行其他类型的安装，或只是好奇发行版是如何组织的，下面更详细地描述其中一些项目：
 
@@ -220,7 +220,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 2. `docbook.css` 是一个层叠样式表（CSS）文件，某些网页浏览器用它来格式化 HTML 文档。
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被拆分成较小的文件以便（在必要时）打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以在之后运行其 `install.sh` 脚本来安装。
-5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息可在[第 1.3 节](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)中找到。
+5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息可在[软盘镜像说明](https://www.freebsd.org/releases/5.1R/installation-sparc64.html#FLOPPIES)中找到。
 6. `packages` 和 `ports` 目录包含 FreeBSD 软件包和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
@@ -324,10 +324,10 @@ FreeBSD 在引导软盘的顶层菜单中提供了“Fixit”选项。要使用�
 
 ### 4.2 UltraSPARC 架构用户的常见安装问题
 
-本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/pub/FreeBSD/development/sparc64/](ftp://ftp.FreeBSD.org/pub/FreeBSD/development/sparc64/) 下载。
+本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/pub/FreeBSD/development/sparc64/](ftp://ftp.FreeBSD.org/pub/FreeBSD/development/sparc64/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 5-CURRENT 用户都应订阅 <[current@FreeBSD.org](mailto:current@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 5-CURRENT 用户都应订阅 [current@FreeBSD.org](mailto:current@FreeBSD.org) 邮件列表。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

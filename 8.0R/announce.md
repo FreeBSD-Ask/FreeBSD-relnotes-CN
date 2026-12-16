@@ -178,7 +178,7 @@ FreeBSD 安全团队目前计划支持 FreeBSD 8.0 至 2010 年 11 月 30 日。
 8.0-RELEASE 的发布工程团队包括：
 
 | 成员 | 职责 |
-| :--- | :--- |
+| :--: | :--: |
 | Ken Smith <kensmith@FreeBSD.org> | 发布工程、amd64、i386、sparc64 发行版构建、镜像站点协调 |
 | Robert Watson <rwatson@FreeBSD.org> | 发布工程、安全 |
 | Konstantin Belousov <kib@FreeBSD.org> | 发布工程 |

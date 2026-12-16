@@ -6,6 +6,14 @@
 
 FreeBSD 14.5-RELEASE 的勘误文档将维护至 FreeBSD 14.6-RELEASE 发布为止。
 
+## 目录
+
+- [引言](#引言)
+- [安全公告](#安全公告)
+- [勘误通知](#勘误通知)
+- [未决问题](#未决问题)
+- [最新消息](#最新消息)
+
 ## 引言
 
 本勘误文档包含有关 FreeBSD 14.5-RELEASE 的“最新消息”。在安装此版本前，务必查阅本文档，了解发行后发现的、可能已经修复的问题。
@@ -47,7 +55,7 @@ FreeBSD 14-STABLE 的源码和二进制快照也包含本文档的最新副本�
 | [FreeBSD-SA-26:93.tcp](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:93.tcp.asc) | 2026 年 11 月 17 日 | 通过 TCP MSG_OOB 处理实现本地权限提升 |
 | [FreeBSD-SA-26:94.tmpfs](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:94.tmpfs.asc) | 2026 年 11 月 17 日 | [tmpfs(4)](https://man.freebsd.org/cgi/man.cgi?query=tmpfs&sektion=4&format=html) 未能清除新文件的 set-group-ID 位 |
 | [FreeBSD-SA-26:97.pam_xdg](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:97.pam_xdg.asc) | 2026 年 12 月 2 日 | 通过 [pam_xdg(8)](https://man.freebsd.org/cgi/man.cgi?query=pam_xdg&sektion=8&format=html) 符号链接竞争实现任意文件删除 |
-| [FreeBSD-SA-26:98.bsnmp](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:98.bsnmp.asc) | 2026 年 12 月 2 日 | [bsnmpd(1)](https://man.freebsd.org/cgi/man.cgi?query=bsnmpd&sektion=1&format=html) 中的未经身份验证的远程拒绝服务 |
+| [FreeBSD-SA-26:98.bsnmp](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:98.bsnmp.asc) | 2026 年 12 月 2 日 | [bsnmpd(1)](https://man.freebsd.org/cgi/man.cgi?query=bsnmpd&sektion=1&format=html) 中未经身份验证的远程拒绝服务 |
 | [FreeBSD-SA-26:99.linux](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:99.linux.asc) | 2026 年 12 月 2 日 | 通过 [execve(2)](https://man.freebsd.org/cgi/man.cgi?query=execve&sektion=2&format=html) 对 set-ID Linux 程序造成内存破坏 |
 
 ## 勘误通知

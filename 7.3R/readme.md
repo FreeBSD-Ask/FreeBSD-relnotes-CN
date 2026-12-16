@@ -72,9 +72,7 @@ FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。对于全�
 
 所有邮件列表均欢迎任何愿意加入的人士。请访问 [FreeBSD Mailman 信息页面](http://www.FreeBSD.org/mailman/listinfo)。这将提供关于加入各种列表、访问归档等更多信息。还有许多针对特定兴趣小组的邮件列表未在此处提及；更多信息可从 Mailman 页面或 FreeBSD 网站的[邮件列表部分](http://www.FreeBSD.org/support.html#mailing-list)获取。
 
-> **重要**
->
-> 请**不要**向邮件列表发送要求订阅的邮件。请改用 Mailman 界面。
+> **重要：** 请**不要**向邮件列表发送要求订阅的邮件。请改用 Mailman 界面。
 
 ### 3.2 提交问题报告
 
@@ -104,9 +102,7 @@ FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。对于全�
 
 在支持 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 的平台（目前为 amd64、i386、ia64、pc98 和 sparc64）上，这些文档通常可在安装过程中通过文档菜单查阅。系统安装后，你可以通过重新运行 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 工具重新访问此菜单。
 
-> **注意**
->
-> 在安装任何发行版之前，务必阅读其勘误，以了解任何“最新消息”或发行后的问题。随各发行版附带的勘误文件（很可能就在本文件旁边）按定义已经过时，但其他副本在互联网上保持更新，应作为本发行版的“当前勘误”查阅。这些其他勘误副本位于 <http://www.FreeBSD.org/releases/>（以及任何保持该位置最新镜像的站点）。
+> **注意：** 在安装任何发行版之前，务必阅读其勘误，以了解任何“最新消息”或发行后的问题。随各发行版附带的勘误文件（很可能就在本文件旁边）按定义已经过时，但其他副本在互联网上保持更新，应作为本发行版的“当前勘误”查阅。这些其他勘误副本位于 <http://www.FreeBSD.org/releases/>（以及任何保持该位置最新镜像的站点）。
 
 ### 4.2 手册页
 
@@ -130,9 +126,9 @@ FreeBSD 汇聚了来自世界各地数百甚至数千名个人的心血，他们
 
 ---
 
-此文件及其他与发行版相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
+此文件及其他与发行版相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-关于 FreeBSD 的问题，请在联系 <questions@FreeBSD.org> 之前阅读[文档](http://www.freebsd.org/docs.html)。
+关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <questions@FreeBSD.org>。
 
 所有使用 FreeBSD 7.3-STABLE 的用户都应订阅 <stable@FreeBSD.org> 邮件列表。
 

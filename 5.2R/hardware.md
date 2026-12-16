@@ -11,4 +11,4 @@ FreeBSD 5.2-RELEASE 的硬件兼容列表可在以下平台获取：
 - [pc98](https://www.freebsd.org/releases/5.2R/hardware-pc98/)
 - [sparc64](https://www.freebsd.org/releases/5.2R/hardware-sparc64/)
 
-当前正在开发的所有平台列表可在[支持的平台](https://www.freebsd.org/platforms/index.html)页面上找到。
+当前正在开发的所有平台列表，请参见[支持的平台](https://www.freebsd.org/platforms/index.html)页面。

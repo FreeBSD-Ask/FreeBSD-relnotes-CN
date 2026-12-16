@@ -8,11 +8,11 @@ FreeBSD 13.4-RELEASE 的勘误文档将维护至 FreeBSD 13.5-RELEASE 发布为�
 
 ## 目录
 
-- [引言](https://www.freebsd.org/releases/13.4R/errata/#intro)
-- [安全公告](https://www.freebsd.org/releases/13.4R/errata/#security)
-- [勘误通知](https://www.freebsd.org/releases/13.4R/errata/#errata)
-- [未解决问题](https://www.freebsd.org/releases/13.4R/errata/#open-issues)
-- [最新消息](https://www.freebsd.org/releases/13.4R/errata/#late-news)
+- [引言](https://www.freebsd.org/releases/13.4R/errata.html#intro)
+- [安全公告](https://www.freebsd.org/releases/13.4R/errata.html#security)
+- [勘误通知](https://www.freebsd.org/releases/13.4R/errata.html#errata)
+- [未解决问题](https://www.freebsd.org/releases/13.4R/errata.html#open-issues)
+- [最新消息](https://www.freebsd.org/releases/13.4R/errata.html#late-news)
 
 ## 引言
 

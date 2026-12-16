@@ -2,7 +2,7 @@
 
 **FreeBSD 项目**
 
-版权所有 © 2000, 2001, 2002，FreeBSD 文档项目
+版权所有 © 2000, 2001, 2002 FreeBSD 文档项目
 
 ```ini
 $FreeBSD: src/release/doc/en_US.ISO8859-1/readme/article.sgml,v 1.1.2.14.2.3 2002/08/13 21:38:43 bmah Exp $
@@ -14,7 +14,7 @@ $FreeBSD: src/release/doc/en_US.ISO8859-1/readme/article.sgml,v 1.1.2.14.2.3 200
 
 本发行版是 FreeBSD 4.6.2-RELEASE。这是一个“点发行版”。它的存在主要是为了解决 FreeBSD 4.6-RELEASE 发行版中（事后）发现的某些特定安全和稳定性问题。为此点发行版所做的更改在发行说明中描述。一般而言，此发行版的功能与 FreeBSD 4.6-RELEASE 相比没有变化。
 
->**注意**
+> **注意**
 >
 >最初，此发行版拟使用版本号 4.6.1。在发布工程过程后期，出现了许多严重的安全问题并导致了额外延迟。为消除某些混淆来源，发布工程和安全官团队共同决定将待发布的发行版更名为 4.6.2。
 
@@ -24,7 +24,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 此 FreeBSD 发行版包含运行此类系统所需的所有内容，包括内核和基本发行版中所有工具的完整源代码。安装源代码发行版后，你只需一条命令即可从零开始重新编译整个系统，使其非常适合学生、研究人员或仅想了解其工作原理的用户。
 
-还提供了大型第三方移植软件集合（“Ports”），使你能轻松获取并安装所有喜爱的传统 UNIX 工具到 FreeBSD。每个“port”由一组脚本组成，可通过一条命令检索、配置、编译和安装软件。超过 7,000 个 Ports，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为一个强大而全面的操作系统环境，远超许多商业 UNIX 版本所提供的功能。大多数 Ports 还提供预编译的“软件包”，可从安装程序快速安装。
+还提供了大型第三方移植软件集合（“Ports”），使你能轻松获取并安装所有喜爱的传统 UNIX 工具到 FreeBSD。每个“Port”由一组脚本组成，可通过一条命令检索、配置、编译和安装软件。超过 7,000 个 Ports，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为一个强大而全面的操作系统环境，远超许多商业 UNIX 版本所提供的功能。大多数 Ports 还提供预编译的“软件包”，可从安装程序快速安装。
 
 ### 1.2 目标受众
 
@@ -46,7 +46,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 镜像 FreeBSD 的位置列表可在手册的 [FTP 站点](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)部分或 [http://mirrorlist.FreeBSD.org/](http://mirrorlist.freebsd.org/) 网页上找到。强烈建议从网络距离较近的镜像下载发行版。
 
-欢迎额外的镜像站点。联系 <[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)> 了解成为官方镜像站点的更多详情。
+欢迎额外的镜像站点。联系 [freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org) 了解成为官方镜像站点的更多详情。
 
 镜像通常包含开始安装所需的软盘镜像，以及安装过程本身所需的发行版文件。许多镜像还包含创建 FreeBSD 发行版 CDROM 所需的 ISO 镜像。
 
@@ -54,19 +54,19 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 ### 3.1 电子邮件和邮件列表
 
-如有任何问题或一般技术支持问题，请发送邮件至 FreeBSD 一般问题邮件列表 <[freebsd-questions@FreeBSD.org](mailto:freebsd-questions@FreeBSD.org)>。
+如有任何问题或一般技术支持问题，请发送邮件至 FreeBSD 一般问题邮件列表 [freebsd-questions@FreeBSD.org](mailto:freebsd-questions@FreeBSD.org)。
 
-如果你正在跟踪 -STABLE 的开发工作，你**必须**加入 FreeBSD-STABLE 邮件列表 <[freebsd-stable@FreeBSD.org](mailto:freebsd-stable@FreeBSD.org)>，以了解可能影响你使用和维护系统的最新开发和更改。
+如果你正在跟踪 -STABLE 的开发工作，你**必须**加入 FreeBSD-STABLE 邮件列表 [freebsd-stable@FreeBSD.org](mailto:freebsd-stable@FreeBSD.org)，以了解可能影响你使用和维护系统的最新开发和更改。
 
-由于 FreeBSD 项目很大程度上由志愿者推动，因此始终欢迎愿意提供帮助的额外人手——期望的改进已远超有时间实现的改进。要就技术事项联系开发者或提供帮助，请发送邮件至 FreeBSD 技术讨论邮件列表 <[freebsd-hackers@FreeBSD.org](mailto:freebsd-hackers@FreeBSD.org)>。
+由于 FreeBSD 项目很大程度上由志愿者推动，因此始终欢迎愿意提供帮助的额外人手——期望的改进已远超有时间实现的改进。要就技术事项联系开发者或提供帮助，请发送邮件至 FreeBSD 技术讨论邮件列表 [freebsd-hackers@FreeBSD.org](mailto:freebsd-hackers@FreeBSD.org)。
 
-请注意，这些邮件列表可能会有**大量**的流量。如果你的邮件访问速度慢或费用高昂，或仅希望了解主要的 FreeBSD 事件，你可能更适合订阅 FreeBSD 公告邮件列表 <[freebsd-announce@FreeBSD.org](mailto:freebsd-announce@FreeBSD.org)>。
+请注意，这些邮件列表可能会有**大量**的流量。如果你的邮件访问速度慢或费用高昂，或仅希望了解主要的 FreeBSD 事件，你可能更适合订阅 FreeBSD 公告邮件列表 [freebsd-announce@FreeBSD.org](mailto:freebsd-announce@FreeBSD.org)。
 
-所有邮件列表均欢迎任何愿意加入的人自由订阅。发送邮件至 <[majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org)> 并在消息正文的某行单独包含关键词 `help`。这将为你提供有关加入各种列表、访问归档等的更多信息。还有许多针对此处未提及的特殊兴趣小组的邮件列表；可从 majordomo 或 FreeBSD 网站的[邮件列表部分](http://www.freebsd.org/support.html#mailing-list)获取更多信息。
+所有邮件列表均欢迎任何愿意加入的人自由订阅。发送邮件至 [majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org) 并在消息正文的某行单独包含关键词 `help`。这将为你提供有关加入各种列表、访问归档等的更多信息。还有许多针对此处未提及的特殊兴趣小组的邮件列表；可从 majordomo 或 FreeBSD 网站的[邮件列表部分](http://www.freebsd.org/support.html#mailing-list)获取更多信息。
 
->**重要**
+> **重要**
 >
-> 请**不要**向列表发送要求订阅的邮件。请使用 <[majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org)> 地址。
+> 请**不要**向列表发送要求订阅的邮件。请使用 [majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org) 地址。
 
 ### 3.2 提交问题报告
 
@@ -74,7 +74,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 从具有互联网邮件连接的机器提交错误报告的首选方法是使用 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&manpath=FreeBSD+4.6-RELEASE) 命令或使用 [http://www.FreeBSD.org/send-pr.html](http://www.freebsd.org/send-pr.html) 上的 Web 表单。以此方式提交的“问题报告”（PR）将被归档并跟踪其进展；FreeBSD 开发者将尽最大努力尽快响应所有报告的错误。[所有活动 PR 的列表](http://www.freebsd.org/cgi/query-pr-summary.cgi)可在 FreeBSD 网站上找到；此列表对于了解其他用户遇到的潜在问题很有用。
 
-请注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&manpath=FreeBSD+4.6-RELEASE) 本身是一个 shell 脚本，即使是非 FreeBSD 系统也应该容易转移。强烈推荐使用此接口。如果由于某种原因你无法使用 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&manpath=FreeBSD+4.6-RELEASE) 提交错误报告，可以尝试发送至 FreeBSD 问题报告邮件列表 <[freebsd-bugs@FreeBSD.org](mailto:freebsd-bugs@FreeBSD.org)>。
+请注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&manpath=FreeBSD+4.6-RELEASE) 本身是一个 shell 脚本，即使是非 FreeBSD 系统也应该容易转移。强烈推荐使用此接口。如果由于某种原因你无法使用 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&manpath=FreeBSD+4.6-RELEASE) 提交错误报告，可以尝试发送至 FreeBSD 问题报告邮件列表 [freebsd-bugs@FreeBSD.org](mailto:freebsd-bugs@FreeBSD.org)。
 
 更多信息，FreeBSD 网站上的[“编写 FreeBSD 问题报告”](http://www.freebsd.org/doc/en_US.ISO8859-1/articles/problem-reports/)提供了许多有关编写和提交有效问题报告的有用提示。
 
@@ -96,13 +96,13 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 - `ERRATA.TXT`：发行版勘误。可在此文件中找到发行后最新信息，主要适用于发行版（而非快照）。在安装 FreeBSD 发行版之前查阅此文件非常重要，因为它包含自发行版创建以来发现并修复的问题的最新信息。
 
->**注意**
+> **注意**
 >
 > 这些文档中有几个（特别是 `RELNOTES.TXT`、`HARDWARE.TXT` 和 `INSTALL.TXT`）包含针对特定硬件架构的信息。例如，alpha 发行说明包含不适用于 i386 的信息，反之亦然。每个文档适用的架构将在该文档的标题中列出。
 
 这些文档通常可在安装期间通过文档菜单获取。系统安装后，你可以通过运行 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&manpath=FreeBSD+4.6-RELEASE) 工具重新访问此菜单。
 
->**注意**
+> **注意**
 >
 > 在安装任何给定发行版之前阅读其勘误非常重要，以了解任何“最新消息”或发行后问题。随每个发行版附带的勘误文件（很可能就在此文件旁边）按定义已过时，但其他副本会在互联网上保持更新，应作为此版本的“当前勘误”查阅。这些其他勘误副本位于 [http://www.FreeBSD.org/releases/](http://www.freebsd.org/releases/)（以及任何保持此位置最新镜像的站点）。
 
@@ -130,6 +130,6 @@ FreeBSD 代表了全球数百甚至数千人的累计工作成果，他们投入
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/pub/FreeBSD/releases](ftp://ftp.freebsd.org/pub/FreeBSD/releases) 下载。
 
-有关 FreeBSD 的问题，请在联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)> 之前先阅读[文档](http://www.freebsd.org/docs.html)。
+有关 FreeBSD 的问题，请在联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org) 之前先阅读[文档](http://www.freebsd.org/docs.html)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

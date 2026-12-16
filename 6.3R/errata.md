@@ -16,7 +16,7 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC International, Inc 在美
 
 许多制造商和销售商用于区分其产品的名称被主张为商标。当这些名称出现在本文档中，且 FreeBSD 项目知晓该商标主张时，这些名称后均附有“™”或“®”符号。
 
-本文档列出了 FreeBSD 6.3-RELEASE 的勘误项，包含发行后才发现，或在发行周期中太晚而无法以其他方式纳入发行文档的重要信息。这些信息包括安全公告，以及与可能影响软件或文档运行或可用性的消息。在安装此版本 FreeBSD 之前，应始终查阅本文档的最新版本。
+本文档列出了 FreeBSD 6.3-RELEASE 的勘误项，包含发行后才发现，或在发行周期中太晚而无法以其他方式纳入发行文档的重要信息。这些信息包括安全公告，以及可能影响软件或文档运行或可用性的消息。在安装此版本 FreeBSD 之前，应始终查阅本文档的最新版本。
 
 FreeBSD 6.3-RELEASE 的勘误文档将维护至 FreeBSD 6.4-RELEASE 发行。
 
@@ -56,7 +56,7 @@ FreeBSD 6-STABLE 的源代码和二进制快照也包含本文档的最新副本
 
 [20080307] 使用 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 安装 X.org 软件包时，仅选择特定组件进行安装可能导致 **x11/xorg-drivers** 软件包未被安装，并相应地导致 X.org 服务器无法正确配置自身。获得可正常工作的 X.org 安装的推荐方法，是从 Distributions 菜单中选择 `All`。
 
-[20080420] IP 多播代码中的引用计数错误可能在某些情况下导致内核恐慌。该问题已通过 **sys/netinet/in.c** 的修订版 `1.85.2.10` 在 RELENG_6 分支上修复。
+[20080420] IP 多播代码中的引用计数错误可能在某些情况下导致内核 panic。该问题已通过 **sys/netinet/in.c** 的修订版 `1.85.2.10` 在 RELENG_6 分支上修复。
 
 本文档及其他发行相关文档可从 [http://www.FreeBSD.org/snapshots/](http://www.FreeBSD.org/snapshots/) 下载。
 

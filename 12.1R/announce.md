@@ -118,9 +118,9 @@ FreeBSD 12.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可将其写入 SD 卡，用于启动所支持的 arm 系统。SD 卡镜像包含完整的 FreeBSD 安装，可安装到最小 512Mb 的 SD 卡上。
 
-为方便无法访问系统控制台的用户，默认提供用户 `freebsd`，密码为 `freebsd`，可通过 `ssh(1)` 访问。此外，`root` 用户密码设为 `root`，强烈建议在获得系统访问权限后更改这两个用户的密码。
+为方便无法访问系统控制台的用户，默认提供用户 `freebsd`，密码为 `freebsd`，可通过 **ssh(1)** 访问。此外，`root` 用户密码设为 `root`，强烈建议在获得系统访问权限后更改这两个用户的密码。
 
-要将 FreeBSD/arm 镜像写入 SD 卡，请使用 `dd(1)` 工具，并将 *KERNEL* 替换为适用于该系统的内核配置名称。
+要将 FreeBSD/arm 镜像写入 SD 卡，请使用 **dd(1)** 工具，并将 *KERNEL* 替换为适用于该系统的内核配置名称。
 
 ```sh
 # dd if=FreeBSD-12.1-RELEASE-arm-armv7-KERNEL.img \
@@ -286,7 +286,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-amd64-memstick.img.xz) = fede8d10b28efbd9d8bc576e49ccd0406d34934626b72c1f13a49f715ac07908a7ebcd3099db564ec842cf011bd6dc74f050acd345f101e52ee5a94fa1dae9cb
   SHA512 (FreeBSD-12.1-RELEASE-amd64-mini-memstick.img) = f23caeba2de79fd81aef045dbe9d91337d50e18b398a0a52259189cc499aeb64e28c1c575dc5be096bddc2bc4292bbb6822741286c90bf9fdf3b3f3ee5814890
   SHA512 (FreeBSD-12.1-RELEASE-amd64-mini-memstick.img.xz) = 99aed30242efe783cb016202efacd9358c1a1cf9dfeb5fc5c6d1af4844015558fc87b9436a8a9f85148f96d02041047b44c6abfeb205d97f6e8acb16cb9d9c2f
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-amd64-bootonly.iso) = 2c2ff1dba6b0e169d7e1a7181473a5869c71ce4cd3e76e512ef12bff43d72b4e
@@ -299,7 +299,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA256 (FreeBSD-12.1-RELEASE-amd64-memstick.img.xz) = 1fe90cbbe7b58f5c629340591a6c2f8e84dffa7f7bde8238d1543350f3e81176
   SHA256 (FreeBSD-12.1-RELEASE-amd64-mini-memstick.img) = 6b05d684d84f7863f84efd941e169dffd4c0b7d2feda92142239af08ec72e342
   SHA256 (FreeBSD-12.1-RELEASE-amd64-mini-memstick.img.xz) = 04e7acdc319e458206e989506437e6fa0da8637a9fb72455aed0a4e95f41c206
-```sh
+```
 
 ### i386 (x86):
 
@@ -314,7 +314,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-i386-memstick.img.xz) = 4ae6a8c37a641a917f43786e97b3d901d5eb47e329dddcbf169c10cf0014b298d6eb1118a44534dc6eef803a3e19ceca39c91340b5c6612abdd513e1573f512e
   SHA512 (FreeBSD-12.1-RELEASE-i386-mini-memstick.img) = 06e32d0e705ad626dc773cbf7d19324886e63151bd0685c167510fbbac11e56bc066440063fb1c7bb219321953121b97008210620d9e3769246d7f614e54c8df
   SHA512 (FreeBSD-12.1-RELEASE-i386-mini-memstick.img.xz) = 5bea6b8da27f75bf88c6311555e5bd0e5d0123bac03b76d2ff2086342776c91df9b3a56dff4d5ea57500d11a92a68cd24048793a477ea03031ca704f25e82f7c
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-i386-bootonly.iso) = 9988ceddef19cbbe882d8f6ee99d7d4a01a3869c75425b49ce58f130da4ed1dc
@@ -327,7 +327,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA256 (FreeBSD-12.1-RELEASE-i386-memstick.img.xz) = 485710488a94ee74a99a2b712d5ce41fb8178f3c4184b737eca74a963ef93be0
   SHA256 (FreeBSD-12.1-RELEASE-i386-mini-memstick.img) = 27efbdfe115453db8b9ea37e3d7abe17af68a0a3f5888354393cc17aec2a7cb6
   SHA256 (FreeBSD-12.1-RELEASE-i386-mini-memstick.img.xz) = 426b4fe6b90ae7784b01282769171292e689bed75f7cd1e67851b8b8a1789991
-```sh
+```
 
 ### powerpc:
 
@@ -342,7 +342,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-memstick.img.xz) = 94617024758ccbd1fdc19cb593cbb241eb2ca5fd9f8d0ad59b87851e551265da8ce592e9308abfa4f582ccadd23d9fa3ae90f940a3ff870988a689c7734284e5
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-mini-memstick.img) = 350d96f4328384877739e55844a4182be280452e66763836ba0570f7d903ec30a636feb2d5c4c5079f6afddc36fc75c6e854c4fe423b307f8554c4692e3c0bff
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-mini-memstick.img.xz) = 8d3b496841ff83cb8a886a7584f5db94c9d79152fe5704a6ef03d192d06ced8b426e91dc70e881a2eba5ac2e2076db7636759c9b670adf0a0b9dbff6f09d2b7a
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-bootonly.iso) = 72f8f19e9b573fb483f75013c4e80ec17d2a39a30398af029ea77c11fadc7a24
@@ -355,7 +355,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-memstick.img.xz) = 6d90b88d1f85e4f34f8e8c6d99d61ade2c1372c980c39a8656ab5dec4325e57e
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-mini-memstick.img) = 217e78756e1e6a5ddc0c2b4f0b3715fe718e0cc67763a1aec93735119ddff535
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-mini-memstick.img.xz) = 04deca96e14acb53a82dead7865b3fa6e102af4962ea2500c109099ceaa157dc
-```sh
+```
 
 ### powerpc64:
 
@@ -371,7 +371,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-powerpc64-mini-memstick.img) = ee0b3a29b138e2c56c0069b9fddcea7ee3431282210f317d76736d2ea1b14438a7e288c2f9bb2f79a84e7d91fb8baa300aa8127c5768db05e94f2f039a4b668d
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-powerpc64-mini-memstick.img.xz) = d3db15a7a079126cc63d8cd8c827c3afd277813989ae2f34a77f3ffbe4a77d3588c665f8cf5272eac9d0ce750a113f3e440615d833598fe2a232917aa0af3ce9
   
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpc64-bootonly.iso) = 34a11f5a377e30f84b074f1734dec503b7af344fd73e940c3ef32f8ee0a36e3a
@@ -384,7 +384,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpc64-memstick.img.xz) = 0d52cdba1376146c29df49ac01241c2fdcccdb0317793dd4e7aa01a1bb8c87ab
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpc64-mini-memstick.img) = 862ada2a3f2fbad13a2e73ec43764aa283aab9836d60d001a04aae572a32c99c
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpc64-mini-memstick.img.xz) = 99fef55ec3b17fdb6bd9f709bfcaa888942ca8f13ac409a2f9accb6e6141afd9
-```sh
+```
 
 ### powerpcspe:
 
@@ -399,7 +399,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-powerpcspe-memstick.img.xz) = 2917df5c4c15d8d17e79123556485e65d1c8242d054e86d539333c5fcf9a9491761a8e0489af754961cfcaa693a4491e95ef39247af6301605ce6515e27103ac
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-powerpcspe-mini-memstick.img) = 4131b7292cd1d13b4fb72ec9891b3182a9f8e2c7a895d4bfb7ce8336eb90d06c9ff7c2d7a74c05f8650217471631f298500693bd04c4225a90c88008d25e6155
   SHA512 (FreeBSD-12.1-RELEASE-powerpc-powerpcspe-mini-memstick.img.xz) = b637232b8e372740e1d1685a6c460eb7e60cbac9b4c6ebe0583db32eb66981c90c90b20ee057edd7186a490df4e9dd67efe1e4a1a13393bb7dad76aa0568ff85
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpcspe-bootonly.iso) = 8efc9e9cef2d86cdbd0c792d85f1171d1009dfe0c76375770dc3c5b9fe8395cd
@@ -412,7 +412,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpcspe-memstick.img.xz) = a8962ea15d25302d1d9c957420625b2ab52a0902402305be528e5d5898bb8046
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpcspe-mini-memstick.img) = 93a5219e75355e11f5e4dac40e959321fa3cb8453f0ee17bba41fe2ec58b624a
   SHA256 (FreeBSD-12.1-RELEASE-powerpc-powerpcspe-mini-memstick.img.xz) = cbc0cd61f35861fc95153d950beb03e46d9798cdd9a3d746e14d4186a06cb912
-```sh
+```
 
 ### sparc64:
 
@@ -423,7 +423,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-sparc64-disc1.iso.xz) = 119d7011647371be5cfe5bdde6c1b5f253e6a1f331f795639834ee33ea040eed5595608376d22ab4e2c874d3a83dc12e9052b9b206d6c0d8df8f7682c1dab78e
   SHA512 (FreeBSD-12.1-RELEASE-sparc64-dvd1.iso) = c6f1a86da6bb9d224cd0ae0dae0f0e4c758f80e9b3663afd47cce59967783291f689a950da6b983f9e7dc46cfcf88012313d801312514d0e12dfeb8af8978f82
   SHA512 (FreeBSD-12.1-RELEASE-sparc64-dvd1.iso.xz) = 5fdea451cf63e1a61a893b1d937c4ed9e8dfcc899d61ef66106f3a04959da20e61484f0e3086c42b50498c72fbac439a132787b8c3461ddc8771301c1506931f
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-sparc64-bootonly.iso) = 348fb5099f5d6958bd6170c4acffbce113ea469e7ad86f6fa9645f701f001303
@@ -432,7 +432,7 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA256 (FreeBSD-12.1-RELEASE-sparc64-disc1.iso.xz) = 69a29651069303860a0652c113a7b5ac993fa9c31a96c9e536f557c1bc70460f
   SHA256 (FreeBSD-12.1-RELEASE-sparc64-dvd1.iso) = 953dde41662752dcdba1082ef028e4f143aa40431511f5d07837a36d83eecc99
   SHA256 (FreeBSD-12.1-RELEASE-sparc64-dvd1.iso.xz) = 108e4b8bfce58dc81b4588e996aec0292bee3550b27f28cad81b907c7e9d4147
-```sh
+```
 
 ### aarch64 GENERIC:
 
@@ -441,144 +441,144 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64-memstick.img.xz) = f0f35aa81f6261d4d6e2b10aec9c4221cdc81341aaf0c8b30ed00ef2172f75996fa68b7c8238e9bc916b15b2789124ad211673629da1260ed5eaa2e69fc76558
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64-mini-memstick.img) = 92021cafeda2495dc2aa49073914428914a5704537e0725a17901cac860dbd47dce5640f0d0bda5d774aa7b1dfb21ede909dc957a27ebc3dc5bc07d9a08c4647
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64-mini-memstick.img.xz) = be26774fa74f8c3a756a59d7b368ddbfba31e0024bdf35aee28d84eb5374796b219e82f4afe4cbf45d8b6f70dd765298d7c449531bc0adbd3a4bfdcb49e3a281
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64-memstick.img) = 113eff1edbb3d9640a7d66fee7285a20d20686f7c572bb1896e7c299678d05ad
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64-memstick.img.xz) = b2840de3fca4ce6616b77b1e1e3d5ab8a942b0497fe21ff7261f2f149a4c1cad
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64-mini-memstick.img) = 4063d9f5058c071702843a9742c1e599f14501b244e8aa6d7285b07c8269f465
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64-mini-memstick.img.xz) = 3547bad7d24558e96b16059c8f24a248dfbfae027d1b71371c6b3887caa5a3f9
-```sh
+```
 
 ### aarch64 PINE64:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64-PINE64.img.xz) = 330be5363b93121afb27b07dd37b93fe48508117166755d4e2d49b4a63b8eeabd94e29038b2ce4ffbb5749010e06f428d093571f95b19d7a948c4ba7506968ed
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64-PINE64.img.xz) = 81300a7c70c34253a004791a0a0ca185e95a238b8407f2fa85439b23922b81cb
-```sh
+```
 
 ### aarch64 PINE64-LTS:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64-PINE64-LTS.img.xz) = 3c7b295d3cd4341dad0b52db98a8b2a56255bc1a289ff28d7a88fda9670c000633ebbbec0dff91cf2fe5f43d95e25c91e1ec33fb27341c9fde3fa361c78ca6c9
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64-PINE64-LTS.img.xz) = 70b5a2aa294c9286554f7588a8df8036b9b6127909bdd8ee1cb454b344a59f7f
-```sh
+```
 
 ### aarch64 RPI3:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64-RPI3.img.xz) = 38f8dd8401f51f97bb2a12f5b2345d934279885d6b059c16621649e38647e3e3a6d03fb811d96256c7cc5dee2c06dfb80fd8dd838f72ff2a8ee45ffee1edfa9e
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64-RPI3.img.xz) = a59baeeac524f2c0d50937aaab3905e6dbdce88203fa4d4394ad9483e2c2e91a
-```sh
+```
 
 ### armv6 RPI-B:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv6-RPI-B.img.xz) = e8bdb770c7609d3c1db030c993616b823bd8caef80c854d0b199b286761fca8e00d692f348913c315415b26bf80b63f69d2ca36281eb98c5e1659c14e0e68ef7
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv6-RPI-B.img.xz) = 34df65dcd50713736379a936e45aea82a7c20d638ef0cef2cff853db1e6f8524
-```sh
+```
 
 ### armv7 BANANAPI:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-BANANAPI.img.xz) = 7a088927fd254ee6f2e15f3ff0d5daf745cf9b68dce46d76ee8d7527f530284774c4f2974db511dd82b601d5d1f4329854d3a167c248515b06cf3b2b1af0445f
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-BANANAPI.img.xz) = 8cc06b0d52731aeace109453893b99a122f0ab75006a0ec3c2780a6061a60886
-```sh
+```
 
 ### armv7 BEAGLEBONE:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-BEAGLEBONE.img.xz) = 73b524ecae43887ac2dc4799102e54698a2bf44c278ae360cff5b2db3fb3c262d49e37bbeb0755ed89d1dff7fe44013fc1663b3f131dece2391391d0af72329a
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-BEAGLEBONE.img.xz) = 5fe606e1acd8e663d9e605a0d2a5021e08d5583c0a1937812b8bb646bb6e0f75
-```sh
+```
 
 ### armv7 CUBIEBOARD:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-CUBIEBOARD.img.xz) = 656e8234d20b867dcdb0149d02fc0942bc9448bb977a9bb122e379a73c44007acb2888c53ae3a201996582497c2688383158927e2aef81f4d010125670effbdc
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-CUBIEBOARD.img.xz) = a0d7001b02df007a84bf9de9249ab8dea8941c60305661c05ec42b8cb5be9a7b
-```sh
+```
 
 ### armv7 CUBIEBOARD2:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-CUBIEBOARD2.img.xz) = ebd20d4d07fe51bc68934a33e1f9f8efed0fb7deb05d84d450a5c461da6679c4249f78812fd6dae56e6c427252fd200591cc6968cdf533883e6e89b76717f6bd
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-CUBIEBOARD2.img.xz) = 57003ccd18fce5fe37878446aaa069a779505a8e09cc888c0ae886966ab08148
-```sh
+```
 
 ### armv7 CUBOX-HUMMINGBOARD:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-CUBOX-HUMMINGBOARD.img.xz) = 25e6babf5211a241b880689725bdfde9476e8192a9b6d9c3dc868c4a431cb3a5ce6946440552af013047fa39a6f8f437bcf7d4b0d8b3bd381f8edbb2c47ae81c
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-CUBOX-HUMMINGBOARD.img.xz) = 3602eecc05bab782e1954219c9af8e2ce7134b74188f8bcd77fbb3d046b92e92
-```sh
+```
 
 ### armv7 GENERICSD:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-GENERICSD.img.xz) = ace03b46db113ff2ecc739d10221ce15b4744a760e4a7bf28d3b0cc1a74bf5f2cc5dc50ea9773fb309fb29efa53224d82121dc28cf0a2dac8f87c959580f78f3
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-GENERICSD.img.xz) = d5bd4ead96f64a1f62ab097df8bdbfd0de99aace76799b7aa66a0695e2fd9900
-```sh
+```
 
 ### armv7 RPI2:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-RPI2.img.xz) = 81dd6fad367255856527e2eaa997ea7eaee5a27243df18bffb0d6b70cefba8530e3ebfd7ced61b33366c1ede00cf05167209c90c7d8cd741136e0007aee6ac58
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-RPI2.img.xz) = 2548c5ecdb605b8942904afcd4b79b6ccb6275f124455a7f8ccbf9e86cda26d2
-```sh
+```
 
 ### armv7 PANDABOARD:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-PANDABOARD.img.xz) = 99342dc9468f0751cf4de41c065d2a94d7bed1aa7a16e5995601d49902741730df24e50bbfaa4d6a6b908fe925c915fcc1b81168fa1b3cf571ce8dfab2c23783
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-PANDABOARD.img.xz) = d3c888e59891c9862478f74866daddcdd3fdf5c6c703d919aa4e760dd44ed8f9
-```sh
+```
 
 ### armv7 WANDBOARD:
 
 ```sh
   SHA512 (FreeBSD-12.1-RELEASE-arm-armv7-WANDBOARD.img.xz) = f0177e2a6f3d5aad7a087234e818d85341886e232aab505864bbc2aabbfbe53a8553baf991304e79190eb811948f23b88a5f43eb97d8a245342e5cb90d4a7950
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm-armv7-WANDBOARD.img.xz) = 263b1080601210363924292a6261e13166d9a938363028abc40b5a05426d0fae
-```sh
+```
 
 ## 虚拟机磁盘镜像校验和
 
@@ -589,14 +589,14 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-amd64.raw.xz) = a65da6260f5f894fc86fbe1f27dad7800906da7cffaa5077f82682ab74b6dd46c4ce87158c14b726d74ca3c6d611bea3bb336164da3f1cb990550310b110da22
   SHA512 (FreeBSD-12.1-RELEASE-amd64.vhd.xz) = e3ebdcfd2eec18ee1e108f3d825ec71417230c7b987ba339e68de66538baaf50228f37a21067f68fc22482a3ecd1999b08a681c5efea21018b446bd74afe2157
   SHA512 (FreeBSD-12.1-RELEASE-amd64.vmdk.xz) = 9bdccb2707bc4568cba396604df5c54f3440c3d18a71bb24fc5741ed50a8440d33939cab7af24a3ecfdbdb1c9cbd716f211551ff9850376b3742ad4905a91af0
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-amd64.qcow2.xz) = 569c73251a679728361e91381e84a38e5e5d563711ced06ebc4d038e37e3e535
   SHA256 (FreeBSD-12.1-RELEASE-amd64.raw.xz) = 3750767f042ebf47a1e8e122b67d9cd48ec3cd2a4a60b724e64c4ff6ba33653a
   SHA256 (FreeBSD-12.1-RELEASE-amd64.vhd.xz) = dd51a468a00348f02bcecd06049b60210ab944cf1da92bea619cc0a2496d4294
   SHA256 (FreeBSD-12.1-RELEASE-amd64.vmdk.xz) = 65a54107af71b7c5640cf7f5d2def8feb17f44f65fc7d3e4dbdda117180e9f0d
-```sh
+```
 
 ### i386 (x86):
 
@@ -605,14 +605,14 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-i386.raw.xz) = 47efec19f51f0a13112da3d113066c28cc42bdf51f97058e6c611af52501d794a975187f3aa7a9460f5253371195d4ef6c4f017a5d4a71ac298f9848d4c55b46
   SHA512 (FreeBSD-12.1-RELEASE-i386.vhd.xz) = c9d9a80e4bc172d07d87918ff6d197ad24425e4d3dc0d93e6fe068ea585b10f161f3970d6ce93ff521e2880337759a34972fe9069b7ff5fd9ef29f9cb702ce3f
   SHA512 (FreeBSD-12.1-RELEASE-i386.vmdk.xz) = b296f4493130ac25f4517dc176e7d916e60431d237a09f5cbe9fdd336cb8357462c04623c9383bc5a2866a745111e4b962d2987bce9752911aa8f77ab0ca66d3
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-i386.qcow2.xz) = fe8af2c0cc6c8dcf2376cf64c4f691825ecf4a360b7c436a3800f46f59e73f76
   SHA256 (FreeBSD-12.1-RELEASE-i386.raw.xz) = 59f5b828660b57cc3b3d7524c28b6902d9d003cee5f59bdc12efa755d8757336
   SHA256 (FreeBSD-12.1-RELEASE-i386.vhd.xz) = ebbbc186f4c0b706f4e89706779d0fe78cc1e350f7826cc3379894048e3eaf67
   SHA256 (FreeBSD-12.1-RELEASE-i386.vmdk.xz) = af5704aec8bfd57cc3105bb65f1580a5b8fe6263d9f8c4eca4241568dbc77c5f
-```sh
+```
 
 ### aarch64 (arm64):
 
@@ -621,13 +621,13 @@ FreeBSD 是 FreeBSD 基金会的注册商标。
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64.raw.xz) = 83933030ed6d9dae3aacf92dcecb93e816f20c9bc41a9995487758ebf278618c009eeaae1131b92dcacf935c7ff97e0ac0284737c089ce9d995e823c6ccf8f51
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64.vhd.xz) = 24f64c65c0c8e4c09bf14eb5b4493f15a6c7709d62530dcd0243e2fc0ffdace1f986142438b3212c97675398e8727a95b2e140f7b21c458da28bf8897e79f19e
   SHA512 (FreeBSD-12.1-RELEASE-arm64-aarch64.vmdk.xz) = 9cada9e749f1c2b78896ae940fc9fbc152fe0a1cfb4def2de66ef85366ba652c275fb164605870d798a551270296b60896986f539aa33534ee5ac37686e19a24
-```sh
+```
 
 ```sh
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64.qcow2.xz) = 495fa24a1faa94505eca1eb338c26acf454eb2ee4b20d81f38d86be0b38432af
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64.raw.xz) = bec008d2e24e34afe3993e4f0ebb6c44da0c15ecf8af40ce44bc58a63ac07d86
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64.vhd.xz) = bc11a8ce076d58d0dc64ffb195518e56905601e7a6112a2403831e56ece650fc
   SHA256 (FreeBSD-12.1-RELEASE-arm64-aarch64.vmdk.xz) = 3aff7849b7febe35a4f536305a2bb6c49c247aa43f8c42173cc79e43ca193dd8
-```sh
+```
 
 热爱 FreeBSD？请通过向 FreeBSD 基金会[捐赠](https://www.freebsdfoundation.org/donate/)来支持本次及未来的发行！

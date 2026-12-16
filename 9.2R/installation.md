@@ -1,7 +1,5 @@
 # FreeBSD 9.2-RELEASE 安装说明
 
-## 摘要
-
 本文简要说明如何安装 FreeBSD 9.2-RELEASE，以及如何升级运行旧版本的系统。
 
 ## 安装 FreeBSD
@@ -10,19 +8,17 @@ FreeBSD 手册的 [安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/#b
 
 ## 升级 FreeBSD
 
-如果要从旧版 FreeBSD 升级，请仔细阅读 [发行说明中的升级部分](https://www.freebsd.org/releases/9.2R/relnotes/#upgrade)，了解值得注意的不兼容性。
+### 从源码升级
 
-## 从源码升级
-
-基于源代码的更新步骤请参阅“同步源码”和“重新构建 world”。
+基于源代码的更新步骤请参阅 [同步源码](https://docs.freebsd.org/en/books/handbook/#synching) 和 [重新构建 world](https://docs.freebsd.org/en/books/handbook/#makeworld)。
 
 使用 SVN 时请使用 `releng/9.2` 分支，后续的安全公告或勘误通知都将应用在该分支上。
 
-## 使用 FreeBSD Update 升级
+注意，不支持 CVS。
+
+### 使用 FreeBSD Update 升级
 
 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行旧版 FreeBSD 的 i386 和 amd64 系统进行二进制升级。运行 `8.[34]-RELEASE`、`9.[01]-RELEASE`、`9.2-BETA[123]` 或 `9.2-RC[1234]` 的系统可按以下步骤升级：
-
-首先，确保当前系统是最新的；最近对 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 做了一项更改（勘误通知 [FreeBSD-EN-12:01.freebsd-update](https://security.freebsd.org/advisories/FreeBSD-EN-12:01.freebsd-update.asc)），升级到 FreeBSD 9.2-RELEASE 需要这项更改。
 
 ```sh
 # freebsd-update fetch
@@ -64,7 +60,7 @@ FreeBSD 手册的 [安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/#b
 # freebsd-update install
 ```
 
-最后，重启进入 9.2-RELEASE：
+最后，重启进入 9.2-RELEASE。
 
 ```sh
 # shutdown -r now

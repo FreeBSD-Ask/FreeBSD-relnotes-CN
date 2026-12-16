@@ -1,7 +1,5 @@
 # FreeBSD 10.0-RELEASE 发行说明（2014 年 1 月 20 日）
 
-原文链接：[FreeBSD 10.0-RELEASE Release Notes](https://www.freebsd.org/releases/10.0R/relnotes/)
-
 ## 摘要
 
 FreeBSD 10.0-RELEASE 的发行说明汇总了 10.0-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重要变更。文中还简要说明了升级相关事项。
@@ -33,7 +31,7 @@ FreeBSD 10.0-RELEASE 的发行说明汇总了 10.0-STABLE 开发分支上对 Fre
 以下安全公告中描述的问题已修复。更多信息请参阅 [FreeBSD 安全信息](http://security.FreeBSD.org/)中提供的各份公告。
 
 | 公告 | 日期 | 主题 |
-| :--- | :--- | :--- |
+| :--: | :--: | :--: |
 | [SA-13:14.openssh](http://www.freebsd.org/security/advisories/FreeBSD-SA-13:14.openssh.asc) | 2013 年 11 月 19 日 | OpenSSH AES-GCM 内存破坏漏洞 |
 | [SA-14:01.bsnmpd](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:01.bsnmpd.asc) | 2014 年 1 月 14 日 | bsnmpd 远程拒绝服务漏洞 |
 | [SA-14:02.ntpd](http://www.freebsd.org/security/advisories/FreeBSD-SA-14:02.ntpd.asc) | 2014 年 1 月 14 日 | ntpd 分布式反射拒绝服务漏洞 |
@@ -46,7 +44,7 @@ Capsicum 已默认在内核中启用，可对若干在“capabilities 模式”�
 
 [amd64,i386] 新增了 **drm2(4)** Radeon GPU 驱动，该驱动适用于最高至 Radeon HD 6000 的 GPU，并部分支持 Radeon HD 7000 系列。此驱动移植自 Linux 3.8。[(r254885)](http://svn.freebsd.org/viewvc/base?view=revision&revision=254885)
 
-非映射 VMIO 缓冲区的使用，消除了在创建和复用缓冲区时为映射执行 TLB shootdown 的需要，大大减少了大型 SMP 机器上 shootdown 的 IPI 数量，并在 I/O 密集型工作负载中最多减少 25%–30% 的系统时间。[(r248508)](http://svn.freebsd.org/viewvc/base?view=revision&revision=248508)
+未映射 VMIO 缓冲区的使用，消除了在创建和复用缓冲区时为映射执行 TLB shootdown 的需要，大大减少了大型 SMP 机器上 shootdown 的 IPI 数量，并在 I/O 密集型工作负载中最多减少 25%–30% 的系统时间。[(r248508)](http://svn.freebsd.org/viewvc/base?view=revision&revision=248508)
 
 [amd64] FreeBSD 内核可寻址的最大内存量已从 1 TB 提升至 4 TB。[(r254466)](http://svn.freebsd.org/viewvc/base?view=revision&revision=254466)
 
@@ -153,7 +151,7 @@ Illumos 的 zio nop-write 改进已导入 FreeBSD。为减少 I/O，nop-write �
 
 [clang(1)](https://man.freebsd.org/cgi/man.cgi?query=clang&sektion=1&format=html) 和 llvm 已更新至 3.3 发行版。请参阅 [Clang 3.3 发行说明](http://llvm.org/releases/3.3/tools/clang/docs/ReleaseNotes.html)。[(r251662)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251662)
 
-BIND 已从基本系统中移除。由 NLnet Labs 维护的 [unbound(8)](https://man.freebsd.org/cgi/man.cgi?query=unbound&sektion=8&format=html) 已被导入，以支持带有 DNSSEC 的本地 DNS 解析功能。请注意，它并不是 BIND 的替代品，BIND 的最新版本仍可从 Ports 合集获取。随着此变更，nslookup 和 dig 不再是基本系统的一部分。用户应改用 [host(1)](https://man.freebsd.org/cgi/man.cgi?query=host&sektion=1&format=html) 和 [drill(1)](https://man.freebsd.org/cgi/man.cgi?query=drill&sektion=1&format=html)。另外，可以通过安装 `dns/bind-tools` Port 获取 nslookup 和 dig。[(r255949)](http://svn.freebsd.org/viewvc/base?view=revision&revision=255949)
+BIND 已从基本系统中移除。由 NLnet Labs 维护的 [unbound(8)](https://man.freebsd.org/cgi/man.cgi?query=unbound&sektion=8&format=html) 已被导入，以支持带有 DNSSEC 的本地 DNS 解析功能。请注意，它并不是 BIND 的替代品，BIND 的最新版本仍可从 Ports Collection 获取。随着此变更，nslookup 和 dig 不再是基本系统的一部分。用户应改用 [host(1)](https://man.freebsd.org/cgi/man.cgi?query=host&sektion=1&format=html) 和 [drill(1)](https://man.freebsd.org/cgi/man.cgi?query=drill&sektion=1&format=html)。另外，可以通过安装 `dns/bind-tools` Port 获取 nslookup 和 dig。[(r255949)](http://svn.freebsd.org/viewvc/base?view=revision&revision=255949)
 
 sysinstall 已从基本系统中移除。sysinstall 使用的辅助库和工具如 libdisk、libftpio 和 sade 也已被移除。sysinstall 已由 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 和 [bsdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdconfig&sektion=8&format=html) 取代。[(r225937)](http://svn.freebsd.org/viewvc/base?view=revision&revision=225937)
 
@@ -259,7 +257,7 @@ AMD 已从 6.0.10 更新至 6.1.5。
 
 awk 已更新至 20121220 发行版。
 
-CVS 已从基本系统中移除，但仍可从 Ports 合集获取。[(r251794)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251794)
+CVS 已从基本系统中移除，但仍可从 Ports Collection 获取。[(r251794)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251794)
 
 Subversion 已导入基本系统，并作为 `svnlite` 安装。`svnlite` 只应用于检出 FreeBSD 源代码树并提交，并不替代完整的 Subversion Port。[(r251886)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251886)
 
@@ -307,4 +305,4 @@ pkg_add、pkg_create、pkg_delete、pkg_info、pkg_updating 和 pkg_version 工�
 
 > **重要**
 >
-> 当然，只有在备份**全部**数据和配置文件之后，才应尝试升级 FreeBSD。
+> 当然，只有在备份 **全部** 数据和配置文件之后，才应尝试升级 FreeBSD。

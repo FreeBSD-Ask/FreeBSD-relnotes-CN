@@ -6,20 +6,20 @@
 
 ## 目录
 
-- [引言](https://www.freebsd.org/releases/11.0R/readme/#intro)
-  - [关于 FreeBSD](https://www.freebsd.org/releases/11.0R/readme/#about)
-  - [目标受众](https://www.freebsd.org/releases/11.0R/readme/#audience)
-- [获取 FreeBSD](https://www.freebsd.org/releases/11.0R/readme/#obtain)
-  - [CDROM 和 DVD](https://www.freebsd.org/releases/11.0R/readme/#cdromdvd)
-  - [FTP](https://www.freebsd.org/releases/11.0R/readme/#ftp)
-- [联系 FreeBSD 项目](https://www.freebsd.org/releases/11.0R/readme/#contacting)
-  - [电子邮件和邮件列表](https://www.freebsd.org/releases/11.0R/readme/#emailmailinglists)
-  - [提交问题报告](https://www.freebsd.org/releases/11.0R/readme/#pr)
-- [进一步阅读](https://www.freebsd.org/releases/11.0R/readme/#seealso)
-  - [发行版文档](https://www.freebsd.org/releases/11.0R/readme/#release-docs)
-  - [手册页](https://www.freebsd.org/releases/11.0R/readme/#manpages)
-  - [书籍和文章](https://www.freebsd.org/releases/11.0R/readme/#booksarticles)
-- [致谢](https://www.freebsd.org/releases/11.0R/readme/#acknowledgements)
+- [引言](https://www.freebsd.org/releases/11.0R/readme.html#intro)
+  - [关于 FreeBSD](https://www.freebsd.org/releases/11.0R/readme.html#about)
+  - [目标受众](https://www.freebsd.org/releases/11.0R/readme.html#audience)
+- [获取 FreeBSD](https://www.freebsd.org/releases/11.0R/readme.html#obtain)
+  - [CDROM 和 DVD](https://www.freebsd.org/releases/11.0R/readme.html#cdromdvd)
+  - [FTP](https://www.freebsd.org/releases/11.0R/readme.html#ftp)
+- [联系 FreeBSD 项目](https://www.freebsd.org/releases/11.0R/readme.html#contacting)
+  - [电子邮件和邮件列表](https://www.freebsd.org/releases/11.0R/readme.html#emailmailinglists)
+  - [提交问题报告](https://www.freebsd.org/releases/11.0R/readme.html#pr)
+- [进一步阅读](https://www.freebsd.org/releases/11.0R/readme.html#seealso)
+  - [发行版文档](https://www.freebsd.org/releases/11.0R/readme.html#release-docs)
+  - [手册页](https://www.freebsd.org/releases/11.0R/readme.html#manpages)
+  - [书籍和文章](https://www.freebsd.org/releases/11.0R/readme.html#booksarticles)
+- [致谢](https://www.freebsd.org/releases/11.0R/readme.html#acknowledgements)
 
 ## 引言
 
@@ -59,7 +59,7 @@ FreeBSD -RELEASE 发行版可从多家发行商处订购 CDROM 或 DVD。对于�
 
 ## 3. 联系 FreeBSD 项目
 
-### 3.1. 电子邮件和邮件列表
+## 3.1. 电子邮件和邮件列表
 
 如有任何问题或一般技术支持事项，请发送邮件至 [FreeBSD 一般问题邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-questions)。
 

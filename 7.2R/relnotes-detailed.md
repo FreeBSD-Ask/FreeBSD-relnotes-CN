@@ -22,7 +22,9 @@ Sparc、Sparc64、SPARCEngine 和 UltraSPARC 是 SPARC 国际公司在美国及�
 
 许多制造商和销售商用于区分其产品的标识被声明为商标。本文档中出现这些标识时，如果 FreeBSD 项目已知该商标声明，这些标识后面会加上“™”或“®”符号。
 
-FreeBSD 7.2-RELEASE 的发行说明包含 7.2-STABLE 开发线上对 FreeBSD 基本系统所做更改的摘要。本文档列出了自上次发行以来发布的适用安全公告，以及对 FreeBSD 内核和用户空间的重大更改。还简要说明了升级相关事项。
+## 摘要
+
+FreeBSD 7.2-RELEASE 的发行说明汇总了 7.2-STABLE 开发线上对 FreeBSD 基本系统所做的更改。本文档列出上次发行以来发布的适用安全公告，以及 FreeBSD 内核和用户空间的重大更改，并简要说明升级相关事项。
 
 ## 1 引言
 
@@ -346,9 +348,7 @@ CDROM 发行介质上主 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?que
 
 从旧版本进行基于源代码的升级（基于从源代码重新编译 FreeBSD 基本系统）受支持，具体请遵循 **/usr/src/UPDATING** 中的说明。
 
-> **重要**
->
-> 当然，升级 FreeBSD 只应在备份**所有**数据和配置文件之后才尝试。
+> **重要：** 当然，升级 FreeBSD 只应在备份**所有**数据和配置文件之后才尝试。
 
 ---
 

@@ -44,7 +44,7 @@ FreeBSD 5-CURRENT 的源码和二进制快照也包含本文档的最新副本�
 
 （2004 年 3 月 17 日）通过与使用 OpenSSL 的应用程序进行特制 SSL/TLS 握手，可能解引用空指针。这进而可能导致应用程序崩溃，造成拒绝服务攻击。更多信息请参见安全公告 [FreeBSD-SA-04:05](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:05.openssl.asc)，其中包含更多细节和修补现有系统的说明。
 
-（2004 年 3 月 29 日）本地攻击者可能利用 [setsockopt(2)](https://man.freebsd.org/cgi/man.cgi?query=setsockopt&sektion=2&format=html) 系统调用中处理某些 IPv6 套接字选项时的编程错误，在未经适当授权的情况下读取内核内存的某些部分。这可能导致敏感数据泄露，或可能引发系统恐慌。请参阅安全公告 [FreeBSD-SA-04:06](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:06.ipv6.asc)，了解更详细的描述和修补现有系统的说明。
+（2004 年 3 月 29 日）本地攻击者可能利用 [setsockopt(2)](https://man.freebsd.org/cgi/man.cgi?query=setsockopt&sektion=2&format=html) 系统调用中处理某些 IPv6 套接字选项时的编程错误，在未经适当授权的情况下读取内核内存的某些部分。这可能导致敏感数据泄露，或可能引发系统panic。请参阅安全公告 [FreeBSD-SA-04:06](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-04:06.ipv6.asc)，了解更详细的描述和修补现有系统的说明。
 
 ## 3 未解决问题
 
@@ -66,7 +66,7 @@ FreeBSD 5-CURRENT 的源码和二进制快照也包含本文档的最新副本�
 
 （2004 年 1 月 10 日）尽管 APIC 中断路由在许多系统上似乎工作正常，但在另一些系统（如某些笔记本电脑）上可能引发各种错误，例如 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 错误，或在启动或退出 X11 时挂起。对于这些情况，建议禁用 APIC 路由，可以使用引导加载程序的“安全模式”或 `hint.apic.0.disabled` 加载器可调选项。请注意，禁用 APIC 与 SMP 系统不兼容。
 
-（2004 年 1 月 10 日，2004 年 2 月 28 日更新）NFSv4 客户端在针对仅支持 NFSv3/NFSv2 的服务器尝试 NFSv4 操作时可能发生恐慌。此问题已通过 FreeBSD 5.2-CURRENT 中 **src/sys/rpc/rpcclnt.c** 的修订版 1.4 修复，也在 FreeBSD 5.2.1-RELEASE 中修复。
+（2004 年 1 月 10 日，2004 年 2 月 28 日更新）NFSv4 客户端在针对仅支持 NFSv3/NFSv2 的服务器尝试 NFSv4 操作时可能发生panic。此问题已通过 FreeBSD 5.2-CURRENT 中 **src/sys/rpc/rpcclnt.c** 的修订版 1.4 修复，也在 FreeBSD 5.2.1-RELEASE 中修复。
 
 （2004 年 1 月 11 日，2004 年 2 月 28 日更新）在使用第三方 NSS 模块（如 `nss_ldap`）以及成员列表庞大的组时遇到了一些问题。这些问题已通过 FreeBSD 5.2-CURRENT 中 **src/include/nss.h** 的修订版 1.2 和 **src/lib/libc/net/nss_compat.c** 的修订版 1.2 修复；此修复已向后移植到 FreeBSD 5.2.1-RELEASE。
 
@@ -74,7 +74,7 @@ FreeBSD 5-CURRENT 的源码和二进制快照也包含本文档的最新副本�
 
 （2004 年 1 月 13 日，2004 年 2 月 28 日更新）[`sysutils/kdeadmin3`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/kdeadmin3/pkg-descr) Port/软件包的 **KUser** 组件中有一个 bug，可能导致从系统密码文件中删除 `root` 用户。强烈建议用户升级到此 Port/软件包的 `3.1.4_1` 版本。FreeBSD 5.2.1-RELEASE 附带的软件包集包含此软件包的修复版本。
 
-（2004 年 1 月 21 日，2004 年 2 月 28 日更新）从 KAME 项目导入的 IPsec 实现中的一些 bug 可能导致内存对象在对其的所有引用被移除之前就被释放。报告的症状包括在刷新安全策略数据库（SPD）后出现异常行为或内核恐慌。其中一些问题已在 FreeBSD 5.2-CURRENT 中修复，涉及 **src/sys/netinet6/ipsec.c** 的修订版 1.31、**src/sys/netinet/in_pcb.c** 的修订版 1.136，以及 **src/sys/netkey/key.c** 的修订版 1.63 和 1.64。这些 bug 修复已向后移植到 FreeBSD 5.2.1-RELEASE。有关这些问题的更多信息已发布到 [FreeBSD-CURRENT 邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-current)，特别是题为[“[PATCH] IPSec fixes”](http://lists.FreeBSD.org/pipermail/freebsd-current/2004-January/thread.html#18084)的帖子。
+（2004 年 1 月 21 日，2004 年 2 月 28 日更新）从 KAME 项目导入的 IPsec 实现中的一些 bug 可能导致内存对象在对其的所有引用被移除之前就被释放。报告的症状包括在刷新安全策略数据库（SPD）后出现异常行为或内核panic。其中一些问题已在 FreeBSD 5.2-CURRENT 中修复，涉及 **src/sys/netinet6/ipsec.c** 的修订版 1.31、**src/sys/netinet/in_pcb.c** 的修订版 1.136，以及 **src/sys/netkey/key.c** 的修订版 1.63 和 1.64。这些 bug 修复已向后移植到 FreeBSD 5.2.1-RELEASE。有关这些问题的更多信息已发布到 [FreeBSD-CURRENT 邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-current)，特别是题为[“[PATCH] IPSec fixes”](http://lists.FreeBSD.org/pipermail/freebsd-current/2004-January/thread.html#18084)的帖子。
 
 （2004 年 2 月 28 日）FreeBSD 5.2.1-RELEASE 附带的《Port 维护者手册》版本中，5.2.1-RELEASE 的 `__FreeBSD_version` 值不正确。正确值是 `502010`。
 
@@ -84,8 +84,8 @@ FreeBSD 5-CURRENT 的源码和二进制快照也包含本文档的最新副本�
 
 本文件及其他与发行相关的文档可从 [http://snapshots.jp.FreeBSD.org/](http://snapshots.jp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-所有 FreeBSD 5-CURRENT 用户都应订阅 <[current@FreeBSD.org](mailto:current@FreeBSD.org)> 邮件列表。
+所有 FreeBSD 5-CURRENT 用户都应订阅 [current@FreeBSD.org](mailto:current@FreeBSD.org) 邮件列表。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

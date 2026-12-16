@@ -34,7 +34,7 @@ FreeBSD 5.2.1-RELEASE 的发行说明总结了 5-CURRENT 开发分支中 FreeBSD
 
 修复了 [realpath(3)](https://man.freebsd.org/cgi/man.cgi?query=realpath&sektion=3&format=html) 中的一个单字节缓冲区溢出。虽然此修复在 FreeBSD 5.1-RELEASE 之前就已提交（因此 5.1-RELEASE 不受影响），但未在发行文档中注明。请参阅安全公告 [FreeBSD-SA-03:08](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:08.realpath.asc)。[已合并]
 
-修复了一个可能让内核尝试递送无效信号的 bug。此 bug 可能导致内核恐慌，或在某些情况下导致内核内存被未经授权修改。更多信息请参见安全公告 [FreeBSD-SA-03:09](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:09.signal.asc)。[已合并]
+修复了一个可能让内核尝试递送无效信号的 bug。此 bug 可能导致内核panic，或在某些情况下导致内核内存被未经授权修改。更多信息请参见安全公告 [FreeBSD-SA-03:09](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:09.signal.asc)。[已合并]
 
 修复了 iBCS2 仿真模块中的一个 bug，它可能导致泄露内核内存的内容。此模块默认未在 FreeBSD 中启用。更多信息请参见安全公告 [FreeBSD-SA-03:10](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:10.ibcs2.asc)。[已合并]
 
@@ -42,7 +42,7 @@ FreeBSD 5.2.1-RELEASE 的发行说明总结了 5-CURRENT 开发分支中 FreeBSD
 
 修复了 **sendmail** 中的一个缓冲区溢出。更多信息可在安全公告 [FreeBSD-SA-03:13](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:13.sendmail.asc) 中找到。[已合并]
 
-修复了一个可能让内核造成资源饥饿、最终在 ARP 缓存代码中导致系统恐慌的 bug。更多信息可在安全公告 [FreeBSD-SA-03:14](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:14.arp.asc) 中找到。[已合并]
+修复了一个可能让内核造成资源饥饿、最终在 ARP 缓存代码中导致系统panic的 bug。更多信息可在安全公告 [FreeBSD-SA-03:14](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:14.arp.asc) 中找到。[已合并]
 
 修复了 **OpenSSH** PAM 质询/响应认证子系统中的若干错误。这些 bug 的影响各不相同；详情可在安全公告 [FreeBSD-SA-03:15](ftp://ftp.FreeBSD.org/pub/FreeBSD/CERT/advisories/FreeBSD-SA-03:15.openssh.asc) 中找到。[已合并]
 
@@ -92,7 +92,7 @@ DRM 内核模块已更新至 2003 年 11 月 12 日的 DRI CVS。除其他变更
 
 i386 机器相关代码进行了大量修改，以改进中断路由和处理以及 SMP 支持。两个主要的用户可见变更是：SMP 内核可以在 UP 系统上运行，以及 `GENERIC` 内核现在默认启用 SMP 功能。此外，*options APIC\_IO* 内核选项已被 *device apic* 取代。
 
-修正了一个整数溢出问题，它可能导致某些大内存容量的 PAE 机器发生内核恐慌。
+修正了一个整数溢出问题，它可能导致某些大内存容量的 PAE 机器发生内核panic。
 
 已移除内核中的浮点仿真。
 
@@ -152,7 +152,7 @@ IPv4 协议实现中的 `ip_flow` 特性已被 `ip_fastforward` 特性取代。`
 
 启用 `options IPFILTER` 特性还需要启用 `options PFIL_HOOKS`。
 
-修复了 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 限制规则处理中可能导致各种恐慌的 bug。[已合并]
+修复了 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 限制规则处理中可能导致各种panic的 bug。[已合并]
 
 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 规则现在支持逗号分隔的地址列表（如 `1.2.3.4, 5.6.7.8/30, 9.10.11.12/22`），并允许逗号后跟空格，使地址列表更易读。[已合并]
 
@@ -176,7 +176,7 @@ FreeBSD 蓝牙协议栈已更新：
 
 从 KAME 项目导入了大量对 IPv6 和 IPSec 代码的修复和更新。
 
-[5.2.1] 修复了从 KAME 项目引入的 IPsec 实现中的一些 bug。这些 bug 涉及在移除对内存对象的所有引用之前就将其释放，可能导致刷新安全策略数据库（SPD）后出现异常行为或内核恐慌。
+[5.2.1] 修复了从 KAME 项目引入的 IPsec 实现中的一些 bug。这些 bug 涉及在移除对内存对象的所有引用之前就将其释放，可能导致刷新安全策略数据库（SPD）后出现异常行为或内核panic。
 
 对 IPv6 高级套接字 API 的支持现在遵循 RFC 3542（也称为 RFC 2292bis），而不是 RFC 2292。使用此 API 的应用程序已相应更新。
 
@@ -224,7 +224,7 @@ cd9660、msdosfs、ntfs 和 udf 文件系统的多字节字符转换现在可以
 
 通过导入密歇根大学的 Citi NFSv4 客户端实现，新增了对 NFSv4 的支持。更多信息可在 [mount_nfs4(8)](https://man.freebsd.org/cgi/man.cgi?query=mount_nfs4&sektion=8&format=html) 和 [idmapd(8)](https://man.freebsd.org/cgi/man.cgi?query=idmapd&sektion=8&format=html) 手册页中找到。
 
-[5.2.1] 修复了 NFSv4 客户端中的一次恐慌；它发生在针对仅支持 NFSv3/NFSv2 的服务器尝试操作时。
+[5.2.1] 修复了 NFSv4 客户端中的一次panic；它发生在针对仅支持 NFSv3/NFSv2 的服务器尝试操作时。
 
 #### 2.2.7 多媒体支持
 
@@ -386,6 +386,6 @@ symorder 工具已被移除。现在所有内核都使用 ELF 格式，且没有
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+有关 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，然后再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

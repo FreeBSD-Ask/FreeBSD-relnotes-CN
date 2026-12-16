@@ -6,83 +6,83 @@
 
 **目录**
 
-- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-alpha/#INTRO)
-- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-alpha/#SUPPORT-PROC)
-  - [2.1 概述](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN29)
-  - [2.2 一般来说，在 Alpha 上运行 FreeBSD 需要什么？](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN45)
-  - [2.3 系统特定信息](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN106)
-    - [2.3.1 AXPpci33（“NoName”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN111)
-    - [2.3.2 Personal Workstation（“Miata”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN186)
-    - [2.3.3 Evaluation Board 64 系列](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN296)
-    - [2.3.4 Evaluation Board 164（“EB164, PC164, PC164LX, PC164SX”）系列](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN351)
-    - [2.3.5 AlphaStation 200（“Mustang”）和 400（“Avanti”）系列](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN420)
-    - [2.3.6 AlphaStation 500 和 600（EV5 的“Alcor”与“Maverick”，EV56 的“Bret”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN487)
-    - [2.3.7 AlphaServer 1000（“Mikasa”）、1000A（“Noritake”）和 800（“Corelle”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN599)
-    - [2.3.8 DS10/VS10/XP900（“Webbrick”）/ XP1000（“Monet”）/ DS10L（“Slate”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN655)
-    - [2.3.9 DS20/DS20E（“Goldrush”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN806)
-    - [2.3.10 AlphaPC 264DP / UP2000](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN875)
-    - [2.3.11 AlphaServer 2000（“DemiSable”）、2100（“Sable”）、2100A（“Lynx”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN921)
-    - [2.3.12 AlphaServer 4x00（“Rawhide”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN992)
-    - [2.3.13 AlphaServer 1200（“Tincup”）和 AlphaStation 1200（“DaVinci”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN1025)
-    - [2.3.14 Alpha Processor Inc. UP1000](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN1055)
-    - [2.3.15 Alpha Processor Inc. UP1100](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN1104)
-    - [2.3.16 Alpha Processor Inc. CS20, Compaq DS20L](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN1152)
-    - [2.3.17 Compaq AlphaServer ES40（“Clipper”）](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN1199)
-  - [2.4 支持的硬件概览](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN1236)
-  - [2.5 致谢](https://www.freebsd.org/releases/6.0R/hardware-alpha/#AEN1267)
-- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#SUPPORT)
-  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-alpha/#DISK)
-  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#ETHERNET)
-  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#TOKENRING)
-  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#FDDI)
-  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#ATM)
-  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#WLAN)
-  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#MISC-NETWORK)
-  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#ISDN)
-  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#SERIAL)
-  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#SOUND)
-  - [3.11 摄像头和视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#CAMERA)
-  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#USB)
-  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#FIREWIRE)
-  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#BLUETOOTH)
-  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-alpha/#CRYPTO-ACCEL)
-  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-alpha/#MISC)
+- [1 引言](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#INTRO)
+- [2 支持的处理器和主板](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SUPPORT-PROC)
+  - [2.1 概述](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN29)
+  - [2.2 一般来说，在 Alpha 上运行 FreeBSD 需要什么？](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN45)
+  - [2.3 系统特定信息](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN106)
+    - [2.3.1 AXPpci33（“NoName”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN111)
+    - [2.3.2 Personal Workstation（“Miata”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN186)
+    - [2.3.3 Evaluation Board 64 系列](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN296)
+    - [2.3.4 Evaluation Board 164（“EB164, PC164, PC164LX, PC164SX”）系列](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN351)
+    - [2.3.5 AlphaStation 200（“Mustang”）和 400（“Avanti”）系列](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN420)
+    - [2.3.6 AlphaStation 500 和 600（EV5 的“Alcor”与“Maverick”，EV56 的“Bret”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN487)
+    - [2.3.7 AlphaServer 1000（“Mikasa”）、1000A（“Noritake”）和 800（“Corelle”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN599)
+    - [2.3.8 DS10/VS10/XP900（“Webbrick”）/ XP1000（“Monet”）/ DS10L（“Slate”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN655)
+    - [2.3.9 DS20/DS20E（“Goldrush”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN806)
+    - [2.3.10 AlphaPC 264DP / UP2000](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN875)
+    - [2.3.11 AlphaServer 2000（“DemiSable”）、2100（“Sable”）、2100A（“Lynx”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN921)
+    - [2.3.12 AlphaServer 4x00（“Rawhide”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN992)
+    - [2.3.13 AlphaServer 1200（“Tincup”）和 AlphaStation 1200（“DaVinci”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1025)
+    - [2.3.14 Alpha Processor Inc. UP1000](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1055)
+    - [2.3.15 Alpha Processor Inc. UP1100](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1104)
+    - [2.3.16 Alpha Processor Inc. CS20, Compaq DS20L](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1152)
+    - [2.3.17 Compaq AlphaServer ES40（“Clipper”）](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1199)
+  - [2.4 支持的硬件概述](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1236)
+  - [2.5 致谢](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#AEN1267)
+- [3 支持的设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SUPPORT)
+  - [3.1 磁盘控制器](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#DISK)
+  - [3.2 以太网接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#ETHERNET)
+  - [3.3 令牌环接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#TOKENRING)
+  - [3.4 FDDI 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#FDDI)
+  - [3.5 ATM 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#ATM)
+  - [3.6 无线网络接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#WLAN)
+  - [3.7 其他网络设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#MISC-NETWORK)
+  - [3.8 ISDN 接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#ISDN)
+  - [3.9 串行接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SERIAL)
+  - [3.10 声音设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#SOUND)
+  - [3.11 摄像头与视频采集设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#CAMERA)
+  - [3.12 USB 设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#USB)
+  - [3.13 IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#FIREWIRE)
+  - [3.14 蓝牙设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#BLUETOOTH)
+  - [3.15 加密加速器](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#CRYPTO-ACCEL)
+  - [3.16 其他设备](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#MISC)
 
 ## 1 引言
 
-本文档包含 Alpha/AXP 硬件平台上 FreeBSD 6.0-RELEASE 的硬件兼容性说明（也称为 FreeBSD/alpha 6.0-RELEASE）。它列出了已知在此平台上工作的设备，并包含一些关于启动时内核定制的说明，在尝试为新设备配置支持时可能有用。
+本文档包含 Alpha/AXP 硬件平台上 FreeBSD 6.0-RELEASE 的硬件兼容性说明（也称为 FreeBSD/alpha 6.0-RELEASE）。其中列出了已知可在该平台上工作的设备，以及一些关于引导时内核定制的说明，这些说明在尝试为新设备配置支持时可能有用。
 
-> **注意：** 本文档包含 Alpha/AXP 硬件平台特有的信息。其他架构的硬件兼容性说明在细节上会有所不同。
+> **注意：** 本文档包含 Alpha/AXP 硬件平台特有的信息。其他架构的硬件兼容性说明版本在某些细节上会有所不同。
 
 ## 2 支持的处理器和主板
 
 *由 Wilko Bulte 维护。*
 
-欢迎补充、更正和建设性批评。特别是关于系统怪癖的信息，非常欢迎。
+欢迎补充、更正和建设性批评。特别是关于系统怪癖的信息，多多益善。
 
 ### 2.1 概述
 
-本文档试图为那些想在基于 Alpha 的机器上运行 FreeBSD 的人提供一个起点。它旨在提供关于各种硬件设计的背景信息，并不能替代系统手册。
+本文档试图为那些想在基于 Alpha 的机器上运行 FreeBSD 的人提供一个起点。它旨在介绍各种硬件设计的背景信息，并不能替代系统手册。
 
 信息结构如下：
 
-- 在 alpha 上运行 FreeBSD 的一般硬件要求；
+- 在 Alpha 上运行 FreeBSD 的一般硬件要求；
 - FreeBSD 支持的每个系统/主板的系统特定信息；
-- 关于 FreeBSD 扩展卡的信息，包括与通用受支持硬件列表不同的地方。
+- 关于 FreeBSD 扩展卡的信息，包括与通用支持硬件列表不同之处。
 
-> **注意：** 你会看到 DEC、Digital Equipment Corporation 和 Compaq 这些名称或多或少被互换使用。既然 Compaq 已收购 Digital Equipment，只称 Compaq 会更准确。而考虑到 Hewlett Packard 又收购了 Compaq，为在政治上完全正确，我大概应该在所有地方都使用 HP。鉴于这些名称到处混杂出现，我就不费这个心了。
+> **注意：** 你会看到 DEC、Digital Equipment Corporation 和 Compaq 这些名称或多或少被互换使用。Compaq 收购 Digital Equipment 之后，只称 Compaq 会更准确。又考虑到 Hewlett Packard 随后收购了 Compaq，为在政治上完全正确，我大概应该在所有地方都使用 HP。但这些名称到处混杂出现，我也就不费这个心了。
 
-> **注意：** SRM 命令将使用大写形式 `UPPER CASE`。SRM 也接受小写输入。为清晰起见使用大写。
+> **注意：** SRM 命令将使用大写 `UPPER CASE`。SRM 也接受小写输入。使用大写是为了便于辨认。
 
 ### 2.2 一般来说，在 Alpha 上运行 FreeBSD 需要什么？
 
-显然，你需要一台 FreeBSD 认识的 Alpha 机器。Alpha 机器与 PC 不同。各种核心逻辑芯片组和主板设计之间存在相当大的差异。这意味着内核必须了解特定机器的内部细节，才能在其上运行。把某个奇怪的 `GENERIC` 内核扔给不认识的硬件，几乎注定会惨败。
+显然，你需要一台 FreeBSD 认识的 Alpha 机器。Alpha 机器与 PC **不同**。各种核心逻辑芯片组和主板设计之间存在相当大的差异。这意味着内核必须了解特定机器的内部细节，才能在其上运行。把某个不相干的 `GENERIC` 内核丢给未知硬件，几乎注定会彻底失败。
 
-要让一台机器有资格使用 FreeBSD，请确保它安装了 SRM 控制台固件，或者至少确保该机型有可用的 SRM 控制台固件。如果 FreeBSD 目前不支持你的机型，只要 SRM 可用，很可能在将来某个时候会改变。若没有 SRM 控制台固件，则一切都无从谈起。
+要让一台机器具备使用 FreeBSD 的资格，请确保它安装了 SRM 控制台固件，或者至少确保该机型有可用的 SRM 控制台固件。如果 FreeBSD 目前不支持你的机型，只要 SRM 可用，很可能在未来某个时候会有所改变。若没有 SRM 控制台固件，则一切都无从谈起。
 
-带有 ARC 或 AlphaBIOS 控制台固件的机器是为 WindowsNT 准备的。有些机器的系统 ROM 中有 SRM 控制台固件，你只需（通过 ARC 或 AlphaBIOS 菜单）选择即可。另一些情况下，则必须用 SRM 代码重新刷写 ROM。请访问 [http://ftp.digital.com/pub/DEC/Alpha/firmware](http://ftp.digital.com/pub/DEC/Alpha/firmware) 查看你的具体系统有哪些可用固件。无论如何：没有 SRM 就*没有* FreeBSD（就此而言，也没有 NetBSD、OpenBSD、Tru64 Unix 或 OpenVMS）。随着 WindowsNT/alpha 的消亡，许多曾经的 NT 机器在二手市场上出售。从控制台固件的角度看，它们只是 NT 机器，几乎没有折价价值。所以，如果价格看起来好得不正常，就要警惕。
+带有 ARC 或 AlphaBIOS 控制台固件的机器是为 WindowsNT 准备的。有些机器的系统 ROM 中有 SRM 控制台固件，你只需（通过 ARC 或 AlphaBIOS 菜单）选择即可。另一些情况下，则必须用 SRM 代码重新刷写 ROM。请访问 [http://ftp.digital.com/pub/DEC/Alpha/firmware](http://ftp.digital.com/pub/DEC/Alpha/firmware) 查看你的具体系统有哪些可用固件。无论如何：没有 SRM 就*没有* FreeBSD（就此而言，也没有 NetBSD、OpenBSD、Tru64 Unix 或 OpenVMS）。随着 WindowsNT/alpha 的消亡，许多曾经的 NT 机器在二手市场上出售。从控制台固件的角度看，这些只能跑 NT 的机器抵价价值很小，甚至没有。所以，如果价格看起来好得不正常，就要多留个心眼。
 
-如果你在选择 SRM 后它无法保持，换言之，系统在你选择 SRM 控制台后又退回到 AlphaBIOS，那么该检查你的 CMOS 时钟/参数 RAM 电池是否没电了。如果是，换一块电池很可能就能解决问题。
+如果你难以让选定的 SRM 保持生效，换言之，系统在你选择 SRM 控制台后又退回到 AlphaBIOS，那么该检查你的 CMOS 时钟/参数 RAM 电池是否没电了。若是，换一块电池多半就能解决问题。
 
 已知不支持 SRM 的机器有：
 
@@ -98,13 +98,13 @@
 - DEC 2000/500（“Culzean”）
 - AXPvme 系列（“Medulla”）
 
-让事情更复杂一点：Digital 曾有两类 Alpha 机器，所谓“白盒”Alpha 机器面向 NT，“蓝盒”Alpha 机器面向 OpenVMS 和 Digital Unix。这些名称来自机箱颜色，分别为 “FrostWhite” 和 “TopGunBlue”。虽然你可以把 SRM 控制台固件装到白盒上，但 OpenVMS 和 Digital Unix 会拒绝在其上引导。4.0-RELEASE 之后的 FreeBSD 可在白盒和蓝盒两种变体上运行。有人问起的话：白色那种的 Digital 标价要低得多（你懂的：更便宜）。
+让事情更复杂一点：Digital 曾有两类 Alpha 机器，所谓“白盒”Alpha 机器专供 NT，而“蓝盒”Alpha 机器面向 OpenVMS 和 Digital Unix。这些名称来自机箱颜色，分别为 “FrostWhite” 和 “TopGunBlue”。虽然你可以把 SRM 控制台固件装到白盒上，但 OpenVMS 和 Digital Unix 会拒绝在其上引导。4.0-RELEASE 之后的 FreeBSD 可在白盒和蓝盒两种变体上运行。有人问起的话：白色那种的 Digital 标价要低得多（你懂的：更便宜）。
 
-作为 SRM 的一部分，你会得到所谓的 OSF/1 PAL 代码（OSF/1 是 Digital 在 Alpha 上的 UNIX 产品的最初名称）。PAL 代码可以看作硬件与操作系统之间的软件抽象层。它使用普通 CPU 指令外加少量 PAL 专用的特权指令。PAL 不是微码。ARC 控制台固件包含不同的 PAL 代码，面向 WinNT，绝不适合 FreeBSD（更一般而言：Unix 或 OpenVMS）使用。有人问起的话：Linux/alpha 自带 PAL 代码，因此可以在 ARC 和 AlphaBIOS 上引导。*BSD 圈子认为这并非好主意，原因有多种，这里不想细说。如果你对细节感兴趣，请查阅 FreeBSD 和 NetBSD 网站。
+作为 SRM 的一部分，你会得到所谓的 OSF/1 PAL 代码（OSF/1 是 Digital 在 Alpha 上的 UNIX 产品的最初名称）。PAL 代码可以看作硬件与操作系统之间的软件抽象层。它使用普通 CPU 指令外加少量 PAL 专用的特权指令。PAL 不是微码。ARC 控制台固件包含不同的 PAL 代码，面向 WinNT，绝不适合 FreeBSD（更一般而言：Unix 或 OpenVMS）使用。有人问起的话：Linux/alpha 自带 PAL 代码，因此可以在 ARC 和 AlphaBIOS 上引导。*BSD 圈子认为这并非好主意，原因有多种，这里不再细说。如果你对细节感兴趣，请查阅 FreeBSD 和 NetBSD 网站。
 
 前方还有另一个陷阱：你需要一个 SRM 控制台固件认识的磁盘适配器，才能从磁盘引导。SRM 可接受哪些引导适配器，不幸的是很大程度上取决于系统和 SRM 版本。对于较旧的基于 PCI 的机器，这意味着你需要基于 NCR/Symbios 53C810 的适配器，或基于 Qlogic 1020/1040 的适配器。有些机器主板上就嵌有 SCSI 芯片。较新的机器设计和 SRM 版本能够使用更现代的 SCSI 芯片/适配器。请查看下面各机型的特定信息。请注意，接下来的讨论中只提 Symbios 芯片，其中也包括那些仍印着 NCR 的旧芯片。Symbios 曾在某个时候收购了 NCR。
 
-这个问题可能会困扰那些机器最初是 WindowsNT 机器的用户。ARC 或 AlphaBIOS 能从中引导的适配器类型与 SRM *不同*。例如，你可以用 ARC/AlphaBios 从 Adaptec 2940UW 引导，但（通常）不能用 SRM。一些较新的机型已引入 Adaptec 引导支持。详情请查阅机型特定部分。
+这个问题可能会困扰那些机器最初是 WindowsNT 机器的用户。ARC 或 AlphaBIOS 能从中引导的适配器类型与 SRM *不同*。例如，你可以用 ARC/AlphaBIOS 从 Adaptec 2940UW 引导，但（通常）不能用 SRM。一些较新的机型已引入 Adaptec 引导支持。详情请查阅机型特定部分。
 
 大多数无法从中引导的适配器用于纯数据磁盘时工作正常。SRM 与 ARC 之间的差异也可能影响某些（原 WindowsNT）系统中预装的 IDE CDROM 和硬盘。存在能够从 IDE 磁盘和 CDROM 引导的 SRM 版本（取决于机型）。详情请查阅机型特定部分。
 
@@ -114,11 +114,11 @@
 
 Alpha 机器可以在图形控制台或串行控制台上运行 SRM。必要时 ARC 也可以在串行控制台上运行。带 8 位控制的 VT100 仿真至少应能让你无需先安装显卡就从 ARC/AlphaBIOS 切换到 SRM 模式。
 
-如果你想在没有显示器/显卡的情况下运行 Alpha 机器，只需不连接键盘/鼠标，而是将串行终端[仿真器]接到串行端口 #1。SRM 会以 9600N81 与你通信。这对调试也非常实用。注意：有些/大多数（？）SRM 也会在串行端口 #2 上给出控制台提示符。不过引导中的内核会在串行端口 #1 上显示引导消息，并把控制台也设在那里。*这可能非常令人困惑。*
+如果你想在没有显示器/显卡的情况下运行 Alpha 机器，只需不连接键盘/鼠标，而是将串行终端[仿真器]接到串行端口 #1。SRM 会以 9600N81 与你通信。这对调试也非常实用。注意：有些/大多数（？）SRM 也会在串行端口 #2 上给出控制台提示符。不过，引导中的内核会在串行端口 #1 上显示引导消息，并把控制台也设在那里。*这可能非常令人困惑。*
 
 大多数基于 PCI 的 Alpha 可以使用普通 PC 类型的 VGA 卡。SRM 有足够的智能让它工作。但这并不意味着市面上每一块 PCI VGA 卡都能在 Alpha 机器上工作。S3 Trio64、Mach64 和 Matrox Millennium 之类的卡一般可以工作。我这里的旧 ET4000 ISA 卡也能用。不过购买前请先打听一下。
 
-大多数 PC 领域的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。最新情况请查看 **/sys/alpha/conf/GENERIC** 文件。如果你想使用带 PCI 桥芯片的 PCI 卡，请查看相应机型类型的讨论。某些情况下，你可能会遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题，这可能导致 panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
+大多数 PC 领域的 PCI 设备也能在基于 PCI 的 FreeBSD 机器上工作。最新情况请查看 **/sys/alpha/conf/GENERIC** 文件。如果你想使用带 PCI 桥芯片的 PCI 卡，请查看相应机型类型的讨论。某些情况下，你可能会遇到 PCI 卡无法正确处理 PCI 奇偶校验的问题，这可能导致内核 panic。可以使用以下 SRM 命令禁用 PCI 奇偶校验检查：
 
 ```sh
 >>> SET PCI_PARITY OFF
@@ -130,7 +130,7 @@ Alpha 机器可以在图形控制台或串行控制台上运行 SRM。必要时 
 
 Alpha CPU 有多个世代。最初的 Alpha 设计是 21064，采用称为 MOS4 的芯片工艺生产，该工艺制造的芯片被戏称为 EV4。更新的 CPU 有 21164、21264 等。你会看到 EV4S、EV45、EV5、EV56、EV6、EV67、EV68 之类的编号。带两位数字的 EV 是略有改进的版本。例如 EV45 相比其基础的 EV4 有改进的 FPU 和 16 kByte 片上独立 I & D 缓存。经验法则：“EV”后面紧跟的数字越大越好（即更快 / 更现代）。不建议把钱花在低于 EV5 的东西上。当然，免费得到的硬件另当别论。
 
-内存至少要有 32 MBytes。多年前我让 FreeBSD 在 16 Mbyte 的系统上跑过，但那种体验你不会喜欢。换到 32 MBytes 后，内核构建时间减半。请注意 SRM 控制台会从系统总内存中占用 2Mbyte（并保留它）。进行更认真的工作时建议 128 MBytes 或更多。虽然 Alpha 机器通常可容纳大到非常大的物理内存，但 FreeBSD 受限于 1 或 2 Gbytes 的 RAM（取决于核心芯片组）。这一限制源于 VM 系统当前的实现。
+内存至少要有 32 Mbytes。多年前我让 FreeBSD 在 16 Mbyte 的系统上跑过，但那种体验你不会喜欢。换到 32 Mbytes 后，内核构建时间减半。请注意 SRM 控制台会从系统总内存中占用 2Mbyte（并保留它）。进行更认真的工作时建议 128 Mbytes 或更多。虽然 Alpha 机器通常可容纳大到非常大的物理内存，但 FreeBSD 受限于 1 或 2 Gbytes 的 RAM（取决于核心芯片组）。这一限制源于 VM 系统当前的实现。
 
 说到内存：请特别注意你的机器使用的内存类型。各种机器的内存配置和要求差异很大。
 
@@ -138,7 +138,7 @@ Alpha CPU 有多个世代。最初的 Alpha 设计是 21064，采用称为 MOS4 
 
 ### 2.3 系统特定信息
 
-下面是 FreeBSD 所运行硬件的概览。这个列表肯定会增长，查看 **/sys/alpha/conf/GENERIC** 可能有所启发。
+下面是 FreeBSD 所运行硬件的概览。这份列表肯定会增长，查看 **/sys/alpha/conf/GENERIC** 可能有所启发。
 
 Alpha 机器通常以其项目代号最为人熟知。已知的代号在下面括号中列出。
 
@@ -234,7 +234,7 @@ Miata 是一台打算放在桌子下面的小型塔式机器。Miata 有多个�
 - 板载快速以太网：
   - MX5 使用 21142 或 21143 以太网芯片，取决于 PCI 转接卡的版本
   - MiataGL 使用 21143 芯片
-  - 隔板接口可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
+  - 背板接口可以是 10/100 Mbit UTP，或 10 Mbit UTP/BNC
 - 2 个板载 [E]IDE 磁盘接口，基于 CMD646（MX5）或 Cypress 82C693（MiataGL）
 - 1 个 Ultra-Wide SCSI Qlogic 1040 [仅 MiataGL]
 - 2 个 64 位 PCI 插槽
@@ -294,7 +294,7 @@ MiataGL 没有 MX5 的 DMA 问题。那些会让 MX5 的 SRM 在 64 位插槽中
 
 MX5 最新的主板版本包含针对该缺陷的硬件变通方案。SRM 不知道这个 ECO，仍会像以前一样抱怨未知的卡。顺带一提，FreeBSD 内核也是如此。
 
-Miata 的 SRM 可以从 IDE CDROM 驱动器引导。已知 MiataGL 和 MX5 磁盘都能进行 IDE 硬盘引导，因此你可以把 FreeBSD 的根放在 IDE 磁盘上。假如驱动器合适，MX5 的速度约为 14 Mbytes/秒。Miata 的 CMD646 芯片最高支持 WDMA2 模式，因为该芯片缺陷太多，无法配合 UDMA 使用。
+Miata 的 SRM 可以从 IDE CDROM 驱动器引导。已知 MiataGL 和 MX5 磁盘都能进行 IDE 硬盘引导，因此你可以让 FreeBSD 从 IDE 磁盘引导根文件系统。假如驱动器合适，MX5 的速度约为 14 Mbytes/秒。Miata 的 CMD646 芯片最高支持 WDMA2 模式，因为该芯片缺陷太多，无法配合 UDMA 使用。
 
 Miata MX5 一般使用基于 Qlogic 1040 的 SCSI 适配器。SRM 控制台可从这些适配器引导。请注意，Adaptec 卡*不能*由 Miata 的 SRM 控制台引导。
 
@@ -302,14 +302,12 @@ MiataGL 在 PCI 转接卡上使用的 PCI-PCI 桥芯片比某些 MX5 转接卡�
 
 并非所有 VGA 卡都能在 PCI-PCI 桥之后工作，表现为完全没有显示。解决办法是把 VGA 卡放在桥“之前”，即某个 64 位 PCI 插槽中。使用 64 位插槽的图形性能通常明显更好。
 
-MX5 和 MiataGL 都有板载声音芯片 ESS1888。它模拟 SoundBlaster，可通过在内核配置文件中加入
+MX5 和 MiataGL 都有板载声音芯片 ESS1888。它模拟 SoundBlaster，可通过在内核配置文件中加入如下内容来启用：
 
 ```sh
 device pcm
 device  sbc
 ```
-
-来启用：
 
 如果你的 Miata 安装了可选的缓存板，请确保它插紧。曾经观察到稍松的缓存会导致奇怪的崩溃（这显然不意外，但排查时可能不那么明显）。缓存模块在 MX5 和 MiataGL 上是相同的。
 
@@ -361,13 +359,13 @@ cpu EV5
 - 2 个 PCI 插槽（AlphaPC64 为 4 个）
 - 3 个 ISA 插槽
 
-Aspen Alpine 略有不同，但与 EB64+ 足够接近，可以运行 EB64+ 的 SRM EPROM（我的就能……）。Aspen Alpine 没有嵌入式以太网，PCI 插槽是 3 个而不是 2 个。它主板上已经焊有 2 Mbytes 缓存。它有跳线可选择使用 60、70 或 80ns 的 SIMM 速度。
+Aspen Alpine 略有不同，但与 EB64+ 足够接近，可以运行 EB64+ 的 SRM EPROM（我的就能……）。Aspen Alpine 没有嵌入式以太网，PCI 插槽是 3 个而不是 2 个。出厂时主板上已经焊有 2 Mbytes 缓存。它有跳线可供选择使用 60、70 或 80ns 的 SIMM 速度。
 
 36 位 SIMM 可以正常工作，那 3 位只是闲置不用。注意这些系统使用快速页模式内存，而非 EDO 内存。
 
-EB64+ 的 SRM 控制台代码装在紫外线可擦除的 EPROM 中。EB64+ 没有方便的闪存 SRM 升级方式。反正 EB64+ 可用的最新 SRM 版本也相当古老。
+EB64+ 的 SRM 控制台代码装在紫外线可擦除的 EPROM 中。EB64+ 没有简便的闪存 SRM 升级方式。反正 EB64+ 可用的最新 SRM 版本也相当古老。
 
-EB64+ 的 SRM 既能引导 53C810 也能引导 Qlogic1040 SCSI 适配器。Qlogic 的陷阱在于 SRM 下载到 Qlogic 芯片上的固件非常旧。EB64+ 的 SRM 没有更新可用。所以你也只能用旧的 Qlogic 固件。我在 Alpine 上用 Qlogic 想用 Ultra-SCSI 驱动器时遇到过不少问题。FreeBSD 内核可以编译进更新的 Qlogic 固件版本。这不是默认做法，因为它会给内核增加数百 kBytes 的体积。在 FreeBSD 4.1 及更高版本中，isp 固件包含在一个可加载内核模块中。这一切可能意味着你需要使用非 Qlogic 的适配器来引导。
+EB64+ 的 SRM 既能引导 53C810 也能引导 Qlogic1040 SCSI 适配器。Qlogic 的陷阱在于 SRM 下载到 Qlogic 芯片上的固件非常旧。EB64+ 的 SRM 没有更新可用。所以你也只能用旧的 Qlogic 固件。我曾想在采用 Qlogic 的 Alpine 上使用 Ultra-SCSI 驱动器，结果遇到不少问题。FreeBSD 内核可以编译进更新的 Qlogic 固件版本。这不是默认做法，因为它会给内核增加数百 kBytes 的体积。在 FreeBSD 4.1 及更高版本中，isp 固件包含在一个可加载内核模块中。这一切可能意味着你需要使用非 Qlogic 的适配器来引导。
 
 AlphaPC64 主板一般附带 ARC 控制台固件。SRM 控制台代码可以从软盘装入闪存 ROM。
 
@@ -422,7 +420,7 @@ Symbios 53C825[a] 也可作为引导适配器工作。Diamond FirePort 虽然基
 
 使用 SRM 固件 5.8 或更高版本的 164LX 和 164SX 可以从 Adaptec 2940 系列适配器引导。不过，用 Adaptec 3940UW 进行的测试表明它不受支持。164SX 的 SRM 能识别显示为 eia 的 Intel 8255x 以太网卡。使用这样的网卡可以进行网络引导。
 
-总而言之：就 SCSI 适配器而言，这个系列的机器可谓“享受”到了颇具挑战性的兼容性。
+总而言之：就 SCSI 适配器而言，这个系列机器“有幸”得到了一份颇具挑战性的兼容性。
 
 在 164SX 上你最多可以有 1 Gbyte RAM。据报道，4 条普通的（PC100 或 PC133）256MB DIMM 工作良好。512MB DIMM 是否也能工作目前未知。你可以使用 ECC 或非 ECC DIMM。非 ECC 的与 PC 中常见的相同。不幸的是，164SX 对喜欢哪些 DIMM 相当挑剔，所以要做好测试和试验的准备。
 
@@ -599,7 +597,7 @@ device pcm
 
 通过 ECU，我把 AS500 配置为使用 IRQ 10、端口 0x530、drq 0。相应条目连同 flags 0x10011 必须写入 `device.hints` 文件。请注意该 flags 值相当不标准。
 
-AS600 的 PCI 插槽有个怪癖。AS600（确切说是装着 SCSI 适配器的 PCI 扩展卡）不允许 I/O 端口映射，因此其后的所有设备都必须使用内存映射。如果你在让 Qlogic SCSI 适配器工作方面遇到问题，请把以下选项加入 `/boot/loader.rc`：
+AS600 的 PCI 插槽有个怪癖。AS600（确切说是装着 SCSI 适配器的 PCI 扩展卡）不允许 I/O 端口映射，因此其后的所有设备都必须使用内存映射。如果你在让 Qlogic SCSI 适配器工作方面遇到问题，请把以下选项加入 **/boot/loader.rc**：
 
 ```sh
 set isp_mem_map=0xff
@@ -663,8 +661,8 @@ AS1000/800 在串行控制台方面有些固执。在它们使用串行控制台
 
 ```sh
 options    DEC_1000A
-cpu EV4     # depends on the CPU model installed
-cpu EV5     # depends on the CPU model installed
+cpu EV4     # 取决于所安装的 CPU 型号
+cpu EV5     # 取决于所安装的 CPU 型号
 ```
 
 #### 2.3.8 DS10/VS10/XP900（“Webbrick”）/ XP1000（“Monet”）/ DS10L（“Slate”）
@@ -718,7 +716,7 @@ options    DEC_ST6600
 cpu EV5
 ```
 
-> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 满意。
+> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](http://www.FreeBSD.org/cgi/man.cgi?query=config&sektion=8&manpath=FreeBSD+6.0-RELEASE) 满意。
 
 ##### 2.3.8.2 “Monet”
 
@@ -773,7 +771,7 @@ options    DEC_ST6600
 cpu EV5
 ```
 
-> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 满意。
+> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](http://www.FreeBSD.org/cgi/man.cgi?query=config&sektion=8&manpath=FreeBSD+6.0-RELEASE) 满意。
 
 #### 2.3.9 DS20/DS20E（“Goldrush”）
 
@@ -811,7 +809,7 @@ DS20 在转为串行控制台之前需要
 
 DS20 装在厚实的立方体机箱中。机箱内还有一个 StorageWorks SCSI 热插拔架，最多可容纳七个 3.5 英寸 SCSI 设备。DS20E 的机箱更时尚，没有 StorageWorks 架。
 
-系统有智能电源控制器。这意味着关机后系统的一部分仍保持通电（像 ATX 风格的 PC 电源）。维修机器前请拔掉电源线。
+系统有智能电源控制器。这意味着关机后系统的一部分仍保持通电（像 ATX 风格的 PC 电源）。维修机器前请拔掉所有电源线。
 
 智能电源控制器称为 RMC。启用后，在串行端口 1 上输入 `Escape` `Escape` RMC 即可进入 RMC 提示符。RMC 可以开机或关机、重置机器、监控和设置温度跳变阈值等。RMC 有内置帮助。
 
@@ -830,7 +828,7 @@ options    DEC_ST6600
 cpu EV5
 ```
 
-> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 满意。
+> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](http://www.FreeBSD.org/cgi/man.cgi?query=config&sektion=8&manpath=FreeBSD+6.0-RELEASE) 满意。
 
 #### 2.3.10 AlphaPC 264DP / UP2000
 
@@ -865,7 +863,7 @@ options    DEC_ST6600
 cpu EV5
 ```
 
-> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 满意。
+> **注意：** 与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](http://www.FreeBSD.org/cgi/man.cgi?query=config&sektion=8&manpath=FreeBSD+6.0-RELEASE) 满意。
 
 #### 2.3.11 AlphaServer 2000（“DemiSable”）、2100（“Sable”）、2100A（“Lynx”）
 
@@ -959,8 +957,8 @@ DemiSable 有 7 个 EISA 插槽和 3 个 PCI 插槽。Sable 有 8 个 EISA 和 3
 
 ```sh
 options    DEC_2100_A500
-cpu EV4 #dependent on CPU model installed
-cpu EV5 #dependent on CPU model installed
+cpu EV4 # 取决于所安装的 CPU 型号
+cpu EV5 # 取决于所安装的 CPU 型号
 ```
 
 #### 2.3.12 AlphaServer 4x00（“Rawhide”）
@@ -977,7 +975,7 @@ AlphaServer 4x00 机器定位为小型企业服务器。预计是 30 英寸高�
 - 1 个并行端口
 - PS/2 风格键盘与鼠标端口
 
-Rawhide 可配备各种 CPU 模块。CPU 模块有无外部缓存的版本。无论如何，所安装的 CPU 模块必须速度相同。混用仅 NT 版和完整 Tru64/VMS 版 CPU 没问题，但系统会向操作系统报告自己是 Digital Server 730x（即仅 NT 变体）。FreeBSD 不在意，但这样的系统将不允许运行 Tru64 或 VMS。
+Rawhide 可配备各种 CPU 模块。CPU 模块分带外部缓存和不带外部缓存两种版本。无论如何，所安装的 CPU 模块必须速度相同。混用仅 NT 版和完整 Tru64/VMS 版 CPU 没问题，但系统会向操作系统报告自己是 Digital Server 730x（即仅 NT 变体）。FreeBSD 不在意，但这样的系统将不允许运行 Tru64 或 VMS。
 
 Rawhide 最多使用 8 个 RAM 模块。这些模块成对使用，向总线提供 72 位（包括 ECC 位）。内存可以是 EDO RAM 或同步 DRAM。满配的 AS4100 有 4 对内存模块。AS4000 型号限于 2 对内存模块。如果可选择，请用 SDRAM 以获得最佳性能。容量最大的内存板必须插在标有 MEM0L 和 MEM0H 的内存插槽中。允许混用不同大小的内存板。混用 EDO 和 SDRAM 也可以（假设你不试图在同一对模块中混用 EDO 和 SDRAM）。混用 EDO 和 SDRAM 会导致*整个*内存子系统以较慢的 EDO 时序运行。
 
@@ -987,7 +985,7 @@ Rawhide 可配 8 个 64 位 PCI / 3 个 EISA 插槽的扩展背板（称为“Sa
 
 当前 FreeBSD 实现在处理 PCI 桥方面存在问题。目前有一个有限的修复，允许单层、单设备的 PCI 桥。该修复允许使用 Digital 提供的 Qlogic SCSI 卡，它位于 21054 PCI 桥芯片之后。
 
-> **注意：** EISA 插槽目前不受支持，但 Compaq Qvision EISA VGA 适配器被当作 ISA 设备处理，因此可以作为控制台正常工作。如果你在机器中使用 EISA 选件，必须从软盘运行 EISA 配置实用程序（ECU）。请行行好，使用 Tru64/OpenVMS 的 ECU，而不是 WindowsNT 的 ECU。
+> **注意：** EISA 插槽目前不受支持，但 Compaq Qvision EISA VGA 适配器被当作 ISA 设备处理，因此可以作为控制台正常工作。如果你在机器中使用 EISA 选件，必须从软盘运行 EISA 配置实用程序（ECU）。请务必使用 Tru64/OpenVMS 的 ECU，而不要用 WindowsNT 的 ECU。
 
 Rawhide 采用基于 I2C 的电源控制器系统。如果你想确保系统完全断电，请拔掉系统上的所有电源线。
 
@@ -1018,7 +1016,7 @@ AS1200 使用 2 块内存子卡。每块卡上有 8 个 DIMM 插槽。DIMM 必�
 
 > **注意：** FreeBSD 目前最多支持 2GBytes。
 
-AS1200 有一个嵌入式 Symbios 810 驱动 Fast SCSI 总线。
+AS1200 有一块嵌入式 Symbios 810，提供 Fast SCSI 总线。
 
 Tincup 有 5 个 64 位 PCI 插槽、1 个 32 位 PCI 插槽和 1 个 EISA 插槽（与其中一个 64 位 PCI 插槽物理共享）。有 2 条独立的 PCI 总线，PCI0 和 PCI1。PCI0 有 32 位 PCI 插槽和最上面 2 个 64 位 PCI 插槽。PCI0 还有一个 Intel 82375EB PCI/EISA 桥，用于驱动串行和并行端口、键盘/鼠标等。PCI1 有 4 个 64 位 PCI 插槽和一个 Symbios 810 SCSI 芯片。VGA 控制台卡必须安装在连接到 PCI0 的插槽中。
 
@@ -1060,7 +1058,7 @@ Slot B 是一个盒状外壳，容纳 CPU 和缓存的子板。它有两个小�
 
 制造商称 UP1000 需要 400 瓦的 ATX 电源。从主板与 CPU 的功耗判断，这可能有些过于保守/悲观。但一如既往，你还得把扩展卡和外设考虑在内。M1543C 芯片包含电源管理功能和温度监控（通过 I2C / SM 总线）。
 
-你的 UP1000 很可能默认只带 AlphaBios。SRM 控制台固件可从 Alpha Processor Inc. 网站获取。目前提供的是 beta 版本，在将 FreeBSD 移植到 UP1000 的过程中曾成功使用。
+你的 UP1000 很可能默认只带 AlphaBIOS。SRM 控制台固件可从 Alpha Processor Inc. 网站获取。目前提供的是 beta 版本，在将 FreeBSD 移植到 UP1000 的过程中曾成功使用。
 
 嵌入式 Ultra DMA EIDE 端口可由 SRM 控制台引导。
 
@@ -1071,7 +1069,7 @@ USB 接口被 SRM 控制台禁用，尚未用 FreeBSD 测试过。
 对于 UP1000，内核配置文件必须包含：
 
 ```sh
-options    API_UP1000  # UP1000, UP1100 (Nautilus)
+options    API_UP1000  # UP1000、UP1100（Nautilus）
 cpu EV5
 ```
 
@@ -1112,11 +1110,11 @@ UP1100 有 3 个 USB 端口，2 个对外，1 个连接到 AGP 端口。
 对于 UP1100，内核配置文件必须包含：
 
 ```sh
-options    API_UP1000  # UP1000, UP1100 (Nautilus)
+options    API_UP1000  # UP1000、UP1100（Nautilus）
 cpu EV5
 ```
 
-与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 满意。
+与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](http://www.FreeBSD.org/cgi/man.cgi?query=config&sektion=8&manpath=FreeBSD+6.0-RELEASE) 满意。
 
 #### 2.3.16 Alpha Processor Inc. CS20, Compaq DS20L
 
@@ -1158,7 +1156,7 @@ options    DEC_ST6600
 cpu EV5
 ```
 
-与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 满意。
+与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](http://www.FreeBSD.org/cgi/man.cgi?query=config&sektion=8&manpath=FreeBSD+6.0-RELEASE) 满意。
 
 #### 2.3.17 Compaq AlphaServer ES40（“Clipper”）
 
@@ -1193,7 +1191,7 @@ options   DEC_ST6600
 cpu     EV5
 ```
 
-与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](https://man.freebsd.org/cgi/man.cgi?query=config&sektion=8&format=html) 满意。
+与预期相反，内核配置文件中没有为包含而定义的 `cpu EV6`。必须保留 `cpu EV5` 才能让 [config(8)](http://www.FreeBSD.org/cgi/man.cgi?query=config&sektion=8&manpath=FreeBSD+6.0-RELEASE) 满意。
 
 ### 2.4 支持的硬件概览
 
@@ -1203,13 +1201,13 @@ PCI 和 ISA 扩展总线得到完全支持。Turbo Channel 不在 `GENERIC` 中�
 
 支持 1.44 Mbyte 和 1.2 Mbyte 软盘驱动器。Alpha 机器上有时见到的 2.88 Mbyte 驱动器最高支持到 1.44Mbyte。
 
-通过 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动程序框架支持 ATA 和 ATAPI（IDE）设备。由于大多数人用 SCSI 磁盘运行 Alpha，它不像 SCSI 那样经过充分测试。请注意 IDE 磁盘的引导限制。参见机型特定信息。
+通过 [ata(4)](http://www.FreeBSD.org/cgi/man.cgi?query=ata&sektion=4&manpath=FreeBSD+6.0-RELEASE) 驱动程序框架支持 ATA 和 ATAPI（IDE）设备。由于大多数人用 SCSI 磁盘运行 Alpha，它不像 SCSI 那样经过充分测试。请注意 IDE 磁盘的引导限制。参见机型特定信息。
 
 通过 CAM 层为 Adaptec 2940x（基于 AIC7xxx 芯片）、Qlogic 系列和 Symbios 提供完整的 SCSI 支持。对 U160 SCSI 感兴趣的人可以看看 Adaptec 39160 双通道 LVD U160 适配器。Compaq 称其为 KZPEA 适配器。较新的 Alpha 型号的 SRM 版本可以从它们引导。一般而言，请注意各种适配器型号的机型特定引导问题。已知的都在各机型说明中列出。
 
 Qlogic QL2x00 FibreChannel 主机适配器得到完全支持。
 
-如果你想通过以太网引导 Alpha，显然需要一块 SRM 控制台能识别的以太网卡。这通常意味着需要一块带 21x4x 以太网芯片的卡，因为那是 Digital 使用的。这些芯片由 FreeBSD 的 [de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html)（较旧驱动程序）或 [dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html)（较新驱动程序）驱动。已知某些新的 SRM 版本能识别由 FreeBSD [fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动程序驱动的 Intel 8255x 以太网芯片。但要注意：[fxp(4)](https://man.freebsd.org/cgi/man.cgi?query=fxp&sektion=4&format=html) 驱动程序据报告在 FreeBSD 上无法正确工作（尽管它在 FreeBSD/x86 上工作得非常好）。
+如果你想通过以太网引导 Alpha，显然需要一块 SRM 控制台能识别的以太网卡。这通常意味着需要一块带 21x4x 以太网芯片的卡，因为那是 Digital 使用的。这些芯片由 FreeBSD 的 [de(4)](http://www.FreeBSD.org/cgi/man.cgi?query=de&sektion=4&manpath=FreeBSD+6.0-RELEASE)（较旧驱动程序）或 [dc(4)](http://www.FreeBSD.org/cgi/man.cgi?query=dc&sektion=4&manpath=FreeBSD+6.0-RELEASE)（较新驱动程序）驱动。已知某些新的 SRM 版本能识别由 FreeBSD [fxp(4)](http://www.FreeBSD.org/cgi/man.cgi?query=fxp&sektion=4&manpath=FreeBSD+6.0-RELEASE) 驱动程序驱动的 Intel 8255x 以太网芯片。但要注意：[fxp(4)](http://www.FreeBSD.org/cgi/man.cgi?query=fxp&sektion=4&manpath=FreeBSD+6.0-RELEASE) 驱动程序据报告在 FreeBSD 上无法正确工作（尽管它在 FreeBSD/x86 上工作得非常好）。
 
 一般而言，SRM 控制台会在 PCI VGA 卡上模拟 VGA 兼容模式。然而，Compaq/DEC 并不保证对每一种卡都能工作。当 SRM 认为 VGA 可用时，FreeBSD 就能使用它。控制台驱动程序的工作方式与 FreeBSD/intel 机器上相同。请注意 Alpha 不支持 VESA 模式，因此你只能用 80x25 的控制台。
 
@@ -1225,11 +1223,11 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 热心帮助我创建本节的人：
 
-- Andrew Gallatin <[gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)>
-- Chuck Robey <[chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)>
-- Matthew Jacob <[mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)>
-- Michael Smith <[msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)>
-- David O'Brien <[obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)>
+- Andrew Gallatin [gallatin@FreeBSD.org](mailto:gallatin@FreeBSD.org)
+- Chuck Robey [chuckr@FreeBSD.org](mailto:chuckr@FreeBSD.org)
+- Matthew Jacob [mjacob@FreeBSD.org](mailto:mjacob@FreeBSD.org)
+- Michael Smith [msmith@FreeBSD.org](mailto:msmith@FreeBSD.org)
+- David O'Brien [obrien@FreeBSD.org](mailto:obrien@FreeBSD.org)
 - Christian Weisgerber
 - Kazutaka YOKOTA
 - Nick Maniscalco
@@ -1247,7 +1245,7 @@ FreeBSD/alpha 不支持 ISDN（i4b）。
 
 本节描述目前在 Alpha/AXP 平台上已知 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，会列出适用于每个设备或设备类别的驱动程序。如果相关驱动程序在 FreeBSD 基本发行版中有手册页（大多数应该有），这里会引用它。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
+在可能的情况下，会列出适用于每个设备或设备类别的驱动程序。如果相关驱动程序在 FreeBSD 基本发行版中有手册页（大多数应该有），此处会引用它。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
 
 > **注意：** 本文档中的设备列表是从 FreeBSD 手册页自动生成的。这意味着某些由多个驱动程序支持的设备可能会出现多次。
 
@@ -1358,7 +1356,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel RAID Controller SRCS16
 - Intel RAID Controller SRCU42X
 
-> 由于 SRM 限制，不支持从这些控制器引导。
+> **注意：** 由于 SRM 限制，不支持从这些控制器引导。
 
 [isp(4)](https://man.freebsd.org/cgi/man.cgi?query=isp&sektion=4&format=html) 驱动程序支持的卡包括：
 
@@ -1395,26 +1393,26 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 控制器，也就是 Ultra-SCSI 的 DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
+- RAIDarray 230 控制器，即 Ultra-SCSI 的 DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
-支持所有主要固件版本（2.x、3.x、4.x 和 5.x），但始终建议将控制器升级到最新的可用固件。未列出的兼容 Mylex 控制器应该可以工作，但尚未验证。
+支持所有主要固件版本（2.x、3.x、4.x 和 5.x），不过始终建议将控制器升级到可用的最新固件。未列出的兼容 Mylex 控制器应该可以工作，但尚未经过验证。
 
-> 由于 SRM 限制，不支持从这些控制器引导。Digital/Compaq 作为 StorageWorks 家族的一部分为 Alpha 系统销售的 DAC960 控制器（如 KZPSC 或 KZPAC）可由 SRM 引导。请注意这些卡使用 2.x 固件。较新固件的 SRM 可引导性未知。
+> **注意：** 由于 SRM 限制，不支持从这些控制器引导。Digital/Compaq 作为 StorageWorks 家族的一部分为 Alpha 系统销售的 DAC960 控制器（如 KZPSC 或 KZPAC）可由 SRM 引导。请注意，这些卡使用 2.x 固件。较新固件的 SRM 可引导性未知。
 
 [mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动程序支持以下控制器：
 
-- LSI Logic 53c1030 (Dual Ultra320 SCSI)
-- LSI Logic FC909 (1Gb/s Fibre Channel)
-- LSI Logic FC909A (Dual 1Gb/s Fibre Channel)
-- LSI Logic FC919 (2Gb/s Fibre Channel)
-- LSI Logic FC929, LSI Logic FC929X (Dual 2Gb/s Fibre Channel)
+- LSI Logic 53c1030（双通道 Ultra320 SCSI）
+- LSI Logic FC909（1Gb/s 光纤通道）
+- LSI Logic FC909A（双通道 1Gb/s 光纤通道）
+- LSI Logic FC919（2Gb/s 光纤通道）
+- LSI Logic FC929、LSI Logic FC929X（双通道 2Gb/s 光纤通道）
 
-[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动程序支持的 SCSI 控制器芯片可见于许多系统的板载设备中，包括：
+[mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 驱动程序支持的 SCSI 控制器芯片以板载形式出现在许多系统中，包括：
 
 - Dell PowerEdge 1750
 - IBM eServer xSeries 335
 
-[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 驱动程序为以下 NCR/Symbios SCSI 控制器芯片提供支持：
+[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 驱动程序支持以下 NCR/Symbios SCSI 控制器芯片：
 
 - 53C810
 - 53C810A
@@ -1435,7 +1433,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - I-O DATA SC-98/PCI (PC-98)
 - I-O DATA SC-PCI (PC-98)
 
-[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动程序为以下 Symbios/LSI Logic PCI SCSI 控制器提供支持：
+[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动程序支持以下 Symbios/LSI Logic PCI SCSI 控制器：
 
 - 53C810
 - 53C810A
@@ -1455,9 +1453,9 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 53C1010-66
 - 53C1510D
 
-[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器既可以嵌入主板，也可以位于以下附加卡上：
+[sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器可以嵌入主板，也可以位于以下附加卡之一：
 
-- ASUS SC-200, SC-896
+- ASUS SC-200、SC-896
 - Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort（全部）
@@ -1465,69 +1463,68 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Logitec LHA-521UA (PC-98)
 - NCR 卡（全部）
 - Symbios 卡（全部）
-- Tekram DC390W, 390U, 390F, 390U2B, 390U2W, 390U3D 和 390U3W
+- Tekram DC390W、390U、390F、390U2B、390U2W、390U3D 和 390U3W
 - Tyan S1365
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，均可为 SCSI-I、SCSI-II 和 SCSI-III 外设提供完整支持，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动程序（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
-目前支持以下 CD-ROM 类型系统：
+目前支持以下类型的 CD-ROM 系统：
 
-- SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI）（[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
-
+- SCSI 接口（也包括 ProAudio Spectrum 和 SoundBlaster SCSI，[cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）
 - ATAPI IDE 接口（[acd(4)](https://man.freebsd.org/cgi/man.cgi?query=acd&sektion=4&format=html)）
 
 ### 3.2 以太网接口
 
-[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动程序为以下芯片组提供支持：
+[dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动程序支持以下芯片组：
 
 - DEC/Intel 21143
-- ADMtek AL981 Comet, AN985 Centaur, ADM9511 Centaur II and ADM9513 Centaur II
-- ASIX Electronics AX88140A and AX88141
+- ADMtek AL981 Comet、AN985 Centaur、ADM9511 Centaur II 和 ADM9513 Centaur II
+- ASIX Electronics AX88140A 和 AX88141
 - Conexant LANfinity RS7112 (miniPCI)
-- Davicom DM9009, DM9100, DM9102 and DM9102A
-- Lite-On 82c168 and 82c169 PNIC
+- Davicom DM9009、DM9100、DM9102 和 DM9102A
+- Lite-On 82c168 和 82c169 PNIC
 - Lite-On/Macronix 82c115 PNIC II
-- Macronix 98713, 98713A, 98715, 98715A, 98715AEC-C, 98725, 98727 and 98732
-- Xircom X3201 (cardbus only)
+- Macronix 98713、98713A、98715、98715A、98715AEC-C、98725、98727 和 98732
+- Xircom X3201（仅 CardBus）
 
-以下网卡目前已知可与 [dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动程序配合工作：
+目前已知以下网卡可与 [dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动程序配合工作：
 
 - 3Com OfficeConnect 10/100B (ADMtek AN985 Centaur-P)
 - Abocom FE2500
 - Accton EN1217 (98715A)
 - Accton EN2242 MiniPCI
 - Adico AE310TX (98715A)
-- Alfa Inc GFC2204 (ASIX AX88140A)
-- Compaq Presario 7900 系列台式机内置的仅 10Mbps 以太网 (21143, non-MII)
-- DEC Alpha 工作站内置的 DE500-BA (21143, non-MII)
-- Sun Netra X1 和 Sun Fire V100 内置的 Sun DMFE 10/100 Mbps 以太网 (DM9102A, MII)
-- LinkSys EtherFast 10/100 Instant GigaDrive 内置以太网 (DM9102, MII)
-- CNet Pro110B (ASIX AX88140A)
-- CNet Pro120A (98715A or 98713A) and CNet Pro120B (98715)
-- Compex RL100-TX (98713 or 98713A)
-- D-Link DFE-570TX (21143, MII, quad port)
-- Digital DE500-BA 10/100 (21143, non-MII)
-- ELECOM Laneed LD-CBL/TXA (ADMtek AN985)
+- Alfa Inc GFC2204（ASIX AX88140A）
+- Compaq Presario 7900 系列台式机内置的仅 10Mbps 以太网（21143，non-MII）
+- DEC Alpha 工作站内置的 DE500-BA（21143，non-MII）
+- Sun Netra X1 和 Sun Fire V100 内置的 Sun DMFE 10/100 Mbps 以太网（DM9102A，MII）
+- LinkSys EtherFast 10/100 Instant GigaDrive 内置以太网（DM9102，MII）
+- CNet Pro110B（ASIX AX88140A）
+- CNet Pro120A（98715A 或 98713A）和 CNet Pro120B（98715）
+- Compex RL100-TX（98713 或 98713A）
+- D-Link DFE-570TX（21143，MII，四端口）
+- Digital DE500-BA 10/100（21143，non-MII）
+- ELECOM Laneed LD-CBL/TXA（ADMtek AN985）
 - Hawking CB102 CardBus
 - IBM EtherJet Cardbus Adapter
 - Intel PRO/100 Mobile Cardbus（使用 X3201 芯片组的版本）
-- Jaton XpressNet (Davicom DM9102)
-- Kingston KNE100TX (21143, MII)
-- Kingston KNE110TX (PNIC 82c169)
-- LinkSys LNE100TX (PNIC 82c168, 82c169)
-- LinkSys LNE100TX v2.0 (PNIC II 82c115)
-- LinkSys LNE100TX v4.0/4.1 (ADMtek AN985 Centaur-P)
-- Matrox FastNIC 10/100 (PNIC 82c168, 82c169)
+- Jaton XpressNet（Davicom DM9102）
+- Kingston KNE100TX（21143，MII）
+- Kingston KNE110TX（PNIC 82c169）
+- LinkSys LNE100TX（PNIC 82c168，82c169）
+- LinkSys LNE100TX v2.0（PNIC II 82c115）
+- LinkSys LNE100TX v4.0/4.1（ADMtek AN985 Centaur-P）
+- Matrox FastNIC 10/100（PNIC 82c168，82c169）
 - Melco LGY-PCI-TXL
-- Microsoft MN-120 10/100 CardBus (ADMTek Centaur-C)
-- Microsoft MN-130 10/100 PCI (ADMTek Centaur-P)
-- NDC SOHOware SFA110A (98713A)
-- NDC SOHOware SFA110A Rev B4 (98715AEC-C)
-- NetGear FA310-TX Rev. D1, D2 or D3 (PNIC 82c169)
+- Microsoft MN-120 10/100 CardBus（ADMTek Centaur-C）
+- Microsoft MN-130 10/100 PCI（ADMTek Centaur-P）
+- NDC SOHOware SFA110A（98713A）
+- NDC SOHOware SFA110A Rev B4（98715AEC-C）
+- NetGear FA310-TX Rev. D1、D2 或 D3（PNIC 82c169）
 - Netgear FA511
-- PlaneX FNW-3602-T (ADMtek AN985)
-- SMC EZ Card 10/100 1233A-TX (ADMtek AN985)
-- SVEC PN102-TX (98713)
+- PlaneX FNW-3602-T（ADMtek AN985）
+- SMC EZ Card 10/100 1233A-TX（ADMtek AN985）
+- SVEC PN102-TX（98713）
 - Xircom Cardbus Realport
 - Xircom Cardbus Ethernet 10/100
 - Xircom Cardbus Ethernet II 10/100
@@ -1535,13 +1532,13 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 [de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html) 驱动程序支持的适配器包括：
 
 - Adaptec ANA-6944/TX
-- Cogent EM100FX and EM440TX
+- Cogent EM100FX 和 EM440TX
 - Corega FastEther PCI-TX
 - D-Link DFE-500TX
-- DEC DE435, DE425, DEC DE450, and DEC DE500
-- ELECOM LD-PCI2T, LD-PCITS
+- DEC DE435、DE425、DEC DE450 和 DE500
+- ELECOM LD-PCI2T、LD-PCITS
 - I-O DATA LA2/T-PCI
-- SMC Etherpower 8432, 9332 and 9334
+- SMC Etherpower 8432、9332 和 9334
 - ZNYX ZX3xx
 
 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 驱动程序支持基于 Intel 82540、82541ER、82541PI、82542、82543、82544、82545、82546、82546EB、82546GB、82547 和 82573 控制器芯片的千兆以太网适配器：
@@ -1571,16 +1568,16 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Intel PRO/100+ Management Adapter
 - Intel PRO/100 VE Desktop Adapter
 - Intel PRO/100 M Desktop Adapter
-- Intel PRO/100 S Desktop, Server and Dual-Port Server Adapters
+- Intel PRO/100 S 台式机、服务器和双端口服务器适配器
 - Contec C-NET(PI)-100TX (PC-98)
-- NEC PC-9821Ra20, Rv20, Xv13, Xv20 internal 100Base-TX (PC-98)
+- NEC PC-9821Ra20、Rv20、Xv13、Xv20 内置 100Base-TX (PC-98)
 - NEC PC-9821X-B06 (PC-98)
-- Many on-board network interfaces on Intel motherboards
+- 许多 Intel 主板上的板载网络接口
 
-[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持许多 Sun UltraSPARC 工作站和服务器型号的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持的卡包括：
+[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持许多 Sun UltraSPARC 工作站和服务器机型的板载以太网接口。[hme(4)](https://man.freebsd.org/cgi/man.cgi?query=hme&sektion=4&format=html) 驱动程序支持的卡包括：
 
 - Sun PCI SunSwift Adapter
-- Sun SBus SunSwift Adapter “( hme” and “SUNW,hme”)
+- Sun SBus SunSwift Adapter（“( hme” 和 “SUNW,hme”）
 - Sun PCI Sun100BaseT Adapter 2.0
 - Sun SBus Sun100BaseT 2.0
 - Sun PCI Quad FastEthernet Controller
@@ -1589,17 +1586,17 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 [nge(4)](https://man.freebsd.org/cgi/man.cgi?query=nge&sektion=4&format=html) 驱动程序支持基于 National Semiconductor DP83820 和 DP83821 的千兆以太网适配器，包括：
 
 - Addtron AEG320T
-- Ark PC SOHO-GA2500T (32-bit PCI) and SOHO-GA2000T (64-bit PCI)
-- Asante FriendlyNet GigaNIX 1000TA and 1000TPC
+- Ark PC SOHO-GA2500T（32 位 PCI）和 SOHO-GA2000T（64 位 PCI）
+- Asante FriendlyNet GigaNIX 1000TA 和 1000TPC
 - D-Link DGE-500T
-- LinkSys EG1032 (32-bit PCI) and EG1064 (64-bit PCI)
+- LinkSys EG1032（32 位 PCI）和 EG1064（64 位 PCI）
 - Netgear GA621
 - Netgear GA622T
 - SMC EZ Card 1000 (SMC9462TX)
 - Surecom Technology EP-320G-TX
-- Trendware TEG-PCITX (32-bit PCI) and TEG-PCITX2 (64-bit PCI)
+- Trendware TEG-PCITX（32 位 PCI）和 TEG-PCITX2（64 位 PCI）
 
-[pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) 驱动程序支持基于 AMD PCnet/FAST、PCnet/FAST+、PCnet/FAST III、PCnet/PRO 和 PCnet/Home 快速以太网芯片的适配器和嵌入式控制器：
+[pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html) 驱动程序支持基于 AMD PCnet/FAST、PCnet/FAST+、PCnet/FAST III、PCnet/PRO 和 PCnet/Home 快速以太网芯片的适配器及嵌入式控制器：
 
 - AMD Am53C974/Am79C970/Am79C974 PCnet-PCI
 - AMD Am79C970A PCnet-PCI II
@@ -1610,28 +1607,28 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - AMD PCnet/Home HomePNA
 - Allied-Telesis LA-PCI
 - Contec C-NET(98)S (PC-98)
-- NEC SV-98/2-B05, B06
+- NEC SV-98/2-B05、B06
 
 [re(4)](https://man.freebsd.org/cgi/man.cgi?query=re&sektion=4&format=html) 驱动程序支持基于 RealTek RTL8139C+、RTL8169、RTL8169S 和 RTL8110S 的快速以太网和千兆以太网适配器，包括：
 
-- Alloy Computer Products EtherGOLD 1439E 10/100 (8139C+)
-- Compaq Evo N1015v Integrated Ethernet (8139C+)
-- Corega CG-LAPCIGT Gigabit Ethernet (8169S)
-- D-Link DGE-528(T) Gigabit Ethernet (8169S)
-- Gigabyte 7N400 Pro2 Integrated Gigabit Ethernet (8110S)
-- LevelOne GNC-0105T (8169S)
-- PLANEX COMMUNICATIONS Inc. GN-1200TC (8169S)
-- Xterasys XN-152 10/100/1000 NIC (8169)
+- Alloy Computer Products EtherGOLD 1439E 10/100（8139C+）
+- Compaq Evo N1015v Integrated Ethernet（8139C+）
+- Corega CG-LAPCIGT Gigabit Ethernet（8169S）
+- D-Link DGE-528(T) Gigabit Ethernet（8169S）
+- Gigabyte 7N400 Pro2 Integrated Gigabit Ethernet（8110S）
+- LevelOne GNC-0105T（8169S）
+- PLANEX COMMUNICATIONS Inc. GN-1200TC（8169S）
+- Xterasys XN-152 10/100/1000 NIC（8169）
 
 [rl(4)](https://man.freebsd.org/cgi/man.cgi?query=rl&sektion=4&format=html) 驱动程序支持的适配器包括：
 
-- Accton “Cheetah” EN1207D (MPX 5030/5038; RealTek 8139 clone)
+- Accton “Cheetah” EN1207D（MPX 5030/5038；RealTek 8139 克隆版）
 - Allied Telesyn AT2550
 - Allied Telesyn AT2500TX
 - Belkin F5D5000
-- BUFFALO (Melco INC.) LPC-CB-CLX (CardBus)
+- BUFFALO（Melco INC.）LPC-CB-CLX（CardBus）
 - Compaq HNE-300
-- CompUSA no-name 10/100 PCI Ethernet NIC
+- CompUSA 无品牌 10/100 PCI 以太网卡
 - Corega FEther CB-TXD
 - Corega FEtherII CB-TXD
 - D-Link DFE-528TX
@@ -1654,54 +1651,54 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Peppercon AG ROL-F
 - Planex FNW-3800-TX
 - SMC EZ Card 10/100 PCI 1211-TX
-- SOHO (PRAGMATIC) UE-1211C
+- SOHO（PRAGMATIC）UE-1211C
 
 [sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html) 驱动程序支持的适配器包括：
 
-- ANA-62011 64-bit single port 10/100baseTX adapter
-- ANA-62022 64-bit dual port 10/100baseTX adapter
-- ANA-62044 64-bit quad port 10/100baseTX adapter
-- ANA-69011 32-bit single port 10/100baseTX adapter
-- ANA-62020 64-bit single port 100baseFX adapter
+- ANA-62011 64 位单端口 10/100baseTX 适配器
+- ANA-62022 64 位双端口 10/100baseTX 适配器
+- ANA-62044 64 位四端口 10/100baseTX 适配器
+- ANA-69011 32 位单端口 10/100baseTX 适配器
+- ANA-62020 64 位单端口 100baseFX 适配器
 
-[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动程序支持基于 Silicon Integrated Systems SiS 900 和 SiS 7016 的快速以太网适配器和嵌入式控制器，以及基于 National Semiconductor DP83815 (MacPhyter) 芯片的快速以太网适配器。支持的适配器包括：
+[sis(4)](https://man.freebsd.org/cgi/man.cgi?query=sis&sektion=4&format=html) 驱动程序支持基于 Silicon Integrated Systems SiS 900 和 SiS 7016 的快速以太网适配器及嵌入式控制器，也支持基于 National Semiconductor DP83815（MacPhyter）芯片的快速以太网适配器。支持的适配器包括：
 
 - @Nifty FNECHARD IFC USUP-TX
 - MELCO LGY-PCI-TXC
-- Netgear FA311-TX (DP83815)
-- Netgear FA312-TX (DP83815)
-- SiS 630, 635, and 735 motherboard chipsets
+- Netgear FA311-TX（DP83815）
+- Netgear FA312-TX（DP83815）
+- SiS 630、635 和 735 主板芯片组
 
 [sk(4)](https://man.freebsd.org/cgi/man.cgi?query=sk&sektion=4&format=html) 驱动程序支持的适配器包括：
 
-- 3Com 3C940 single port, 1000baseT adapter
-- 3Com 3C2000-T single port, 1000baseT adapter
-- Belkin F5D5005 single port, 1000baseT adapter
-- D-Link DGE-530T single port, 1000baseT adapter
-- Linksys EG1032 single port, 1000baseT adapter
-- SK-9521 SK-NET GE-T single port, 1000baseT adapter
-- SK-9821 SK-NET GE-T single port, 1000baseT adapter
-- SK-9822 SK-NET GE-T dual port, 1000baseT adapter
-- SK-9841 SK-NET GE-LX single port, single mode fiber adapter
-- SK-9842 SK-NET GE-LX dual port, single mode fiber adapter
-- SK-9843 SK-NET GE-SX single port, multimode fiber adapter
-- SK-9844 SK-NET GE-SX dual port, multimode fiber adapter
-- SMC 9452TX single port, 1000baseT adapter
+- 3Com 3C940 单端口 1000baseT 适配器
+- 3Com 3C2000-T 单端口 1000baseT 适配器
+- Belkin F5D5005 单端口 1000baseT 适配器
+- D-Link DGE-530T 单端口 1000baseT 适配器
+- Linksys EG1032 单端口 1000baseT 适配器
+- SK-9521 SK-NET GE-T 单端口 1000baseT 适配器
+- SK-9821 SK-NET GE-T 单端口 1000baseT 适配器
+- SK-9822 SK-NET GE-T 双端口 1000baseT 适配器
+- SK-9841 SK-NET GE-LX 单端口单模光纤适配器
+- SK-9842 SK-NET GE-LX 双端口单模光纤适配器
+- SK-9843 SK-NET GE-SX 单端口多模光纤适配器
+- SK-9844 SK-NET GE-SX 双端口多模光纤适配器
+- SMC 9452TX 单端口 1000baseT 适配器
 
-[ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动程序支持基于 Sundance Technologies ST201 的快速以太网适配器和嵌入式控制器，包括：
+[ste(4)](https://man.freebsd.org/cgi/man.cgi?query=ste&sektion=4&format=html) 驱动程序支持基于 Sundance Technologies ST201 的快速以太网适配器及嵌入式控制器，包括：
 
 - D-Link DFE-530TXS
 - D-Link DFE-550TX
 - D-Link DFE-580TX
 
-[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) 驱动程序支持基于 Texas Instruments ThunderLAN 的以太网和快速以太网适配器，包括大量 Compaq PCI 以太网适配器。还支持：
+[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) 驱动程序支持基于 Texas Instruments ThunderLAN 的以太网和快速以太网适配器，其中包括大量 Compaq PCI 以太网适配器。此外还支持：
 
-- Olicom OC-2135/2138 10/100 TX UTP adapter
-- Olicom OC-2325/OC-2326 10/100 TX UTP adapter
-- Racore 8148 10baseT/100baseTX/100baseFX adapter
-- Racore 8165 10/100baseTX adapter
+- Olicom OC-2135/2138 10/100 TX UTP 适配器
+- Olicom OC-2325/OC-2326 10/100 TX UTP 适配器
+- Racore 8148 10baseT/100baseTX/100baseFX 适配器
+- Racore 8165 10/100baseTX 适配器
 
-[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) 驱动程序还支持各种 Compaq Prosignia 服务器和 Compaq Deskpro 台式机的内置以太网适配器，包括：
+[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html) 驱动程序还支持各类 Compaq Prosignia 服务器和 Compaq Deskpro 台式机的内置以太网适配器，包括：
 
 - Compaq Netelligent 10
 - Compaq Netelligent 10 T PCI UTP/Coax
@@ -1729,7 +1726,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - D-Link DFE530-TX
 - Hawking Technologies PN102TX
 
-[wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html) 驱动程序支持基于 Winbond W89C840F 的快速以太网适配器和嵌入式控制器，包括：
+[wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html) 驱动程序支持基于 Winbond W89C840F 的快速以太网适配器及嵌入式控制器，包括：
 
 - Trendware TE100-PCIE
 
@@ -1748,14 +1745,14 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - 3Com 3c905B-FX
 - 3Com 3c905B-COMBO
 - 3Com 3c905C-TX
-- 3Com 3c980, 3c980B, and 3c980C server adapters
-- 3Com 3cSOHO100-TX OfficeConnect adapters
-- 3Com 3c450 HomeConnect adapters
-- 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
-- 3Com 3C3SH573BT, 3C575TX, 3CCFE575BT, 3CXFE575BT, 3CCFE575CT, 3CXFE575CT, 3CCFEM656, 3CCFEM656B, and 3CCFEM656C, 3CXFEM656, 3CXFEM656B, and 3CXFEM656C CardBus adapters
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c980、3c980B 和 3c980C 服务器适配器
+- 3Com 3cSOHO100-TX OfficeConnect 适配器
+- 3Com 3c450 HomeConnect 适配器
+- 3Com 3c555、3c556 和 3c556B mini-PCI 适配器
+- 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B 和 3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
-3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
+3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序均不支持该调制解调器。
 
 ### 3.3 令牌环接口
 
@@ -1783,12 +1780,12 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 [sound(4)](https://man.freebsd.org/cgi/man.cgi?query=sound&sektion=4&format=html) 驱动程序支持以下声卡：
 
-- CS4231, CS4232, CS4236, CS4237 (ISA)
+- CS4231、CS4232、CS4236、CS4237（ISA）
 - Creative Labs SoundBlaster PCI
-- Intel 443MX, 810, 815, and 815E integrated sound devices
-- MSS/WSS Compatible DSPs
-- OPTi931/82C931 (ISA)
-- Yamaha OPL-SAx (ISA)
+- Intel 443MX、810、815 和 815E 集成声音设备
+- 兼容 MSS/WSS 的 DSP
+- OPTi931/82C931（ISA）
+- Yamaha OPL-SAx（ISA）
 
 [snd_maestro(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_maestro&sektion=4&format=html) 驱动程序支持以下 PCI 声卡：
 
@@ -1820,31 +1817,31 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 - ESS ES1879
 - ESS ES1888
 
-### 3.11 摄像头和视频采集设备
+### 3.11 摄像头与视频采集设备
 
 ### 3.12 USB 设备
 
-支持多种 USB 外设；本节列出已知可用的设备。由于大多数 USB 设备的通用性，除少数例外，某一类别的任何设备都会受支持，即使此处未明确列出。
+支持多种 USB 外设；本节列出已知可用的设备。由于大多数 USB 设备具有通用性，除少数例外，某一类别的任何设备都会受支持，即使此处未明确列出。
 
-> **注意：** USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.0R/hardware-alpha/#ETHERNET)一节中找到。
+> **注意：** USB 以太网适配器可在[以太网接口](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#ETHERNET)一节中找到。
 
-> **注意：** USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.0R/hardware-alpha/#BLUETOOTH)一节中找到。
+> **注意：** USB 蓝牙适配器可在[蓝牙](https://www.freebsd.org/releases/6.0R/hardware-alpha.html#BLUETOOTH)一节中找到。
 
 [ohci(4)](https://man.freebsd.org/cgi/man.cgi?query=ohci&sektion=4&format=html) 驱动程序支持所有符合 OHCI v1.0 的控制器，包括：
 
-- AcerLabs M5237 (Aladdin-V)
+- AcerLabs M5237（Aladdin-V）
 - AMD-756
-- OPTi 82C861 (FireLink)
+- OPTi 82C861（FireLink）
 - NEC uPD 9210
-- CMD Tech 670 (USB0670)
-- CMD Tech 673 (USB0673)
+- CMD Tech 670（USB0670）
+- CMD Tech 673（USB0673）
 - NVIDIA nForce3
-- Sun PCIO-2 (RIO USB)
+- Sun PCIO-2（RIO USB）
 
 [uhci(4)](https://man.freebsd.org/cgi/man.cgi?query=uhci&sektion=4&format=html) 驱动程序支持所有符合 UHCI v1.1 的控制器，包括：
 
-- Intel 82371AB/EB (PIIX4)
-- Intel 82371SB (PIIX3)
+- Intel 82371AB/EB（PIIX4）
+- Intel 82371SB（PIIX3）
 - VIA 83C572
 
 集线器
@@ -1855,14 +1852,14 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 [ulpt(4)](https://man.freebsd.org/cgi/man.cgi?query=ulpt&sektion=4&format=html) 驱动程序为 USB 打印机和并行打印机转换线缆提供支持，包括：
 
-- ATen parallel printer adapter
-- Belkin F5U002 parallel printer adapter
-- Canon BJ F850, S600
-- Canon LBP-1310, 350
-- Entrega USB-to-parallel printer adapter
-- Hewlett-Packard HP Deskjet 3420 (P/N: C8947A #ABJ)
+- ATen 并行打印机适配器
+- Belkin F5U002 并行打印机适配器
+- Canon BJ F850、S600
+- Canon LBP-1310、350
+- Entrega USB 转并行打印机适配器
+- Hewlett-Packard HP Deskjet 3420（P/N: C8947A #ABJ）
 - Oki Data MICROLINE ML660PS
-- Seiko Epson PM-900C, 880C, 820C, 730C
+- Seiko Epson PM-900C、880C、820C、730C
 
 [umct(4)](https://man.freebsd.org/cgi/man.cgi?query=umct&sektion=4&format=html) 驱动程序支持以下适配器：
 
@@ -1874,52 +1871,52 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 [umass(4)](https://man.freebsd.org/cgi/man.cgi?query=umass&sektion=4&format=html) 驱动程序支持 USB 大容量存储设备，包括：
 
-- ADTEC Stick Drive AD-UST32M, 64M, 128M, 256M
-- Denno FireWire/USB2 Removable 2.5-inch HDD Case MIFU-25CB20
+- ADTEC Stick Drive AD-UST32M、64M、128M、256M
+- Denno FireWire/USB2 可移动 2.5 英寸硬盘盒 MIFU-25CB20
 - FujiFilm Zip USB Drive ZDR100 USB A
-- GREEN HOUSE USB Flash Memory "PicoDrive" GH-UFD32M, 64M, 128M
-- IBM 32MB USB Memory Key (P/N 22P5296)
-- IBM 256MB USB Drive (MSYSTEM DiskOnKey2)
-- IBM ThinkPad USB Portable CD-ROM Drive (P/N 33L5151)
-- I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM Drive DVR-iUH2 (CDROM, DVD-RAM only)
-- I-O DATA USB x6 CD-RW Drive CDRW-i64/USB (CDROM only)
-- I-O DATA USB/IEEE1394 Portable HD Drive HDP-i30P/CI, HDP-i40P/CI
-- Iomega USB Zip 100/250 drive
-- Iomega Zip750 USB2.0 drive
-- Keian USB1.1/2.0 3.5-inch HDD Case KU350A
-- Kurouto Shikou USB 2.5-inch HDD Case GAWAP2.5PS-USB2.0
+- GREEN HOUSE USB Flash Memory “PicoDrive” GH-UFD32M、64M、128M
+- IBM 32MB USB Memory Key（P/N 22P5296）
+- IBM 256MB USB Drive（MSYSTEM DiskOnKey2）
+- IBM ThinkPad USB 便携式 CD-ROM 驱动器（P/N 33L5151）
+- I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM 驱动器 DVR-iUH2（仅 CDROM、DVD-RAM）
+- I-O DATA USB x6 CD-RW 驱动器 CDRW-i64/USB（仅 CDROM）
+- I-O DATA USB/IEEE1394 便携式硬盘驱动器 HDP-i30P/CI、HDP-i40P/CI
+- Iomega USB Zip 100/250 驱动器
+- Iomega Zip750 USB2.0 驱动器
+- Keian USB1.1/2.0 3.5 英寸硬盘盒 KU350A
+- Kurouto Shikou USB 2.5 英寸硬盘盒 GAWAP2.5PS-USB2.0
 - LaCie P3 HardDrive USB 200GB
-- Logitec LDR-H443U2 DVD-RAM/-R/+R/-RW/+RW drive
+- Logitec LDR-H443U2 DVD-RAM/-R/+R/-RW/+RW 驱动器
 - Logitec Mobile USB Memory LMC-256UD
-- Logitec USB1.1/2.0 HDD Unit SHD-E60U2
-- Logitec USB Double-Speed Floppy Drive LFD-31U2
-- Logitec USB/IEEE1394 DVD-RAM/R/RW Unit LDR-N21FU2 (CDROM only)
-- MELCO USB Flash Disk "ClipDrive", RUF-C32M, -C64M, -C128M, -C256M, -C512M
-- MELCO USB Flash Disk "PetitDrive", RUF-32M, -64M, -128M, -256Mm
-- MELCO USB2.0 Flash Disk "PetitDrive2", RUF-256M/U2, -512M/U2
-- MELCO USB2.0 MO Drive MO-CH640U2
-- Matshita CF-VFDU03 floppy drive
-- Microtech International, Inc. USB-SCSI-HD 50 USB to SCSI cable
-- NOVAC USB2.0 2.5/3.5-inch HDD Case NV-HD351U
-- PNY Attache Flash Drive
-- Panasonic ("Matshita FDD CF-VFDU03")
-- Panasonic KXL-CB20AN Portable DVD-ROM/CD-R/RW
-- Panasonic KXL-CB35AN (DVD-ROM & CD-R/RW)
-- Panasonic USB2.0 Portable CD-RW Drive KXL-RW40AN (CDROM only)
-- Panasonic floppy drive
-- RATOC Systems USB2.0 Removable HDD Case U2-MDK1, U2-MDK1B
-- SanDisk SDDR-31 (Compact Flash)
-- SanDisk SDDR-75 (only Compact Flash port works)
-- Sitecom CN-300 MultiFlash (MMC/SD, SmartMedia, CF, MemoryStick)
-- Sony Portable CD-R/RW Drive CRX10U (CDROM only)
-- TEAC Portable USB CD-ROM Unit CD-110PU/210PU
+- Logitec USB1.1/2.0 硬盘单元 SHD-E60U2
+- Logitec USB 倍速软驱 LFD-31U2
+- Logitec USB/IEEE1394 DVD-RAM/R/RW 单元 LDR-N21FU2（仅 CDROM）
+- MELCO USB 闪存盘 “ClipDrive”，RUF-C32M、-C64M、-C128M、-C256M、-C512M
+- MELCO USB 闪存盘 “PetitDrive”，RUF-32M、-64M、-128M、-256Mm
+- MELCO USB2.0 闪存盘 “PetitDrive2”，RUF-256M/U2、-512M/U2
+- MELCO USB2.0 MO 驱动器 MO-CH640U2
+- Matshita CF-VFDU03 软驱
+- Microtech International, Inc. USB-SCSI-HD 50 USB 转 SCSI 线缆
+- NOVAC USB2.0 2.5/3.5 英寸硬盘盒 NV-HD351U
+- PNY Attache 闪存盘
+- Panasonic（“Matshita FDD CF-VFDU03”）
+- Panasonic KXL-CB20AN 便携式 DVD-ROM/CD-R/RW
+- Panasonic KXL-CB35AN（DVD-ROM 和 CD-R/RW）
+- Panasonic USB2.0 便携式 CD-RW 驱动器 KXL-RW40AN（仅 CDROM）
+- Panasonic 软驱
+- RATOC Systems USB2.0 可移动硬盘盒 U2-MDK1、U2-MDK1B
+- SanDisk SDDR-31（Compact Flash）
+- SanDisk SDDR-75（仅 Compact Flash 端口可用）
+- Sitecom CN-300 MultiFlash（MMC/SD、SmartMedia、CF、MemoryStick）
+- Sony 便携式 CD-R/RW 驱动器 CRX10U（仅 CDROM）
+- TEAC 便携式 USB CD-ROM 单元 CD-110PU/210PU
 - Trek Thumbdrive 8MB
-- VAIO floppy drive (includes Y-E Data Flashbuster-U)
-- Y-E Data floppy drive (720/1.44/2.88Mb)
+- VAIO 软驱（含 Y-E Data Flashbuster-U）
+- Y-E Data 软驱（720/1.44/2.88Mb）
 
-受支持的数字相机包括：
+支持的数码相机包括：
 
-- Asahi Optical (PENTAX) Optio 230 & 330
+- Asahi Optical（PENTAX）Optio 230 和 330
 
 ### 3.13 IEEE 1394（Firewire）设备
 
@@ -1953,8 +1950,8 @@ Comtrol Rocketport 卡（[rp(4)](https://man.freebsd.org/cgi/man.cgi?query=rp&se
 
 ---
 
-本文件及其他与发布相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
+本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于此文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于此文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

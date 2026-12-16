@@ -97,20 +97,20 @@ FreeBSD 开发者最应受到感谢。没有他们的努力，FreeBSD 就不会�
 
 | 成员 | 职责 |
 | :--- | :--- |
-| Scott Long <[scottl@FreeBSD.org](mailto:scottl@FreeBSD.org)> | 发行工程 |
-| Robert Watson <[rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org)> | 发行工程、安全 |
-| John Baldwin <[jhb@FreeBSD.org](mailto:jhb@FreeBSD.org)> | 发行工程 |
-| Ken Smith <[kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org)> | 发行工程，amd64、i386、sparc64 发行构建，镜像站点协调 |
-| Hiroki Sato <[hrs@FreeBSD.org](mailto:hrs@FreeBSD.org)> | 发行工程、文档 |
-| Doug White <[dwhite@FreeBSD.org](mailto:dwhite@FreeBSD.org)> | 发行工程 |
-| Murray Stokely <[murray@FreeBSD.org](mailto:murray@FreeBSD.org)> | 发行工程、文档 |
-| Wilko Bulte <[wilko@FreeBSD.org](mailto:wilko@FreeBSD.org)> | Alpha 发行构建 |
-| Marcel Moolenaar <[marcel@FreeBSD.org](mailto:marcel@FreeBSD.org)> | ia64 发行构建 |
-| Takahashi Yoshihiro <[nyan@FreeBSD.org](mailto:nyan@FreeBSD.org)> | pc98 发行构建 |
-| Kris Kennaway <[kris@FreeBSD.org](mailto:kris@FreeBSD.org)> | 软件包构建 |
-| Joe Marcus Clarke <[marcus@FreeBSD.org](mailto:marcus@FreeBSD.org)> | 软件包构建 |
-| Jacques A. Vidrine <[nectar@FreeBSD.org](mailto:nectar@FreeBSD.org)> | 安全官 |
-| Paul Saab <[ps@FreeBSD.org](mailto:ps@FreeBSD.org)> | Bittorrent 协调 |
+| Scott Long [scottl@FreeBSD.org](mailto:scottl@FreeBSD.org) | 发行工程 |
+| Robert Watson [rwatson@FreeBSD.org](mailto:rwatson@FreeBSD.org) | 发行工程、安全 |
+| John Baldwin [jhb@FreeBSD.org](mailto:jhb@FreeBSD.org) | 发行工程 |
+| Ken Smith [kensmith@FreeBSD.org](mailto:kensmith@FreeBSD.org) | 发行工程，amd64、i386、sparc64 发行构建，镜像站点协调 |
+| Hiroki Sato [hrs@FreeBSD.org](mailto:hrs@FreeBSD.org) | 发行工程、文档 |
+| Doug White [dwhite@FreeBSD.org](mailto:dwhite@FreeBSD.org) | 发行工程 |
+| Murray Stokely [murray@FreeBSD.org](mailto:murray@FreeBSD.org) | 发行工程、文档 |
+| Wilko Bulte [wilko@FreeBSD.org](mailto:wilko@FreeBSD.org) | Alpha 发行构建 |
+| Marcel Moolenaar [marcel@FreeBSD.org](mailto:marcel@FreeBSD.org) | ia64 发行构建 |
+| Takahashi Yoshihiro [nyan@FreeBSD.org](mailto:nyan@FreeBSD.org) | pc98 发行构建 |
+| Kris Kennaway [kris@FreeBSD.org](mailto:kris@FreeBSD.org) | 软件包构建 |
+| Joe Marcus Clarke [marcus@FreeBSD.org](mailto:marcus@FreeBSD.org) | 软件包构建 |
+| Jacques A. Vidrine [nectar@FreeBSD.org](mailto:nectar@FreeBSD.org) | 安全官 |
+| Paul Saab [ps@FreeBSD.org](mailto:ps@FreeBSD.org) | Bittorrent 协调 |
 
 ## CD 镜像校验和
 

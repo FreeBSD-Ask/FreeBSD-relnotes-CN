@@ -4,6 +4,40 @@
 
 FreeBSD 11.3-RELEASE 的发行说明概要介绍了 11.3-STABLE 开发分支上对 FreeBSD 基本系统所做的变更。本文列出了自上次发行以来发布的相关安全公告，以及对 FreeBSD 内核和用户空间的重大变更。此外还简要说明了升级相关事宜。
 
+## 目录
+
+- [引言](https://www.freebsd.org/releases/11.3R/relnotes.html#intro)
+- [从旧版 FreeBSD 升级](https://www.freebsd.org/releases/11.3R/relnotes.html#upgrade)
+- [安全与勘误](https://www.freebsd.org/releases/11.3R/relnotes.html#security-errata)
+  - [安全公告](https://www.freebsd.org/releases/11.3R/relnotes.html#security)
+  - [勘误通知](https://www.freebsd.org/releases/11.3R/relnotes.html#errata)
+- [用户空间](https://www.freebsd.org/releases/11.3R/relnotes.html#userland)
+  - [用户空间配置变更](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-config)
+  - [用户空间应用程序变更](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-programs)
+  - [第三方软件](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-contrib)
+  - [`/etc/rc.d` 脚本](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-rc)
+  - [`/etc/periodic` 脚本](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-periodic)
+  - [运行时库和 API](https://www.freebsd.org/releases/11.3R/relnotes.html#userland-libraries)
+- [内核](https://www.freebsd.org/releases/11.3R/relnotes.html#kernel)
+  - [通用内核变更](https://www.freebsd.org/releases/11.3R/relnotes.html#kernel-general)
+- [设备和驱动](https://www.freebsd.org/releases/11.3R/relnotes.html#drivers)
+  - [设备驱动](https://www.freebsd.org/releases/11.3R/relnotes.html#drivers-device)
+  - [网络驱动](https://www.freebsd.org/releases/11.3R/relnotes.html#drivers-network)
+- [硬件支持](https://www.freebsd.org/releases/11.3R/relnotes.html#hardware)
+  - [硬件支持](https://www.freebsd.org/releases/11.3R/relnotes.html#hardware-support)
+  - [虚拟化支持](https://www.freebsd.org/releases/11.3R/relnotes.html#hardware-virtualization)
+- [存储](https://www.freebsd.org/releases/11.3R/relnotes.html#storage)
+  - [通用存储](https://www.freebsd.org/releases/11.3R/relnotes.html#storage-general)
+  - [ZFS](https://www.freebsd.org/releases/11.3R/relnotes.html#storage-zfs)
+- [引导加载器变更](https://www.freebsd.org/releases/11.3R/relnotes.html#boot)
+  - [引导加载器变更](https://www.freebsd.org/releases/11.3R/relnotes.html#boot-loader)
+- [网络](https://www.freebsd.org/releases/11.3R/relnotes.html#network)
+  - [通用网络变更](https://www.freebsd.org/releases/11.3R/relnotes.html#network-general)
+- [Ports 集合与软件包基础设施](https://www.freebsd.org/releases/11.3R/relnotes.html#ports)
+  - [软件包变更](https://www.freebsd.org/releases/11.3R/relnotes.html#ports-packages)
+- [发布工程与集成](https://www.freebsd.org/releases/11.3R/relnotes.html#releng)
+  - [集成变更](https://www.freebsd.org/releases/11.3R/relnotes.html#releng-changes)
+
 ## 引言
 
 本文档包含 FreeBSD 11.3-RELEASE 的发行说明。它介绍了 FreeBSD 最近新增、变更或删除的功能，还提供了一些从旧版本 FreeBSD 升级的说明。
@@ -45,7 +79,7 @@ FreeBSD 11.3-RELEASE 是正式发行版本，可在 <https://www.FreeBSD.org/rel
 | [FreeBSD-SA-19:01.syscall](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:01.syscall.asc) | 2019 年 2 月 5 日 | 内核数据寄存器泄漏 |
 | [FreeBSD-SA-19:02.fd](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:02.fd.asc) | 2019 年 2 月 5 日 | 文件描述引用计数泄漏 |
 | [FreeBSD-SA-19:03.wpa](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:03.wpa.asc) | 2019 年 5 月 14 日 | 多个漏洞 |
-| [FreeBSD-SA-19:04.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:04.ntp.asc) | 2019 年 5 月 14 日 | [ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 中的已认证拒绝服务 |
+| [FreeBSD-SA-19:04.ntp](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:04.ntp.asc) | 2019 年 5 月 14 日 | [ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 中需认证的拒绝服务 |
 | [FreeBSD-SA-19:05.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:05.pf.asc) | 2019 年 5 月 14 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中 IPv6 分片重组 panic |
 | [FreeBSD-SA-19:06.pf](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:06.pf.asc) | 2019 年 5 月 14 日 | [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 中 ICMP/ICMP6 数据包过滤器绕过 |
 | [FreeBSD-SA-19:07.mds](https://www.FreeBSD.org/security/advisories/FreeBSD-SA-19:07.mds.asc) | 2019 年 5 月 14 日 | 微架构数据采样 |
@@ -64,7 +98,7 @@ FreeBSD 11.3-RELEASE 是正式发行版本，可在 <https://www.FreeBSD.org/rel
 | [FreeBSD-EN-18:13.icmp](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:13.icmp.asc) | 2018 年 11 月 27 日 | ICMP 缓冲区下溢写入 |
 | [FreeBSD-EN-18:14.tzdata](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:14.tzdata.asc) | 2018 年 11 月 27 日 | 时区数据库信息更新 |
 | [FreeBSD-EN-18:15.loader](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:15.loader.asc) | 2018 年 11 月 27 日 | 延迟加载内核导致加载器密码失效 |
-| [FreeBSD-EN-18:16.ptrace](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:16.ptrace.asc) | 2018 年 12 月 19 日 | 附加到已停止进程时内核 panic |
+| [FreeBSD-EN-18:16.ptrace](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:16.ptrace.asc) | 2018 年 12 月 19 日 | 附加到已停止的进程时发生内核 panic |
 | [FreeBSD-EN-18:17.vm](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:17.vm.asc) | 2018 年 12 月 19 日 | Intel Skylake CPU 在高负载下内核 panic |
 | [FreeBSD-EN-18:18.zfs](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-18:18.zfs.asc) | 2018 年 12 月 19 日 | ZFS vnode 回收死锁 |
 | [FreeBSD-EN-19:03.sqlite](https://www.FreeBSD.org/security/advisories/FreeBSD-EN-19:03.sqlite.asc) | 2019 年 1 月 9 日 | sqlite 更新 |
@@ -259,7 +293,7 @@ ZFS 文件系统已更新，实现了并行挂载。[r346690](http://svn.freebsd
 
 ### 引导加载器变更
 
-`zfsloader` 提供的功能已加入 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html)。按照 `UPDATING` 更新系统引导块后，就不再需要 `zfsloader`。为便于过渡，已添加指向 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 的硬链接。[r344399](http://svn.freebsd.org/viewvc/base?view=revision&revision=344399)
+`zfsloader` 提供的功能已并入 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html)。按照 `UPDATING` 更新系统引导块后，就不再需要 `zfsloader`。为便于过渡，还添加了指向 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 的硬链接。[r344399](http://svn.freebsd.org/viewvc/base?view=revision&revision=344399)
 
 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 已更新，将 [geli(8)](https://man.freebsd.org/cgi/man.cgi?query=geli&sektion=8&format=html) 支持扩展到所有架构。[r344399](http://svn.freebsd.org/viewvc/base?view=revision&revision=344399)
 

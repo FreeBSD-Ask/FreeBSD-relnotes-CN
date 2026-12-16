@@ -12,9 +12,9 @@ FreeBSD 11.4-RELEASE 的发行说明概要介绍了 11.4-STABLE 开发分支上�
 
 本发行版即 FreeBSD 11.4-RELEASE，可在 <https://www.FreeBSD.org/releases/> 或其任一镜像站点获取。有关获取此版本（或其他版本）FreeBSD 发行版的更多信息，请参阅 [FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/) 的 [获取 FreeBSD](https://docs.freebsd.org/en/books/handbook/mirrors/) 附录。
 
-建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会更新在发行周期后期或发行后发现的“最新消息”，通常包含已知缺陷、安全公告和文档更正。FreeBSD 11.4-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
+建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会收录在发行周期后期或发行后发现的“最新消息”，通常包含已知缺陷、安全公告和文档更正。FreeBSD 11.4-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
 
-本文档介绍自 11.3-RELEASE 以来 FreeBSD 中最面向用户的新增或变更功能。一般来说，此处描述的变更仅存在于 11.4-STABLE 分支，除非特别标注为已合并（MERGED）的功能。
+本文档介绍自 11.3-RELEASE 以来 FreeBSD 中最值得用户注意的新增或变更功能。一般来说，此处描述的变更仅存在于 11.4-STABLE 分支，除非特别标注为已合并（MERGED）的功能。
 
 典型的发行说明条目记录 11.3-RELEASE 之后发布的安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复或第三方软件升级，也可能列出对主要 Port/软件包或发布工程实践的变更。显然，发行说明无法列出 FreeBSD 在两次发行之间的每一处变更；本文档主要关注安全公告、用户可见的变更和重大架构改进。
 
@@ -37,8 +37,8 @@ FreeBSD 11.4-RELEASE 的发行说明概要介绍了 11.4-STABLE 开发分支上�
 | 公告 | 日期 | 主题 |
 | :--- | :--- | :--- |
 | [FreeBSD-SA-19:12.telnet](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:12.telnet.asc) | 2019 年 7 月 24 日 | 多个漏洞 |
-| [FreeBSD-SA-19:13.pts](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:13.pts.asc) | 2019 年 7 月 24 日 | 写后释放漏洞 |
-| [FreeBSD-SA-19:14.freebsd32](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:14.freebsd32.asc) | 2019 年 7 月 24 日 | 内核内存泄漏 |
+| [FreeBSD-SA-19:13.pts](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:13.pts.asc) | 2019 年 7 月 24 日 | 释放后写入漏洞 |
+| [FreeBSD-SA-19:14.freebsd32](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:14.freebsd32.asc) | 2019 年 7 月 24 日 | 内核内存泄露 |
 | [FreeBSD-SA-19:15.mqueuefs](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:15.mqueuefs.asc) | 2019 年 7 月 24 日 | 引用计数溢出 |
 | [FreeBSD-SA-19:16.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:16.bhyve.asc) | 2019 年 7 月 24 日 | [xhci(4)](https://man.freebsd.org/cgi/man.cgi?query=xhci&sektion=4&format=html) 越界读取 |
 | [FreeBSD-SA-19:17.fd](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:17.fd.asc) | 2019 年 7 月 24 日 | 引用计数泄漏 |
@@ -47,20 +47,20 @@ FreeBSD 11.4-RELEASE 的发行说明概要介绍了 11.4-STABLE 开发分支上�
 | [FreeBSD-SA-19:20.bsnmp](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:20.bsnmp.asc) | 2019 年 8 月 6 日 | 消息长度验证不足 |
 | [FreeBSD-SA-19:21.bhyve](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:21.bhyve.asc) | 2019 年 8 月 6 日 | 对客户机提供的数据验证不足 |
 | [FreeBSD-SA-19:22.mbuf](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:22.mbuf.asc) | 2019 年 8 月 20 日 | IPv6 远程拒绝服务 |
-| [FreeBSD-SA-19:23.midi](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:23.midi.asc) | 2019 年 8 月 20 日 | 内核内存泄漏 |
+| [FreeBSD-SA-19:23.midi](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:23.midi.asc) | 2019 年 8 月 20 日 | 内核内存泄露 |
 | [FreeBSD-SA-19:24.mqueuefs](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:24.mqueuefs.asc) | 2019 年 8 月 20 日 | 引用计数溢出 |
 | [FreeBSD-SA-19:25.mcepce](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:25.mcepsc.asc) | 2019 年 11 月 12 日 | 页面大小变更时的机器检查异常 |
 | [FreeBSD-SA-19:26.mcu](https://www.freebsd.org/security/advisories/FreeBSD-SA-19:26.mcu.asc) | 2019 年 11 月 12 日 | Intel CPU 微码更新 |
 | [FreeBSD-SA-20:01.libfetch](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:01.libfetch.asc) | 2020 年 1 月 28 日 | [fetch(3)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=3&format=html) 缓冲区溢出 |
 | [FreeBSD-SA-20:03.thrmisc](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:03.thrmisc.asc) | 2020 年 1 月 28 日 | 内核栈数据泄露 |
 | [FreeBSD-SA-20:04.tcp](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:04.tcp.asc) | 2020 年 3 月 18 日 | TCP IPv6 SYN 缓存内核信息泄露 |
-| [FreeBSD-SA-20:05.if_oce_ioctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:05.if_oce_ioctl.asc) | 2020 年 3 月 18 日 | [ioctl(2)](https://man.freebsd.org/cgi/man.cgi?query=ioctl&sektion=2&format=html) 特权检查不足 |
-| [FreeBSD-SA-20:07.epair](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:07.epair.asc) | 2020 年 3 月 18 日 | 错误使用用户控制的指针 |
-| [FreeBSD-SA-20:08.jail](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:08.jail.asc) | 2020 年 3 月 18 日 | 嵌套 Jail 导致的内核内存泄漏 |
+| [FreeBSD-SA-20:05.if_oce_ioctl](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:05.if_oce_ioctl.asc) | 2020 年 3 月 18 日 | [ioctl(2)](https://man.freebsd.org/cgi/man.cgi?query=ioctl&sektion=2&format=html) 权限检查不足 |
+| [FreeBSD-SA-20:07.epair](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:07.epair.asc) | 2020 年 3 月 18 日 | 用户可控指针使用不当 |
+| [FreeBSD-SA-20:08.jail](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:08.jail.asc) | 2020 年 3 月 18 日 | 嵌套 Jail 导致的内核内存泄露 |
 | [FreeBSD-SA-20:09.ntp](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:09.ntp.asc) | 2020 年 3 月 18 日 | 多个拒绝服务漏洞 |
 | [FreeBSD-SA-20:10.ipfw](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:10.ipfw.asc) | 2020 年 4 月 21 日 | 无效的 [mbuf(9)](https://man.freebsd.org/cgi/man.cgi?query=mbuf&sektion=9&format=html) 处理 |
 | [FreeBSD-SA-20:12.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:12.libalias.asc) | 2020 年 5 月 12 日 | 数据包长度验证不足 |
-| [FreeBSD-SA-20:13.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:13.libalias.asc) | 2020 年 5 月 12 日 | 内存泄漏漏洞 |
+| [FreeBSD-SA-20:13.libalias](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:13.libalias.asc) | 2020 年 5 月 12 日 | 内存泄露漏洞 |
 | [FreeBSD-SA-20:17.usb](https://www.freebsd.org/security/advisories/FreeBSD-SA-20:17.usb.asc) | 2020 年 6 月 9 日 | HID 描述符解析错误 |
 
 ### 勘误通知
@@ -148,7 +148,7 @@ OpenSSL 已更新至 1.0.2u 版本。[r356290](http://svn.freebsd.org/viewvc/bas
 
 clang、llvm、lld、lldb、libunwind、openmp、compiler-rt 工具及 libc++ 已更新至 10.0.0 版本。[r360822](http://svn.freebsd.org/viewvc/base?view=revision&revision=360822)
 
-新增了一项修复，可正确地将启用了 DTrace 的 Port 与 lld 链接。[r361217](http://svn.freebsd.org/viewvc/base?view=revision&revision=361217)
+新增修复，可正确地将启用了 DTrace 的 Port 与 lld 链接。[r361217](http://svn.freebsd.org/viewvc/base?view=revision&revision=361217)
 
 ## 设备与驱动
 

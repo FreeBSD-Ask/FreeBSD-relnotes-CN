@@ -26,7 +26,7 @@ FreeBSD 15.0-RELEASE 的发行说明汇总了 15-STABLE 开发线上对 FreeBSD 
 
 ### 从分发集升级
 
-使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序支持在快照与 RELEASE 版本之间进行二进制升级。请参阅针对特定发行版的升级流程，即 [FreeBSD 15.0-RELEASE 升级信息](https://www.freebsd.org/releases/15.0R/installation/#upgrade-binary)，更多细节见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。该过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序要求待升级的主机具备 Internet 连接。
+使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序支持在快照与 RELEASE 版本之间进行二进制升级。请参阅针对特定发行版的升级流程，即 [FreeBSD 15.0-RELEASE 升级信息](https://www.freebsd.org/releases/15.0R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册中的[二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。该过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序要求待升级的主机具备 Internet 连接。
 
 ### 从软件包升级
 

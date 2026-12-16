@@ -16,7 +16,7 @@
   - 3.7 [ISDN 接口](https://www.freebsd.org/releases/4.11R/hardware-i386.html#AEN1584)
   - 3.8 [多端口串行接口](https://www.freebsd.org/releases/4.11R/hardware-i386.html#AEN1648)
   - 3.9 [音频设备](https://www.freebsd.org/releases/4.11R/hardware-i386.html#AEN1780)
-  - 3.10 [摄像头和视频采集设备](https://www.freebsd.org/releases/4.11R/hardware-i386.html#AEN1883)
+  - 3.10 [摄像头与视频采集设备](https://www.freebsd.org/releases/4.11R/hardware-i386.html#AEN1883)
   - 3.11 [USB 设备](https://www.freebsd.org/releases/4.11R/hardware-i386.html#USB)
   - 3.12 [IEEE 1394（Firewire）设备](https://www.freebsd.org/releases/4.11R/hardware-i386.html#FIREWIRE)
   - 3.13 [加密加速器](https://www.freebsd.org/releases/4.11R/hardware-i386.html#AEN2144)
@@ -324,7 +324,10 @@ LSI Logic Fusion/MP 架构光纤通道控制器（`mpt` 驱动）
 以下驱动在旧的 SCSI 子系统中受支持，但在 [cam(4)](https://man.freebsd.org/cgi/man.cgi?query=cam&sektion=4&format=html) SCSI 子系统中尚不受支持：
 
 - NCR5380/NCR53400（“ProAudio Spectrum”）SCSI 控制器
-- UltraStor 14F、24F 和 34F SCSI 控制器。 > **注意：** 将 UltraStor 驱动移植到新 CAM SCSI 框架的工作正在进行中，但无法估计何时或是否能完成。
+- UltraStor 14F、24F 和 34F SCSI 控制器。
+
+> **注意：** 将 UltraStor 驱动移植到新 CAM SCSI 框架的工作正在进行中，但无法估计何时或是否能完成。
+
 - Seagate ST01/02 SCSI 控制器
 - Future Domain 8xx/950 系列 SCSI 控制器
 - WD7000 SCSI 控制器
@@ -416,9 +419,9 @@ NE2000 兼容 PC-Card（PCMCIA）以太网和快速以太网卡（[ed(4)](https:
 - Elecom Laneed LD-CDL/TX, LD-CDF, LD-CDS, LD-10/100CD, LD-CDWA (DP83902A), MACNICA Ethernet ME1 for JEIDA
 - IO DATA PCLATE
 - IBM Creditcard Ethernet I/II
-- IC-CARD Ethernet/IC-CARD+ Ethernet
+- IC-CARD 以太网卡/IC-CARD+ 以太网卡
 - Kingston KNE-PC2, KNE-PCM/x Ethernet
-- Linksys EC2T/PCMPC100/PCM100, PCMLM56, EtherFast 10/100 PC Card, Combo PCMCIA Ethernet Card (PCMPC100 V2)
+- Linksys EC2T/PCMPC100/PCM100、PCMLM56、EtherFast 10/100 PC 卡、Combo PCMCIA 以太网卡（PCMPC100 V2）
 - Melco LPC-T/LPC2-T/LPC2-CLT/LPC2-TX/LPC3-TX/LPC3-CLX
 - NDC Ethernet Instant-Link
 - National Semiconductor InfoMover NE4100
@@ -720,8 +723,8 @@ National Semiconductor DP8393X（SONIC）以太网卡（`snc` 驱动）
 
 Myson 以太网网卡（`my` 驱动）
 
-- Myson MTD80X Based Fast Ethernet Card
-- Myson MTD89X Based Gigabit Ethernet Card
+- 基于 Myson MTD80X 的快速以太网卡
+- 基于 Myson MTD89X 的千兆以太网卡
 
 ### 3.3 FDDI 接口
 
@@ -850,7 +853,7 @@ Raytheon Raylink 2.4GHz 无线适配器（[ray(4)](https://man.freebsd.org/cgi/m
 
 Granch SBNI12 点对点通信适配器（[sbni(4)](https://man.freebsd.org/cgi/man.cgi?query=sbni&sektion=4&format=html) 驱动）
 
-- SBNI12-XX and SBNI12D-XX ISA and PCI
+- SBNI12-XX 和 SBNI12D-XX ISA 与 PCI
 
 Granch SBNI16 SHDSL 调制解调器（[sbsh(4)](https://man.freebsd.org/cgi/man.cgi?query=sbsh&sektion=4&format=html) 驱动）
 
@@ -1011,8 +1014,9 @@ ESS
 
 - ES1868、ES1869、ES1879 和 ES1888（[sbc(4)](https://man.freebsd.org/cgi/man.cgi?query=sbc&sektion=4&format=html) 驱动）
 - Maestro-1, Maestro-2, and Maestro-2E
-- Maestro-3/Allegro > **注意：** 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动，请将以下行添加到 **/boot/loader.conf**：
->
+- Maestro-3/Allegro
+
+> **注意：** 由于许可限制，Maestro-3/Allegro 无法编译进 FreeBSD 内核。要使用此驱动，请将以下行添加到 **/boot/loader.conf**：
 >
 > ```sh
 > snd_maestro3_load="YES"
@@ -1055,7 +1059,7 @@ Yamaha
 - DS1
 - DS1e
 
-### 3.10 摄像头和视频采集设备
+### 3.10 摄像头与视频采集设备
 
 基于 Brooktree Bt848/849/878/879 的帧采集卡（[bktr(4)](https://man.freebsd.org/cgi/man.cgi?query=bktr&sektion=4&format=html) 驱动）
 
@@ -1265,6 +1269,6 @@ X-10 电源控制器（[tw(4)](https://man.freebsd.org/cgi/man.cgi?query=tw&sekt
 
 本文件及其他发行相关文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.freebsd.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.freebsd.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-有关本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+有关本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。

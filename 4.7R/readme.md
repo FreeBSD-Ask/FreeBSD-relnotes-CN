@@ -42,25 +42,25 @@ FreeBSD 可以通过多种方式获取。本节主要介绍那些用于获取完
 
 镜像 FreeBSD 的站点列表可在手册的 [FTP 站点](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/mirrors-ftp.html)一节中找到，也可在 [http://mirrorlist.FreeBSD.org/](http://mirrorlist.FreeBSD.org/) 网页上查阅。强烈建议（从网络角度）找一个就近的镜像站点来下载发行版。
 
-我们始终欢迎额外的镜像站点。如需了解成为官方镜像站点的更多细节，请联系 <[freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)>。
+我们始终欢迎额外的镜像站点。如需了解成为官方镜像站点的更多细节，请联系 [freebsd-admin@FreeBSD.org](mailto:freebsd-admin@FreeBSD.org)。
 
 镜像站点通常包含开始安装所需的软盘镜像，以及安装过程本身所需的发行文件。许多镜像还包含制作 FreeBSD 发行版 CDROM 所需的 ISO 镜像。
 
 ## 3 联系 FreeBSD 项目
 
-## 3.1 电子邮件和邮件列表
+### 3.1 电子邮件和邮件列表
 
-如有任何问题或一般技术支持方面的事项，请发送邮件至 FreeBSD 一般问题邮件列表 <[freebsd-questions@FreeBSD.org](mailto:freebsd-questions@FreeBSD.org)>。
+如有任何问题或一般技术支持方面的事项，请发送邮件至 FreeBSD 一般问题邮件列表 [freebsd-questions@FreeBSD.org](mailto:freebsd-questions@FreeBSD.org)。
 
-如果你正在跟踪 -STABLE 的开发工作，你*必须*加入 FreeBSD-STABLE 邮件列表 <[freebsd-stable@FreeBSD.org](mailto:freebsd-stable@FreeBSD.org)>，以便及时了解可能影响你使用和维护系统方式的最新发展和变更。
+如果你正在跟踪 -STABLE 的开发工作，你*必须*加入 FreeBSD-STABLE 邮件列表 [freebsd-stable@FreeBSD.org](mailto:freebsd-stable@FreeBSD.org)，以便及时了解可能影响你使用和维护系统方式的最新发展和变更。
 
-FreeBSD 项目在很大程度上依靠志愿者，始终欢迎愿意伸出援手的人加入——期望的增强功能早已远远超过实现它们所需的时间。如有技术问题或愿意提供帮助，请联系开发者，请发送邮件至 FreeBSD 技术讨论邮件列表 <[freebsd-hackers@FreeBSD.org](mailto:freebsd-hackers@FreeBSD.org)>。
+FreeBSD 项目在很大程度上依靠志愿者，始终欢迎愿意伸出援手的人加入——期望的增强功能早已远远超过实现它们所需的时间。如有技术问题或愿意提供帮助，请联系开发者，请发送邮件至 FreeBSD 技术讨论邮件列表 [freebsd-hackers@FreeBSD.org](mailto:freebsd-hackers@FreeBSD.org)。
 
-请注意，这些邮件列表的流量可能*相当*大。如果你的邮件访问缓慢或昂贵，或者只想了解 FreeBSD 的重大事件，你也许更愿意订阅 FreeBSD 公告邮件列表 <[freebsd-announce@FreeBSD.org](mailto:freebsd-announce@FreeBSD.org)>。
+请注意，这些邮件列表的流量可能*相当*大。如果你的邮件访问缓慢或昂贵，或者只想了解 FreeBSD 的重大事件，你也许更愿意订阅 FreeBSD 公告邮件列表 [freebsd-announce@FreeBSD.org](mailto:freebsd-announce@FreeBSD.org)。
 
-所有邮件列表均可由任何愿意加入的人自由加入。请向 <[majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org)> 发送邮件，并在邮件正文某一行单独写上关键字 `help`。这样你就能获得关于加入各类列表、访问存档等更多信息。还有许多面向特殊兴趣小组的邮件列表未在此列出；更多信息可通过 majordomo 或 FreeBSD 网站的[邮件列表部分](http://www.FreeBSD.org/support.html#mailing-list)获取。
+所有邮件列表均可由任何愿意加入的人自由加入。请向 [majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org) 发送邮件，并在邮件正文某一行单独写上关键字 `help`。这样你就能获得关于加入各类列表、访问存档等更多信息。还有许多面向特殊兴趣小组的邮件列表未在此列出；更多信息可通过 majordomo 或 FreeBSD 网站的[邮件列表部分](http://www.FreeBSD.org/support.html#mailing-list)获取。
 
-> **重要：** *不要*向列表发送请求订阅的邮件。请改用 <[majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org)> 地址。
+> **重要：** *不要*向列表发送请求订阅的邮件。请改用 [majordomo@FreeBSD.org](mailto:majordomo@FreeBSD.org) 地址。
 
 ## 3.2 提交问题报告
 
@@ -68,7 +68,7 @@ FreeBSD 项目在很大程度上依靠志愿者，始终欢迎愿意伸出援手
 
 从具有互联网邮件连接的机器提交 bug 报告的首选方法是使用 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 命令，或使用 [http://www.FreeBSD.org/send-pr.html](http://www.FreeBSD.org/send-pr.html) 上的 Web 表单。以此方式提交的“问题报告”（PR）会被归档并跟踪其进展；FreeBSD 开发者会尽力尽快回应所有报告的 bug。FreeBSD 网站上提供了[所有活动 PR 的列表](http://www.FreeBSD.org/cgi/query-pr-summary.cgi)；该列表有助于了解其他用户遇到了哪些潜在问题。
 
-请注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 本身是一个 shell 脚本，即使移到非 FreeBSD 系统上也很容易使用。强烈推荐使用此接口。如果由于某种原因你无法使用 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 提交 bug 报告，可以尝试将其发送到 FreeBSD 问题报告邮件列表 <[freebsd-bugs@FreeBSD.org](mailto:freebsd-bugs@FreeBSD.org)>。
+请注意，[send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 本身是一个 shell 脚本，即使移到非 FreeBSD 系统上也很容易使用。强烈推荐使用此接口。如果由于某种原因你无法使用 [send-pr(1)](https://man.freebsd.org/cgi/man.cgi?query=send-pr&sektion=1&format=html) 提交 bug 报告，可以尝试将其发送到 FreeBSD 问题报告邮件列表 [freebsd-bugs@FreeBSD.org](mailto:freebsd-bugs@FreeBSD.org)。
 
 更多信息请参见 FreeBSD 网站上的[“编写 FreeBSD 问题报告”](http://www.FreeBSD.org/doc/en_US.ISO8859-1/articles/problem-reports/)，其中包含许多关于编写和提交有效问题报告的有益提示。
 
@@ -114,6 +114,6 @@ FreeBSD 代表了来自世界各地的数百甚至数千个人的累积工作，
 
 本文件及其他与发行相关的文档可从 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 下载。
 
-如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 <[questions@FreeBSD.org](mailto:questions@FreeBSD.org)>。
+如有关于 FreeBSD 的问题，请先阅读[文档](http://www.FreeBSD.org/docs.html)，再联系 [questions@FreeBSD.org](mailto:questions@FreeBSD.org)。
 
-如有关于本文档的问题，请发送电子邮件至 <[doc@FreeBSD.org](mailto:doc@FreeBSD.org)>。
+如有关于本文档的问题，请发送电子邮件至 [doc@FreeBSD.org](mailto:doc@FreeBSD.org)。
