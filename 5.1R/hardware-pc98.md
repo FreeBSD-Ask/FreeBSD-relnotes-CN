@@ -556,7 +556,7 @@ FreeBSD 中的 ATM 支持以下信令协议：
 - RFC 1483, “Multiprotocol Encapsulation over ATM Adaptation Layer 5”
 - RFC 1577, “Classical IP and ARP over ATM”
 - RFC 1626, “Default IP MTU for use over ATM AAL5”
-- RFC 1755, “ATM Signaling Support for IP over ATM”
+- RFC 1755《ATM Signaling Support for IP over ATM》
 - RFC 2225, “Classical IP and ARP over ATM”
 - RFC 2334, “Server Cache Synchronization Protocol (SCSP)”
 - Internet Draft `draft-ietf-ion-scsp-atmarp-00.txt`, “A Distributed ATMARP Service Using SCSP”
@@ -795,7 +795,7 @@ USB 主机控制器（PCI）
 - IBM ThinkPad USB Portable CD-ROM Drive (P/N 33L5151)
 - I-O DATA USB x6 CD-RW Drive CDRW-i64/USB (CDROM only)
 - I-O DATA USB CD/CD-R/CD-RW/DVD-R/DVD-RW/DVD-RAM/DVD-ROM Drive DVR-iUH2 (CDROM, DVD-RAM only)
-- Iomega USB Zip 100Mb (primitive support still)
+- Iomega USB Zip 100Mb（仍为初步支持）
 - Iomega Zip750 USB2.0 Drive
 - Keian USB1.1/2.0 3.5-inch HDD Case KU350A
 - Kurouto Shikou USB 2.5-inch HDD Case GAWAP2.5PS-USB2.0

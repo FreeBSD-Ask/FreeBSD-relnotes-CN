@@ -439,7 +439,7 @@ cpu EV4
 
 EB164 是较新的评估板设计，基于 21164A CPU。此设计衍生出了多个变体，其中一些被 OEM 制造商/组装商采用。Samsung 做了自己的 PC164LX，只有 32 位 PCI，而 Digital 的变体有 64 位 PCI。
 
-- 21164A, multiple speed variants [EB164, PC164, PC164LX]
+- 21164A，多种速度变体 [EB164, PC164, PC164LX]
 - 21164PC [only on PC164SX]
 - 21171 (Alcor) chip set [EB164]
 21172（Alcor2）芯片组 [PC164]
@@ -450,7 +450,7 @@ EB164 是较新的评估板设计，基于 21164A CPU。此设计衍生出了多
 - 内存：
 - PS/2 式 SIMM，以 4 条或 8 条为一组
 - 36 bit, Fast Page Mode, uses ECC, [EB164 / PC164]
-- SDRAM DIMMs in sets of 2, uses ECC [PC164SX / PC164LX]
+- SDRAM DIMM，每 2 条一组，带 ECC [PC164SX / PC164LX]
 - 2 16550A serial ports
 - PS/2 式键盘和鼠标
 - floppy controller
@@ -533,7 +533,7 @@ Digital AlphaStation 200 和 400 系列系统是早期的低端 PCI 工作站。
 - 嵌入式基于 21040 的以太网（200 与 250 系列）
 - 嵌入式 Symbios 53c810 Fast SCSI-2 芯片
 - Intel 82378IB (“Saturn”) PCI-ISA bridge chip
-- graphics is embedded TGA or PCI VGA (model dependent)
+- 显卡为嵌入式 TGA 或 PCI VGA（视型号而定）
 - 16 bit sound (on 200 & 250 series)
 
 这些系统使用带奇偶校验的内存 SIMM，但这些不需要 36 位宽的 SIMM。33 位宽的 SIMM 就足够，36 位 SIMM 也可以接受。EDO 或 32 位 SIMM 无法工作。支持 4、8、16、32 和 64MB 的 SIMM。
@@ -727,7 +727,7 @@ Webbrick 和 Monet 是基于 EV6 CPU 和 Tsunami 芯片组的高性能工作站/
 - 2 DIMM slots for DS10L; 1GB max memory
 - DIMM 成对安装（2 条一组）
 - 21271 Core Logic chipset (“Tsunami”)
-- 2 on-board 21143 Fast Ethernet controllers
+- 2 个板载 21143 快速以太网控制器
 - AcerLabs M5237 (Aladdin-V) USB controller (disabled)
 - AcerLabs M1533 PCI-ISA bridge
 - AcerLabs Aladdin ATA-33 controller
@@ -772,7 +772,7 @@ cpu EV5
 - memory bus: 256 bit
 - 内存：128 或 256 MB、100 MHz（PC100）、168 针 JEDEC 标准、寄存式 ECC SDRAM DIMM
 - 21271 core logic chip set (“Tsunami”)
-- 1 on-board 21143 Ethernet controller
+- 1 个板载 21143 以太网控制器
 - Cypress 82C693 USB controller
 - Cypress 82C693 PCI-ISA bridge
 - Cypress 82C693 controller
@@ -1145,7 +1145,7 @@ UP1000 是一块基于 21264a CPU 的 ATX 主板，CPU 本身位于 Slot B 模�
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
-- 2 embedded Ultra DMA33 IDE interface
+- 2 个嵌入式 Ultra DMA33 IDE 接口
 - 2 USB ports
 - 扩展：
 - 4 32 bit PCI slots
@@ -1189,7 +1189,7 @@ UP1100 是一块基于运行在 600MHz 的 21264a CPU 的 ATX 主板。它通常
 - 2 16550A serial port
 - 1 ECP/EPP parallel port
 - floppy interface
-- 2 embedded Ultra DMA66 IDE interface
+- 2 个嵌入式 Ultra DMA66 IDE 接口
 - 2 USB port
 - 扩展：3 个 32 位 PCI 插槽和 1 个 AGP2x 插槽
 
@@ -1378,8 +1378,8 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 
 Adaptec SCSI 控制器
 
-- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x series PCI SCSI controllers, including Narrow/Wide/Twin/Ultra/Ultra2 variants ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
-- Adaptec AIC7770, AIC7850, AIC7860, AIC7870, AIC7880, and AIC789x on-board SCSI controllers ([ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) driver)
+- Adaptec 19160/291x/2920/2930/2940/2950/29160/3940/3950/3960/39160/398x/494x 系列 PCI SCSI 控制器，包括 Narrow/Wide/Twin/Ultra/Ultra2 变体（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
+- Adaptec AIC7770、AIC7850、AIC7860、AIC7870、AIC7880 和 AIC789x 板载 SCSI 控制器（[ahc(4)](https://man.freebsd.org/cgi/man.cgi?query=ahc&sektion=4&format=html) 驱动）
 
 AMI MegaRAID Express 与 Enterprise 系列 RAID 控制器（[amr(4)](https://man.freebsd.org/cgi/man.cgi?query=amr&sektion=4&format=html) 驱动）
 
@@ -1422,7 +1422,7 @@ AMI MegaRAID Express 与 Enterprise 系列 RAID 控制器（[amr(4)](https://man
 LSI/SymBios（原 NCR）的 53C810、53C810a、53C815、53C825、53C825a、53C860、53C875、53C875a、53C876、53C885、53C895、53C895a、53C896、53C1010-33、53C1010-66、53C1000、53C1000R PCI SCSI 控制器，或板载于主板，或位于附加卡上（[ncr(4)](https://man.freebsd.org/cgi/man.cgi?query=ncr&sektion=4&format=html) 和 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动）
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -1438,10 +1438,10 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - Qlogic 12160 Ultra3 LVD controllers
 - Qlogic 2100 and Qlogic 2200 Fibre Channel SCSI controllers
 - Qlogic 2300 and Qlogic 2312 2-Gigabit Fibre Channel SCSI controllers
-- Performance Technology SBS440 ISP1000 variants
-- Performance Technology SBS450 ISP1040 variants
-- Performance Technology SBS470 ISP2100 variants
-- Antares Microsystems P-0033 ISP2100 variants
+- Performance Technology SBS440 ISP1000 变体
+- Performance Technology SBS450 ISP1040 变体
+- Performance Technology SBS470 ISP2100 变体
+- Antares Microsystems P-0033 ISP2100 变体
 
 LSI Logic Fusion/MP 架构的光纤通道控制器（mpt 驱动）
 

@@ -98,6 +98,14 @@ This file provides guidance to AI coding agents (Claude Code, ZCode, Codex 等) 
 - 第二人称一律使用“你”而非“您”
 - “(R)”（注册商标符号的 ASCII 表示）一律略去不翻译，直接删除，不译为“注册商标”等。注意区分安装程序菜单中的快捷键提示（如 `(R)eread`、`(Q)uit` 中的 `(R)` 表示按 R 键），此类不删除。逐个手动修改，禁止批量替换。
 
+### hardware 文档
+
+- 设备型号、厂商名、芯片型号、版本号一律保留英文，不译、不改写（如 `Broadcom 9600-16i`、`Qlogic 2690`、`Intel 82574L`）。
+- 功能描述、引导句、规格说明必须译出（如 `Adaptec 174x series EISA SCSI controllers, including narrow and wide variants` → “Adaptec 174x 系列 EISA SCSI 控制器，包括窄型和宽型变体”）。
+- 型号与描述混合的行只译描述部分，型号原样保留；括号内的说明可译其中的连接词（如 `(all variants)` → “（所有变体）”、`(including Adaptec 1420SA)` → “（包括 Adaptec 1420SA）”）。
+- 列表项中的通用描述沿用既有译法：`Standard keyboards` → 标准键盘、`Serial mice and compatible devices` → 串行鼠标及兼容设备、`USB thumb drives` → USB 闪存盘、`on-board 8 bit sound` → 板载 8 位声音。
+- 代码块、命令输出与表格中的型号保持原样，不译。
+
 ### CJK 空格
 
 中英文、中文与数字之间必须加半角空格。文件和命令名用 `` ` `` 括起来。`md-padding.yml` 和 `AutoCorrect.yml` 工作流会自动检测修复。
