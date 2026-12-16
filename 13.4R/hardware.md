@@ -665,19 +665,19 @@ Qlogic 256x (aka 2532)
 
 > 8Gb 光纤通道 PCIe 光口卡。
 
-Qlogic 267x/836x (aka 2031/8031)
+Qlogic 267x/836x（即 2031/8031）
 
 > 16Gb FC/FCoE PCIe 光口卡。
 
-Qlogic 2690/2692/2694 (aka 2684/2692)
+Qlogic 2690/2692/2694（即 2684/2692）
 
 > 16Gb 光纤通道 PCIe 光口卡。
 
-Qlogic 2740/2742/2764 (aka 2722/2714)
+Qlogic 2740/2742/2764（即 2722/2714）
 
 > 32Gb 光纤通道 PCIe 光口卡。
 
-Qlogic QLE2770/QLE2772 (aka 2812)
+Qlogic QLE2770/QLE2772（即 2812）
 
 > 32Gb 光纤通道 PCIe 光口卡。
 
@@ -685,7 +685,7 @@ Qlogic QLE2774 (aka 2814)
 
 > 32Gb 光纤通道 PCIe 光口卡。
 
-Qlogic QLE2870/QLE2872 (aka 2812)
+Qlogic QLE2870/QLE2872（即 2812）
 
 > 64Gb 光纤通道 PCIe 光口卡。
 
@@ -833,14 +833,14 @@ Gen-I（SATA 1.5Gbps）：
 Gen-II（SATA 3Gbps、NCQ、PMP）：
 
 - 88SX6040
-- 88SX6041 (including Adaptec 1420SA)
+- 88SX6041（包括 Adaptec 1420SA）
 - 88SX6080
 - 88SX6081
 
 Gen-IIe（SATA 3Gbps、NCQ、PMP，支持 FBS）：
 
 - 88SX6042
-- 88SX7042 (including Adaptec 1430SA)
+- 88SX7042（包括 Adaptec 1430SA）
 - 88F5182 SoC
 - 88F6281 SoC
 - MV78100 SoC
@@ -933,7 +933,7 @@ Emulex 64/32G FC GEN 7 HBAS
 **sym** 支持的 SCSI 控制器既可嵌入主板，也可位于以下附加卡上：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -1168,10 +1168,10 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Dell PowerEdge R300 integrated BCM5722 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1454,8 +1454,8 @@ Google 虚拟网卡（gVNIC）的以太网驱动（[gve(4)](https://man.freebsd.
 
 以下设备由 **ipheth** 驱动支持：
 
-- Apple iPhone tethering (all models)
-- Apple iPad tethering (all models)
+- Apple iPhone 网络共享（所有型号）
+- Apple iPad 网络共享（所有型号）
 
 **ixgbe** 驱动支持以下卡：
 
@@ -1543,9 +1543,9 @@ Intel 以太网 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，
 
 **mlx5en** 驱动支持 200Gb、100Gb、50Gb、40Gb、25Gb 和 10Gb 以太网适配器。
 
-- ConnectX-6 supports 10/20/25/40/50/56/100Gb/200Gb/s speeds.
-- ConnectX-5 supports 10/20/25/40/50/56/100Gb/s speeds.
-- ConnectX-4 supports 10/20/25/40/50/56/100Gb/s speeds.
+- ConnectX-6 支持 10/20/25/40/50/56/100Gb/200Gb/s 速率。
+- ConnectX-5 支持 10/20/25/40/50/56/100Gb/s 速率。
+- ConnectX-4 支持 10/20/25/40/50/56/100Gb/s 速率。
 - ConnectX-4 LX 支持 10/25/40/50Gb/s 速率并降低功耗。
 
 **mlx5ib** 驱动支持 100Gb、50Gb、40Gb、25Gb 和 10Gb 网络适配器。ConnectX-4 支持 10/20/25/40/50/56/100Gb/s 速率。ConnectX-4 LX 支持 10/25/40/50Gb/s 速率（并降低功耗）：
@@ -1910,8 +1910,8 @@ Intel 以太网 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，
 
 **uhso** 驱动应可用于大多数 Option 设备。以下设备经验证可正常工作
 
-- Option GlobeSurfer iCON 7.2 (new firmware)
-- Option GlobeTrotter Max 7.2 (new firmware)
+- Option GlobeSurfer iCON 7.2（新固件）
+- Option GlobeTrotter Max 7.2（新固件）
 - Option iCON 225
 - Option iCON 452
 - Option iCON 505
@@ -1958,7 +1958,7 @@ Intel 以太网 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。**xl** 驱动和其他任何 FreeBSD 驱动都不支持此调制解调器。
 
@@ -3081,7 +3081,7 @@ Sharp W-ZERO3 ES Spart Phone
 **ubsa** 驱动支持以下适配器：
 
 - AnyData ADU-500A EV-DO modem
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 - Belkin F5U103
 - Belkin F5U120
 - e-Tek Labs Kwik232

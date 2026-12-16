@@ -506,15 +506,15 @@ Qlogic 256x (aka 2532)
 
 > 光纤 8Gb Fibre Channel PCIe 卡。
 
-Qlogic 267x/836x (aka 2031/8031)
+Qlogic 267x/836x（即 2031/8031）
 
 > 光纤 16Gb FC/FCoE PCIe 卡。
 
-Qlogic 2690/2692/2694 (aka 2684/2692)
+Qlogic 2690/2692/2694（即 2684/2692）
 
 > 光纤 16Gb Fibre Channel PCIe 卡。
 
-Qlogic 2740/2742/2764 (aka 2722/2714)
+Qlogic 2740/2742/2764（即 2722/2714）
 
 > 光纤 32Gb Fibre Channel PCIe 卡。
 
@@ -547,7 +547,7 @@ Qlogic 2740/2742/2764 (aka 2722/2714)
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要固件版本（2.x、3.x、4.x 和 5.x），但始终建议将控制器升级到可用的最新固件。
 
@@ -658,14 +658,14 @@ Gen-I（SATA 1.5Gbps）：
 Gen-II（SATA 3Gbps、NCQ、PMP）：
 
 - 88SX6040
-- 88SX6041 (including Adaptec 1420SA)
+- 88SX6041（包括 Adaptec 1420SA）
 - 88SX6080
 - 88SX6081
 
 Gen-IIe（SATA 3Gbps、NCQ、带 FBS 的 PMP）：
 
 - 88SX6042
-- 88SX7042 (including Adaptec 1430SA)
+- 88SX7042（包括 Adaptec 1430SA）
 - 88F5182 SoC
 - 88F6281 SoC
 - MV78100 SoC
@@ -751,7 +751,7 @@ Emulex 64/32G FC GEN 7 HBAS
 **sym** 支持的 SCSI 控制器既可以内置于主板，也可以位于以下任一附加卡上：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -968,10 +968,10 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Dell PowerEdge R300 integrated BCM5722 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1195,8 +1195,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 **ipheth** 驱动支持以下设备：
 
-- Apple iPhone tethering (all models)
-- Apple iPad tethering (all models)
+- Apple iPhone 网络共享（所有型号）
+- Apple iPad 网络共享（所有型号）
 
 **ixgbe** 驱动支持以下卡：
 
@@ -1269,9 +1269,9 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，�
 
 **mlx5en** 驱动支持 200Gb、100Gb、50Gb、40Gb、25Gb 和 10Gb 以太网适配器。
 
-- ConnectX-6 supports 10/20/25/40/50/56/100Gb/200Gb/s speeds.
-- ConnectX-5 supports 10/20/25/40/50/56/100Gb/s speeds.
-- ConnectX-4 supports 10/20/25/40/50/56/100Gb/s speeds.
+- ConnectX-6 支持 10/20/25/40/50/56/100Gb/200Gb/s 速率。
+- ConnectX-5 支持 10/20/25/40/50/56/100Gb/s 速率。
+- ConnectX-4 支持 10/20/25/40/50/56/100Gb/s 速率。
 - ConnectX-4 LX 支持 10/25/40/50 Gb/s 速率并降低功耗。
 
 **msk** 驱动为基于 Marvell/SysKonnect Yukon II 千兆以太网控制器芯片的多种网卡提供支持，包括：
@@ -1551,7 +1551,7 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，�
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。**xl** 驱动和其他任何 FreeBSD 驱动都不支持此调制解调器。
 
@@ -2553,7 +2553,7 @@ Cronyx Tau-PCI-STS1
 **ubsa** 驱动支持以下适配器：
 
 - AnyData ADU-500A EV-DO modem
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 - Belkin F5U103
 - Belkin F5U120
 - e-Tek Labs Kwik232
