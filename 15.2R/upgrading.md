@@ -20,7 +20,7 @@ pkg which /usr/bin/uname
 
 如果显示的是软件包名，例如 `FreeBSD-runtime-15.0`，请参阅下文的[通过基本系统软件包升级](#通过基本系统软件包升级)。
 
-如果要通过源码升级，请参阅 [FreeBSD Handbook 中关于从源码更新 FreeBSD 的章节](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld)。
+如果要通过源码升级，请参阅 [FreeBSD 手册中关于从源码更新 FreeBSD 的章节](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld)。
 
 ## 通过发行版套件升级
 
@@ -28,7 +28,7 @@ pkg which /usr/bin/uname
 
 1. **应用所有待处理的补丁**
 
-   升级之前，始终先获取并应用当前系统的所有待处理补丁：
+   升级前，务必先获取并应用当前系统的所有待处理补丁：
 
    ```sh
    freebsd-update fetch
@@ -54,9 +54,9 @@ pkg which /usr/bin/uname
    shutdown -r +10min "Rebooting for a kernel upgrade"
    ```
 
-4. **升级用户态**
+4. **升级用户空间**
 
-   重启之后，再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以安装新的用户态组件：
+   重启之后，再次运行 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 以安装新的用户空间组件：
 
    ```sh
    freebsd-update install
@@ -148,7 +148,7 @@ pkg which /usr/bin/uname
 
 ## 升级 UEFI 引导加载程序
 
-7. **识别 ESP**
+1. **识别 ESP**
 
    执行以下命令，识别引导加载程序所在的 EFI 系统分区（ESP）：
 
@@ -165,7 +165,7 @@ pkg which /usr/bin/uname
 
    活动的引导加载程序条目以加号（`+`）字符开头。请记下引导加载程序的位置，本例中为 `nda0p1` 上的 `EFI/freebsd/loader.efi`，不过不同系统会有所差异。
 
-8. **挂载 ESP**
+2. **挂载 ESP**
 
    如果 ESP 尚未挂载到 **/boot/efi**，请挂载 `efibootmgr` 输出中列出的分区：
 
@@ -173,7 +173,7 @@ pkg which /usr/bin/uname
    mount_msdosfs /dev/nda0p1 /boot/efi
    ```
 
-9. **安装引导加载程序**
+3. **安装引导加载程序**
 
    在 AMD64 系统上，执行以下命令升级配置位置和默认位置中的引导加载程序：
 
@@ -193,7 +193,7 @@ pkg which /usr/bin/uname
 
    其他架构依此类推；如有需要，请参阅 [loader.efi(8)](https://man.freebsd.org/cgi/man.cgi?query=loader.efi&sektion=8&format=html)。
 
-10. **完成**
+4. **完成**
 
     完成到 FreeBSD 15.2-RELEASE 的升级后，请重启：
 
@@ -203,9 +203,9 @@ pkg which /usr/bin/uname
 
 ## 升级 BIOS 引导加载程序
 
-对于通过 BIOS 或 UEFI CSM 启动并使用 GPT 分区方案的系统，除非升级了 ZFS 根池（不建议这样做），否则引导程序升级是可选的。只有当 `freebsd-boot` 分区至少为 180K（现在标准为 512K）时才可能升级。
+对于通过 BIOS 或 UEFI CSM 启动并使用 GPT 分区方案的系统，除非升级了 ZFS 根池（不建议这样做），否则引导加载程序升级是可选的。只有当 `freebsd-boot` 分区至少为 180K（现在标准为 512K）时才可能升级。
 
-7. **识别 freebsd-boot 分区**
+1. **识别 freebsd-boot 分区**
 
    执行以下命令，识别 `freebsd-boot` 的设备名和分区索引：
 
@@ -222,7 +222,7 @@ pkg which /usr/bin/uname
 
    请记下 `freebsd-boot` 分区的名称（`ada`）和索引（`1`）。
 
-8. **升级引导加载程序**
+2. **升级引导加载程序**
 
    在 BIOS 上使用 ZFS 时，运行以下命令升级 bootcode：
 
@@ -240,7 +240,7 @@ pkg which /usr/bin/uname
    gpart bootcode -b /boot/pmbr -p /boot/gptboot -i 1 ada0
    ```
 
-9. **完成**
+3. **完成**
 
    完成到 FreeBSD 15.2-RELEASE 的升级后，请重启：
 

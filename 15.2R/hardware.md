@@ -18,13 +18,13 @@
 
 目前支持以下设备：
 
-Ampere Computing:
+Ampere Computing：
 
 - Altra Max
 - Altra
 - eMAG
 
-[Allwinner](https://wiki.freebsd.org/arm/Allwinner):
+[Allwinner](https://wiki.freebsd.org/arm/Allwinner)：
 
 - Allwinner A64 SoC
 - A64-Olinuxino
@@ -40,21 +40,21 @@ Ampere Computing:
 - Pine H64
 - Orange Pi 3 LTS
 
-AWS / Annapurna Labs:
+AWS / Annapurna Labs：
 
 - Graviton
 - Graviton 2
 - Graviton 3
 
-Cavium:
+Cavium：
 
 - ThunderX
 
-Microsoft:
+Microsoft：
 
 - Windows Dev Kit 2023
 
-NXP Semiconductors:
+NXP Semiconductors：
 
 - LS1028A SoC
 - LS1046A SoC
@@ -64,13 +64,13 @@ NXP Semiconductors:
 - SolidRun HoneyComb LX2
 - Traverse Technologies Ten64
 
-[Raspberry Pi](https://wiki.freebsd.org/arm/Raspberry%20Pi):
+[Raspberry Pi](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
 
 - Raspberry Pi Zero 2 W
 - Raspberry Pi 3
 - Raspberry Pi 4
 
-[RockChip](https://wiki.freebsd.org/arm/RockChip):
+[RockChip](https://wiki.freebsd.org/arm/RockChip)：
 
 - RK3328 SoC
 - RK3399 SoC
@@ -85,7 +85,7 @@ NXP Semiconductors:
 - Rock64
 - RockPro64
 
-Zedboard:
+Zedboard：
 
 - Zynq 7000 SoC
 
@@ -95,7 +95,7 @@ Zedboard:
 
 目前支持以下设备：
 
-[Allwinner](https://wiki.freebsd.org/arm/Allwinner):
+[Allwinner](https://wiki.freebsd.org/arm/Allwinner)：
 
 - Allwinner A10 SoC
 - Allwinner A13/R8 SoC
@@ -121,13 +121,13 @@ Zedboard:
 - Orange Pi Zero
 - NanoPI NEO
 
-[NXP i.MX6](https://wiki.freebsd.org/arm/imx6):
+[NXP i.MX6](https://wiki.freebsd.org/arm/imx6)：
 
 - Wandboard
 - CuBox i
 - HummingBoard
 
-[Raspberry Pi](https://wiki.freebsd.org/arm/Raspberry%20Pi):
+[Raspberry Pi](https://wiki.freebsd.org/arm/Raspberry%20Pi)：
 
 - Raspberry Pi 2（v1.2 之前版本）
 
@@ -137,7 +137,7 @@ FreeBSD 将 64 位 POWER 作为 [Tier-2](https://docs.freebsd.org/en/articles/co
 
 [FreeBSD/powerpc64le](https://www.freebsd.org/platforms/ppc) 支持 64 位、双端序的 POWER9 和 POWER8，包括：
 
-IBM:
+IBM：
 
 - Power System LC922（POWER9）
 - Power System IC922（POWER9）
@@ -148,18 +148,18 @@ QEMU
 - PowerNV
 - pSeries（LoPAR）
 
-Raptor CS:
+Raptor CS：
 
 - Talos II (POWER9)
 - Blackbird（POWER9）
 
 [FreeBSD/powerpc64](https://www.freebsd.org/platforms/ppc) 支持 64 位、大端序的 POWER9 至 POWER4，包括上述型号以及：
 
-A-EON:
+A-EON：
 
 - AmigaONE X5000 (NXP QorIQ P5)
 
-Apple:
+Apple：
 
 - Power Mac G5 (PowerPC 970)
 - Xserve G5 (PowerPC 970)
@@ -401,47 +401,47 @@ FreeBSD 目前支持以下平台：
 
 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动支持以下 ATA/SATA 控制器上的 IDE 接口：
 
-Acard:
+Acard：
 
 > ATP850P, ATP860A, ATP860R, ATP865A, ATP865R.
 
-ALI:
+ALI：
 
 > M5228, M5229, M5281, M5283, M5287, M5288, M5289.
 
-AMD:
+AMD：
 
 > AMD756, AMD766, AMD768, AMD8111, CS5536.
 
-ATI:
+ATI：
 
 > IXP200, IXP300, IXP400, IXP600, IXP700, IXP800.
 
-CMD:
+CMD：
 
 > CMD646, CMD646U2, CMD648, CMD649.
 
-Cypress:
+Cypress：
 
 > Cypress 82C693.
 
-Cyrix:
+Cyrix：
 
 > Cyrix 5530.
 
-HighPoint:
+HighPoint：
 
 > HPT302, HPT366, HPT368, HPT370, HPT371, HPT372, HPT372N, HPT374.
 
-Intel:
+Intel：
 
 > 6300ESB, 31244, PIIX, PIIX3, PIIX4, ESB2, ICH, ICH0, ICH2, ICH3, ICH4, ICH5, ICH6, ICH7, ICH8, ICH9, ICH10, SCH, PCH.
 
-ITE:
+ITE：
 
 > IT8211F, IT8212F, IT8213F.
 
-JMicron:
+JMicron：
 
 > JMB360, JMB361, JMB363, JMB365, JMB366, JMB368.
 
@@ -449,35 +449,35 @@ Marvell
 
 > 88SE6101, 88SE6102, 88SE6111, 88SE6121, 88SE6141, 88SE6145.
 
-National:
+National：
 
 > SC1100.
 
-NetCell:
+NetCell：
 
 > NC3000, NC5000.
 
-nVidia:
+nVidia：
 
 > nForce, nForce2, nForce2 MCP, nForce3, nForce3 MCP, nForce3 Pro, nForce4, MCP51, MCP55, MCP61, MCP65, MCP67, MCP73, MCP77, MCP79, MCP89.
 
-Promise:
+Promise：
 
 > PDC20246, PDC20262, PDC20263, PDC20265, PDC20267, PDC20268, PDC20269, PDC20270, PDC20271, PDC20275, PDC20276, PDC20277, PDC20318, PDC20319, PDC20371, PDC20375, PDC20376, PDC20377, PDC20378, PDC20379, PDC20571, PDC20575, PDC20579, PDC20580, PDC20617, PDC20618, PDC20619, PDC20620, PDC20621, PDC20622, PDC40518, PDC40519, PDC40718, PDC40719.
 
-ServerWorks:
+ServerWorks：
 
 > HT1000, ROSB4, CSB5, CSB6, K2, Frodo4, Frodo8.
 
-Silicon Image:
+Silicon Image：
 
 > SiI0680, SiI3112, SiI3114, SiI3512.
 
-SiS:
+SiS：
 
 > SIS180, SIS181, SIS182, SIS5513, SIS530, SIS540, SIS550, SIS620, SIS630, SIS630S, SIS633, SIS635, SIS730, SIS733, SIS735, SIS745, SIS961, SIS962, SIS963, SIS964, SIS965.
 
-VIA:
+VIA：
 
 > VT6410, VT6420, VT6421, VT82C586, VT82C586B, VT82C596, VT82C596B, VT82C686, VT82C686A, VT82C686B, VT8231, VT8233, VT8233A, VT8233C, VT8235, VT8237, VT8237A, VT8237S, VT8251, CX700, VX800, VX855, VX900.
 
@@ -794,21 +794,21 @@ VIA:
 
 [mvs(4)](https://man.freebsd.org/cgi/man.cgi?query=mvs&sektion=4&format=html) 驱动支持以下控制器：
 
-Gen-I (SATA 1.5Gbps):
+Gen-I (SATA 1.5Gbps)：
 
 - 88SX5040
 - 88SX5041
 - 88SX5080
 - 88SX5081
 
-Gen-II (SATA 3Gbps, NCQ, PMP):
+Gen-II (SATA 3Gbps, NCQ, PMP)：
 
 - 88SX6040
 - 88SX6041（含 Adaptec 1420SA）
 - 88SX6080
 - 88SX6081
 
-Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
+Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS)：
 
 - 88SX6042
 - 88SX7042（含 Adaptec 1430SA）
@@ -1006,7 +1006,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 
 [axe(4)](https://man.freebsd.org/cgi/man.cgi?query=axe&sektion=4&format=html) 驱动支持基于 ASIX Electronics AX88172/AX88178/AX88772/AX88772A/AX88772B/AX88760 的 USB 以太网适配器，包括：
 
-AX88172:
+AX88172：
 
 - AboCom UF200
 - Acer Communications EP1427X2
@@ -1024,7 +1024,7 @@ AX88172:
 - Sitecom LN-029
 - System TALKS Inc. SGC-X2UL
 
-AX88178:
+AX88178：
 
 - ASIX AX88178
 - Belkin F5D5055
@@ -1033,7 +1033,7 @@ AX88178:
 - Planex Communications GU1000T
 - Sitecom Europe LN-028
 
-AX88772:
+AX88772：
 
 - ASIX AX88772
 - Buffalo (Melco Inc.) LUA3-U2-ATX
@@ -1041,17 +1041,17 @@ AX88772:
 - Planex UE-200TX-G
 - Planex UE-200TX-G2
 
-AX88772A:
+AX88772A：
 
 - ASIX AX88772A
 - Cisco-Linksys USB200Mv2
 
-AX88772B:
+AX88772B：
 
 - ASIX AX88772B
 - Lenovo USB 2.0 Ethernet
 
-AX88760:
+AX88760：
 
 - ASIX AX88760
 
@@ -2748,7 +2748,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Avlab Technology PCI IO 2S
 - Avlab Low Profile PCI 4 Serial
 - Boca Research PCI Turbo Serial 658/654
-- Brainboxes:
+- Brainboxes：
 
   - Instashield PCIe IX-400, IX-200, IX-100
   - Instashield PCI IS-400, IS-200
@@ -2761,7 +2761,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Digi Neo PCIe 4 端口与 8 端口（带 RJ45 与不带 RJ45）
 - Digi Neo PCI 4 and 8 Port
 - Dolphin Peripherals PCI 4035/4014
-- Exar:
+- Exar：
 
   - XR17C/D152
   - XR17C154
@@ -2772,7 +2772,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
   - XR17V358
 
 - Feasso PCI FPP-02 2S1P
-- HP Diva Serial [GSP] Multiport UART:
+- HP Diva Serial [GSP] Multiport UART：
 
   - Tosca Console
   - Tosca Secondary
@@ -2783,7 +2783,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 - I-O DATA RSA-PCI2/R
 - IBM SurePOS 300 Series (481033H) serial ports
-- IC Book Labs:
+- IC Book Labs：
 
   - Dreadnought x16 Pro/Lite
   - Ironclad x8 Pro
@@ -2791,14 +2791,14 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
   - Gunboat x2 Low Profile
 
 - Kuroutoshikou SERIAL4P-LPPCI2
-- Lava Computers:
+- Lava Computers：
 
   - Dual Serial PCI
   - Quattro-PCIe
   - Quattro-PCI
   - Octopus-550 PCI
 
-- Moxa Technologies:
+- Moxa Technologies：
 
   - Smartio CP-102E/PCIe
   - Smartio CP-102EL/PCIe
@@ -2829,7 +2829,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 - Perle Ultraport4 Express PCIe Serial
 - Perle Speed8/Speed4/Speed2 LE PCI Serial
-- Quatech:
+- Quatech：
 
   - DSC-300/200/100 PCI
   - DSCLP-300/200/100 PCI
@@ -2855,7 +2855,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 - Syba Tech Ltd PCI-4S2P-550-ECP
 - Systembase SB16C1054/8 4/8 port serial
 - Titan PCI-800H/PCI-200H
-- VScom:
+- VScom：
 
   - PCIex-800H
   - PCI-200HV2
