@@ -655,9 +655,9 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Qlogic 2422
 - Qlogic 246x (aka 2432)
 - Qlogic 256x (aka 2532)
-- Qlogic 267x/836x (aka 2031/8031)
-- Qlogic 2690/2692/2694 (aka 2684/2692)
-- Qlogic 2740/2742/2764 (aka 2722/2714)
+- Qlogic 267x/836x（即 2031/8031）
+- Qlogic 2690/2692/2694（即 2684/2692）
+- Qlogic 2740/2742/2764（即 2722/2714）
 
 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 驱动支持以下硬件：
 
@@ -688,7 +688,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要固件版本（2.x、3.x、4.x 和 5.x），不过始终建议升级到控制器可用的最新固件。
 
@@ -799,14 +799,14 @@ Gen-I (SATA 1.5Gbps)：
 Gen-II (SATA 3Gbps, NCQ, PMP)：
 
 - 88SX6040
-- 88SX6041 (including Adaptec 1420SA)
+- 88SX6041（包括 Adaptec 1420SA）
 - 88SX6080
 - 88SX6081
 
 Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS)：
 
 - 88SX6042
-- 88SX7042 (including Adaptec 1430SA)
+- 88SX7042（包括 Adaptec 1430SA）
 - 88F5182 SoC
 - 88F6281 SoC
 - MV78100 SoC
@@ -921,7 +921,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS)：
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器既可集成在主板上的，也可位于以下附加卡上：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -1155,10 +1155,10 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Dell PowerEdge R300 integrated BCM5722 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1393,7 +1393,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Relia Combo-L/M-56k PC Card
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 - SMC EZCard PC Card, 8040-TX, 8041-TX (AX88x90), 8041-TX V.2 (TC5299J)
 - Socket LP-E, ES-1000 Ethernet/Serial, LP-E CF, LP-FE CF
 - Surecom EtherPerfect EP-427
@@ -1524,8 +1524,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 [ipheth(4)](https://man.freebsd.org/cgi/man.cgi?query=ipheth&sektion=4&format=html) 驱动支持以下设备：
 
-- Apple iPhone tethering (all models)
-- Apple iPad tethering (all models)
+- Apple iPhone 网络共享（所有型号）
+- Apple iPad 网络共享（所有型号）
 
 [ixgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=ixgbe&sektion=4&format=html) 驱动支持以下卡：
 
@@ -1983,7 +1983,7 @@ Farallon EtherWave 和 EtherMac 卡有两种类型。[ep(4)](https://man.freebsd
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动及任何其他 FreeBSD 驱动都不支持此调制解调器。
 
@@ -2870,7 +2870,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 [ubsa(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsa&sektion=4&format=html) 驱动支持以下适配器：
 
 - AnyData ADU-500A EV-DO modem
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 - Belkin F5U103
 - Belkin F5U120
 - e-Tek Labs Kwik232

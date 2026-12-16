@@ -764,7 +764,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Qlogic 2422
 - Qlogic 246x (aka 2432)
 - Qlogic 256x (aka 2532)
-- Qlogic 267x/836x (aka 2031/8031)
+- Qlogic 267x/836x（即 2031/8031）
 
 适用于 i386、ia64、amd64：[mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 驱动支持以下硬件：
 
@@ -795,7 +795,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要固件版本（2.x、3.x、4.x 和 5.x），但始终建议升级至控制器可用的最新固件。
 
@@ -906,14 +906,14 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 第二代（SATA 3Gbps、NCQ、PMP）：
 
 - 88SX6040
-- 88SX6041 (including Adaptec 1420SA)
+- 88SX6041（包括 Adaptec 1420SA）
 - 88SX6080
 - 88SX6081
 
 第二代增强版（SATA 3Gbps、NCQ、带 FBS 的 PMP）：
 
 - 88SX6042
-- 88SX7042 (including Adaptec 1430SA)
+- 88SX7042（包括 Adaptec 1430SA）
 - 88F5182 SoC
 - 88F6281 SoC
 - MV78100 SoC
@@ -1034,7 +1034,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器可以内置于主板，也可以位于以下附加卡之一：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - I-O DATA SC-UPCI (PC-98)
@@ -1122,7 +1122,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 
 适用于 i386：以下设备无人维护：
 
-- Mitsumi proprietary CD-ROM interface (all models) ([mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html))
+- Mitsumi 专有 CD-ROM 接口（所有型号）（[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)）
 
 ### 以太网接口
 
@@ -1292,10 +1292,10 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Dell PowerEdge R300 integrated BCM5722 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1530,7 +1530,7 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 - SMC EZCard PC Card, 8040-TX, 8041-TX (AX88x90), 8041-TX V.2 (TC5299J)
 - Socket LP-E, ES-1000 Ethernet/Serial, LP-E CF, LP-FE CF
 - Surecom EtherPerfect EP-427
@@ -2144,7 +2144,7 @@ Farallon EtherWave 和 EtherMac 卡有两种变体。[ep(4)](https://man.freebsd
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和任何其他 FreeBSD 驱动都不支持此调制解调器。
 
@@ -2664,7 +2664,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 [uart(4)](https://man.freebsd.org/cgi/man.cgi?query=uart&sektion=4&format=html) 驱动支持以下类别的 UART：
 
 - NS8250：基于 8250、16450、16550、16650、16750 或 16950 UART 的标准硬件。
-- SCC: serial communications controllers supported by the [scc(4)](https://man.freebsd.org/cgi/man.cgi?query=scc&sektion=4&format=html) device driver.
+- SCC：由 [scc(4)](https://man.freebsd.org/cgi/man.cgi?query=scc&sektion=4&format=html) 设备驱动支持的串行通信控制器。
 
 [scc(4)](https://man.freebsd.org/cgi/man.cgi?query=scc&sektion=4&format=html) 驱动支持以下类别的 SCC：
 
@@ -3139,7 +3139,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 适用于 i386、pc98、amd64：[ubsa(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsa&sektion=4&format=html) 驱动支持以下适配器：
 
 - AnyData ADU-500A EV-DO modem
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 - Belkin F5U103
 - Belkin F5U120
 - e-Tek Labs Kwik232
@@ -3409,7 +3409,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 适用于 amd64、i386、ia64、pc98：指点设备，包括：
 
-- The [atp(4)](https://man.freebsd.org/cgi/man.cgi?query=atp&sektion=4&format=html) driver provides support for the following Product IDs:
+- [atp(4)](https://man.freebsd.org/cgi/man.cgi?query=atp&sektion=4&format=html) 驱动支持以下 Product ID：
 
 - PowerBooks, iBooks (IDs: 0x020e, 0x020f, 0x0210, 0x0214, 0x0215, 0x0216)
 - Core Duo MacBook & MacBook Pro (IDs: 0x0217, 0x0218, 0x0219)
@@ -3424,7 +3424,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 - [amd64, i386, pc98] Bus mice and compatible devices ([mse(4)](https://man.freebsd.org/cgi/man.cgi?query=mse&sektion=4&format=html) driver)
 - [amd64, i386] PS/2 mice and compatible devices, including many laptop pointing devices ([psm(4)](https://man.freebsd.org/cgi/man.cgi?query=psm&sektion=4&format=html) driver)
-- Serial mice and compatible devices
+- 串行鼠标及兼容设备
 - [amd64, i386, ia64, pc98] USB mice ([ums(4)](https://man.freebsd.org/cgi/man.cgi?query=ums&sektion=4&format=html) driver)
 
 > **注意**
