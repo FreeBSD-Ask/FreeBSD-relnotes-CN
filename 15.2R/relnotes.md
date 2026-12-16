@@ -12,11 +12,11 @@ FreeBSD 15.2-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 安装说明请参阅 FreeBSD 手册的 [安装 FreeBSD](https://docs.freebsd.org/en/books/handbook/bsdinstall/) 章节。
 
-升级说明请参阅 [FreeBSD 15.2-RELEASE 升级说明](https://www.freebsd.org/releases/15.2R/upgrading)。
+升级说明请参阅 [FreeBSD 15.2-RELEASE 升级说明](upgrading.md)。
 
-支持的硬件信息请参阅 [FreeBSD 15.2-RELEASE 硬件兼容列表](https://www.freebsd.org/releases/15.2R/hardware)。
+支持的硬件信息请参阅 [FreeBSD 15.2-RELEASE 硬件兼容列表](hardware.md)。
 
-建议所有读者在安装或升级前查阅 [FreeBSD 15.2-RELEASE 勘误](https://www.freebsd.org/releases/15.2R/errata)。勘误文档包含发行周期后期发现的信息，如已知缺陷、安全公告或文档更正。
+建议所有读者在安装或升级前查阅 [FreeBSD 15.2-RELEASE 勘误](errata.md)。勘误文档包含发行周期后期发现的信息，如已知缺陷、安全公告或文档更正。
 
 ## 安全与勘误
 
@@ -137,9 +137,11 @@ FreeBSD 15.2-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 本节的变更仅影响使用基本系统软件包（有时称为 *pkgbase*）安装的系统，该功能在 FreeBSD 15.0 及更高版本中提供。
 
-在 aarch64、armv7、powerpc64、powerpc64le 和 riscv64 平台上，无功能的 `FreeBSD-apm` 软件包已移除。若已安装该软件包，应在升级后将其删除。[b04fa0f8b8c5](https://cgit.freebsd.org/src/commit/?id=b04fa0f8b8c5)。
+在 bsdinstall 中，基本系统软件包不再属于“技术预览”。发行版集现标记为“旧式”（legacy），并计划在 FreeBSD 16.0 中默认禁用。建议用户改用软件包集安装 FreeBSD 15.2。[8e85e2ea8e44](https://cgit.freebsd.org/src/commit/?id=8e85e2ea8e44)。（由 FreeBSD 基金会赞助）
 
-在 armv7、powerpc64、powerpc64le 和 riscv64 平台上，无功能的 `FreeBSD-acpi` 软件包已移除。若已安装该软件包，应在升级后将其删除。[58c08517ce5d](https://cgit.freebsd.org/src/commit/?id=58c08517ce5d)。
+在 aarch64、armv7、powerpc64、powerpc64le 和 riscv64 平台上，移除了无功能的 `FreeBSD-apm` 软件包。若已安装该软件包，应在升级后将其删除。[b04fa0f8b8c5](https://cgit.freebsd.org/src/commit/?id=b04fa0f8b8c5)。
+
+在 armv7、powerpc64、powerpc64le 和 riscv64 平台上，移除了无功能的 `FreeBSD-acpi` 软件包。若已安装该软件包，应在升级后将其删除。[58c08517ce5d](https://cgit.freebsd.org/src/commit/?id=58c08517ce5d)。
 
 本发行版新增在 Linux 与 macOS 主机上交叉构建基本系统软件包的实验性支持。构建主机须手动安装 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具。[0851f28403e3](https://cgit.freebsd.org/src/commit/?id=0851f28403e3)、[d2ce6ed7f553](https://cgit.freebsd.org/src/commit/?id=d2ce6ed7f553)、[f8b81bfc76d8](https://cgit.freebsd.org/src/commit/?id=f8b81bfc76d8)。
 
@@ -211,7 +213,7 @@ zstd 更新至 1.6.0。[c96b4809b2b7](https://cgit.freebsd.org/src/commit/?id=c9
 
 libc 中的解析器选项解析器现会拒绝选项名称和值末尾的多余字符，而不再静默截断。解析失败的数值参数（包括负值和溢出值）不再改变当前设置。[491337c8a21a](https://cgit.freebsd.org/src/commit/?id=491337c8a21a)。
 
-**/etc/protocols** 数据库已更新至 2026-03-09 的 IANA 协议编号列表，并记录了已弃用的协议编号，同时注明协议 240（pfsync）并非由 IANA 分配。[d661121660a0](https://cgit.freebsd.org/src/commit/?id=d661121660a0)。
+**/etc/protocols** 数据库更新至 2026-03-09 的 IANA 协议编号列表，并记录了已弃用的协议编号，同时注明协议 240（pfsync）并非由 IANA 分配。[d661121660a0](https://cgit.freebsd.org/src/commit/?id=d661121660a0)。
 
 ## 云支持
 
@@ -231,9 +233,21 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 ### 常规内核变更
 
+新增系统调用，改进进程描述符支持，并增强 Capsicum 能力模式下的功能：
+
+* [pdopenpid(2)](https://man.freebsd.org/cgi/man.cgi?query=pdopenpid&sektion=2&format=html)、[pddupfd(2)](https://man.freebsd.org/cgi/man.cgi?query=pddupfd&sektion=2&format=html) 和 [pdptrace(2)](https://man.freebsd.org/cgi/man.cgi?query=pdptrace&sektion=2&format=html) 系统调用。
+* `PD_PTRACE_CAP` 标志，`CAP_PTRACE` 与 `CAP_PDDUPFD` 权利，以及在能力模式下进行调试。
+* `NOTE_PDSIGCHLD` 事件，用于 `EVFILT_PROCDESC` 的 `NOTE_FORK` 事件，以及 `NOTE_REAP` 等 kqueue 事件。
+
+[43c9d80a4443](https://cgit.freebsd.org/src/commit/?id=43c9d80a4443)、[61f4a89823b7](https://cgit.freebsd.org/src/commit/?id=61f4a89823b7)、[74883c24a04a](https://cgit.freebsd.org/src/commit/?id=74883c24a04a)、[1cab7e212476](https://cgit.freebsd.org/src/commit/?id=1cab7e212476)、[4ce8f2940a6a](https://cgit.freebsd.org/src/commit/?id=4ce8f2940a6a)。（由 FreeBSD 基金会赞助）
+
+### 内核安全变更
+
 新增一项安全开关，可禁用非特权进程访问内核环境（kenv）。启用后，只有特权进程（包括 Jail 内的 root）才能读取内核环境变量，从而限制敏感信息的暴露。[da9d26a215a6](https://cgit.freebsd.org/src/commit/?id=da9d26a215a6)。
 
 [mac_do(4)](https://man.freebsd.org/cgi/man.cgi?query=mac_do&sektion=4&format=html) 安全模块现支持可配置的可执行文件路径，最多可授权八个路径用于凭据变更请求。这使 [mdo(1)](https://man.freebsd.org/cgi/man.cgi?query=mdo&sektion=1&format=html) 不在规范路径上的精简 Jail 场景成为可能，并允许其他用户空间程序使用 [setcred(2)](https://man.freebsd.org/cgi/man.cgi?query=setcred&sektion=2&format=html)。可通过 `security.mac.do.exec_paths` sysctl 和 `mac.do.exec_paths` Jail 参数进行配置。[8cbd56ec1c54](https://cgit.freebsd.org/src/commit/?id=8cbd56ec1c54)。（由 Google LLC（2025 年编程之夏）、FreeBSD 基金会（审阅、提交）赞助）
+
+内核现默认使用 `-fstack-protector-strong` 构建，受栈金丝雀（stack canary）保护的函数数量约增至原来的四倍。[7dc01dec4c3a](https://cgit.freebsd.org/src/commit/?id=7dc01dec4c3a)。
 
 ## 设备与驱动
 
@@ -241,9 +255,9 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 ### 设备驱动
 
-新增 [aq(4)](https://man.freebsd.org/cgi/man.cgi?query=aq&sektion=4&format=html) 驱动，支持 Marvell（原 Aquantia）AQtion 以太网控制器。[56e056aad561](https://cgit.freebsd.org/src/commit/?id=56e056aad561)、[031d15d1257](https://cgit.freebsd.org/src/commit/?id=031d15d1257)。（由 FreeBSD 基金会赞助）
+新增 [aq(4)](https://man.freebsd.org/cgi/man.cgi?query=aq&sektion=4&format=html) 驱动，支持 Marvell（原 Aquantia）AQtion 以太网控制器。[56e056aad561](https://cgit.freebsd.org/src/commit/?id=56e056aad561)、[031d15d12577](https://cgit.freebsd.org/src/commit/?id=031d15d12577)。（由 FreeBSD 基金会赞助）
 
-[aq(4)](https://man.freebsd.org/cgi/man.cgi?query=aq&sektion=4&format=html) 驱动已更新，支持 jumbo 帧、LRO、挂起/恢复以及 AQC113“Atlantic 2”设备。[8b08cf8d203](https://cgit.freebsd.org/src/commit/?id=8b08cf8d203)。
+[aq(4)](https://man.freebsd.org/cgi/man.cgi?query=aq&sektion=4&format=html) 驱动更新为支持 jumbo 帧、LRO、挂起/恢复以及 AQC113“Atlantic 2”设备。[8b08cf8d2032](https://cgit.freebsd.org/src/commit/?id=8b08cf8d2032)。
 
 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 和 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 驱动已针对局域网唤醒（Wake-on-LAN）进行重构，包括纠正唤醒能力通告与编程、按控制器处理 NVM、在挂起后恢复接收过滤器，以及更新 man 页文档。现在，82576 和 82574L 等其他控制器支持从 S3 唤醒，而不再通告不受支持的 82541ER 唤醒。[0cab2bc676d7](https://cgit.freebsd.org/src/commit/?id=0cab2bc676d7)。（由 BBOX.io 赞助）
 
@@ -267,7 +281,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 [ixgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=ixgbe&sektion=4&format=html) 驱动现将重置后反复导致发送失败的客体驱动所对应的虚拟功能隔离，防止某个故障客体使 82599 或 X540 物理功能对其他客体不可用。这样，同一适配器上的其他客体仍可使用该物理端口。[de91b2a0c393](https://cgit.freebsd.org/src/commit/?id=de91b2a0c393)。
 
-[ena(4)](https://man.freebsd.org/cgi/man.cgi?query=ena&sektion=4&format=html) 驱动已更新至 2.8.6 版本。[349b6a0ee633](https://cgit.freebsd.org/src/commit/?id=349b6a0ee633)。（由 Amazon, Inc. 赞助）
+[ena(4)](https://man.freebsd.org/cgi/man.cgi?query=ena&sektion=4&format=html) 驱动更新至 2.8.6 版本。[349b6a0ee633](https://cgit.freebsd.org/src/commit/?id=349b6a0ee633)。（由 Amazon, Inc. 赞助）
 
 移植自 OpenBSD 的新 [rge(4)](https://man.freebsd.org/cgi/man.cgi?query=rge&sektion=4&format=html) 驱动支持 Realtek RTL8125、RTL8126 和 RTL8127 PCIe 以太网控制器，速率分别可达 2.5、5 和 10 Gb/s。
 
@@ -275,7 +289,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 >
 > 使用 net/realtek-rge-kmod Port 的用户必须改用基本系统中的驱动，因为该 Port 不适用于 15.2-RELEASE。在重启进入新内核前，请从 **/boot/loader.conf** 中删除 `if_rge_name="/boot/modules/if_rge.ko"` 行。升级后，使用 `pkg delete realtek-rge-kmod` 删除旧软件包。
 
-[4bf8ce037dc8](https://cgit.freebsd.org/src/commit/?id=4bf8ce037dc8)。
+[b03beddc9664](https://cgit.freebsd.org/src/commit/?id=b03beddc9664)。
 
 [ntsync(4)](https://man.freebsd.org/cgi/man.cgi?query=ntsync&sektion=4&format=html) 驱动通过 **/dev/ntsync** 设备提供内核级的 Windows NT 同步原语支持，该设备与 Wine 和 Proton 使用的 Linux 接口兼容。Wine 应用程序和游戏因此可在内核而非用户空间中执行线程同步，从而降低开销，并提升 FreeBSD 上多线程 Windows 软件的性能和稳定性。[43702cfc0ccb](https://cgit.freebsd.org/src/commit/?id=43702cfc0ccb)。
 
@@ -341,7 +355,7 @@ EFI 引导加载器修复了此前跳转到错误代码导致引导失败的问�
 
 ### 常规网络
 
-libc 中的解析器 sortlist 解析器已重新实现，恢复了通过 sortlist 指令配置地址排序的能力。现接受带可选掩码或前缀长度的 IPv4 和 IPv6 地址，[resolver(5)](https://man.freebsd.org/cgi/man.cgi?query=resolver&sektion=5&format=html) 也已相应更新。[55f219b3f766](https://cgit.freebsd.org/src/commit/?id=55f219b3f766)。
+libc 中的 sortlist 解析器重新实现，恢复了通过 sortlist 指令配置地址排序的能力。现接受带可选掩码或前缀长度的 IPv4 和 IPv6 地址，[resolver(5)](https://man.freebsd.org/cgi/man.cgi?query=resolver&sektion=5&format=html) 也相应更新。[55f219b3f766](https://cgit.freebsd.org/src/commit/?id=55f219b3f766)。
 
 新增一项 sysctl 可调参数，可独立于发送卸载禁用 kTLS 接收卸载，为 TLS 接收路径的安全问题提供缓解措施。[4d3f5d2ca43c](https://cgit.freebsd.org/src/commit/?id=4d3f5d2ca43c)。（由 Netflix；Chelsio Communications 赞助）
 
@@ -355,7 +369,7 @@ rc.firewall 现支持为 `firewall_allowservices` 和 `firewall_trusted` 使用�
 
 本节介绍物理机、虚拟机监控器和虚拟化环境的一般硬件支持，以及未归入本文其他章节的硬件变更和更新。
 
-请参阅 [受 15.2-RELEASE 支持的硬件列表](https://www.freebsd.org/releases/15.2R/hardware)，以及[平台页面](https://www.freebsd.org/platforms/)以获取受支持 CPU 架构的完整列表。
+请参阅 [受 15.2-RELEASE 支持的硬件列表](hardware.md)，以及[平台页面](https://www.freebsd.org/platforms/)以获取受支持 CPU 架构的完整列表。
 
 ### 虚拟化支持
 
@@ -365,7 +379,7 @@ bhyve 的 NVMe 仿真现以正确的字节序存储手动配置的 eui64 值，�
 
 本节介绍基本系统中随附的手册（[man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html)）页和其他文档的变更。
 
-### Man 页
+### 手册页
 
 [man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html) 现除按 locale 风格路径搜索外，还会在 share/ja/man1、share/de/man1 和 share/ru/man1 等纯语言子目录中搜索翻译后的手册页。这样，仅使用 `$lang` 目录的 Port 所提供的本地化页面也能被找到，而不会静默回退到英文。[9fe7f514ef24](https://cgit.freebsd.org/src/commit/?id=9fe7f514ef24)。
 

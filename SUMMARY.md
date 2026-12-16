@@ -11,12 +11,15 @@
 
 * FreeBSD 15.2-RELEASE
   * [FreeBSD 15.2-RELEASE 发行说明](15.2R/relnotes.md)
+  * [FreeBSD 15.2-RELEASE 发行公告](15.2R/announce.md)
   * [FreeBSD 15.2-RELEASE 升级说明](15.2R/upgrading.md)
   * [FreeBSD 15.2-RELEASE 硬件兼容列表](15.2R/hardware.md)
   * [FreeBSD 15.2-RELEASE 自述文件](15.2R/readme.md)
   * [FreeBSD 15.2-RELEASE 勘误](15.2R/errata.md)
-  * [FreeBSD 15.2-RC2 签名校验文件](15.2R/signatures.md)
+  * [FreeBSD 15.2-RELEASE 签名校验文件](15.2R/signatures.md)
   * [FreeBSD 15.2-RELEASE 发布计划](15.2R/schedule.md)
+  * [FreeBSD 15.2-RELEASE EC2 修补版 AMI](15.2R/ec2-ami-ids/latest.md)
+  * [FreeBSD 15.2-RELEASE EC2 AMI](15.2R/ec2-ami-ids/release.md)
 * FreeBSD 15.1-RELEASE
   * [FreeBSD 15.1-RELEASE 发行说明（2026 年 6 月 16 日）](15.1R/relnotes.md)
   * [FreeBSD 15.1-RELEASE 发行公告](15.1R/announce.md)
