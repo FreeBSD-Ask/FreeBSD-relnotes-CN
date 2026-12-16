@@ -669,7 +669,7 @@ EPSON PC-386/486/586 系列（与 NEC PC-9801 系列兼容）受支持。
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 [i386,ia64,amd64] 支持所有主要的固件版本（2.x、3.x、4.x 和 5.x），不过始终建议升级到控制器可用的最新固件。未列出的兼容 Mylex 控制器应该可以工作，但尚未验证。
 
@@ -916,10 +916,10 @@ EPSON PC-386/486/586 系列（与 NEC PC-9801 系列兼容）受支持。
 - Dell PowerEdge 2650 integrated BCM5703 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1084,7 +1084,7 @@ EPSON PC-386/486/586 系列（与 NEC PC-9801 系列兼容）受支持。
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 - SMC EZCard PC Card, 8040-TX, 8041-TX, 8041-TX V.2
 - Socket LP-E, ES-1000 Ethernet/Serial, LP-E CF, LP-FE CF
 - Surecom EtherPerfect EP-427
@@ -1569,7 +1569,7 @@ EPSON PC-386/486/586 系列（与 NEC PC-9801 系列兼容）受支持。
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动程序和其他任何驱动程序都不支持此调制解调器。
 
@@ -2489,7 +2489,7 @@ EPSON PC-386/486/586 系列（与 NEC PC-9801 系列兼容）受支持。
 - GoHubs GoCOM232
 - Huawei Technologies Mobile card (3G)
 - Novatel Wireless Merlin U740（仅支持基本调制解调器端口）
-- Option Globetrotter 3G (aka Vodafone Mobile Connect Card 3G)
+- Option Globetrotter 3G（即 Vodafone Mobile Connect Card 3G）
 - Option Globetrotter 3G Quad
 - Option Globetrotter 3G Fusion（不支持 WLAN，仅支持基本的 3G 调制解调器端口）
 - Option Globetrotter 3G Fusion Quad（不支持 WLAN）

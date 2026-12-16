@@ -158,7 +158,7 @@ notify 100 {
 };
 ```
 
-##### 2.2.2.1 Multimedia Support
+##### 2.2.2.1 多媒体支持
 
 [acpi_video(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi_video&sektion=4&format=html) 驱动现在支持 LCD 亮度控制通知处理程序。
 
@@ -170,7 +170,7 @@ notify 100 {
 
 [snd_hda(4)](https://man.freebsd.org/cgi/man.cgi?query=snd_hda&sektion=4&format=html) 驱动现在支持多声道（4.0 和 7.1）播放。由于尚未确定的同步问题，5.1 模式支持现已禁用。支持 7.1 模式的设备可以通过 [sound(4)](https://man.freebsd.org/cgi/man.cgi?query=sound&sektion=4&format=html) 完成的软件上混来处理 5.1 操作。请注意，立体声流不再复制到所有端口。
 
-##### 2.2.2.2 Network Interface Support
+##### 2.2.2.2 网络接口支持
 
 [ath(4)](https://man.freebsd.org/cgi/man.cgi?query=ath&sektion=4&format=html) 驱动现在支持基于 Atheros AR9285 的设备。
 

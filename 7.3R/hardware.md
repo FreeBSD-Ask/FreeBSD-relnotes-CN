@@ -723,7 +723,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 - Mylex AcceleRAID 150 (DAC960PRL)
 - Mylex AcceleRAID 250 (DAC960PTL1)
 - Mylex eXtremeRAID 1100 (DAC1164P)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 [i386,ia64,amd64] 支持所有主要的固件版本（2.x、3.x、4.x 和 5.x），但始终建议将控制器升级到最新的固件。未列出的兼容 Mylex 控制器应该也能用，但尚未验证。
 
@@ -831,7 +831,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 支持的 SCSI 控制器可以嵌入主板，也可以位于以下附加板卡上：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - I-O DATA SC-UPCI (PC-98)
@@ -916,7 +916,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 
 [i386] 以下设备无人维护：
 
-- Mitsumi proprietary CD-ROM interface (all models) ([mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html))
+- Mitsumi 专有 CD-ROM 接口（所有型号）（[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)）
 
 ---
 
@@ -1016,10 +1016,10 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 - Dell PowerEdge 2650 integrated BCM5703 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1196,7 +1196,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 - SMC Elite 16 WD8013
 - SMC Elite Ultra
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 - SMC EZCard PC Card, 8040-TX, 8041-TX, 8041-TX V.2
 - Socket LP-E, ES-1000 Ethernet/Serial, LP-E CF, LP-FE CF
 - Surecom EtherPerfect EP-427
@@ -1708,7 +1708,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何驱动都不支持此调制解调器。
 
@@ -2651,17 +2651,17 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 
 [i386,pc98,amd64] [ubsa(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsa&sektion=4&format=html) 驱动支持以下适配器：
 
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 - Belkin F5U103
 - Belkin F5U120
 - e-Tek Labs Kwik232
 - GoHubs GoCOM232
 - Huawei Technologies Mobile card (3G)
-- Novatel Wireless Merlin U740 (only basic modem port supported)
-- Option Globetrotter 3G (aka Vodafone Mobile Connect Card 3G)
+- Novatel Wireless Merlin U740（仅支持基本调制解调器端口）
+- Option Globetrotter 3G（即 Vodafone Mobile Connect Card 3G）
 - Option Globetrotter 3G Quad
-- Option Globetrotter 3G Fusion (no WLAN support, only basic 3G modem port)
-- Option Globetrotter 3G Fusion Quad (no WLAN support)
+- Option Globetrotter 3G Fusion（不支持 WLAN，仅支持基本 3G 调制解调器端口）
+- Option Globetrotter 3G Fusion Quad（不支持 WLAN）
 - Peracom single port serial adapter
 - Qualcomm, Inc. ZTE CDMA Technologies MSM
 

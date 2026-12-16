@@ -1274,7 +1274,7 @@ SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
 
 - Mylex eXtremeRAID 1100 (DAC1164P)
 
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要的固件版本（2.x、3.x、4.x 和 5.x），不过始终建议将控制器升级到最新的可用固件。
 
@@ -1358,7 +1358,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 
 - 88SX6040
 
-- 88SX6041 (including Adaptec 1420SA)
+- 88SX6041（包括 Adaptec 1420SA）
 
 - 88SX6080
 
@@ -1368,7 +1368,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 
 - 88SX6042
 
-- 88SX7042 (including Adaptec 1430SA)
+- 88SX7042（包括 Adaptec 1430SA）
 
 - 88F5182 SoC
 
@@ -1496,7 +1496,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 
 - ASUS SC-200, SC-896
 
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 
 - DawiControl DC2976UW
 
@@ -1636,7 +1636,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 
 [i386] 以下设备无人维护：
 
-- Mitsumi proprietary CD-ROM interface (all models) ([mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html))
+- Mitsumi 专有 CD-ROM 接口（所有型号）（[mcd(4)](https://man.freebsd.org/cgi/man.cgi?query=mcd&sektion=4&format=html)）
 
 ### 3.2 以太网接口
 
@@ -1878,13 +1878,13 @@ AX88760：
 
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
 
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
 
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 
 - Netgear GA302T (10/100/1000baseTX)
 
@@ -2212,7 +2212,7 @@ AX88760：
 
 - SMC EtherEZ98 (flags 0x000000) (PC-98)
 
-- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W and clones
+- SMC WD8003E/WD8003EBT/WD8003S/WD8003SBT/WD8003W/WD8013EBT/WD8013W 及兼容产品
 
 - SMC EZCard PC Card, 8040-TX, 8041-TX (AX88x90), 8041-TX V.2 (TC5299J)
 
@@ -3106,7 +3106,7 @@ Farallon EtherWave 和 EtherMac 卡有两种款式。[ep(4)](https://man.freebsd
 
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
 
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都带有内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他任何 FreeBSD 驱动都不支持此调制解调器。
 
@@ -4396,7 +4396,7 @@ Farallon EtherWave 和 EtherMac 卡有两种款式。[ep(4)](https://man.freebsd
 
 - AnyData ADU-500A EV-DO modem
 
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 
 - Belkin F5U103
 
