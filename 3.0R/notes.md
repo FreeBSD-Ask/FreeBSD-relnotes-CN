@@ -1,4 +1,4 @@
-# FreeBSD 3.0-RELEASE 发行说明（1998 年 10 月）
+# FreeBSD 3.0-RELEASE 发行说明
 
 **发行说明**
 

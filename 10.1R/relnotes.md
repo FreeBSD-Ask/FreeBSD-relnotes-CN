@@ -1,4 +1,4 @@
-# FreeBSD 10.1-RELEASE 发行说明（2014 年 11 月 14 日）
+# FreeBSD 10.1-RELEASE 发行说明
 
 ## 摘要
 

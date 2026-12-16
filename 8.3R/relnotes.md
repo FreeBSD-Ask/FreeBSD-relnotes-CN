@@ -1,4 +1,4 @@
-# FreeBSD 8.3-RELEASE 发行说明（2012 年 4 月 18 日）
+# FreeBSD 8.3-RELEASE 发行说明
 
 - [发行说明](relnotes-detailed.md)
 - [硬件兼容列表](hardware.md)

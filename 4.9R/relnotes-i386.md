@@ -1,4 +1,4 @@
-# FreeBSD 4.9-RELEASE i386 发行说明（2003 年 10 月 28 日）
+# FreeBSD 4.9-RELEASE i386 发行说明
 
 **FreeBSD 项目**
 

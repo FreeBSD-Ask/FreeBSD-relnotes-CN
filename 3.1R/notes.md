@@ -1,4 +1,4 @@
-# FreeBSD 3.1-RELEASE 发行说明（1999 年 2 月）
+# FreeBSD 3.1-RELEASE 发行说明
 
 **发行说明**
 

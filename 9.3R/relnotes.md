@@ -1,4 +1,4 @@
-# FreeBSD 9.3-RELEASE 发行说明（2014 年 7 月 16 日）
+# FreeBSD 9.3-RELEASE 发行说明
 
 ## 摘要
 

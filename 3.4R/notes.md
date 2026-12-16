@@ -1,4 +1,4 @@
-# FreeBSD 3.4-RELEASE 发行说明（1999 年 12 月）
+# FreeBSD 3.4-RELEASE 发行说明
 
 **发行说明 - FREEBSD 3.4-RELEASE**
 

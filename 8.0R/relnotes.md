@@ -1,4 +1,4 @@
-# FreeBSD 8.0-RELEASE 发行说明（2009 年 11 月 25 日）
+# FreeBSD 8.0-RELEASE 发行说明
 
 ## 发行亮点
 

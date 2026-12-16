@@ -1,4 +1,4 @@
-# FreeBSD 6.3-RELEASE amd64 发行说明（2008 年 1 月 18 日）
+# FreeBSD 6.3-RELEASE amd64 发行说明
 
 **FreeBSD 项目**
 

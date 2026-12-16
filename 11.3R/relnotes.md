@@ -1,4 +1,4 @@
-# FreeBSD 11.3-RELEASE 发行说明（2019 年 7 月 9 日）
+# FreeBSD 11.3-RELEASE 发行说明
 
 ## 摘要
 

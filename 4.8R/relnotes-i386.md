@@ -1,4 +1,4 @@
-# FreeBSD 4.8-RELEASE i386 发行说明（2003 年 4 月 3 日）
+# FreeBSD 4.8-RELEASE i386 发行说明
 
 **FreeBSD 项目**
 

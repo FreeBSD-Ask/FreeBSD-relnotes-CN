@@ -1,4 +1,4 @@
-# FreeBSD 13.4-RELEASE 发行说明（2024 年 9 月 17 日）
+# FreeBSD 13.4-RELEASE 发行说明
 
 - 原文地址：[FreeBSD 13.4-RELEASE Release Notes](https://www.freebsd.org/releases/13.4R/relnotes/)
 

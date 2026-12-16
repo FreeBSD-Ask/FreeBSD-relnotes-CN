@@ -1,4 +1,4 @@
-# FreeBSD 6.2-RELEASE amd64 发行说明（2007 年 1 月 15 日）
+# FreeBSD 6.2-RELEASE amd64 发行说明
 
 **FreeBSD 项目**
 

@@ -1,4 +1,4 @@
-# FreeBSD 9.0-RELEASE 发行说明（2012 年 1 月 12 日）
+# FreeBSD 9.0-RELEASE 发行说明
 
 > **重要**：如果你要从之前的 FreeBSD 版本升级，请仔细阅读[发行说明中的升级部分](http://www.FreeBSD.org/releases/9.0R/relnotes-detailed.html#UPGRADE)，了解值得注意的不兼容性。
 

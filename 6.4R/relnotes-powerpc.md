@@ -1,4 +1,4 @@
-# FreeBSD 6.4-RELEASE powerpc 发行说明（2008 年 11 月 28 日）
+# FreeBSD 6.4-RELEASE powerpc 发行说明
 
 **FreeBSD 项目**
 

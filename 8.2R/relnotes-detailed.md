@@ -1,4 +1,4 @@
-# FreeBSD 8.2-RELEASE 详细发行说明（2011 年 2 月 24 日）
+# FreeBSD 8.2-RELEASE 详细发行说明
 
 **FreeBSD 项目**
 

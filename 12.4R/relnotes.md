@@ -1,4 +1,4 @@
-# FreeBSD 12.4-RELEASE 发行说明（2022 年 12 月 5 日）
+# FreeBSD 12.4-RELEASE 发行说明
 
 ## 摘要
 

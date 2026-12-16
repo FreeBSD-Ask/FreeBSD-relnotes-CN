@@ -1,4 +1,4 @@
-# FreeBSD 5.4-RELEASE pc98 发行说明（2005 年 5 月 9 日）
+# FreeBSD 5.4-RELEASE pc98 发行说明
 
 原文链接：[FreeBSD/pc98 5.4-RELEASE Release Notes](https://www.freebsd.org/releases/5.4R/relnotes-pc98/)
 

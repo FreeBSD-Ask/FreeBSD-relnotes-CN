@@ -1,4 +1,4 @@
-# FreeBSD 15.1-RELEASE 发行说明（2026 年 6 月 16 日）
+# FreeBSD 15.1-RELEASE 发行说明
 
 - 原文地址：[FreeBSD 15.1-RELEASE Release Notes](https://www.freebsd.org/releases/15.1R/relnotes/)
 

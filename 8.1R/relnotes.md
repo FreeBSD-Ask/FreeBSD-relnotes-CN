@@ -1,4 +1,4 @@
-# FreeBSD 8.1-RELEASE 发行说明（2010 年 7 月 23 日）
+# FreeBSD 8.1-RELEASE 发行说明
 
 ## 发行亮点
 

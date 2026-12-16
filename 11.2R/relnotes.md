@@ -1,4 +1,4 @@
-# FreeBSD 11.2-RELEASE 发行说明（2018 年 6 月 28 日）
+# FreeBSD 11.2-RELEASE 发行说明
 
 - 原文链接：[FreeBSD 11.2-RELEASE Release Notes](https://www.freebsd.org/releases/11.2R/relnotes/)
 

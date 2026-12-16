@@ -205,7 +205,7 @@ This file provides guidance to AI coding agents (Claude Code, ZCode, Codex 等) 
 
 ### 5. 目录与 slug 同步（全量重译前提）
 
-- 中文目录与文件名必须与 `en/releases/` 一一对应，包括 14.6R、15.2R 等尚未正式发布的版本目录。
+- 中文目录与文件名必须与 `en/releases/` 一一对应；尚未正式发布的版本（如 14.6R）不建目录，待正式发布后再补齐。
 - 英文中的 `_index.adoc` 是发行版索引页，不单独翻译；多架构发行版的 `notes.adoc`/`relnotes.adoc` 若仅为指向各架构页面的存根索引，也不单独翻译。
 - 新增或重命名文件后，同步更新 `SUMMARY.md`（`mu-lu.md` 由 `mulu.yml` 自动生成）以及正文中的相对链接。
 
@@ -236,5 +236,6 @@ This file provides guidance to AI coding agents (Claude Code, ZCode, Codex 等) 
 - **文件编码**：统一使用 UTF-8 但禁止使用 BOM 标记，换行符统一 LF
 - **临时文件**：任何临时文件或脚本均放置在 `script/` 目录下，执行完成后不需要清理，保持原样即可
 - **PowerShell 限制**：当想使用 PowerShell 时，尽量转成 Python 脚本
+- **README 发布计划表**：README.md 的“未来发布计划”与“安全支持与生命周期”两张表须与 <https://www.freebsd.org/releng/> 和 <https://www.freebsd.org/security/#sup> 保持同步；每次同步上游 `freebsd-doc` 或发布新版本时，连带核对这两张表的版本号与日期，首次同步时确认计划表行数（官网 2026-12-14 更新为 7 行）
 - **AI 不可见字符**：AI 生成文本可能夹带零宽字符（U+200B/200C/200D、U+2060）、BOM（U+FEFF）、双向标记（U+200E/200F、U+202A–202E、U+2066–2069）、Tag 块（U+E0000–E007F，疑似 LLM 水印）、变体选择符（U+FE00–FE0F、U+E0100–E01EF）、软连字符（U+00AD）、不换行空格（U+00A0）等不可见字符，会破坏搜索、字符串匹配与渲染。校对或新增内容时如怀疑混入此类字符，可运行 Rust 检测工具 `script/_work/detect_inv`（`cargo build --release` 后执行 `target/release/detect_inv.exe --list <清单文件>`，逐个文件输出行号与码点）。该工具把 U+0009（Tab）视为嵌套列表的合法缩进而跳过——hardware 文件中的 `*\tAdaptec` 这类缩进**不得删除**，否则会破坏列表层级。2026-12-16 全量扫描 833 个 `.md` 文件，全书 AI 不可见字符数为 0。
 - **结构复核工具**：`script/_work/check_pair`（Rust）逐文件对比 AsciiDoc 原文与 Markdown 译文的列表项、表格行、标题数；`script/_work/fix_angle`（Rust）把 `<[文字](url)>` 形式的尖括号包裹链接还原为 `[文字](url)`，并支持 `--tip` 修正行首 `>**` 为 `> **`；`script/_work/apply_tm`（Rust）按翻译记忆表（TSV：英文行 + TAB + 中文行）对目标文件做整行精确替换，查表时忽略行首的 `-`、`*` 标记及其后的空格或制表符。三者均为只读审计/精确改写工具，使用前先跑试运行（不带 `--apply`）核对命中数。

@@ -1,4 +1,4 @@
-# FreeBSD 10.4-RELEASE 发行说明（2017 年 10 月 3 日）
+# FreeBSD 10.4-RELEASE 发行说明
 
 ## 摘要
 

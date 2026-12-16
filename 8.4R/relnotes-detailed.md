@@ -1,4 +1,4 @@
-# FreeBSD 8.4-RELEASE 详细发行说明（2013 年 6 月 7 日）
+# FreeBSD 8.4-RELEASE 详细发行说明
 
 **FreeBSD 项目**
 

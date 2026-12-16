@@ -1,4 +1,4 @@
-# FreeBSD 9.1-RELEASE 详细发行说明（2012 年 12 月 30 日）
+# FreeBSD 9.1-RELEASE 详细发行说明
 
 原文链接：[FreeBSD 9.1-RELEASE Release Notes](https://www.freebsd.org/releases/9.1R/relnotes-detailed/)
 

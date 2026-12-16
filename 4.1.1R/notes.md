@@ -1,4 +1,4 @@
-# FreeBSD 4.1.1-RELEASE 发行说明（2000 年 9 月 27 日）
+# FreeBSD 4.1.1-RELEASE 发行说明
 
 **i386 平台特定说明**
 

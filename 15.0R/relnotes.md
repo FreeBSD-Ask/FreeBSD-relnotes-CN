@@ -1,4 +1,4 @@
-# FreeBSD 15.0-RELEASE 发行说明（2025 年 12 月 2 日）
+# FreeBSD 15.0-RELEASE 发行说明
 
 - 原文地址：[FreeBSD 15.0-RELEASE Release Notes](https://www.freebsd.org/releases/15.0R/relnotes/)
 

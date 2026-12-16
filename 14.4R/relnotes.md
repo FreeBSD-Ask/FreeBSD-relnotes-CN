@@ -1,4 +1,4 @@
-# FreeBSD 14.4-RELEASE 发行说明（2026 年 3 月 10 日）
+# FreeBSD 14.4-RELEASE 发行说明
 
 - 原文地址：[FreeBSD 14.4-RELEASE Release Notes](https://www.freebsd.org/releases/14.4R/relnotes/)
 - 版本：[Alexander Ziaee](https://cgit.freebsd.org/doc/commit/?id=97584c7947)

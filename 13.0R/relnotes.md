@@ -1,4 +1,4 @@
-# FreeBSD 13.0-RELEASE 发行说明（2021 年 4 月 13 日）
+# FreeBSD 13.0-RELEASE 发行说明
 
 ## 摘要
 

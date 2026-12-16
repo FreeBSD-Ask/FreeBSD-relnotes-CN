@@ -1,4 +1,4 @@
-# FreeBSD 11.4-RELEASE 发行说明（2020 年 6 月 23 日）
+# FreeBSD 11.4-RELEASE 发行说明
 
 - 原文链接：[FreeBSD 11.4-RELEASE Release Notes](https://www.freebsd.org/releases/11.4R/relnotes/)
 
