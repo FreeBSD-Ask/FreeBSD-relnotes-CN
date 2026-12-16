@@ -773,14 +773,14 @@ Qlogic QLE2874（即 2814）
 第二代（SATA 3Gbps、NCQ、PMP）：
 
 - 88SX6040
-- 88SX6041 (including Adaptec 1420SA)
+- 88SX6041（包括 Adaptec 1420SA）
 - 88SX6080
 - 88SX6081
 
 第二代增强版（SATA 3Gbps、NCQ、支持 FBS 的 PMP）：
 
 - 88SX6042
-- 88SX7042 (including Adaptec 1430SA)
+- 88SX7042（包括 Adaptec 1430SA）
 - 88F5182 SoC
 - 88F6281 SoC
 - MV78100 SoC
@@ -871,7 +871,7 @@ Emulex 64/32G FC GEN 7 HBAS
 **sym** 支持的 SCSI 控制器可以内置于主板，也可以位于以下扩展卡之一：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -1060,10 +1060,10 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 - Dell PowerEdge R300 integrated BCM5722 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1350,8 +1350,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 以下设备受 **ipheth** 驱动支持：
 
-- Apple iPhone tethering (all models)
-- Apple iPad tethering (all models)
+- Apple iPhone 网络共享（所有型号）
+- Apple iPad 网络共享（所有型号）
 
 **ix** 驱动支持 Intel 10Gb 以太网 PCIe 适配器，包括：
 
@@ -1734,8 +1734,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 **uhso** 驱动应可与 Option 的大多数设备配合工作。以下设备已经验证可正常工作
 
-- Option GlobeSurfer iCON 7.2 (new firmware)
-- Option GlobeTrotter Max 7.2 (new firmware)
+- Option GlobeSurfer iCON 7.2（新固件）
+- Option GlobeTrotter Max 7.2（新固件）
 - Option iCON 225
 - Option iCON 452
 - Option iCON 505
@@ -1782,7 +1782,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡都内置了专有调制解调器。**xl** 驱动和其他任何 FreeBSD 驱动都不支持此调制解调器。
 
@@ -2883,7 +2883,7 @@ Sharp W-ZERO3 ES Spart Phone
 **ubsa** 驱动支持以下适配器：
 
 - AnyData ADU-500A EV-DO modem
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 - Belkin F5U103
 - Belkin F5U120
 - e-Tek Labs Kwik232

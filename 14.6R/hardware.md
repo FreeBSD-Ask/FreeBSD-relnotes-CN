@@ -680,7 +680,7 @@ VIA：
 - Mylex AcceleRAID 150 (DAC960PRL) (Wide Ultra2 SCSI)
 - Mylex AcceleRAID 250 (DAC960PTL1) (Wide Ultra2 SCSI)
 - Mylex eXtremeRAID 1100 (DAC1164P) (Wide Ultra2 SCSI)
-- RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+- RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 > **注意**：
 >
@@ -797,14 +797,14 @@ Gen-I (SATA 1.5Gbps):
 Gen-II (SATA 3Gbps, NCQ, PMP):
 
 - 88SX6040
-- 88SX6041 (including Adaptec 1420SA)
+- 88SX6041（包括 Adaptec 1420SA）
 - 88SX6080
 - 88SX6081
 
 Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 
 - 88SX6042
-- 88SX7042 (including Adaptec 1430SA)
+- 88SX7042（包括 Adaptec 1430SA）
 - 88F5182 SoC
 - 88F6281 SoC
 - MV78100 SoC
@@ -896,7 +896,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动支持的 SCSI 控制器可内置于主板，或位于以下扩展板之一：
 
 - ASUS SC-200, SC-896
-- Data Technology DTC3130 (all variants)
+- Data Technology DTC3130（所有变体）
 - DawiControl DC2976UW
 - Diamond FirePort (all)
 - NCR cards (all)
@@ -1087,10 +1087,10 @@ AX88760:
 - Dell PowerEdge R300 integrated BCM5722 NIC (10/100/1000baseTX)
 - IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 - HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-- HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 - HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 - HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-- HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+- HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 - Netgear GA302T (10/100/1000baseTX)
 - SysKonnect SK-9D21 (10/100/1000baseTX)
 - SysKonnect SK-9D41 (1000baseSX)
@@ -1410,8 +1410,8 @@ AX88760:
 
 [ipheth(4)](https://man.freebsd.org/cgi/man.cgi?query=ipheth&sektion=4&format=html) 驱动支持以下设备：
 
-- Apple iPhone tethering (all models)
-- Apple iPad tethering (all models)
+- Apple iPhone 网络共享（所有型号）
+- Apple iPad 网络共享（所有型号）
 
 [ix(4)](https://man.freebsd.org/cgi/man.cgi?query=ix&sektion=4&format=html) 驱动支持 Intel 10Gb 以太网 PCIe 适配器，包括：
 
@@ -1797,8 +1797,8 @@ AX88760:
 
 [uhso(4)](https://man.freebsd.org/cgi/man.cgi?query=uhso&sektion=4&format=html) 驱动应能与 Option 的大多数设备配合工作。以下设备已验证可工作：
 
-- Option GlobeSurfer iCON 7.2 (new firmware)
-- Option GlobeTrotter Max 7.2 (new firmware)
+- Option GlobeSurfer iCON 7.2（新固件）
+- Option GlobeTrotter Max 7.2（新固件）
 - Option iCON 225
 - Option iCON 452
 - Option iCON 505
@@ -1855,7 +1855,7 @@ AX88760:
 - 3Com 3c450 HomeConnect adapters
 - 3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 - 3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-- 3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+- 3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列 CardBus 卡和 3C556 系列 MiniPCI 卡均内置专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和其他 FreeBSD 驱动均不支持该调制解调器。
 
@@ -2610,8 +2610,8 @@ Marvell 88W8363 IEEE 802.11n wireless network adapters ([mwl(4)](https://man.fre
 
 [uhso(4)](https://man.freebsd.org/cgi/man.cgi?query=uhso&sektion=4&format=html) 驱动应能与 Option 的大多数设备配合工作。以下设备已验证可工作：
 
-- Option GlobeSurfer iCON 7.2 (new firmware)
-- Option GlobeTrotter Max 7.2 (new firmware)
+- Option GlobeSurfer iCON 7.2（新固件）
+- Option GlobeTrotter Max 7.2（新固件）
 - Option iCON 225
 - Option iCON 452
 - Option iCON 505
@@ -2943,7 +2943,7 @@ Marvell 88W8363 IEEE 802.11n wireless network adapters ([mwl(4)](https://man.fre
 [ubsa(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsa&sektion=4&format=html) 驱动支持以下适配器：
 
 - AnyData ADU-500A EV-DO modem
-- AnyData ADU-E100A (no EV-DO mode support)
+- AnyData ADU-E100A（不支持 EV-DO 模式）
 - Belkin F5U103
 - Belkin F5U120
 - e-Tek Labs Kwik232

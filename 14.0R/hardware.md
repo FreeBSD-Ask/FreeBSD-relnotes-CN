@@ -647,7 +647,7 @@ Qlogic QLE2874（又名 2814）
 *	Mylex AcceleRAID 150 (DAC960PRL)
 *	Mylex AcceleRAID 250 (DAC960PTL1)
 *	Mylex eXtremeRAID 1100 (DAC1164P)
-*	RAIDarray 230 controllers, aka the Ultra-SCSI DEC KZPAC-AA (1-ch, 4MB cache), KZPAC-CA (3-ch, 4MB), KZPAC-CB (3-ch, 8MB cache)
+*	RAIDarray 230 控制器，即 Ultra-SCSI DEC KZPAC-AA（1 通道，4MB 缓存）、KZPAC-CA（3 通道，4MB）、KZPAC-CB（3 通道，8MB 缓存）
 
 支持所有主要固件版本（2.x、3.x、4.x 和 5.x），但是始终建议升级到控制器可用的最新固件版本。
 
@@ -763,14 +763,14 @@ Gen-I (SATA 1.5Gbps):
 Gen-II (SATA 3Gbps, NCQ, PMP):
 
 *	88SX6040
-*	88SX6041 (including Adaptec 1420SA)
+*	88SX6041（包括 Adaptec 1420SA）
 *	88SX6080
 *	88SX6081
 
 Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 
 *	88SX6042
-*	88SX7042 (including Adaptec 1430SA)
+*	88SX7042（包括 Adaptec 1430SA）
 *	88F5182 SoC
 *	88F6281 SoC
 *	MV78100 SoC
@@ -862,7 +862,7 @@ Emulex 64/32G FC GEN 7 HBAS
 [sym(4)](https://man.freebsd.org/cgi/man.cgi?query=sym&sektion=4&format=html) 驱动的 SCSI 控制器可以板载集成，也可以是以下附加卡：
 
 *	ASUS SC-200, SC-896
-*	Data Technology DTC3130 (all variants)
+*	Data Technology DTC3130（所有变体）
 *	DawiControl DC2976UW
 *	Diamond FirePort (all)
 *	NCR cards (all)
@@ -1051,10 +1051,10 @@ ASIX Electronics AX88178A/AX88179 USB 千兆以太网适配器（[axge(4)](https
 *	Dell PowerEdge R300 integrated BCM5722 NIC (10/100/1000baseTX)
 *	IBM x235 server integrated BCM5703x NIC (10/100/1000baseTX)
 *	HP Compaq dc7600 integrated BCM5752 NIC (10/100/1000baseTX)
-*	HP ProLiant NC7760 embedded Gigabit NIC (10/100/1000baseTX)
+*	HP ProLiant NC7760 嵌入式千兆网卡（10/100/1000baseTX）
 *	HP ProLiant NC7770 PCI-X Gigabit NIC (10/100/1000baseTX)
 *	HP ProLiant NC7771 PCI-X Gigabit NIC (10/100/1000baseTX)
-*	HP ProLiant NC7781 embedded PCI-X Gigabit NIC (10/100/1000baseTX)
+*	HP ProLiant NC7781 嵌入式 PCI-X 千兆网卡（10/100/1000baseTX）
 *	Netgear GA302T (10/100/1000baseTX)
 *	SysKonnect SK-9D21 (10/100/1000baseTX)
 *	SysKonnect SK-9D41 (1000baseSX)
@@ -1341,8 +1341,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 [ipheth(4)](https://man.freebsd.org/cgi/man.cgi?query=ipheth&sektion=4&format=html) 驱动支持以下设备：
 
-*	Apple iPhone tethering (all models)
-*	Apple iPad tethering (all models)
+*	Apple iPhone 网络共享（所有型号）
+*	Apple iPad 网络共享（所有型号）
 
 [ix(4)](https://man.freebsd.org/cgi/man.cgi?query=ix&sektion=4&format=html) 驱动支持 Intel 10Gb 以太网 PCIe 适配器，包括：
 
@@ -1725,8 +1725,8 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 
 [uhso(4)](https://man.freebsd.org/cgi/man.cgi?query=uhso&sektion=4&format=html) 驱动应可与 Option 的大多数设备配合工作。以下设备已验证可工作：
 
-*	Option GlobeSurfer iCON 7.2 (new firmware)
-*	Option GlobeTrotter Max 7.2 (new firmware)
+*	Option GlobeSurfer iCON 7.2（新固件）
+*	Option GlobeTrotter Max 7.2（新固件）
 *	Option iCON 225
 *	Option iCON 452
 *	Option iCON 505
@@ -1773,7 +1773,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 *	3Com 3c450 HomeConnect adapters
 *	3Com 3c555, 3c556 and 3c556B mini-PCI adapters
 *	3Com 3C3SH573BT、3C575TX、3CCFE575BT、3CXFE575BT、3CCFE575CT、3CXFE575CT、3CCFEM656、3CCFEM656B、3CCFEM656C、3CXFEM656、3CXFEM656B 和 3CXFEM656C CardBus 适配器
-*	3Com 3c905-TX, 3c905B-TX 3c905C-TX, 3c920B-EMB, and 3c920B-EMB-WNM embedded adapters
+*	3Com 3c905-TX、3c905B-TX、3c905C-TX、3c920B-EMB 和 3c920B-EMB-WNM 嵌入式适配器
 
 3C656 系列的 CardBus 卡和 3C556 系列的 MiniPCI 卡均内置了专有调制解调器。[xl(4)](https://man.freebsd.org/cgi/man.cgi?query=xl&sektion=4&format=html) 驱动和任何其他 FreeBSD 驱动都不支持此调制解调器。
 
@@ -2860,7 +2860,7 @@ Sharp W-ZERO3 ES Spart Phone
 [ubsa(4)](https://man.freebsd.org/cgi/man.cgi?query=ubsa&sektion=4&format=html) 驱动支持以下适配器：
 
 *	AnyData ADU-500A EV-DO modem
-*	AnyData ADU-E100A (no EV-DO mode support)
+*	AnyData ADU-E100A（不支持 EV-DO 模式）
 *	Belkin F5U103
 *	Belkin F5U120
 *	e-Tek Labs Kwik232
