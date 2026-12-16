@@ -26,6 +26,8 @@
   * [FreeBSD 15.1-RELEASE 勘误](15.1R/errata.md)
   * [FreeBSD 15.1-RELEASE 签名校验文件](15.1R/signatures.md)
   * [FreeBSD 15.1-RELEASE 发布计划](15.1R/schedule.md)
+  * [FreeBSD 15.1-RELEASE EC2 修补版 AMI](15.1R/ec2-ami-ids/latest.md)
+  * [FreeBSD 15.1-RELEASE EC2 AMI](15.1R/ec2-ami-ids/release.md)
 * FreeBSD 14.6-RELEASE
   * [FreeBSD 14.6-RELEASE 发行说明](14.6R/relnotes.md)
   * [FreeBSD 14.6-RELEASE 安装说明](14.6R/installation.md)
@@ -60,6 +62,8 @@
   * [FreeBSD 15.0-RELEASE 勘误](15.0R/errata.md)
   * [FreeBSD 15.0-RELEASE 签名校验文件](15.0R/signatures.md)
   * [FreeBSD 15.0-RELEASE 发布计划](15.0R/schedule.md)
+  * [FreeBSD 15.0-RELEASE EC2 修补版 AMI](15.0R/ec2-ami-ids/latest.md)
+  * [FreeBSD 15.0-RELEASE EC2 AMI](15.0R/ec2-ami-ids/release.md)
 * FreeBSD 14.3-RELEASE
   * [FreeBSD 14.3-RELEASE 发行说明（2025 年 6 月 10 日）](14.3R/relnotes.md)
   * [FreeBSD 14.3-RELEASE 发行公告](14.3R/announce.md)
@@ -483,6 +487,7 @@
   * [FreeBSD 6.2-RELEASE 待办事项](6.2R/todo.md)
   * [FreeBSD 6.2-RELEASE 批准清单](6.2R/approvals.md)
 * FreeBSD 6.1-RELEASE
+  * [FreeBSD 6.1-RELEASE 发行说明](6.1R/relnotes.md)
   * [FreeBSD 6.1-RELEASE amd64 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-amd64.md)
   * [FreeBSD 6.1-RELEASE i386 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-i386.md)
   * [FreeBSD 6.1-RELEASE alpha 发行说明（2006 年 5 月 8 日）](6.1R/relnotes-alpha.md)
@@ -510,6 +515,7 @@
   * [FreeBSD 6.1-RELEASE 待办事项](6.1R/todo.md)
   * [FreeBSD 6.1-RELEASE 批准清单](6.1R/approvals.md)
 * FreeBSD 6.0-RELEASE
+  * [FreeBSD 6.0-RELEASE 发行说明](6.0R/relnotes.md)
   * [FreeBSD 6.0-RELEASE amd64 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-amd64.md)
   * [FreeBSD 6.0-RELEASE i386 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-i386.md)
   * [FreeBSD 6.0-RELEASE alpha 发行说明（2005 年 11 月 4 日）](6.0R/relnotes-alpha.md)
@@ -537,6 +543,7 @@
   * [FreeBSD 6.0-RELEASE 待办事项](6.0R/todo.md)
   * [FreeBSD 6.0-RELEASE 批准清单](6.0R/approvals.md)
 * FreeBSD 5.5-RELEASE
+  * [FreeBSD 5.5-RELEASE 发行说明](5.5R/relnotes.md)
   * [FreeBSD 5.5-RELEASE amd64 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-amd64.md)
   * [FreeBSD 5.5-RELEASE i386 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-i386.md)
   * [FreeBSD 5.5-RELEASE alpha 发行说明（2006 年 5 月 25 日）](5.5R/relnotes-alpha.md)
