@@ -499,7 +499,7 @@ Texas Instruments ThunderLAN PCI NIC（[tl(4)](https://man.freebsd.org/cgi/man.c
 
 - Compaq Netelligent 10, 10/100, 10/100 Dual-Port
 - Compaq Netelligent 10/100 Proliant
-- Compaq Netelligent 10/100 TX Embedded UTP, 10 T PCI UTP/Coax, 10/100 TX UTP
+- Compaq Netelligent 10/100 TX Embedded UTP、10 T PCI UTP/Coax、10/100 TX UTP
 - Compaq NetFlex 3P, 3P Integrated, 3P w/BNC
 - Olicom OC-2135/2138, OC-2325, OC-2326 10/100 TX UTP
 - Racore 8165 10/100baseTX
