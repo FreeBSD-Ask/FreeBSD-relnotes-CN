@@ -2,6 +2,15 @@
 
 本项目所有内容均经校对与审阅。本翻译项目遵循 [BSD 2-Clause 许可证](LICENSE)。
 
+## 译者说明
+
+本项目是 FreeBSD 官方发行说明、发行公告、安装说明、硬件兼容列表、自述文件、勘误、签名校验文件与发布计划的中文译本，覆盖 1.0 至 15.2 的全部发行版（含尚未正式发布的 14.6）。
+
+- 译文以 `freebsd-doc` 仓库 `website/content/en/releases/` 下的 AsciiDoc 原文为唯一权威源，按发行版逐句重译并校对。
+- 中文目录与文件名与英文原版 slug 完全一致（如 `relnotes.md`、`announce.md`、`hardware-amd64.md`），便于与 <https://www.freebsd.org/releases/> 逐页对照。
+- 原文中的链接、版本号、命令、代码、用户名与带圈数字保持原样；术语与格式规范见仓库根目录的 `AGENTS.md`。
+- 译文仅供参考，遇到歧义以英文原版为准。发现错误或希望参与翻译，欢迎提交 Issue 或 PR。
+
 > **技巧**
 >
 > 那些关注实时开发状态或使用 CURRENT 的用户应该关注 [freebsd-src/UPDATING](https://github.com/freebsd/freebsd-src/blob/main/UPDATING) 及 [freebsd-src/RELNOTES](https://github.com/freebsd/freebsd-src/blob/main/RELNOTES)。
@@ -17,7 +26,6 @@
 
 | 日期 | 事件 | 信息 |
 | ---- | ---- | ---- |
-| 2026 年 12 月 | FreeBSD 15.2 | [参见此处](https://www.freebsd.org/releases/15.2R/schedule/) |
 | 2027 年 3 月 | FreeBSD 14.6 | |
 | 2027 年 6 月 | FreeBSD 15.3 | |
 | 2027 年 12 月 | FreeBSD 16.0 | |
@@ -29,6 +37,7 @@
 | 分支 | 发行版本 | 发布日期 | 预计结束 |
 | ---- | -------- | -------- | -------- |
 | stable/15 | 不适用 | 不适用 | 2029 年 12 月 31 日 |
+| releng/15.2 | 15.2-RELEASE | 2026 年 12 月 15 日 | 2027 年 9 月 30 日 |
 | releng/15.1 | 15.1-RELEASE | 2026 年 6 月 16 日 | 2027 年 3 月 31 日 |
 | releng/15.0 | 15.0-RELEASE | 2025 年 12 月 2 日 | 2026 年 9 月 30 日 |
 | stable/14 | 不适用 | 不适用 | 2028 年 11 月 30 日 |
