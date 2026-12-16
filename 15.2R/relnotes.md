@@ -137,7 +137,7 @@ FreeBSD 15.2-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 本节的变更仅影响使用基本系统软件包（有时称为 *pkgbase*）安装的系统，该功能在 FreeBSD 15.0 及更高版本中提供。
 
-在 bsdinstall 中，基本系统软件包不再属于“技术预览”。发行版集现标记为“旧式”（legacy），并计划在 FreeBSD 16.0 中默认禁用。建议用户改用软件包集安装 FreeBSD 15.2。[8e85e2ea8e44](https://cgit.freebsd.org/src/commit/?id=8e85e2ea8e44)。（由 FreeBSD 基金会赞助）
+在 bsdinstall 中，基本系统软件包不再属于“技术预览”。发行版集现标记为“旧式”（legacy），并计划在 FreeBSD 16.0 中将其默认禁用。建议用户改用软件包集安装 FreeBSD 15.2。[8e85e2ea8e44](https://cgit.freebsd.org/src/commit/?id=8e85e2ea8e44)。（由 FreeBSD 基金会赞助）
 
 在 aarch64、armv7、powerpc64、powerpc64le 和 riscv64 平台上，移除了无功能的 `FreeBSD-apm` 软件包。若已安装该软件包，应在升级后将其删除。[b04fa0f8b8c5](https://cgit.freebsd.org/src/commit/?id=b04fa0f8b8c5)。
 
@@ -237,7 +237,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 * [pdopenpid(2)](https://man.freebsd.org/cgi/man.cgi?query=pdopenpid&sektion=2&format=html)、[pddupfd(2)](https://man.freebsd.org/cgi/man.cgi?query=pddupfd&sektion=2&format=html) 和 [pdptrace(2)](https://man.freebsd.org/cgi/man.cgi?query=pdptrace&sektion=2&format=html) 系统调用。
 * `PD_PTRACE_CAP` 标志，`CAP_PTRACE` 与 `CAP_PDDUPFD` 权利，以及在能力模式下进行调试。
-* `NOTE_PDSIGCHLD` 事件，用于 `EVFILT_PROCDESC` 的 `NOTE_FORK` 事件，以及 `NOTE_REAP` 等 kqueue 事件。
+* `NOTE_PDSIGCHLD`、用于 `EVFILT_PROCDESC` 的 `NOTE_FORK` 和 `NOTE_REAP` 三项 kqueue 事件。
 
 [43c9d80a4443](https://cgit.freebsd.org/src/commit/?id=43c9d80a4443)、[61f4a89823b7](https://cgit.freebsd.org/src/commit/?id=61f4a89823b7)、[74883c24a04a](https://cgit.freebsd.org/src/commit/?id=74883c24a04a)、[1cab7e212476](https://cgit.freebsd.org/src/commit/?id=1cab7e212476)、[4ce8f2940a6a](https://cgit.freebsd.org/src/commit/?id=4ce8f2940a6a)。（由 FreeBSD 基金会赞助）
 

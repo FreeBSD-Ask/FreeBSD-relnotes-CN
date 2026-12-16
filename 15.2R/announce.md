@@ -32,7 +32,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 15.2-RELEASE 现已发布�
 
 ## 献词
 
-FreeBSD 项目将 FreeBSD 15.2-RELEASE 献给 Margaret Hamilton 以示纪念。她是计算机科学的先驱，曾带领团队为阿波罗计划开发关键的飞行软件，并创造了“软件工程”（software engineering）这一术语。
+FreeBSD 项目将 FreeBSD 15.2-RELEASE 献给 Margaret Hamilton 以示纪念。她是计算机科学的先驱，曾带领团队为阿波罗计划开发关键的飞行软件，并首创“软件工程”（software engineering）一词。
 
 ## 获取途径
 
@@ -151,7 +151,7 @@ FreeBSD 15.2-RELEASE 还可在以下云托管平台上获取：
           --name /aws/service/freebsd/$ARCH/$FLAVOUR/$FS/15.2/RELEASE
   ```
 
-  其中 `$REGION` 是所需区域，`$ARCH` 为 "amd64" 或 "arm64"，`$FS` 为 "ufs" 或 "zfs"，`$FLAVOUR` 是所需的 FreeBSD 镜像类型：
+  其中 `$REGION` 是所需区域，`$ARCH` 为“amd64”或“arm64”，`$FS` 为“ufs”或“zfs”，`$FLAVOUR` 是所需的 FreeBSD 镜像类型：
 
   **base**
 
@@ -246,7 +246,7 @@ FreeBSD 15.2-RELEASE OCI 容器镜像可从以下地址下载：
 | [Fastly](https://www.fastly.com) |
 | [FreeBSD 基金会](https://www.freebsdfoundation.org) |
 | [Juniper Networks](https://www.juniper.net) |
-| [国家高速网络与计算中心](https://www.nchc.org.tw) |
+| [台湾高速网络与计算中心](https://www.nchc.org.tw) |
 | [New York Internet](https://www.nyi.net) |
 | [Sentex Data Communications](https://www.sentex.ca) |
 | [Tarsnap](https://www.tarsnap.com) |
