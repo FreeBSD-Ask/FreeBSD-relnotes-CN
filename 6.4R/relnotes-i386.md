@@ -26,7 +26,7 @@ FreeBSD 6.4-RELEASE 的发行说明概述了 6.4-STABLE 开发线上对 FreeBSD 
 
 本文档包含 FreeBSD 6.4-RELEASE 在 i386 硬件平台上的发行说明。它描述了 FreeBSD 最近新增、更改或删除的功能，还提供了一些从旧版本 FreeBSD 升级的注意事项。
 
-此 FreeBSD 6.4-RELEASE 发行版是一个正式发行版，可在 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 或其任何镜像站点找到。有关获取此（或其他）FreeBSD 发行版的更多信息，请参见 [FreeBSD 手册](../../../../doc/en_US.ISO8859-1/books/handbook/)的[“获取 FreeBSD”附录](../../../../doc/en_US.ISO8859-1/books/handbook/mirrors.html)。
+此 FreeBSD 6.4-RELEASE 发行版是一个正式发行版，可在 [ftp://ftp.FreeBSD.org/](ftp://ftp.FreeBSD.org/) 或其任何镜像站点找到。有关获取此（或其他）FreeBSD 发行版的更多信息，请参见 [FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/)的[“获取 FreeBSD”附录](https://docs.freebsd.org/en/books/handbook/mirrors/)。
 
 建议所有用户在安装 FreeBSD 之前查阅发行勘误。勘误文档会更新发布周期后期或发布之后发现的“最新”信息，通常包含已知错误、安全公告和文档更正。FreeBSD 6.4-RELEASE 的最新勘误副本可在 FreeBSD 网站上找到。
 
