@@ -154,9 +154,9 @@ C:\> XCOPY /S E:\BIN C:\FREEBSD\BIN
 # tar cvf /dev/rsa0 dist1 .. dist2
 ```
 
-进行安装时，还应确保在某个临时目录（你可以自行选择）中留出足够空间，以容纳你所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计所需的临时空间与磁带上写入的内容一样多。
+安装时，还应确保在某个临时目录（你可以自行选择）中留出足够空间，以容纳你所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计所需的临时空间与磁带上写入的内容一样多。
 
-> **注意：** 进行安装时，磁带必须在从引导软盘引导*之前*就放入驱动器。否则安装程序的“探测”可能找不到它。
+> **注意：** 安装时，磁带必须在从引导软盘引导*之前*就放入驱动器。否则安装程序的“探测”可能找不到它。
 
 现在按[第 1.3 节](https://www.freebsd.org/releases/4.6R/installation-i386.html#FLOPPIES)所述制作引导软盘，然后继续安装。
 
@@ -224,7 +224,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*`port`* 是代理 FTP 服务器的端口号。
+  上面 URL 中的 *`port`* 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串口控制台用户提示
 
@@ -279,7 +279,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 与 BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具相关的持续工作在许多情况下已经够用，尽管它仍有一些粗糙之处。如果你有兴趣参与这项工作，请发送邮件到 FreeBSD 模拟邮件列表 <freebsd-emulation@FreeBSD.org>，并说明你有兴趣加入这项持续的努力！
 
-FreeBSD Ports 集合中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务，以运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
+FreeBSD Ports 中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务，以运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
 
 ## 2 发行版格式
 
@@ -311,7 +311,7 @@ README.HTM      cdrom.inf       crypto          kernel
 
 6. **floppies/** 子目录包含软盘安装镜像；有关使用它们的更多信息，请参见[第 1.3 节](https://www.freebsd.org/releases/4.6R/installation-i386.html#FLOPPIES)。
 
-7. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+7. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -319,7 +319,7 @@ README.HTM      cdrom.inf       crypto          kernel
 
    也可以通过将 `packages/` 中的各个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports 集合可以像任何其他发行版一样安装，解包后约需 100MB 空间。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+   Ports 可以像任何其他发行版一样安装，解包后约需 100MB 空间。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 
 8. 最后，`tools` 目录包含用于探测磁盘几何结构、安装引导管理器等的各种 DOS 工具。它完全是可选的，仅为方便用户而提供。
 
@@ -351,7 +351,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明介绍从较旧版本的 FreeBSD 进行二进制升级的过程。
+这些说明介绍从较旧版本的 FreeBSD 二进制升级的过程。
 
 > **警告：** 尽管 FreeBSD 升级过程会尽力防止意外数据丢失，但此安装过程仍完全可能*抹掉整个磁盘*！除非你已充分备份重要数据文件，否则请不要接受最终的确认请求。
 
@@ -365,7 +365,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过在旧版本之上解压新版本的组件来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是在旧版本之上解压新版本的组件。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本得以保留：
 
@@ -393,7 +393,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，系统会提示管理员检查新的配置文件。此时应进行检查，确保系统配置有效。尤其应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应检查，确保系统配置有效。尤其应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

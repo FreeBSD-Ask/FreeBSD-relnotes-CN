@@ -45,7 +45,7 @@ FreeBSD 7.3 可从可引导 ISO 镜像安装，也可通过网络安装。所需
 
 **livefs**
 
-包含对引导进入基于“livefs”的救援模式的支持，但不支持从 CD 本身进行安装。它旨在帮助救援现有系统，但必要时也可用于进行基于网络的安装。
+包含对引导进入基于“livefs”的救援模式的支持，但不支持从 CD 本身安装。它旨在帮助救援现有系统，但必要时也可用于进行基于网络的安装。
 
 **bootonly**
 
@@ -106,7 +106,7 @@ FreeBSD 7.3-RELEASE 也可从多家供应商处购买 CD-ROM 或 DVD。将提供
 
 ## FreeBSD Update
 
-**freebsd-update(8)** 工具支持对运行早期 FreeBSD 发行版的 i386 与 amd64 系统进行二进制升级。运行 7.[012]-RELEASE、7.3-BETA1 或 7.3-RC[12] 的系统可按以下方式升级：
+**freebsd-update(8)** 工具支持二进制升级运行早期 FreeBSD 发行版的 i386 与 amd64 系统。运行 7.[012]-RELEASE、7.3-BETA1 或 7.3-RC[12] 的系统可按以下方式升级：
 
 ```sh
 # freebsd-update upgrade -r 7.3-RELEASE

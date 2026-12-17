@@ -118,7 +118,7 @@ gcc 的 `-Werror` 参数默认关闭。[r352094](http://svn.freebsd.org/viewvc/b
 
 [zfs(8)](https://man.freebsd.org/cgi/man.cgi?query=zfs&sektion=8&format=html) 工具已更新，对书签使用 `send` 子命令时支持 `-v`、`-n` 和 `-P` 参数。[r352901](http://svn.freebsd.org/viewvc/base?view=revision&revision=352901)
 
-### 贡献软件
+### 基本系统第三方软件
 
 已将 BearSSL 导入基本系统。[r343281](http://svn.freebsd.org/viewvc/base?view=revision&revision=343281)
 
@@ -232,9 +232,9 @@ OpenSSL 更新至 1.1.1d 版本。[r352192](http://svn.freebsd.org/viewvc/base?v
 
 新增对 GRE-in-UDP 封装的支持，定义见 RFC8086。[r348233](http://svn.freebsd.org/viewvc/base?view=revision&revision=348233)
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 

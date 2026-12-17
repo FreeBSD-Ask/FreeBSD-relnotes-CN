@@ -35,7 +35,7 @@ FreeBSD 7.2 可以从可引导 ISO 镜像安装，也可以通过网络安装；
 
 **disc1、disc2、disc3、livefs、docs**
 
-**disc1** 包含 FreeBSD 基本操作系统和少量预构建的软件包。**disc2** 和 **disc3** 包含更多预构建的软件包。这三个镜像可以刻录到 CDROM 容量的介质上，应该足以完成常规安装。**livefs** 包含对引导进入基于“livefs”的救援模式的支持，但不支持直接从 CD 进行安装。你需要进行基于网络的安装。**docs** 包含文档。
+**disc1** 包含 FreeBSD 基本操作系统和少量预构建的软件包。**disc2** 和 **disc3** 包含更多预构建的软件包。这三个镜像可以刻录到 CDROM 容量的介质上，应该足以完成常规安装。**livefs** 包含对引导进入基于“livefs”的救援模式的支持，但不支持直接从 CD 安装。你需要进行基于网络的安装。**docs** 包含文档。
 
 **bootonly**
 
@@ -100,7 +100,7 @@ FreeBSD 手册中描述了基于源代码进行更新的流程：
 
 ## FreeBSD Update
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行早期 FreeBSD 发行版的 i386 和 amd64 系统进行二进制升级。运行 7.0-RELEASE、7.1-RELEASE、7.2-BETA、7.2-RC1 或 7.2-RC2 的系统可按以下方式升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行早期 FreeBSD 发行版的 i386 和 amd64 系统。运行 7.0-RELEASE、7.1-RELEASE、7.2-BETA、7.2-RC1 或 7.2-RC2 的系统可按以下方式升级：
 
 ```sh
 # freebsd-update upgrade -r 7.2-RELEASE

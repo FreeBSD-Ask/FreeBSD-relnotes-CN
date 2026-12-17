@@ -132,7 +132,7 @@ FreeBSD 12.2-RELEASE 的发行说明汇总了 12-STABLE 开发分支上对 FreeB
 
 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 工具已更新，允许在 Jail 环境中运行 Linux。
 
-### 贡献软件
+### 基本系统第三方软件
 
 [tcsh(1)](https://man.freebsd.org/cgi/man.cgi?query=tcsh&sektion=1&format=html) 工具更新至 6.21.00 版本。[r354191](http://svn.freebsd.org/viewvc/base?view=revision&revision=354191)（由 DARPA、AFRL 赞助）
 
@@ -260,9 +260,9 @@ ZFS 文件系统已更新，可按数据集输出读写的 `kstat` 信息。[r36
 
 [cxgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=cxgbe&sektion=4&format=html) 驱动更新至 1.25.0.0 版本。[r365961](http://svn.freebsd.org/viewvc/base?view=revision&revision=365961)（由 Chelsio Communications 赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 

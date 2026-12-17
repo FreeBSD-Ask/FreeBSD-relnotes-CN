@@ -183,7 +183,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 
 本节描述目前已知受 FreeBSD 支持的设备。其他配置也可能工作，只是尚未测试。欢迎对此列表提供反馈、更新和更正。
 
-在可能的情况下，会列出适用于各设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该都有），此处会予以引用。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
+在可能的情况下，会列出适用于各设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该都有），此处会引用。有关受支持设备、控制器等具体型号的信息，可在手册页中找到。
 
 > **注意**
 >
@@ -654,7 +654,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者均与 PC-9801/9821 系列�
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [i386,amd64] [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持的控制器包括：
 
@@ -898,7 +898,7 @@ SAS 控制器芯片也出现在许多新的基于 AMD/Opteron 的系统上，如
 
 [i386] [wds(4)](https://man.freebsd.org/cgi/man.cgi?query=wds&sektion=4&format=html) 驱动支持 WD7000 SCSI 控制器。
 
-对于所有支持的 SCSI 控制器，全面支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可被 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&manpath=FreeBSD+Ports) 提供，它是 Ports 集合中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有支持的 SCSI 控制器，全面支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可被 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&manpath=FreeBSD+Ports) 提供，它是 Ports 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 

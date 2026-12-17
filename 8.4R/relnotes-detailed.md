@@ -327,7 +327,7 @@ FreeBSD SCTP 协议栈现在支持 `net.inet.udp.checksum` [sysctl(8)](https://m
 
 [isci(4)](https://man.freebsd.org/cgi/man.cgi?query=isci&sektion=4&format=html) 驱动现在支持 SCSI UNMAP 到 ATA DSM 的转换。[r239735](http://svn.freebsd.org/viewvc/base?view=revision&revision=239735)
 
-修复了 [isci(4)](https://man.freebsd.org/cgi/man.cgi?query=isci&sektion=4&format=html) 驱动中一个可能阻止 **smartctl**（Ports 集合中的 `sysutils/smartmontools`）工作的 bug。[r236264](http://svn.freebsd.org/viewvc/base?view=revision&revision=236264)
+修复了 [isci(4)](https://man.freebsd.org/cgi/man.cgi?query=isci&sektion=4&format=html) 驱动中一个可能阻止 **smartctl**（Ports 中的 `sysutils/smartmontools`）工作的 bug。[r236264](http://svn.freebsd.org/viewvc/base?view=revision&revision=236264)
 
 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 驱动现在支持名为“Drake Skinny”和“ThunderBolt”的 LSI MegaRAID SAS 卡。这包括 Dell PERC H810/H800/H710/H700 和 Intel RAID Controller RS25DB080/RS25NB008。[r235625](http://svn.freebsd.org/viewvc/base?view=revision&revision=235625)
 
@@ -537,7 +537,7 @@ FreeBSD ZFS 子系统已更新，以支持 ZFS 存储池的特性标志（SPA �
 
 ### 2.5 Ports/软件包集合基础设施
 
-`pkg(8)` 命令已新增。它用作 Ports 集合中 `ports-mgmt/pkg` 的引导工具。[r239563](http://svn.freebsd.org/viewvc/base?view=revision&revision=239563)
+`pkg(8)` 命令已新增。它用作 Ports 中 `ports-mgmt/pkg` 的引导工具。[r239563](http://svn.freebsd.org/viewvc/base?view=revision&revision=239563)
 
 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 工具现在支持 `PACKAGESUFFIX`，用于指定软件包文件名的扩展名。[r240674](http://svn.freebsd.org/viewvc/base?view=revision&revision=240674)
 
@@ -553,7 +553,7 @@ FreeBSD ZFS 子系统已更新，以支持 ZFS 存储池的特性标志（SPA �
 
 另一种较旧的二进制升级方式是通过 CDROM 发行介质主 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 菜单中的 `Upgrade` 选项。这种二进制升级方式可能适用于非 i386、非 amd64 机器或没有互联网连接的系统。
 
-支持从先前版本进行基于源代码的升级（即通过重新编译 FreeBSD 基本系统源代码进行升级），方法请遵循 **/usr/src/UPDATING** 中的说明。
+支持从先前版本基于源码升级（即重新编译 FreeBSD 基本系统源代码），方法请遵循 **/usr/src/UPDATING** 中的说明。
 
 > **重要**
 >

@@ -197,9 +197,9 @@ OpenSSH 已连续更新至 9.8p1、9.9p1 和 9.9p2。[b74bb7f01193](https://cgit
 
 [ixgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=ixgbe&sektion=4&format=html) 已更名为 [ix(4)](https://man.freebsd.org/cgi/man.cgi?query=ix&sektion=4&format=html)。[c07626eaa21a](https://cgit.freebsd.org/src/commit/?id=c07626eaa21a)。
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节涵盖 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的更改。
+本节涵盖 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的更改。
 
 ### 软件包更改
 

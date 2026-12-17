@@ -31,7 +31,7 @@ FreeBSD 2.2.6-RELEASE 版本
 - KerberosIV 更新至最新版本。
 - 修复了 [curses(3)](https://man.freebsd.org/cgi/man.cgi?query=curses&sektion=3&format=html) 的多个错误。
 - [libm(3)](https://man.freebsd.org/cgi/man.cgi?query=libm&sektion=3&format=html) 进行了多项 IEEE754 符合性修改。
-- 对文档进行了大量清理和整体改进。
+- 大量清理并整体改进了文档。
 - NIS 代码有多项改进。
 
 安全问题：

@@ -189,9 +189,9 @@ pqb0.0.1.4.0               PQB0                       PCI EIDE
 # tar cvf /dev/rsa0 dist1 .. dist2
 ```
 
-进行安装时，还应确保在某个临时目录（你可以自行选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计所需的临时空间与磁带上写入的内容一样多。
+安装时，还应确保在某个临时目录（你可以自行选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计所需的临时空间与磁带上写入的内容一样多。
 
-> **注意：** 进行安装时，磁带必须在从引导软盘引导*之前*就放入驱动器。否则安装程序的“探测”可能找不到它。
+> **注意：** 安装时，磁带必须在从引导软盘引导*之前*就放入驱动器。否则安装程序的“探测”可能找不到它。
 
 现在按[第 1.3 节](https://www.freebsd.org/releases/4.11R/installation-alpha.html#FLOPPIES)所述制作引导软盘，然后继续安装。
 
@@ -209,7 +209,7 @@ SLIP 支持相当简陋，主要限于硬连线，例如连接两台计算机的
 
 ##### 1.5.5.2 并口
 
-如果有一条到另一台 FreeBSD 或 Linux 机器的硬连线可用，你也可以考虑使用“laplink”式并口电缆进行安装。并口的数据速率远高于串口通常能达到的速率（可达 50k/秒），因而安装更快。以这种方式使用点对点并口电缆时，通常不需要使用“真正的”IP 地址，一般只需在链路两端使用 RFC 1918 风格的地址（例如 **10.0.0.1**、**10.0.0.2** 等）。
+如果有一条到另一台 FreeBSD 或 Linux 机器的硬连线可用，你也可以考虑使用“laplink”式并口电缆安装。并口的数据速率远高于串口通常能达到的速率（可达 50k/秒），因而安装更快。以这种方式使用点对点并口电缆时，通常不需要使用“真正的”IP 地址，一般只需在链路两端使用 RFC 1918 风格的地址（例如 **10.0.0.1**、**10.0.0.2** 等）。
 
 > **重要：** 如果你使用 Linux 机器而不是 FreeBSD 机器作为 PLIP 对端，还需要在 TCP/IP 设置屏幕的“extra options for ifconfig”字段中指定 `link0`，以兼容 Linux 略有不同的 PLIP 协议。
 
@@ -221,7 +221,7 @@ FreeBSD 支持许多常见的以太网卡；受支持网卡的表格包含在 Fr
 
 如果你不知道这些问题的答案，那么在尝试此类安装之前，你大概真的应该*先*和系统管理员沟通。在活动网络上使用随意选择的 IP 地址或子网掩码几乎肯定无法正常工作，而且很可能招致那位系统管理员的一顿说教。
 
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -257,7 +257,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/alpha/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
+  上面 URL 中的 `port` 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串口控制台用户提示
 
@@ -331,7 +331,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 3. `bin`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被切分为较小的文件，以便（在需要时）打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——可在发行时或之后运行其 `install.sh` 脚本来安装。
 5. **floppies/** 子目录包含软盘安装镜像；有关使用它们的更多信息，请参见[第 1.3 节](https://www.freebsd.org/releases/4.11R/installation-alpha.html#FLOPPIES)。
-6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -339,7 +339,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以通过将 **packages/** 中的单个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports 集合可以像其他任何发行版一样安装，解包后约需 100MB。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，或者如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+   Ports 可以像其他任何发行版一样安装，解包后约需 100MB。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，或者如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 7. 最后，`tools` 目录包含用于探测磁盘几何结构、安装引导管理器等的各种 DOS 工具。它完全是可选的，仅为方便用户而提供。
 
 典型的发行目录（例如 `info` 发行版）内部如下所示：
@@ -370,7 +370,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从较旧版本 FreeBSD 进行二进制升级的过程。
+这些说明描述了从较旧版本 FreeBSD 二进制升级的过程。
 
 > **警告：** 尽管 FreeBSD 升级过程会尽力防止意外数据丢失，但此安装过程仍完全可能**抹掉整个磁盘**！除非你已充分备份重要数据文件，否则请不要接受最终的确认请求。
 
@@ -384,9 +384,9 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过将新版本的组件解包覆盖到旧版本之上来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是把新版本的组件解包覆盖到旧版本之上。属于旧发行版的文件不会被删除。
 
-系统配置通过保留并恢复以下文件的先前版本而得以保留：
+通过保留并恢复以下文件的先前版本，可以保留系统配置：
 
 `Xaccel.ini`、`XF86Config`、`adduser.conf`、`aliases`、`aliases.db`、`amd.map`、`crontab`、`csh.cshrc`、`csh.login`、`csh.logout`、`cvsupfile`、`dhclient.conf`、`disktab`、`dm.conf`、`dumpdates`、`exports`、`fbtab`、`fstab`、`ftpusers`、`gettytab`、`gnats`、`group`、`hosts`、`host.conf`、`hosts.allow`、`hosts.equiv`、`hosts.lpd`、`inetd.conf`、`kerberosIV`、`localtime`、`login.access`、`login.conf`、`mail`、`mail.rc`、`make.conf`、`manpath.config`、`master.passwd`、`modems`、`motd`、`namedb`、`networks`、`newsyslog.conf`、`nsmb.conf`、`pam.conf`、`passwd`、`periodic`、`ppp`、`printcap`、`profile`、`pwd.db`、`rc.conf`、`rc.conf.local`、`rc.firewall`、`rc.local`、`remote`、`resolv.conf`、`rmt`、`sendmail.cf`、`sendmail.cw`、`services`、`shells`、`skeykeys`、`spwd.db`、`ssh`、`syslog.conf`、`ttys`、`uucp`
 

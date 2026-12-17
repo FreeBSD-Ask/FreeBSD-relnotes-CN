@@ -20,7 +20,7 @@ FreeBSD 14.1-RELEASE 的此发行版是一份正式发行版，可从 <https://w
 
 本文档介绍自 14.0-RELEASE 以来 FreeBSD 中最具用户可见性的新增或变更功能。一般而言，此处所述的变更仅存在于 14-STABLE 分支，除非特别标注为 MERGED 功能。
 
-典型的发行说明条目记录 14.0-RELEASE 之后发布的最新安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复，或贡献软件升级。它们也可能列出主要 Ports/软件包或发行工程实践的变更。显然，发行说明无法列出 FreeBSD 在两次发行之间的每一项变更；本文档主要关注安全公告、用户可见变更和重大架构改进。
+典型的发行说明条目记录 14.0-RELEASE 之后发布的最新安全公告、新驱动或硬件支持、新命令或选项、重大缺陷修复，或基本系统第三方软件升级。它们也可能列出主要 Ports/软件包或发行工程实践的变更。显然，发行说明无法列出 FreeBSD 在两次发行之间的每一项变更；本文档主要关注安全公告、用户可见变更和重大架构改进。
 
 ## 从旧版本 FreeBSD 升级
 
@@ -74,7 +74,7 @@ RELEASE 版本之间（以及各安全分支快照之间）的二进制升级，
 
 ## 用户空间
 
-本节介绍用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节介绍用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ### 用户空间配置变更
 
@@ -98,7 +98,7 @@ OpenSSH 已升级至 9.7p1 版本。完整发行说明见 <https://www.openssh.c
 
 [usbconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=usbconfig&sektion=8&format=html) 工具现在会在 **/usr/share/misc/usb_vendors** 可用时从中读取 USB 厂商和产品的描述，与 [pciconf(8)](https://man.freebsd.org/cgi/man.cgi?query=pciconf&sektion=8&format=html) 的行为类似。[7b9a772f9f64](https://cgit.freebsd.org/src/commit/?id=7b9a772f9f64)
 
-### 贡献软件
+### 基本系统第三方软件
 
 One True Awk（[awk(1)](https://man.freebsd.org/cgi/man.cgi?query=awk&sektion=1&format=html)）已更新至第 2 版，新增 `-csv` 支持和 UTF-8 支持。[daf917daba9c](https://cgit.freebsd.org/src/commit/?id=daf917daba9c)
 
@@ -146,7 +146,7 @@ amd64 和 i386 现在支持多个 PCI MCFG 区域，从而可访问域（段）0
 
 [smsc(4)](https://man.freebsd.org/cgi/man.cgi?query=smsc&sektion=4&format=html) 以太网驱动现在可获取某些 Raspberry Pi 型号传入的 `smsc95xx.macaddr` 值并将其用作 MAC 地址。即使 EEPROM 中没有地址，它也始终使用稳定的 MAC 地址。[028e4c6548e4](https://cgit.freebsd.org/src/commit/?id=028e4c6548e4)
 
-声音子系统移除了 `snd_clone` 框架及相关 sysctl，使系统得以简化。不再创建按通道的节点（**/dev/dspX.Y**），只保留主设备（**/dev/dspX**）。[e6c51f6db8d7](https://cgit.freebsd.org/src/commit/?id=e6c51f6db8d7)（由 FreeBSD 基金会赞助）
+声音子系统移除了 `snd_clone` 框架及相关 sysctl，简化了系统。不再创建按通道的节点（**/dev/dspX.Y**），只保留主设备（**/dev/dspX**）。[e6c51f6db8d7](https://cgit.freebsd.org/src/commit/?id=e6c51f6db8d7)（由 FreeBSD 基金会赞助）
 
 音频现在支持设备异步分离。这大大简化了 USB 耳机等设备的热插拔，也便于在需要操作系统睡眠与唤醒（挂起和恢复）的场景中使用 PulseAudio。[d692c314d29a](https://cgit.freebsd.org/src/commit/?id=d692c314d29a)（由 FreeBSD 基金会赞助）
 
@@ -178,7 +178,7 @@ OpenZFS 已升级至 2.2.4 版本。[78c9d8f1ce65](https://cgit.freebsd.org/src/
 
 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 现在可配置为根据 SMBIOS 中的主板制造商、主板产品、系统产品和 uboot m_product 变量读取特定配置文件。目前最好的文档是 git 提交信息：[3eb3a802a31b](https://cgit.freebsd.org/src/commit/?id=3eb3a802a31b)。
 
-[loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 的控制台检测在 EFI 系统上得到改进。如果没有 ConOut 变量，则检查 ConIn。若发现多个设备，则优先使用串行。[20a6f4779ac6](https://cgit.freebsd.org/src/commit/?id=20a6f4779ac6)（由 Netflix 赞助）
+[loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 的控制台检测在 EFI 系统上得到改进。如果没有 ConOut 变量，就检查 ConIn。若发现多个设备，则优先使用串行。[20a6f4779ac6](https://cgit.freebsd.org/src/commit/?id=20a6f4779ac6)（由 Netflix 赞助）
 
 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 的帧缓冲区支持现在可使用纯文本视频驱动，从而节省空间。[57ca2848c0aa](https://cgit.freebsd.org/src/commit/?id=57ca2848c0aa)（由 Netflix 赞助）
 

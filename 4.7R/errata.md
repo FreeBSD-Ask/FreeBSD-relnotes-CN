@@ -50,9 +50,9 @@ XDR 编码器/解码器的边界检查不正确，可能允许远程攻击者造
 
 `srelease` 发行版在 **release/sysinstall** 目录中包含 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 的目标文件。这些文件在发布构建过程中生成，但出于某种原因未从发行文件中移除。它们是无害的。
 
-4.7-RELEASE 软件包集合中包含的 [databases/rdfdb](http://www.FreeBSD.org/cgi/url.cgi?ports/databases/rdfdb/pkg-descr) 和 [mail/ssmtp](http://www.FreeBSD.org/cgi/url.cgi?ports/mail/ssmtp/pkg-descr) 软件包无法正确安装。变通方法是使用 Ports 集合构建并安装这些程序。
+4.7-RELEASE 软件包集合中包含的 [databases/rdfdb](http://www.FreeBSD.org/cgi/url.cgi?ports/databases/rdfdb/pkg-descr) 和 [mail/ssmtp](http://www.FreeBSD.org/cgi/url.cgi?ports/mail/ssmtp/pkg-descr) 软件包无法正确安装。变通方法是使用 Ports 构建并安装这些程序。
 
-4.7-RELEASE 软件包集合中包含的 [net/gnomeicu](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnomeicu/pkg-descr) 软件包可能无法正常运行，因为缺少对 [net/gnet](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnet/pkg-descr) 软件包的依赖。要解决此问题，请从软件包或 Ports 集合安装 [net/gnet](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnet/pkg-descr)，最好在安装 [net/gnomeicu](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnomeicu/pkg-descr) 之前进行。
+4.7-RELEASE 软件包集合中包含的 [net/gnomeicu](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnomeicu/pkg-descr) 软件包可能无法正常运行，因为缺少对 [net/gnet](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnet/pkg-descr) 软件包的依赖。要解决此问题，请从软件包或 Ports 安装 [net/gnet](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnet/pkg-descr)，最好在安装 [net/gnomeicu](http://www.FreeBSD.org/cgi/url.cgi?ports/net/gnomeicu/pkg-descr) 之前进行。
 
 FreeBSD 4.7-RELEASE 的发行说明错误地指出 [xargs(1)](https://man.freebsd.org/cgi/man.cgi?query=xargs&sektion=1&format=html) 的 `-J` 选项已弃用。事实上，并没有移除此选项的计划。
 

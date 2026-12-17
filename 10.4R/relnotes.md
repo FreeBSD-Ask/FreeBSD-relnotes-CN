@@ -14,13 +14,13 @@ FreeBSD 10.4-RELEASE 的发行说明汇总了 10.4-STABLE 开发线上对 FreeBS
 
 本文档介绍自 10.3-RELEASE 以来 FreeBSD 中最具用户可见性的新增或变更功能。
 
-典型的发行说明条目会记录 10.3-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或贡献软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
+典型的发行说明条目会记录 10.3-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或基本系统第三方软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
 
 ## 从旧版 FreeBSD 升级
 
 [amd64,i386] RELEASE 版本之间（以及各安全分支快照之间）的二进制升级，可通过 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具进行。二进制升级过程会更新未修改的用户空间工具，以及官方 FreeBSD 发行版中随附的未修改 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，也支持从先前版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
+根据 **/usr/src/UPDATING** 中的说明，也支持从先前版本做基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
 
 > **重要**
 >
@@ -84,7 +84,7 @@ FreeBSD 10.4-RELEASE 的发行说明汇总了 10.4-STABLE 开发线上对 FreeBS
 
 ## 用户空间
 
-本节涵盖用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节涵盖用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ## 用户空间配置变更
 
@@ -120,7 +120,7 @@ FreeBSD 10.4-RELEASE 的发行说明汇总了 10.4-STABLE 开发线上对 FreeBS
 
 [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 工具已更新，支持通过 `-G` 选项传入空的附加组，确保目标用户不属于任何附加组。[r323333](http://svn.freebsd.org/viewvc/base?view=revision&revision=323333)
 
-## 贡献软件
+## 基本系统第三方软件
 
 Subversion 已更新至 1.9.5 版本。[r309512](http://svn.freebsd.org/viewvc/base?view=revision&revision=309512)
 
@@ -236,7 +236,7 @@ bmake 已更新至 20170720 版本。[r321964](http://svn.freebsd.org/viewvc/bas
 
 NFS 客户端现可正确处理从 NFS 服务器收到的 `NFS4ERR_BAD_SESSION` 错误。此外，内核 RPC 客户端已更新，当从 [sosend(9)](https://man.freebsd.org/cgi/man.cgi?query=sosend&sektion=9&format=html) 收到 `ERESTART` 时，不再创建新的 TCP 连接。[r318675](http://svn.freebsd.org/viewvc/base?view=revision&revision=318675)
 
-NFS 客户端已更新，支持通过 `DS` 进行 pNFS `commit`。[r321031](http://svn.freebsd.org/viewvc/base?view=revision&revision=321031)
+NFS 客户端已更新，支持通过 `DS` 完成 pNFS `commit`。[r321031](http://svn.freebsd.org/viewvc/base?view=revision&revision=321031)
 
 ## 网络
 
@@ -254,9 +254,9 @@ Dummynet AQM 已导入基本系统，这是 ipfw/dummynet 所用的 CoDel 和 FQ
 
 新增了对 GARP（无偿 ARP）重传的支持。新增 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 项 `net.link.ether.inet.garp_rexmit_count`，设为非零值时指定最大重传次数。[r309340](http://svn.freebsd.org/viewvc/base?view=revision&revision=309340)（由 Dell EMC 赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节涵盖 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节涵盖 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ## 软件包变更
 

@@ -36,7 +36,7 @@ FreeBSD 手册的[“安装 FreeBSD”](http://www.FreeBSD.org/doc/en_US.ISO8859
 
 ### 使用“FreeBSD Update”升级
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行早期 FreeBSD 版本的 i386 和 amd64 系统进行二进制升级。运行 `7.[34]-RELEASE`、`8.[12]-RELEASE`、`9.0-BETA[123]` 或 `9.0-RC[123]` 的系统可按如下方式升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行早期 FreeBSD 版本的 i386 和 amd64 系统。运行 `7.[34]-RELEASE`、`8.[12]-RELEASE`、`9.0-BETA[123]` 或 `9.0-RC[123]` 的系统可按如下方式升级：
 
 首先，确保当前系统是最新的；最近对 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 做了一项更改（勘误通知 [FreeBSD-EN-12:01.freebsd-update](http://security.FreeBSD.org/advisories/FreeBSD-EN-12:01.freebsd-update.asc)），升级到 FreeBSD 9.0-RELEASE 需要这项更改。
 

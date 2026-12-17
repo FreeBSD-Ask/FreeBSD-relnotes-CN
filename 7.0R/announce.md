@@ -104,7 +104,7 @@ FreeBSD 7.0-RELEASE 也可以从多家供应商处购买 CD-ROM。将提供基�
 
 ## FreeBSD Update
 
-从 FreeBSD 6.3 开始，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行早期 FreeBSD 发行版、候选发布版和 beta 版的 i386 和 amd64 系统进行二进制升级。从较早发行版（尤其是早于 7.0-RC1 的版本）升级到 FreeBSD 7.0 的用户，需要下载支持升级到新发行版的更新版本的 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html)。
+从 FreeBSD 6.3 开始，[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行早期 FreeBSD 发行版、候选发布版和 beta 版的 i386 和 amd64 系统。从较早发行版（尤其是早于 7.0-RC1 的版本）升级到 FreeBSD 7.0 的用户，需要下载支持升级到新发行版的更新版本的 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html)。
 
 ```sh
 # fetch http://people.freebsd.org/~cperciva/freebsd-update-upgrade.tgz

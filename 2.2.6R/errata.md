@@ -20,7 +20,7 @@
 
 - 根挂载点变更，影响通过 `make world` 或 FreeBSD 2.2.6 升级的用户。
 
-  修复：2.2.6 改变了根文件系统挂载设备的命名方式。此变更影响所有系统，但只有进行升级安装的系统才需要用户干预。
+  修复：2.2.6 改变了根文件系统挂载设备的命名方式。此变更影响所有系统，但只有升级安装的系统才需要用户干预。
 
   此前，根文件系统始终从兼容切片挂载，而同一磁盘上的其他分区则从其真实切片挂载。例如，这可能导致 **/etc/fstab** 文件如下所示：
 
@@ -69,7 +69,7 @@
 
   [ftp://ftp.FreeBSD.org/pub/FreeBSD/updates/2.2.6-RELEASE/xterm](ftp://ftp.FreeBSD.org/pub/FreeBSD/updates/2.2.6-RELEASE/xterm)
 
-  或者将**最新**的 Ports 集合获取到你的机器上（参见 <http://www.FreeBSD.org/ports>），并使用 **x11/XFree86** 中的 Port 构建已应用此补丁的 xterm（截至 98/04/06）。补丁本身也可从该 Port 获取：
+  或者将**最新**的 Ports 获取到你的机器上（参见 <http://www.FreeBSD.org/ports>），并使用 **x11/XFree86** 中的 Port 构建已应用此补丁的 xterm（截至 98/04/06）。补丁本身也可从该 Port 获取：
 
   [ftp://ftp.FreeBSD.org/pub/FreeBSD/FreeBSD-current/ports/x11/XFree86/patches/patch-ag](ftp://ftp.FreeBSD.org/pub/FreeBSD/FreeBSD-current/ports/x11/XFree86/patches/patch-ag)
 

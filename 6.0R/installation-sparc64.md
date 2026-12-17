@@ -129,9 +129,9 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 # tar cvf /dev/sa0 dist1 .. dist2
 ```
 
-进行安装时，你还应确保在某个临时目录（你可以自行选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。预计所需的临时存储空间与你写到磁带上的内容一样多。
+安装时，你还应确保在某个临时目录（你可以自行选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。预计所需的临时存储空间与你写到磁带上的内容一样多。
 
-> **注意：** 进行安装时，磁带必须*在*从启动软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
+> **注意：** 安装时，磁带必须*在*从启动软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
 
 现在按[第 1.3 节](https://www.freebsd.org/releases/6.0R/installation-sparc64.html#FLOPPIES)所述制作启动软盘，然后继续安装。
 
@@ -161,7 +161,7 @@ FreeBSD 支持大多数常见的以太网卡；受支持网卡表见 FreeBSD 硬
 
 如果你不知道这些问题的答案，那就真的应该在尝试这种安装方式*之前*先去问系统管理员。在运行中的网络上随便选一个 IP 地址或子网掩码几乎肯定不会奏效，而且很可能招来那位管理员的一顿训话。
 
-一旦某种网络连接工作正常，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接工作正常，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -199,7 +199,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/sparc64/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
+  上面 URL 中的 `port` 是代理 FTP 服务器的端口号。
 
 ### 1.6 UltraSPARC 架构用户的问答
 
@@ -233,7 +233,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
 5. `floppies/` 子目录包含软盘安装映像；使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/6.0R/installation-sparc64.html#FLOPPIES)。
 
-6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可以从 packages 目录通过运行以下命令安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可以从 packages 目录通过运行以下命令安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -241,7 +241,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以通过将 `packages`/ 中的各个文件名传给 [pkg_add(1)](http://www.FreeBSD.org/cgi/man.cgi?query=pkg_add&sektion=1&manpath=FreeBSD+6.0-RELEASE) 命令来安装软件包。
 
-   Ports 集合可以像任何其他发行版一样安装，解包后约需 190MB。有关 Ports 集合的更多信息可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取；如果你安装了 `doc` 发行版，也可以在本地 **/usr/share/doc/handbook** 中找到。
+   Ports 可以像任何其他发行版一样安装，解包后约需 190MB。有关 Ports 的更多信息可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取；如果你安装了 `doc` 发行版，也可以在本地 **/usr/share/doc/handbook** 中找到。
 
 7. 最后，`tools` 目录包含各种 DOS 工具，用于发现磁盘几何参数、安装引导管理器等。它完全是可选的，只是为了方便用户而提供。
 
@@ -273,7 +273,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从旧版本 FreeBSD 进行二进制升级的步骤。
+这些说明描述了从旧版本 FreeBSD 二进制升级的步骤。
 
 > **警告：** 虽然 FreeBSD 升级过程会尽力防止意外数据丢失，但此安装过程仍然完全可能*抹掉整个磁盘*！除非你已充分备份任何重要数据文件，否则请不要接受最后的确认请求。
 
@@ -291,7 +291,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过将新版本的组件解包覆盖到旧版本之上来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是把新版本的组件解包覆盖到旧版本之上。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本来保存：
 
@@ -319,7 +319,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，系统会提示管理员检查新的配置文件。此时应进行检查，以确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应检查，以确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

@@ -6,7 +6,7 @@
 
 **主题：** FreeBSD 2.2.8 现已发布！
 
-一如既往，我很荣幸地宣布 FreeBSD 2.2.8 发布，这是我们 2.2-stable 分支的最新也是最后一个版本。我们鼓励那些仍在运行 2.1.x 并希望升级到 2.2 技术的用户现在就进行升级，因为 2.2-stable 分支已进入维护模式。我们修复了 2.2.7 中的若干问题，更多信息请参阅[发行说明](notes.md)。
+一如既往，我很荣幸地宣布 FreeBSD 2.2.8 发布，这是我们 2.2-stable 分支的最新也是最后一个版本。我们鼓励那些仍在运行 2.1.x 并希望升级到 2.2 技术的用户现在就升级，因为 2.2-stable 分支已进入维护模式。我们修复了 2.2.7 中的若干问题，更多信息请参阅[发行说明](notes.md)。
 
 FreeBSD 2.2.8-RELEASE 可在 [ftp.FreeBSD.org](ftp://ftp.FreeBSD.org/pub/FreeBSD) 以及全球各地的 [FTP 镜像站点](https://docs.freebsd.org/en/books/handbook/mirrors/)获取。也可以从 [Walnut Creek CDROM](http://www.cdrom.com/) 订购 CD，不久后将作为 4 张 CD 的套装发货，其中包含大量程序员和普通用户都会感兴趣的额外内容。
 

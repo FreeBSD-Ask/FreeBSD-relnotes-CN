@@ -22,7 +22,7 @@ FreeBSD 具备完善的 ARM 架构支持，增强了与各类基于 ARM 设备�
 
 ### 64 位 ARM（aarch64）
 
-FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构予以支持。
+FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构支持。
 
 FreeBSD 目前支持以下设备：
 
@@ -142,7 +142,7 @@ FreeBSD 目前支持以下平台：
 
 本节介绍当前已知受 FreeBSD 支持的设备。其他配置也可能可用，但尚未经过测试。欢迎对本列表提出反馈、更新和修正。
 
-在可能的情况下，列出适用于每个设备或每类设备的驱动。如果相关驱动在 FreeBSD 基本发行版中拥有手册页（多数驱动都有），则在此处给出引用。关于所支持的设备、控制器等的具体型号的信息，可在手册页中查阅。
+在可能的情况下，列出适用于每个设备或每类设备的驱动。如果相关驱动在 FreeBSD 基本发行版中拥有手册页（多数驱动都有），就会在此处给出引用。受支持设备、控制器等的具体型号信息，可在手册页中查阅。
 
 > **注意**：
 >
@@ -642,7 +642,7 @@ VIA：
 - Intel RAID Controller SRCU31（旧版本，不兼容）
 - Intel RAID Controller SRCU31L（旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 **ips** 驱动支持以下控制器：
 
@@ -982,7 +982,7 @@ Emulex 64/32G FC GEN 7 HBAS
 
 - LSI's 3ware SAS 9750 series
 
-对于所有受支持的 SCSI 控制器，均完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 `sysutils/cdrtools` Port 的一部分。
+对于所有受支持的 SCSI 控制器，均完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 `sysutils/cdrtools` Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -2022,7 +2022,7 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 笼的大多数适配器，其�
 	TRENDnet TEW-401PCplus   BCM4306    CardBus     b/g  
 	US Robotics 5411         BCM4318    CardBus     b/g
 
-**bwi** 驱动使用的是 Broadcom 固件的较旧 v3 版本。虽然此旧固件确实支持大多数 BCM43xx 部件，但 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动对它所支持的新芯片效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），则必须使用 **bwi** 驱动。[bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 使用的固件 v4 版本不支持这些芯片。
+**bwi** 驱动使用的是 Broadcom 固件的较旧 v3 版本。虽然此旧固件确实支持大多数 BCM43xx 部件，但 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动对它所支持的新芯片效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），就必须使用 **bwi** 驱动。[bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 使用的固件 v4 版本不支持这些芯片。
 
 **bwn** 驱动支持基于 Broadcom BCM43xx 的无线设备，包括：
 

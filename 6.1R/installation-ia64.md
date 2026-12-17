@@ -109,11 +109,11 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 # tar cvf /dev/sa0 dist1 .. dist2
 ```
 
-进行安装时，还应确保在某个临时目录（届时会让你选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计需要的临时空间与你写在磁带上的内容一样多。
+安装时，还应确保在某个临时目录（届时会让你选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计需要的临时空间与你写在磁带上的内容一样多。
 
 > **注意**
 >
-> 进行安装时，磁带*必须*在从引导软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
+> 安装时，磁带*必须*在从引导软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
 
 现在按[第 1.3 节](https://www.freebsd.org/releases/6.1R/installation-ia64.html#FLOPPIES)所述创建引导软盘，然后继续安装。
 
@@ -181,7 +181,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/ia64/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
+  上面 URL 中的 `port` 是代理 FTP 服务器的端口号。
 
 ### 1.6 IA-64 架构用户问答
 
@@ -210,7 +210,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行版组件，为便于打包到软盘上（如有必要）而被拆分为更小的文件。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧发行版兼容的发行版，以单个 gzip 压缩的 tar 文件分发——它们可以在发布时安装，也可以在之后运行各自的 `install.sh` 脚本安装。
 5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息请参阅[第 1.3 节](https://www.freebsd.org/releases/6.1R/installation-ia64.html#FLOPPIES)。
-6. `packages` 和 `ports` 目录包含 FreeBSD 软件包和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 软件包和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -218,7 +218,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以通过将 `packages/` 中的单个文件名传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports Collection 可以像任何其他发行版一样安装，解压后约需 190MB。有关 ports 集合的更多信息可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+   Ports 可以像任何其他发行版一样安装，解压后约需 190MB。有关 ports 集合的更多信息可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 7. 最后，`tools` 目录包含各种用于发现磁盘几何参数、安装引导管理器等的 DOS 工具。它完全是可选的，仅为方便用户而提供。
 
 典型的发行版目录（例如 `info` 发行版）内部如下所示：
@@ -249,7 +249,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从旧版 FreeBSD 进行二进制升级的过程。
+这些说明描述了从旧版 FreeBSD 二进制升级的过程。
 
 > **警告**
 >
@@ -301,7 +301,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，系统会提示管理员检查新的配置文件。此时应进行检查，以确保系统配置有效。尤其应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应检查，以确保系统配置有效。尤其应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

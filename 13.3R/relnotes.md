@@ -145,7 +145,7 @@ RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级
 
 x86 系统现在支持多个 PCI MCFG 区域，从而支持对 0 以外域（段）的 PCI 配置访问。[0fb0306a89ad](https://cgit.freebsd.org/src/commit/?id=0fb0306a89ad)
 
-修复了 `graid` 实现的、使用 4 块或更多磁盘创建的 Promise RAID1 的问题。该阵列此前只能工作到重启为止。[394ceefc2f2f](https://cgit.freebsd.org/src/commit/?id=394ceefc2f2f)
+修复了 `graid` 的 Promise RAID1 实现在使用 4 块或更多磁盘创建时出现的问题。该阵列此前只能工作到重启为止。[394ceefc2f2f](https://cgit.freebsd.org/src/commit/?id=394ceefc2f2f)
 
 面向 Intel 无线接口的 [iwlwifi(4)](https://man.freebsd.org/cgi/man.cgi?query=iwlwifi&sektion=4&format=html) 驱动已更新，支持最高至 BE200 的芯片组。（由 FreeBSD 基金会赞助）（由 minipci.biz 赞助）
 
@@ -161,7 +161,7 @@ x86 系统现在支持多个 PCI MCFG 区域，从而支持对 0 以外域（段
 
 ### 通用存储
 
-在调试并解决通用文件系统代码中 vnode 回收问题的过程中，与 vnode 相关的统计 sysctl 已归入 `vfs.vnode` 之下，以便更易查看。[77a8bd148796](https://cgit.freebsd.org/src/commit/?id=77a8bd148796)
+在调试并解决通用文件系统代码中 vnode 回收问题的过程中，与 vnode 相关的统计 sysctl 已归入 `vfs.vnode` 之下，便于查看。[77a8bd148796](https://cgit.freebsd.org/src/commit/?id=77a8bd148796)
 
 ### NFS 变更
 
@@ -187,7 +187,7 @@ netgraph 的 [ng_ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_ipfw&sekt
 
 对 IPv6 RFC 4620 nodeinfo 的支持现在默认禁用。[5c4e8a631097](https://cgit.freebsd.org/src/commit/?id=5c4e8a631097)（由 FreeBSD 基金会赞助）
 
-pf 过滤规则现在可以选择性地对本地投递的数据包启用，从而为主机发起的连接启用 pf rdr 规则。这可能改变匹配投递到 `lo0` 的数据包的规则的行为。要启用此功能，请使用命令 `sysctl net.pf.filter_local=1; service pf restart`。启用后，最好确保本地投递的数据包不被过滤，例如添加一条 `set skip on lo` 规则。[6dfb2c2dce0f](https://cgit.freebsd.org/src/commit/?id=6dfb2c2dce0f)
+pf 过滤规则现在可以选择性地对本地投递的数据包启用，从而为主机发起的连接启用 pf rdr 规则。这可能改变规则的行为：这些规则负责匹配投递到 `lo0` 的数据包。要启用此功能，请使用命令 `sysctl net.pf.filter_local=1; service pf restart`。启用后，最好确保本地投递的数据包不被过滤，例如添加一条 `set skip on lo` 规则。[6dfb2c2dce0f](https://cgit.freebsd.org/src/commit/?id=6dfb2c2dce0f)
 
 ## 硬件支持
 
@@ -205,7 +205,7 @@ BeagleBone Black（armv7）不再受支持；它无法配合当前的引导文�
 
 FreeBSD 15.0 预计不会包含对除 armv7 以外的 32 位平台的支持。armv6、i386 和 powerpc 平台已被弃用，并将被移除。64 位系统仍将能够运行旧的 32 位二进制文件。
 
-我们预计在 FreeBSD 15.0 和 stable/15 中将 armv7 作为二级架构予以支持。不过，我们也预计 armv7 可能会在 FreeBSD 16.0 中被移除。我们将在 15.0 发布时提供关于 15.x 和 16.x 中 armv7 状态的最新信息。
+我们预计在 FreeBSD 15.0 和 stable/15 中将 armv7 作为二级架构支持。不过，我们也预计 armv7 可能会在 FreeBSD 16.0 中被移除。我们将在 15.0 发布时提供关于 15.x 和 16.x 中 armv7 状态的最新信息。
 
 通过 `COMPAT_FREEBSD32` 选项在 64 位平台上执行 32 位二进制文件的支持，将至少延续到 stable/15 和 stable/16 分支。通过 `cc -m32` 编译单个 32 位应用程序的支持也将至少延续到 stable/15 分支，该分支在 **/usr/include** 中包含合适的头文件，并在 **/usr/lib32** 中包含库。
 

@@ -26,7 +26,7 @@ FreeBSD 5.2.1-RELEASE 的发行说明总结了 5-CURRENT 开发分支中 FreeBSD
 
 本节介绍自 5.1-RELEASE 以来 FreeBSD 中许多用户可见的新增或更改的特性。它包括 5-CURRENT 分支独有的条目，以及一些可能最近合并到其他分支（在 FreeBSD 5.1-RELEASE 之后）的特性。后者标记为 [已合并]。
 
-典型的发行说明条目记录 5.1-RELEASE 之后发布的安全公告、新驱动或硬件支持、新命令或选项、主要 bug 修复或贡献软件升级。它们还可能列出主要 Ports/软件包或发布工程实践的变更。显然，发行说明无法列出 FreeBSD 在两个版本之间所做的每一项变更；本文档主要关注安全公告、用户可见的变更和主要架构改进。
+典型的发行说明条目记录 5.1-RELEASE 之后发布的安全公告、新驱动或硬件支持、新命令或选项、主要 bug 修复或基本系统第三方软件升级。它们还可能列出主要 Ports/软件包或发布工程实践的变更。显然，发行说明无法列出 FreeBSD 在两个版本之间所做的每一项变更；本文档主要关注安全公告、用户可见的变更和主要架构改进。
 
 描述此点版本特有变更的发行说明条目会标注 [5.2.1]。
 
@@ -232,7 +232,7 @@ cd9660、msdosfs、ntfs 和 udf 文件系统的多字节字符转换现在可以
 
 `libalias` 库、[natd(8)](https://man.freebsd.org/cgi/man.cgi?query=natd&sektion=8&format=html) 和 [ppp(8)](https://man.freebsd.org/cgi/man.cgi?query=ppp&sektion=8&format=html) 现在支持 Cisco Skinny Station 协议，这是 Cisco IP 电话与 Cisco Call Manager 通信所用的协议。请注意，目前不支持将 Call Manager 置于 NAT 网关之后。[已合并]
 
-`libcipher` DES 加密库已被移除。其所有功能由 `libcrypto` 库提供，所有使用 `libcipher` 的基本系统程序都已改为使用 `libcrypto`。
+`libcipher` DES 加密库已移除，全部功能改由 `libcrypto` 库提供，所有使用 `libcipher` 的基本系统程序都已改用 `libcrypto`。
 
 新增了 `libkiconv` 库，以支持在内核中使用可加载的字符集转换表。
 
@@ -282,7 +282,7 @@ symorder 工具已被移除。现在所有内核都使用 ELF 格式，且没有
 
 **/bin** 和 **/sbin** 中的许多可执行文件现在使用动态链接而非静态链接构建。此特性为这些目录中的基本系统工具带来了对可加载 PAM 和 NSS 模块的支持。它还因使用共享库而减少了根文件系统的存储需求。可以在 `buildworld` 中通过定义 Makefile 变量 `NO_DYNAMICROOT` 来禁用此特性。请注意，**/rescue** 目录中提供了静态链接的 crunched 可执行文件，供系统修复和恢复操作时使用。
 
-### 2.4 贡献软件
+### 2.4 基本系统第三方软件
 
 **ACPI-CA** 代码已从 20030228 快照更新至 20030619 快照。
 

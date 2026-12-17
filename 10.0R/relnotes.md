@@ -18,7 +18,7 @@ FreeBSD 10.0-RELEASE 的发行说明汇总了 10.0-STABLE 开发分支上对 Fre
 
 本节介绍自 9.2-RELEASE 以来 FreeBSD 中最具用户可见性的新增或变更功能。
 
-典型的发行说明条目会记录 9.2-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或贡献软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
+典型的发行说明条目会记录 9.2-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或基本系统第三方软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
 
 ## 安全公告
 
@@ -42,7 +42,7 @@ Capsicum 已默认在内核中启用，可对若干在“capabilities 模式”�
 
 [amd64] FreeBSD 内核可寻址的最大内存量已从 1 TB 提升至 4 TB。[(r254466)](http://svn.freebsd.org/viewvc/base?view=revision&revision=254466)
 
-[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内核调试器现在具备输出捕获功能。[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 的输入和输出现在可捕获到内存缓冲区，以便日后用 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 或文本转储进行检查。新增的 `capture` 命令控制此功能。
+[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内核调试器现在具备输出捕获功能。[ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 的输入和输出现在可捕获到内存缓冲区，以便日后用 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 或文本转储检查。新增的 `capture` 命令控制此功能。
 
 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 调试器现在支持简单的脚本功能，可支持一组由若干 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 命令组成的命名脚本。这些命令可在 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 内管理，也可使用新增的 [ddb(8)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=8&format=html) 工具管理。更多细节见 [ddb(4)](https://man.freebsd.org/cgi/man.cgi?query=ddb&sektion=4&format=html) 手册页。
 
@@ -145,7 +145,7 @@ Illumos 的 zio nop-write 改进已导入 FreeBSD。为减少 I/O，nop-write �
 
 [clang(1)](https://man.freebsd.org/cgi/man.cgi?query=clang&sektion=1&format=html) 和 llvm 已更新至 3.3 发行版。请参阅 [Clang 3.3 发行说明](http://llvm.org/releases/3.3/tools/clang/docs/ReleaseNotes.html)。[(r251662)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251662)
 
-BIND 已从基本系统中移除。由 NLnet Labs 维护的 [unbound(8)](https://man.freebsd.org/cgi/man.cgi?query=unbound&sektion=8&format=html) 已被导入，以支持带有 DNSSEC 的本地 DNS 解析功能。请注意，它并不是 BIND 的替代品，BIND 的最新版本仍可从 Ports Collection 获取。随着此变更，nslookup 和 dig 不再是基本系统的一部分。用户应改用 [host(1)](https://man.freebsd.org/cgi/man.cgi?query=host&sektion=1&format=html) 和 [drill(1)](https://man.freebsd.org/cgi/man.cgi?query=drill&sektion=1&format=html)。另外，可以通过安装 `dns/bind-tools` Port 获取 nslookup 和 dig。[(r255949)](http://svn.freebsd.org/viewvc/base?view=revision&revision=255949)
+BIND 已从基本系统中移除。由 NLnet Labs 维护的 [unbound(8)](https://man.freebsd.org/cgi/man.cgi?query=unbound&sektion=8&format=html) 已被导入，以支持带有 DNSSEC 的本地 DNS 解析功能。请注意，它并不是 BIND 的替代品，BIND 的最新版本仍可从 Ports 获取。随着此变更，nslookup 和 dig 不再是基本系统的一部分。用户应改用 [host(1)](https://man.freebsd.org/cgi/man.cgi?query=host&sektion=1&format=html) 和 [drill(1)](https://man.freebsd.org/cgi/man.cgi?query=drill&sektion=1&format=html)。另外，可以通过安装 `dns/bind-tools` Port 获取 nslookup 和 dig。[(r255949)](http://svn.freebsd.org/viewvc/base?view=revision&revision=255949)
 
 sysinstall 已从基本系统中移除。sysinstall 使用的辅助库和工具如 libdisk、libftpio 和 sade 也已被移除。sysinstall 已由 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 和 [bsdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdconfig&sektion=8&format=html) 取代。[(r225937)](http://svn.freebsd.org/viewvc/base?view=revision&revision=225937)
 
@@ -243,7 +243,7 @@ BSD 许可版的 [bc(1)](https://man.freebsd.org/cgi/man.cgi?query=bc&sektion=1&
 | `named` | 随 BIND 一同移除 |
 | `swap1` | 由 `swap` 和 `swaplate` 取代 |
 
-## 贡献软件
+## 基本系统第三方软件
 
 [jemalloc(3)](https://man.freebsd.org/cgi/man.cgi?query=jemalloc&sektion=3&format=html) 已更新至 3.4.0。详情请参阅[此链接](http://www.facebook.com/jemalloc/)。[(r251300)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251300)
 
@@ -251,9 +251,9 @@ AMD 已从 6.0.10 更新至 6.1.5。
 
 awk 已更新至 20121220 发行版。
 
-CVS 已从基本系统中移除，但仍可从 Ports Collection 获取。[(r251794)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251794)
+CVS 已从基本系统中移除，但仍可从 Ports 获取。[(r251794)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251794)
 
-Subversion 已导入基本系统，并作为 `svnlite` 安装。`svnlite` 只应用于检出 FreeBSD 源代码树并提交，并不替代完整的 Subversion Port。[(r251886)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251886)
+Subversion 已导入基本系统，并作为 `svnlite` 安装。`svnlite` 只应用于检出 FreeBSD 源代码树并提交，并不替代完整的 Port Subversion。[(r251886)](http://svn.freebsd.org/viewvc/base?view=revision&revision=251886)
 
 file 已更新至 5.11。[(r234449)](http://svn.freebsd.org/viewvc/base?view=revision&revision=234449)
 
@@ -295,7 +295,7 @@ pkg_add、pkg_create、pkg_delete、pkg_info、pkg_updating 和 pkg_version 工�
 
 [amd64,i386] 自 FreeBSD 6.2-RELEASE 起，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 或 SMP 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，支持从先前版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
+根据 **/usr/src/UPDATING** 中的说明，支持从先前版本做基于源码的升级（即重新编译 FreeBSD 基本系统源码）。
 
 > **重要**
 >

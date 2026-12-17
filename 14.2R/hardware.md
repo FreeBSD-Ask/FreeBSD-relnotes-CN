@@ -453,7 +453,7 @@ VIA:
 
 上述部分芯片可配置为 AHCI 模式，此时改由 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持。
 
-未知 ATA 芯片组以 PIO 模式提供支持；若存在标准的 busmaster DMA 寄存器且其中包含有效设置，也会启用 DMA，但最高模式限于 UDMA33，因为无法得知芯片组的能力及编程方式。
+未知 ATA 芯片组以 PIO 模式支持；若存在标准的 busmaster DMA 寄存器且其中包含有效设置，也会启用 DMA，但最高模式限于 UDMA33，因为无法得知芯片组的能力及编程方式。
 
 **ciss** 驱动支持以下控制器：
 
@@ -883,7 +883,7 @@ Emulex 64/32G FC GEN 7 HBAS
 
 - LSI's 3ware SAS 9750 series
 
-对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（含 DAT、8mm Exabyte、Mammoth 和 DLT）、换碟机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻写支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 `sysutils/cdrtools` Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（含 DAT、8mm Exabyte、Mammoth 和 DLT）、换碟机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻写支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 `sysutils/cdrtools` Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -1855,7 +1855,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 | TRENDnet TEW-401PCplus | BCM4306 | CardBus | b/g |
 | US Robotics 5411 | BCM4318 | CardBus | b/g |
 
-**bwi** 驱动使用 Broadcom 固件的旧 v3 版本。虽然这个旧固件支持大多数 BCM43xx 部件，但 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动对其所支持的较新芯片效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），则必须使用 **bwi** 驱动。[bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 所使用的 v4 版固件不支持这些芯片。
+**bwi** 驱动使用 Broadcom 固件的旧 v3 版本。虽然这个旧固件支持大多数 BCM43xx 部件，但 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动对其所支持的较新芯片效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），就必须使用 **bwi** 驱动。[bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 所使用的 v4 版固件不支持这些芯片。
 
 **bwn** 驱动支持基于 Broadcom BCM43xx 的无线设备，包括：
 

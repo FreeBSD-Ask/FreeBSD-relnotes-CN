@@ -28,7 +28,7 @@ ftp://current.FreeBSD.org/pub/FreeBSD
 
 - **/usr/src/Makefile** 中的 `world` 目标经过改进，更加独立于主机系统，从而可以更轻松地从非常旧的系统通过源代码进行引导。
 
-- 对文档进行了大量修复。
+- 大量修复了文档。
 
 - 根据 CERT 和其他计算机安全组织的报告，进行了大量安全增强。
 
@@ -252,7 +252,7 @@ freebsd-hackers@FreeBSD.org
 freebsd-announce@FreeBSD.org
 ```
 
-除 freebsd-bugs 组外，任何有意加入的人都可以自由加入其他各组。请向 [MajorDomo@FreeBSD.org](mailto:MajorDomo@FreeBSD.org) 发送邮件，并在邮件正文中单独一行写入关键字 `help`。你将会收到有关加入各种列表、访问存档等更多信息。还有一些面向特殊兴趣小组的邮件列表未在此提及，你可以向 majordomo 发送邮件询问它们！
+除 freebsd-bugs 组外，任何有意加入的人都可以自由加入其他各组。请向 [MajorDomo@FreeBSD.org](mailto:MajorDomo@FreeBSD.org) 发送邮件，并在邮件正文中单独一行写入关键字 `help`。你将收到有关加入各种列表、访问存档等更多信息。还有一些面向特殊兴趣小组的邮件列表未在此提及，你可以向 majordomo 发送邮件询问它们！
 
 ## 5. 致谢
 

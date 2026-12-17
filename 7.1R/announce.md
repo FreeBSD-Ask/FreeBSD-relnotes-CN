@@ -95,7 +95,7 @@ FreeBSD 7.1-RELEASE 也可以从多家供应商购买 CD-ROM 或 DVD。其中一
 
 > **注意**
 >
-> 由于厂商驱动的变更，从 7.0 或更早系统更新时，某些 Intel 网卡现在会显示为 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 而不是 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html)。在稳定分支中，我们通常尽量避免此类变更，但厂商认为这对于支持新适配器是必要的。详情请参阅日期为 20080811 的 UPDATING 条目。只有 3 个 PCI ID 的名称应从 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 改为 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html)：0x10A78086、0x10A98086 和 0x10D68086。你可以运行命令 `pciconf -l`，对代表你网卡的那一行（在较旧系统中应命名为 `em`，例如 `em0` 或 `em1` 等）检查第四列，以确定你的网卡名称是否会变更。如果该列显示 `chip=0x10a78086`（或上面给出的另外两个 ID 之一），则你的适配器名称将会变更。
+> 由于厂商驱动的变更，从 7.0 或更早系统更新时，某些 Intel 网卡现在会显示为 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 而不是 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html)。在稳定分支中，我们通常尽量避免此类变更，但厂商认为这对于支持新适配器是必要的。详情请参阅日期为 20080811 的 UPDATING 条目。只有 3 个 PCI ID 的名称应从 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 改为 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html)：0x10A78086、0x10A98086 和 0x10D68086。你可以运行命令 `pciconf -l`，对代表你网卡的那一行（在较旧系统中应命名为 `em`，例如 `em0` 或 `em1` 等）检查第四列，以确定你的网卡名称是否会变更。如果该列显示 `chip=0x10a78086`（或上面给出的另外两个 ID 之一），则你的适配器名称将变更。
 
 ## 从源代码更新
 
@@ -108,7 +108,7 @@ FreeBSD 7.1-RELEASE 也可以从多家供应商购买 CD-ROM 或 DVD。其中一
 
 ## FreeBSD Update
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行早期 FreeBSD 发行版的 i386 和 amd64 系统进行二进制升级。运行 7.0-RELEASE、7.1-BETA、7.1-BETA2、7.1-RC1 或 7.1-RC2 的系统可按以下方式升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行早期 FreeBSD 发行版的 i386 和 amd64 系统。运行 7.0-RELEASE、7.1-BETA、7.1-BETA2、7.1-RC1 或 7.1-RC2 的系统可按以下方式升级：
 
 ```sh
 # freebsd-update upgrade -r 7.1-RELEASE

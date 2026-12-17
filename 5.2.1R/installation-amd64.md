@@ -161,7 +161,7 @@ FreeBSD 支持许多常见的以太网卡；受支持网卡的表格作为 FreeB
 
 如果你不知道这些问题的答案，那么真正应该做的是在尝试此类安装*之前*先询问系统管理员。在活动网络上使用随意选择的 IP 地址或子网掩码几乎肯定无法工作，而且很可能会招致系统管理员的说教。
 
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -196,7 +196,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/amd64/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*port* 是代理 FTP 服务器的端口号。
+  上面 URL 中的 *port* 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串行控制台用户提示
 
@@ -250,7 +250,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/amd64/4.2-RELEASE
 
 BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续开发在许多情况下已经够用，尽管它仍有一些粗糙之处。如果你有兴趣参与这项工作，请发邮件至 [FreeBSD-emulation 邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-emulation)，表明你愿意加入这项持续进行的努力！
 
-FreeBSD Ports Collection 中的 [emulators/pcemu](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务来运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
+FreeBSD Ports 中的 [emulators/pcemu](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务来运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
 
 ## 2 发行格式
 
@@ -314,7 +314,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从较旧版本的 FreeBSD 进行二进制升级的过程。
+这些说明描述了从较旧版本的 FreeBSD 二进制升级的过程。
 
 > **警告**
 >
@@ -336,7 +336,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过将新版本的组件解压覆盖到旧版本之上来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是把新版本的组件解压覆盖到旧版本之上。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本来保存：
 
@@ -364,7 +364,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，系统会提示管理员检查新的配置文件。此时应进行检查，确保系统配置有效。尤其应检查 `/etc/rc.conf` 和 `/etc/fstab` 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应检查，确保系统配置有效。尤其应检查 `/etc/rc.conf` 和 `/etc/fstab` 文件。
 
 ### 3.3 从源代码升级
 

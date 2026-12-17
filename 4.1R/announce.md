@@ -21,7 +21,7 @@
 - <ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/i386/ISO-IMAGES/4.1-install.iso>
 - <ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/alpha/ISO-IMAGES/4.1-install.iso>
 
-如果你买不起 CD、没有耐心，或者只是想用它来宣传，那么尽管下载 ISO；否则请继续通过从 BSDi 购买官方 CD 发行版来支持 FreeBSD 项目。FreeBSD 4.1-RELEASE 可以 4 CD 套装形式向 [The FreeBSD Mall](http://www.freebsdmall.com) 订购，不久后即可发货。每套 CD 包含 x86 或 alpha 架构的 FreeBSD 安装和应用程序软件包（每种架构都有自己的一套 CD）。如需用于构建 Ports 集合中 Port 的 distfiles 集合，请参阅 FreeBSD Toolkit，这是一套 6 CD 合集，包含所有那些我们已无法再放进 4 CD 套装的额外内容。你也可以通过电话、邮政信件、传真或电子邮件订购：
+如果你买不起 CD、没有耐心，或者只是想用它来宣传，那么尽管下载 ISO；否则请继续通过从 BSDi 购买官方 CD 发行版来支持 FreeBSD 项目。FreeBSD 4.1-RELEASE 可以 4 CD 套装形式向 [The FreeBSD Mall](http://www.freebsdmall.com) 订购，不久后即可发货。每套 CD 包含 x86 或 alpha 架构的 FreeBSD 安装和应用程序软件包（每种架构都有自己的一套 CD）。如需用于构建 Ports 中 Port 的 distfiles 集合，请参阅 FreeBSD Toolkit，这是一套 6 CD 合集，包含所有那些我们已无法再放进 4 CD 套装的额外内容。你也可以通过电话、邮政信件、传真或电子邮件订购：
 
 ```sh
 BSDi

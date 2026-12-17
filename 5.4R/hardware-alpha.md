@@ -275,7 +275,7 @@ cpu EV4
 
 #### 2.3.3 Personal Workstation（“Miata”）
 
-Miata 是一台打算放在桌下的小型塔式机器。Miata 有多种变体。最初的 Miata 是 MX5 型号。由于它存在若干硬件设计缺陷，因此进行了重新设计，产生了 MiataGL。遗憾的是，从机箱外部一眼很难区分这些变体。一个简单的检查方法是看机器背面是否有两个 USB 接口。如果有，就是 MiataGL。MX5 型号在二手市场上更为常见。
+Miata 是一台打算放在桌下的小型塔式机器。Miata 有多种变体。最初的 Miata 是 MX5 型号。由于存在若干硬件设计缺陷，后来重新设计，产生了 MiataGL。遗憾的是，从机箱外部一眼很难区分这些变体。一个简单的检查方法是看机器背面是否有两个 USB 接口。如果有，就是 MiataGL。MX5 型号在二手市场上更为常见。
 
 系统名称形如“Personal Workstation 433a”。Personal Workstation 有点拗口，常缩写为 PWS。这表示它使用 433 MHz CPU，且最初是 WinNT 工作站（结尾的“a”）。从一开始就设计为运行 Tru64 Unix 或 OpenVMS 的系统会标为“433au”。WinNT 版 Miata 很可能预装了 IDE CDROM 驱动器。因此，系统一般命名为 PWS[433,500,600]a[u]。
 
@@ -1333,7 +1333,7 @@ cpu     EV5
 
 支持 1.44 Mbyte 和 1.2 Mbyte 软驱。Alpha 机器中有时见到的 2.88 Mbyte 驱动器最高只能以 1.44Mbyte 使用。
 
-通过 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动框架支持 ATA 和 ATAPI（IDE）设备。由于大多数人用 SCSI 磁盘运行 Alpha，因此它不如 SCSI 测试得充分。请注意 IDE 磁盘的启动限制。参见各机器的具体信息。
+通过 [ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sektion=4&format=html) 驱动框架支持 ATA 和 ATAPI（IDE）设备。大多数人用 SCSI 磁盘运行 Alpha，所以它的测试不如 SCSI 充分。请注意 IDE 磁盘的启动限制。参见各机器的具体信息。
 
 通过 CAM 层全面支持 SCSI，包括 Adaptec 2940x（基于 AIC7xxx 芯片）、Qlogic 系列和 Symbios。对 U160 SCSI 感兴趣的人可以看看 Adaptec 39160 双通道 LVD U160 适配器。Compaq 称之为 KZPEA 适配器。较新的 Alpha 机型有可从它们启动的 SRM 版本。一般来说，请注意各种适配器型号的机器特定启动问题。已知的都在各机器的说明中列出。
 
@@ -1604,7 +1604,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Dell PowerEdge 1750
 - IBM eServer xSeries 335
 
-在所有受支持的 SCSI 控制器上，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动程序（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+在所有受支持的 SCSI 控制器上，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动程序（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 

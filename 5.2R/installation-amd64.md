@@ -123,9 +123,9 @@ C:\> XCOPY /S E:\BASE C:\FREEBSD\BASE
 # tar cvf /dev/rsa0 dist1 .. dist2
 ```
 
-进行安装时，还应确保在某个临时目录（你可以选择）中留出足够空间，以容纳你所创建磁带的*全部*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储。你应该预计所需临时存储与你写在磁带上的内容一样多。
+安装时，还应确保在某个临时目录（你可以选择）中留出足够空间，以容纳你所创建磁带的*全部*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储。你应该预计所需临时存储与你写在磁带上的内容一样多。
 
-> **注意：** 进行安装时，磁带必须*先*放入驱动器，然后才能从引导软盘引导。否则安装程序的“探测”可能找不到它。
+> **注意：** 安装时，磁带必须*先*放入驱动器，然后才能从引导软盘引导。否则安装程序的“探测”可能找不到它。
 
 现在按[第 1.3 节](https://www.freebsd.org/releases/5.2R/installation-amd64.html#FLOPPIES)所述创建引导软盘，然后继续安装。
 
@@ -155,7 +155,7 @@ FreeBSD 支持许多常见的以太网卡；受支持网卡的表格作为 FreeB
 
 如果你不知道这些问题的答案，那么你真的应该*先*与系统管理员谈谈，再尝试此类安装。在活动网络上使用随机选择的 IP 地址或子网掩码几乎注定行不通，而且很可能会招来系统管理员的一顿说教。
 
-一旦你建立了某种网络连接，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接建立起来，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -191,7 +191,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/amd64/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*port* 是代理 FTP 服务器的端口号。
+  上面 URL 中的 *port* 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串行控制台用户提示
 
@@ -270,14 +270,14 @@ README.HTM      cdrom.inf       crypto          info            tools
 1. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并分割为较小的文件以便轻松装入软盘（如有必要）。
 1. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以之后运行其 `install.sh` 脚本安装。
 1. `floppies/` 子目录包含软盘安装镜像；有关使用它们的更多信息可在[第 1.3 节](https://www.freebsd.org/releases/5.2R/installation-amd64.html#FLOPPIES)中找到。
-1. `packages` 和 `ports` 目录包含 FreeBSD 软件包和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+1. `packages` 和 `ports` 目录包含 FreeBSD 软件包和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
   ```sh
   #/stand/sysinstall configPackages
   ```
 
   也可以通过将 `packages`/ 中的单个文件名传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
-  Ports 集合可以像任何其他发行版一样安装，解包后需要约 100MB。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+  Ports 可以像任何其他发行版一样安装，解包后需要约 100MB。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 
 1. 最后，`tools` 目录包含用于发现磁盘几何结构、安装引导管理器等的各种 DOS 工具。它完全是可选的，仅为用户方便而提供。
 
@@ -309,7 +309,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从旧版 FreeBSD 进行二进制升级的过程。
+这些说明描述了从旧版 FreeBSD 二进制升级的过程。
 
 > **警告：** 虽然 FreeBSD 升级过程尽最大努力防止意外数据丢失，但这次安装仍完全可能*抹掉你整个磁盘*！除非你已充分备份所有重要数据文件，否则请不要接受最终的确认请求。
 
@@ -327,7 +327,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过在先前版本之上解压新版本的组件来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是在先前版本之上解压新版本的组件。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本来保存：
 
@@ -335,7 +335,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 与新版本对应的这些文件版本会被移动到 **/etc/upgrade/**。系统管理员可以研读这些新版本并按要求合并组件。请注意，其中许多文件相互依赖，最好的合并过程是将当前文件中所有站点特定的数据复制到新文件中。
 
-在升级过程中，管理员会被提示选择一个位置，用于保存 **/etc/** 中的所有文件。如果对其他文件做了本地修改，之后可以从该位置取回。
+升级过程中，系统会提示管理员选择一个位置，用于保存 **/etc/** 中的所有文件。如果对其他文件做了本地修改，之后可以从该位置取回。
 
 ### 3.2 步骤
 
@@ -355,7 +355,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被提示检查新的配置文件。此时应进行检查，确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应确认系统配置有效，尤其要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

@@ -277,7 +277,7 @@ NTP 程序套件已更新至 4.1.0。
 
 [pkg_delete(1)](http://www.FreeBSD.org/cgi/man.cgi?query=pkg_delete&sektion=1&manpath=FreeBSD+4.5-RELEASE) 现在支持 `-r` 选项，用于递归删除软件包。
 
-**XFree86** 4.2.0 版在 FreeBSD 4.5-RELEASE 发行日期前几天才发布。因此，FreeBSD 团队没有时间测试和评估新版本是否适合纳入发行版。所以，FreeBSD 4.5-RELEASE 包含较旧的 4.1.0 版 **XFree86** 软件包。安装更新版本的 **XFree86** 可以使用更新后的（发行后）FreeBSD Ports 集合完成；相关说明见 [FreeBSD 手册](http://www.FreeBSD.org/handbook/)中的[使用 Ports 集合](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/ports-using.html)一节。
+**XFree86** 4.2.0 版在 FreeBSD 4.5-RELEASE 发行日期前几天才发布。因此，FreeBSD 团队没有时间测试和评估新版本是否适合纳入发行版。所以，FreeBSD 4.5-RELEASE 包含较旧的 4.1.0 版 **XFree86** 软件包。安装更新版本的 **XFree86** 可以使用更新后的（发行后）FreeBSD Ports 完成；相关说明见 [FreeBSD 手册](http://www.FreeBSD.org/handbook/)中的[使用 Ports](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/ports-using.html)一节。
 
 ## 3 从旧版 FreeBSD 升级
 

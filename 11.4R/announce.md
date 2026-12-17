@@ -14,7 +14,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 11.4-RELEASE 现已发布�
 * GNOME 桌面环境已更新至 3.28 版本。
 * 新增对重命名 ZFS 书签的支持。
 * 新增 [certctl(8)](https://man.freebsd.org/cgi/man.cgi?query=certctl&sektion=8&format=html) 工具。
-* 对用户态应用程序进行了多项功能添加和更新。
+* 为用户态应用程序添加并更新了多项功能。
 * 在未来版本中弃用的功能警告现在将在所有 FreeBSD 版本上打印。
 * 新增针对 RFC 6649 和 8429 中弃用的 Kerberos GSS API 算法的警告。
 * 以及更多……
@@ -64,7 +64,7 @@ FreeBSD 11.4-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 **memstick**
 
-可写入 USB 闪存盘（U 盘），用于在可从 USB 启动的机器上进行安装。还支持启动到基于“livefs”的救援模式。不含预构建的软件包。
+可写入 USB 闪存盘（U 盘），用于在可从 USB 启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建的软件包。
 
 作为使用 memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 

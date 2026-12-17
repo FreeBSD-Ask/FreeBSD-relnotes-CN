@@ -20,7 +20,7 @@ FreeBSD 11.3-RELEASE 是正式发行版本，可在 <https://www.FreeBSD.org/rel
 
 对于 amd64 和 i386 架构，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分提供的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，支持从旧版本进行基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）。
+根据 **/usr/src/UPDATING** 中的说明，支持从旧版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）。
 
 > **重要**：
 >
@@ -173,7 +173,7 @@ OpenPAM 已更新至最新的上游版本。[r348980](http://svn.freebsd.org/vie
 
 [pcap(3)](https://man.freebsd.org/cgi/man.cgi?query=pcap&sektion=3&format=html) 库已更新至 1.9.0 版本（预发布版）。[r335640](http://svn.freebsd.org/viewvc/base?view=revision&revision=335640)
 
-新增了 [setproctitle_fast(3)](https://man.freebsd.org/cgi/man.cgi?query=setproctitle_fast&sektion=3&format=html) 函数，针对高频进程标题更新进行了优化。[r336449](http://svn.freebsd.org/viewvc/base?view=revision&revision=336449)
+新增了 [setproctitle_fast(3)](https://man.freebsd.org/cgi/man.cgi?query=setproctitle_fast&sektion=3&format=html) 函数，已针对高频进程标题更新做出优化。[r336449](http://svn.freebsd.org/viewvc/base?view=revision&revision=336449)
 
 [kqueue(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2&format=html) 系统调用已更新，允许更新 `EVFILT_TIMER`。[r337418](http://svn.freebsd.org/viewvc/base?view=revision&revision=337418)（由 Dell EMC 赞助）
 
@@ -277,9 +277,9 @@ UEFI 引导 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion
 
 新增了针对 RFC 8221 中弃用的 IPSec 算法的警告。[r348482](http://svn.freebsd.org/viewvc/base?view=revision&revision=348482)
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 软件包变更
 

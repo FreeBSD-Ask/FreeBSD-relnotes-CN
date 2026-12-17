@@ -180,7 +180,7 @@ FreeBSD 目前支持以下平台：
 
 ## 支持的设备
 
-本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），则在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
+本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），就会在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
 
 > **注意**：
 >
@@ -864,7 +864,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS):
 
 [pst(4)](https://man.freebsd.org/cgi/man.cgi?query=pst&sektion=4&format=html) 驱动支持 Promise Supertrak SX6000 ATA 硬件 RAID 控制器。
 
-[sdhci(4)](https://man.freebsd.org/cgi/man.cgi?query=sdhci&sektion=4&format=html) 驱动支持 SD 主机控制器规范。通过 PCI 总线挂接时，控制器会自动完成配置。许多 SoC 芯片提供直接映射到 I/O 内存的 SDHCI 控制器；对于这些控制器，可使用主板厂商提供的 [fdt(4)](https://man.freebsd.org/cgi/man.cgi?query=fdt&sektion=4&format=html) 或 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 方法进行配置。
+[sdhci(4)](https://man.freebsd.org/cgi/man.cgi?query=sdhci&sektion=4&format=html) 驱动支持 SD 主机控制器规范。通过 PCI 总线挂接时，控制器会自动配置。许多 SoC 芯片提供直接映射到 I/O 内存的 SDHCI 控制器；对于这些控制器，可使用主板厂商提供的 [fdt(4)](https://man.freebsd.org/cgi/man.cgi?query=fdt&sektion=4&format=html) 或 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 方法配置。
 
 与大多数支持通用标准的驱动不同，**sdhci** 需要大量 quirks 来应对硬件缺陷、专有寄存器和定义不明确的电源管理。虽然来自 Intel、Xilinx、Rockchip、Freescale、Ricoh 和 TI 的许多芯片组都有这些条目，但使用某些控制器时可能产生次优性能。当设备通过 [fdt(4)](https://man.freebsd.org/cgi/man.cgi?query=fdt&sektion=4&format=html) 或 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 配置时，最常需要 quirks 和自定义配置。
 
@@ -3650,7 +3650,7 @@ Soekris Engineering vpn1401 和 vpn1411
 - `DHT21`、`DHT22`
 - `AM3201`、`AM3202`
 
-这些受支持的设备彼此相似，主要差别在于精度和分辨率。设备通过单线进行数据通信，所用协议为自定义协议，与 Maxim 的 1-wire(tm) 不兼容。AM320x 设备还支持连接到 I2C 总线，但本驱动仅支持单线连接方式。
+这些受支持的设备彼此相似，主要差别在于精度和分辨率。设备通过单线传输数据，所用协议为自定义协议，与 Maxim 的 1-wire(tm) 不兼容。AM320x 设备还支持连接到 I2C 总线，但本驱动仅支持单线连接方式。
 
 [ig4(4)](https://man.freebsd.org/cgi/man.cgi?query=ig4&sektion=4&format=html) 支持基于 Synopsys DesignWare IP 的 I2C 控制器，这些控制器可见于第四代及之后的 Intel Core(TM) 处理器、Intel Bay Trail、Apollo Lake SoC 系列以及部分 AMD 系统。
 

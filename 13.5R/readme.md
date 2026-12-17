@@ -16,7 +16,7 @@ FreeBSD 可搭配各种外设和配置使用，可用于从软件开发、游戏
 
 本 FreeBSD 发行版包含运行此类系统所需的一切，包括内核和基本发行版中所有实用工具的完整源代码。安装源代码发行版后，你确实可以用一条命令从头重新编译整个系统，这使其非常适合学生、研究人员，或只是想了解系统运作方式的用户。
 
-本项目还提供大量第三方移植软件（Ports 集合），便于你获取并安装喜爱的各种传统 UNIX 实用工具。每个 Port 都包含一组脚本，用一条命令即可完成软件的获取、配置、构建和安装。数以万计的 Port，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。大多数 Port 也提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具快速安装。
+本项目还提供大量第三方移植软件（Ports），便于你获取并安装喜爱的各种传统 UNIX 实用工具。每个 Port 都包含一组脚本，用一条命令即可完成软件的获取、配置、构建和安装。数以万计的 Port，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的内容。大多数 Port 也提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具快速安装。
 
 ## 目标受众
 
@@ -34,7 +34,7 @@ FreeBSD 可通过多种方式获取。最便捷的方式是下载发行版镜像
 
 如果你跟踪 `13-STABLE` 分支：必须订阅 [freebsd-stable](mailto:freebsd-stable@FreeBSD.org)，以便及时了解可能影响你使用和维护系统的开发动态与变更。
 
-作为一个主要由志愿者推动的项目，FreeBSD 项目始终欢迎愿意伸出援手的人士——期望实现的增强功能远超实现它们所需的时间。如需就技术问题联系开发者，或愿意提供帮助，请发送邮件至 [freebsd-hackers](mailto:freebsd-hackers@FreeBSD.org)。
+FreeBSD 项目主要依靠志愿者推动，始终欢迎愿意伸出援手的人士——期望实现的增强功能远超实现它们所需的时间。如需就技术问题联系开发者，或愿意提供帮助，请发送邮件至 [freebsd-hackers](mailto:freebsd-hackers@FreeBSD.org)。
 
 上述邮件列表的流量可能相当大。如果你的邮件访问速度较慢或费用较高，或只关心重大公告，订阅 [freebsd-announce](mailto:freebsd-announce@FreeBSD.org) 可能更合适。
 

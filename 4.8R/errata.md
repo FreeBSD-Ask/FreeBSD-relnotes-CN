@@ -72,7 +72,7 @@ FreeBSD 4.8-RELEASE 内核中的一个 bug 阻止其在 Intel 80386 处理器上
 
 FreeBSD 支持登录能力数据库的哈希形式，存储在 `/etc/login.conf.db` 中。该数据库由 `/etc/login.conf` 文本文件生成。如果存在哈希数据库，[login(1)](https://man.freebsd.org/cgi/man.cgi?query=login&sektion=1&format=html) 将优先使用它而非文本文件的内容。FreeBSD 4.8-RELEASE 是首个在发行介质上实际包含 `/etc/login.conf.db` 的发行版；因此，修改 `/etc/login.conf` 的用户需要记住使用 [cap_mkdb(1)](https://man.freebsd.org/cgi/man.cgi?query=cap_mkdb&sektion=1&format=html) 重新生成数据库。执行源代码升级的用户通常不受此变更影响，因为 [mergemaster(8)](https://man.freebsd.org/cgi/man.cgi?query=mergemaster&sektion=8&format=html) 提供了在升级期间重新生成 `/etc/login.conf.db` 的选项。[login.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=login.conf&sektion=5&format=html) 提供了有关登录能力数据库格式和用法的更多详情。
 
-使用 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 安装 Ports 集合时，`multimedia/gstreamer-plugins` port 的某个文件可能显示为文件名损坏。这不应影响构建该 port 或安装相应的软件包。不过，建议重命名该文件，以防止已安装的 Ports 集合在日后更新时出现问题：
+使用 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 安装 Ports 时，`multimedia/gstreamer-plugins` port 的某个文件可能显示为文件名损坏。这不应影响构建该 port 或安装相应的软件包。不过，建议重命名该文件，以防止已安装的 Ports 在日后更新时出现问题：
 
 ```sh
 # cd /usr/ports/multimedia/gstreamer-plugins/files

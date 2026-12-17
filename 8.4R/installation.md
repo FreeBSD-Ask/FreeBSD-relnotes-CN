@@ -34,7 +34,7 @@ SPARC、SPARC64、SPARCengine 和 UltraSPARC 是 SPARC 国际公司在美国及�
 
 ### 2.2 使用“FreeBSD Update”升级
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行早期 FreeBSD 版本的 i386 和 amd64 系统进行二进制升级。运行 `7.[01234]-RELEASE`、`8.[0123]-RELEASE`、`8.4-BETA1` 或 `8.4-RC[12]` 的系统可按如下方式升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行早期 FreeBSD 版本的 i386 和 amd64 系统。运行 `7.[01234]-RELEASE`、`8.[0123]-RELEASE`、`8.4-BETA1` 或 `8.4-RC[12]` 的系统可按如下方式升级：
 
 ```sh
 # freebsd-update upgrade -r 8.4-RELEASE

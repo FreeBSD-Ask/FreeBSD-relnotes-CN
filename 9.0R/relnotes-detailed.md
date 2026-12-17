@@ -235,7 +235,7 @@ FreeBSD TCP/IP 网络协议栈现在支持 RFC 3021“Using 31-Bit Prefixes on I
 
 FreeBSD TCP/IP 网络协议栈现在支持 [mod_cc(9)](https://man.freebsd.org/cgi/man.cgi?query=mod_cc&sektion=9&format=html) 可插拔拥塞控制框架。这样，TCP 拥塞控制算法可以作为可动态加载的内核模块来实现。截至 9.0-RELEASE，可用的内核模块有：[cc_chd(4)](https://man.freebsd.org/cgi/man.cgi?query=cc_chd&sektion=4&format=html)（CAIA-Hamilton-Delay 算法）、[cc_cubic(4)](https://man.freebsd.org/cgi/man.cgi?query=cc_cubic&sektion=4&format=html)（CUBIC 算法）、[cc_hd(4)](https://man.freebsd.org/cgi/man.cgi?query=cc_hd&sektion=4&format=html)（Hamilton-Delay 算法）、[cc_htcp(4)](https://man.freebsd.org/cgi/man.cgi?query=cc_htcp&sektion=4&format=html)（H-TCP 算法）、[cc_newreno(4)](https://man.freebsd.org/cgi/man.cgi?query=cc_newreno&sektion=4&format=html)（NewReno 算法）和 [cc_vegas(4)](https://man.freebsd.org/cgi/man.cgi?query=cc_vegas&sektion=4&format=html)（Vegas 算法）。默认算法可通过新的 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 变量 `net.inet.tcp.cc.algorithm` 设置。该值必须设置为 `net.inet.tcp.cc.available` 列出的名称之一，启动时的默认值为 `newreno`。更多细节，请参阅 [mod_cc(4)](https://man.freebsd.org/cgi/man.cgi?query=mod_cc&sektion=4&format=html) 和 [mod_cc(9)](https://man.freebsd.org/cgi/man.cgi?query=mod_cc&sektion=9&format=html) 手册页。[[r216109](http://svn.freebsd.org/viewvc/base?view=revision&revision=216109), [r216114](http://svn.freebsd.org/viewvc/base?view=revision&revision=216114), [r216115](http://svn.freebsd.org/viewvc/base?view=revision&revision=216115), [r218152](http://svn.freebsd.org/viewvc/base?view=revision&revision=218152), [r218153](http://svn.freebsd.org/viewvc/base?view=revision&revision=218153), [r218155](http://svn.freebsd.org/viewvc/base?view=revision&revision=218155)]
 
-新增了 [h_ertt(4)](https://man.freebsd.org/cgi/man.cgi?query=h_ertt&sektion=4&format=html)（Enhanced Round Trip Time）[khelp(9)](https://man.freebsd.org/cgi/man.cgi?query=khelp&sektion=9&format=html) 模块。该模块可在 TCP/IP 网络协议栈中对每个连接进行低噪声的瞬时 RTT 估算，即使连接使用了延迟确认和/或 TSO（TCP 分段卸载），其实现依然稳健。[[r217806](http://svn.freebsd.org/viewvc/base?view=revision&revision=217806)]
+新增了 [h_ertt(4)](https://man.freebsd.org/cgi/man.cgi?query=h_ertt&sektion=4&format=html)（Enhanced Round Trip Time）[khelp(9)](https://man.freebsd.org/cgi/man.cgi?query=khelp&sektion=9&format=html) 模块。该模块可在 TCP/IP 网络协议栈中为每个连接给出低噪声的瞬时 RTT 估算，即使连接使用了延迟确认和/或 TSO（TCP 分段卸载），其实现依然稳健。[[r217806](http://svn.freebsd.org/viewvc/base?view=revision&revision=217806)]
 
 新增了 [tcp(4)](https://man.freebsd.org/cgi/man.cgi?query=tcp&sektion=4&format=html) 套接字选项 `TCP_CONGESTION`。这样便可选择或查询 TCP/IP 网络协议栈将用于套接字上连接的拥塞控制算法。[[r218912](http://svn.freebsd.org/viewvc/base?view=revision&revision=218912)]
 
@@ -431,7 +431,7 @@ FreeBSD ZFS 子系统已更新至 SPA（Storage Pool Allocator，亦称 zpool）
 
 [amd64, i386] 自 FreeBSD 6.2-RELEASE 起，支持使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。二进制升级过程会更新未修改的用户态工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有互联网连接。
 
-支持按照 **/usr/src/UPDATING** 中的说明，从旧版本进行基于源码的升级（即基于从源代码重新编译 FreeBSD 基本系统）。
+支持按照 **/usr/src/UPDATING** 中的说明，从旧版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）。
 
 关于升级说明的更具体信息，请参阅 [http://www.FreeBSD.org/releases/9.0R/installation.html](http://www.FreeBSD.org/releases/9.0R/installation.html)。
 
@@ -443,7 +443,7 @@ FreeBSD ZFS 子系统已更新至 SPA（Storage Pool Allocator，亦称 zpool）
 
 #### `dialog` 的更新
 
-`dialog` 库用于 FreeBSD 的新安装程序和 FreeBSD Ports Collection，以显示对话框窗口并允许用户选择各种选项。请注意，它在 9.0-RELEASE 中已更新，键操作上有若干差异，可能会让熟悉 9.0-RELEASE 之前版本的用户感到困惑。例如，在检查列表窗口中按回车键不再勾选项目。新版本一致地使用空格键选择项目，使用回车键进行 OK/Cancel 选择。
+`dialog` 库用于 FreeBSD 的新安装程序和 FreeBSD Ports，以显示对话框窗口并允许用户选择各种选项。请注意，它在 9.0-RELEASE 中已更新，键操作上有若干差异，可能会让熟悉 9.0-RELEASE 之前版本的用户感到困惑。例如，在检查列表窗口中按回车键不再勾选项目。新版本一致地使用空格键选择项目，使用回车键进行 OK/Cancel 选择。
 
 #### 分区元数据完整性检查
 
@@ -499,7 +499,7 @@ kern.geom.part.check_integrity="0"
   geom_raid_load="YES"
   ```
 
-  然后重启系统。不会为 `/dev/raid/r0` 生成类似 `/dev/ar0` 的符号链接。因此，如果你的系统曾将 `/dev/ar0` 用作根分区，由于它被重命名为 `/dev/raid/r0`，挂载本地文件系统将会失败。此时需要手动更新 **/etc/fstab**。
+  然后重启系统。不会为 `/dev/raid/r0` 生成类似 `/dev/ar0` 的符号链接。因此，如果你的系统曾将 `/dev/ar0` 用作根分区，由于它被重命名为 `/dev/raid/r0`，挂载本地文件系统将失败。此时需要手动更新 **/etc/fstab**。
 - [burncd(8)](https://man.freebsd.org/cgi/man.cgi?query=burncd&sektion=8&format=html) 工具不能用于基于 [cam(4)](https://man.freebsd.org/cgi/man.cgi?query=cam&sektion=4&format=html) 的设备。请改用 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) 中的 **cdrecord(1)** 工具。
 
 #### **/etc/rc.conf** 中的网络配置更改
@@ -539,7 +539,7 @@ kern.geom.part.check_integrity="0"
   ```
 
   请注意，当未定义 `ifconfig_IF_ipv6` 变量时，`ifconfig_IF_aliasN` 中的 IPv6 别名配置将被忽略，因为该变量决定该接口是否启用 IPv6 功能（此变量将在后文说明）。
-- 当使用 `stop` 关键字调用 [rc(8)](https://man.freebsd.org/cgi/man.cgi?query=rc&sektion=8&format=html) 脚本或 [service(8)](https://man.freebsd.org/cgi/man.cgi?query=service&sektion=8&format=html) 命令时，通过 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 变量进行的所有别名和静态路由配置都将被停用。
+- 当使用 `stop` 关键字调用 [rc(8)](https://man.freebsd.org/cgi/man.cgi?query=rc&sektion=8&format=html) 脚本或 [service(8)](https://man.freebsd.org/cgi/man.cgi?query=service&sektion=8&format=html) 命令时，通过 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 变量完成的所有别名和静态路由配置都将被停用。
 
   ```sh
   # service netif stop em0

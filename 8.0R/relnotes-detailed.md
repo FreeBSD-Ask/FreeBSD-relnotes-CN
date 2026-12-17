@@ -527,7 +527,7 @@ device    siis
 
 FreeBSD iSCSI 发起端实现已改进，并支持 IPv6。
 
-新增了用于 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 设备的用户空间实用工具 [mfiutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mfiutil&sektion=8&format=html)。它包括监视控制器、阵列和驱动器状态，更改基本属性，创建/删除阵列和备用盘，以及刷新控制器固件等基本功能。请注意，这是一个小型实用工具，不能替代 Ports 集合中的 MegaCLI，后者获得官方支持并提供更多功能。
+新增了用于 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 设备的用户空间实用工具 [mfiutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mfiutil&sektion=8&format=html)。它包括监视控制器、阵列和驱动器状态，更改基本属性，创建/删除阵列和备用盘，以及刷新控制器固件等基本功能。请注意，这是一个小型实用工具，不能替代 Ports 中的 MegaCLI，后者获得官方支持并提供更多功能。
 
 新增了用于 [mpi(4)](https://man.freebsd.org/cgi/man.cgi?query=mpi&sektion=4&format=html) 设备的用户空间实用工具 [mptutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mptutil&sektion=8&format=html)。它包括监视控制器、阵列和驱动器状态，更改基本属性，以及创建/删除阵列和备用盘等基本功能。
 
@@ -953,7 +953,7 @@ FreeBSD 基本系统中已启用 GCC 栈保护（也称为 ProPolice）。
 
 [7.2R] 修复了 [pkg_create(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_create&sektion=1&format=html) 实用工具中的一个 bug，该 bug 导致 `-n` 标志无法正常工作。
 
-[7.2R] FreeBSD Ports 集合现在在某些受支持的 Port 中支持多个 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 作业。当 Port 被标记为 `MAKE_JOBS_SAFE` 时会自动启用，并通过向供应商的顶层 `Makefile` 传递 `-jX` 选项来提高构建阶段的 CPU 利用率。`X` 的值默认设为 CPU 数量，用户可通过 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 变量 `MAKE_JOBS_NUMBER` 设置。更多详情见 `ports/Mk/bsd.port.mk`。
+[7.2R] FreeBSD Ports 现在在某些受支持的 Port 中支持多个 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 作业。当 Port 被标记为 `MAKE_JOBS_SAFE` 时会自动启用，并通过向供应商的顶层 `Makefile` 传递 `-jX` 选项来提高构建阶段的 CPU 利用率。`X` 的值默认设为 CPU 数量，用户可通过 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 变量 `MAKE_JOBS_NUMBER` 设置。更多详情见 `ports/Mk/bsd.port.mk`。
 
 ### 2.6 发布工程与集成
 

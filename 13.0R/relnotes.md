@@ -117,9 +117,9 @@ RELEASE 版本（以及各安全分支的快照）之间的二进制升级，可
 
 移除了 [ctm(1)](https://man.freebsd.org/cgi/man.cgi?query=ctm&sektion=1&format=html) 实用工具。它现在由 `misc/ctm` Port 提供。[385e98080cab](https://cgit.freebsd.org/src/commit/?id=385e98080cab)
 
-现在默认安装 BSD 版本的 [grep(1)](https://man.freebsd.org/cgi/man.cgi?query=grep&sektion=1&format=html)。此前作为默认版本的过时 GNU 版本已被移除。[8aff76fb37b5](https://cgit.freebsd.org/src/commit/?id=8aff76fb37b5)、[47d1ad2413da](https://cgit.freebsd.org/src/commit/?id=47d1ad2413da)
+现在默认安装 BSD 版本的 [grep(1)](https://man.freebsd.org/cgi/man.cgi?query=grep&sektion=1&format=html)。此前默认的过时 GNU 版本已被移除。[8aff76fb37b5](https://cgit.freebsd.org/src/commit/?id=8aff76fb37b5)、[47d1ad2413da](https://cgit.freebsd.org/src/commit/?id=47d1ad2413da)
 
-移除了 [amd(8)](https://man.freebsd.org/cgi/man.cgi?query=amd&sektion=8&format=html) 自动挂载守护进程。其功能由 [autofs(5)](https://man.freebsd.org/cgi/man.cgi?query=autofs&sektion=5&format=html) 提供。[13f7dbe822d5](https://cgit.freebsd.org/src/commit/?id=13f7dbe822d5)（由 FreeBSD 基金会赞助）
+移除了 [amd(8)](https://man.freebsd.org/cgi/man.cgi?query=amd&sektion=8&format=html) 自动挂载守护进程。自动挂载功能改由 [autofs(5)](https://man.freebsd.org/cgi/man.cgi?query=autofs&sektion=5&format=html) 提供。[13f7dbe822d5](https://cgit.freebsd.org/src/commit/?id=13f7dbe822d5)（由 FreeBSD 基金会赞助）
 
 ### 贡献的软件
 
@@ -151,7 +151,7 @@ powerpc64 在切换到 LLVM 的同时切换到了 ELFv2 ABI。这使我们与现
 
 ### 内核常规变更
 
-挂接至 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 的进程现在会将其 [cpuset(1)](https://man.freebsd.org/cgi/man.cgi?query=cpuset&sektion=1&format=html) 完全重新基于 Jail 的 cpuset。值得注意的是，如果进程曾被分配编号 cpuset，则会被分配一个新的编号集合，该集合是挂接进程与 Jail 允许的 CPU 的组合。属于超级用户的进程如果与 Jail 没有共同 CPU，将按需隐式扩大其 CPU 掩码。
+挂接至 [jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 的进程现在会将其 [cpuset(1)](https://man.freebsd.org/cgi/man.cgi?query=cpuset&sektion=1&format=html) 完全重新基于 Jail 的 cpuset。值得注意的是，如果进程曾被分配编号 cpuset，就会被分配一个新的编号集合，该集合是挂接进程与 Jail 允许的 CPU 的组合。属于超级用户的进程如果与 Jail 没有共同 CPU，将按需隐式扩大其 CPU 掩码。
 
 全面改造了内核内加密框架，以更好地支持现代加密算法，并简化设备驱动和框架使用者的接口。[c03414326909](https://cgit.freebsd.org/src/commit/?id=c03414326909)（由 Chelsio Communications 赞助）
 
@@ -305,7 +305,7 @@ ZFS 实现现在由 OpenZFS 提供。[9e5787d2284e](https://cgit.freebsd.org/src
 
 新型 [mbuf(9)](https://man.freebsd.org/cgi/man.cgi?query=mbuf&sektion=9&format=html)（网络数据缓冲区）可以将多个未映射的物理页表示为单个缓冲区。这通过缩短套接字缓冲区中 mbuf 链表的长度，提升了 [sendfile(2)](https://man.freebsd.org/cgi/man.cgi?query=sendfile&sektion=2&format=html) 的性能。[82334850ea45](https://cgit.freebsd.org/src/commit/?id=82334850ea45)、[cec06a3edc52](https://cgit.freebsd.org/src/commit/?id=cec06a3edc52)（由 Netflix 赞助）
 
-内核现在支持在 TCP 套接字上对 TLS 1.0 至 1.3 的传输层安全（TLS）数据进行内核内分帧和加密。通过内核内加密驱动进行发送卸载，支持使用 AES-CBC 的 MtE 密码套件以及使用 AES-GCM 的 AEAD 密码套件。通过内核内加密驱动进行接收卸载，支持 TLS 1.2 的 AES-GCM 密码套件。使用 KTLS 需要使用支持 KTLS 的用户空间 SSL 库。基本系统中包含的 OpenSSL 库默认不启用 KTLS 支持，但可以通过使用 `WITH_OPENSSL_KTLS` 选项构建来启用。[b2e60773c6b0](https://cgit.freebsd.org/src/commit/?id=b2e60773c6b0)、[6554362c6640](https://cgit.freebsd.org/src/commit/?id=6554362c6640)、[f1f934754638](https://cgit.freebsd.org/src/commit/?id=f1f934754638)、[3c0e56850511](https://cgit.freebsd.org/src/commit/?id=3c0e56850511)、[c1c52cd57e88](https://cgit.freebsd.org/src/commit/?id=c1c52cd57e88)（由 Netflix、Chelsio Communications 赞助）
+内核现在支持在 TCP 套接字上，于内核内分帧并加密 TLS 1.0 至 1.3 的传输层安全（TLS）数据。通过内核内加密驱动发送卸载，支持使用 AES-CBC 的 MtE 密码套件以及使用 AES-GCM 的 AEAD 密码套件。通过内核内加密驱动接收卸载，支持 TLS 1.2 的 AES-GCM 密码套件。使用 KTLS 需要使用支持 KTLS 的用户空间 SSL 库。基本系统中包含的 OpenSSL 库默认不启用 KTLS 支持，但可以通过使用 `WITH_OPENSSL_KTLS` 选项构建来启用。[b2e60773c6b0](https://cgit.freebsd.org/src/commit/?id=b2e60773c6b0)、[6554362c6640](https://cgit.freebsd.org/src/commit/?id=6554362c6640)、[f1f934754638](https://cgit.freebsd.org/src/commit/?id=f1f934754638)、[3c0e56850511](https://cgit.freebsd.org/src/commit/?id=3c0e56850511)、[c1c52cd57e88](https://cgit.freebsd.org/src/commit/?id=c1c52cd57e88)（由 Netflix、Chelsio Communications 赞助）
 
 [tcp(4)](https://man.freebsd.org/cgi/man.cgi?query=tcp&sektion=4&format=html) 现在支持比例速率降低（PRR，如 RFC6937 所述），以改善突发丢包和 ACK 稀释场景下的 SACK 丢包恢复。此功能默认启用。新的 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) `net.inet.tcp.do_prr` 可设为 `0` 以恢复旧行为。
 
@@ -453,9 +453,9 @@ powerpc64 和 powerpc64le 支持超级页（实验性，默认禁用）。[e2d6c
 
 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 实用工具现在支持 PCI HDAudio 设备。[7e3c7420615](https://cgit.freebsd.org/src/commit/?id=7e3c7420615)
 
-## Ports 集合和软件包基础设施
+## Ports 和软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 
@@ -469,7 +469,7 @@ i386 架构的默认 `CPUTYPE` 现在为 `686`（原为 `486`）。
 
 由于嵌入式市场是 i486 和 i586 核心的主要用户，对最终用户的影响预计很小。大多数嵌入式系统已有定制构建。虽然需要进行一些小幅调整，但其工作量将与在大版本之间迁移相当。基于这些 CPU 类型的服务器和台式机通常已超过 20 年。大多数已经退役，或资源过于匮乏，使 FreeBSD 13.0 难以成为有吸引力的升级选项。
 
-此变更考虑了若干因素。大多数应用程序需要 64 位原子操作才能正常运行。虽然这些操作可以在 i486 的内核中模拟，但无法在用户空间模拟。更新默认值可以让编译器生成的代码在这些情况下选择正确的原子操作，从而实现更好的优化，并在必要时产生更好的错误消息。较旧的库和/或包含文件方法在生成的代码和诊断信息方面效果差得多。当前的编译器技术为 i686 生成的二进制文件比 i486 更好、更快和/或更小。编译器对 i486 代码生成支持的若干缺陷，也证明了它在更广泛生态系统中使用较少。在更广泛的生态系统中，i686 多年来一直是默认值，因此得到了更多测试和优化。最后，32 位 amd64 库从一开始就是 i686。这些因素强烈表明，i686 默认值带来的用户体验改善足以抵消少数旧技术用户的小小不便。
+此变更考虑了若干因素。大多数应用程序需要 64 位原子操作才能正常运行。虽然这些操作可以在 i486 的内核中模拟，但无法在用户空间模拟。更新默认值可以让编译器生成的代码在这些情况下选择正确的原子操作，从而实现更好的优化，并在必要时产生更好的错误消息。较旧的库和/或包含文件方法在生成的代码和诊断信息方面效果差得多。当前的编译器技术为 i686 生成的二进制文件比 i486 更好、更快和/或更小。编译器对 i486 代码生成支持的若干缺陷，也证明了它在更广泛生态系统中使用较少。i686 多年来一直是更广泛生态系统中的默认值，因此得到了更多测试和优化。最后，32 位 amd64 库从一开始就是 i686。这些因素强烈表明，i686 默认值带来的用户体验改善足以抵消少数旧技术用户的小小不便。
 
 由于大多数 32 位测试由开发者在 64 位硬件上使用 lib32 库、并启用内核中的 `COMPAT_FREEBSD32` 选项完成，此变更确保了更好的覆盖和用户体验。这也与大多数 Linux 发行版长期以来所做的保持一致。
 

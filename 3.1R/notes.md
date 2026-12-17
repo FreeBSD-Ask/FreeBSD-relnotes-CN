@@ -360,7 +360,7 @@ FreeBSD 是来自世界各地几十乃至数百位个人的集体劳动成果，
 
 <http://www.FreeBSD.org/handbook/donors.html> 上列出的捐赠者。
 
-Steve Price，感谢他在构建和组织软件包方面所做的工作；一如既往，也感谢 Satoshi Asami 在 Ports 集合上的工作。
+Steve Price，感谢他在构建和组织软件包方面所做的工作；一如既往，也感谢 Satoshi Asami 在 Ports 上的工作。
 
 Doug Rabson 和 John Birrell，感谢他们让 FreeBSD/alpha 成为现实；也感谢 NetBSD 项目提供的实质性间接帮助。
 

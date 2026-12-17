@@ -210,7 +210,7 @@ Miata 是一台打算放在桌子下面的小型塔式机器。Miata 有多种�
 
 Miata 的逻辑分成两块印刷电路板。机器底部的下板有 PCI 和 ISA 插槽以及声音芯片等。上板有 CPU、Pyxis 芯片、内存等。请注意 MX5 和 MiataGL 使用不同的 PCI 转接卡。这意味着你不能只升级到 MiataGL 的 CPU 板（带较新的 Pyxis 芯片），还需要换一块不同的转接卡。据说 MX5 的转接卡配 MiataGL 的 CPU 板可以用，但这绝对不是受支持或测试过的配置。其他一切（机箱、布线等）在 MX5 和 MiataGL 上都相同。
 
-当通过 2 个 64 位 PCI 插槽进行跨越页边界的 DMA 时，MX5 会有问题。32 位插槽没有这个问题，因为 PCI-PCI 桥芯片不允许这些有问题的传输。SRM 代码知道这个问题，如果 64 位插槽中有它不认识的 PCI 卡，它会拒绝启动系统。对 SRM 来说“已知良好”的卡才允许用在 64 位插槽中。
+当通过 2 个 64 位 PCI 插槽跨越页边界的 DMA 时，MX5 会有问题。32 位插槽没有这个问题，因为 PCI-PCI 桥芯片不允许这些有问题的传输。SRM 代码知道这个问题，如果 64 位插槽中有它不认识的 PCI 卡，它会拒绝启动系统。对 SRM 来说“已知良好”的卡才允许用在 64 位插槽中。
 
 如果你想糊弄 SRM，可以在 SRM 提示符下输入 `set pci_device_override`。只是如果你的数据莫名其妙地损坏了，别抱怨。
 
@@ -1458,7 +1458,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Tekram DC390W, 390U, 390F, 390U2B, 390U2W, 390U3D 和 390U3W
 - Tyan S1365
 
-对于所有受支持的 SCSI 控制器，完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带驱动器（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports Collection 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+对于所有受支持的 SCSI 控制器，完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带驱动器（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [sysutils/cdrtools](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 

@@ -79,7 +79,7 @@ FreeBSD 通常可在基于 i386 的笔记本电脑上运行，不过某些硬件
 hint.acpi.0.disabled="1"
 ```
 
-调试 ACPI 相关问题的用户可能会发现禁用部分 ACPI 功能很有用。[acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页提供了通过 loader 可调参数进行此操作的更多信息。
+调试 ACPI 相关问题的用户可能会发现禁用部分 ACPI 功能很有用。[acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页提供了通过 loader 可调参数完成此操作的更多信息。
 
 ACPI 依赖每台机器 BIOS 提供的差异系统描述表（DSDT）。某些机器的 DSDT 有缺陷或不完整，导致 ACPI 无法正常工作。可在 [ACPI4Linux](http://acpi.sourceforge.net/) 项目网站的 [DSDT](http://acpi.sourceforge.net/dsdt/index.php) 部分找到某些机器的替换 DSDT。FreeBSD 可以使用这些 DSDT 覆盖 BIOS 提供的 DSDT；更多信息请参阅 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页。
 
@@ -675,7 +675,7 @@ NEC FC-9801/9821 系列和 NEC SV-98 系列（两者都与 PC-9801/9821 系列�
 - Intel RAID Controller SRCU31（旧版本，不兼容）
 - Intel RAID Controller SRCU31L（旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [i386,amd64] [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持的控制器包括：
 

@@ -24,7 +24,7 @@ FreeBSD 12.3-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/
 
 使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具，可在各 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为 FreeBSD 官方发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机能够连接互联网。
 
-也支持从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统），请按照 **/usr/src/UPDATING** 中的说明操作。
+也支持从旧版本做基于源码的升级（即重新编译 FreeBSD 基本系统），请按照 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**：
 >
@@ -182,7 +182,7 @@ FreeBSD 12.3-RELEASE 是一个正式发行版，可从 [https://www.FreeBSD.org/
 
 `SHA256` 的修复已从上游合并进 apr（Apache Portable Runtime，见上游 r1889604、r1807975）。
 
-[bc(1)](https://man.freebsd.org/cgi/man.cgi?query=bc&sektion=1&format=html) 贡献软件已更新至 5.0.0。
+[bc(1)](https://man.freebsd.org/cgi/man.cgi?query=bc&sektion=1&format=html) 基本系统第三方软件已更新至 5.0.0。
 
 [less(1)](https://man.freebsd.org/cgi/man.cgi?query=less&sektion=1&format=html) 工具已更新至 v581.2 版。
 
@@ -286,7 +286,7 @@ krpc 与 nfsd 模块之间的内部 KAPI 已更新（见 **UPDATING**）。
 
 [pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 防火墙得到若干缺陷修复和更新。
 
-[rctl(4)](https://man.freebsd.org/cgi/man.cgi?query=rctl&sektion=4&format=html) 资源限制驱动现在支持将支持限速的基于速率的资源的使用量限速到 0。这些资源将遵循 `kern.racct.rctl.throttle_max` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 所设置的持续时间。
+[rctl(4)](https://man.freebsd.org/cgi/man.cgi?query=rctl&sektion=4&format=html) 资源限制驱动现在对基于速率且支持限速的资源，可将使用量限速到 0。这些资源将遵循 `kern.racct.rctl.throttle_max` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 所设置的持续时间。
 
 [rsu(4)](https://man.freebsd.org/cgi/man.cgi?query=rsu&sektion=4&format=html) 设备驱动现在支持 ASUS WL-167G V3 设备。
 

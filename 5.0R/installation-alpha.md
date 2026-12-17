@@ -199,11 +199,11 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
     # tar cvf /dev/rsa0 dist1 .. dist2
 ```
 
-进行安装时，还要确保在某个临时目录（安装时会让你选择）中留出足够空间，以容纳所创建磁带的*全部*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计所需临时空间与磁带上写入的内容一样多。
+安装时，还要确保在某个临时目录（安装时会让你选择）中留出足够空间，以容纳所创建磁带的*全部*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储空间。你应预计所需临时空间与磁带上写入的内容一样多。
 
 > **注意**
 >
-> 进行安装时，磁带*必须*在从引导软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
+> 安装时，磁带*必须*在从引导软盘引导*之前*放入驱动器。否则安装程序的“探测”可能找不到它。
 
 现在按[第 1.3 节](https://www.freebsd.org/releases/5.0R/installation-alpha.html#FLOPPIES)所述制作引导软盘，然后继续安装。
 
@@ -235,7 +235,7 @@ FreeBSD 支持许多常见的以太网卡；受支持网卡的列表见 FreeBSD 
 
 如果你不知道这些问题的答案，那么在尝试这类安装*之前*，确实应该先询问系统管理员。在运行中的网络上使用随意选择的 IP 地址或子网掩码几乎肯定行不通，而且很可能会招来系统管理员的一顿说教。
 
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -345,7 +345,7 @@ FreeBSD 无法原生运行 NT 应用程序，不过能够挂载 NT 分区。
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，它们被分割成较小的文件，以便（在必要时）打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含用于兼容旧发行版的发行文件，以单个 gzip 压缩的 tar 文件分发——它们可以在安装发行版时安装，也可以稍后运行各自的 `install.sh` 脚本安装。
 5. `floppies/` 子目录包含软盘安装镜像；有关使用它们的更多信息，见[第 1.3 节](https://www.freebsd.org/releases/5.0R/installation-alpha.html#FLOPPIES)。
-6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包和 Ports Collection。可以在 `packages` 目录中运行以下命令来安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包和 Ports。可以在 `packages` 目录中运行以下命令来安装软件包：
 
    ```sh
        # /stand/sysinstall configPackages
@@ -353,7 +353,7 @@ FreeBSD 无法原生运行 NT 应用程序，不过能够挂载 NT 分区。
 
    也可以把 `packages/` 中各文件的文件名逐个传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports Collection 可以像其他任何发行版一样安装，解包后约需 100MB 空间。关于 Ports Collection 的更多信息，可从 <http://www.FreeBSD.org/ports/> 获取；如果你安装了 `doc` 发行版，也可在本地 **/usr/share/doc/handbook** 中获取。
+   Ports 可以像其他任何发行版一样安装，解包后约需 100MB 空间。关于 Ports 的更多信息，可从 <http://www.FreeBSD.org/ports/> 获取；如果你安装了 `doc` 发行版，也可在本地 **/usr/share/doc/handbook** 中获取。
 7. 最后，`tools` 目录包含各种 DOS 工具，用于探测磁盘几何参数、安装引导管理器等。它完全是可选的，只是为了方便用户而提供。
 
 典型的发行目录（例如 `info` 发行版）内部如下所示：
@@ -384,7 +384,7 @@ FreeBSD 无法原生运行 NT 应用程序，不过能够挂载 NT 分区。
 
 ## 3 升级 FreeBSD
 
-这些说明介绍从较旧版本的 FreeBSD 进行二进制升级的步骤。
+这些说明介绍从较旧版本的 FreeBSD 二进制升级的步骤。
 
 > **警告**
 >
@@ -416,7 +416,7 @@ FreeBSD 无法原生运行 NT 应用程序，不过能够挂载 NT 分区。
 
 与新版本对应的这些文件版本会被移到 **/etc/upgrade/**。系统管理员可以细读这些新版本，并按需合并其中的内容。请注意，其中许多文件相互依赖，最好的合并办法是把当前文件中的所有站点特定数据复制到新文件中。
 
-升级过程中，系统会提示管理员选择一个位置，用于保存来自 **/etc/** 的所有文件。如果其他文件做过本地修改，之后可以从该位置取回。
+升级过程中，系统会提示管理员选择一个位置，用于保存来自 **/etc/** 的所有文件。如果本地修改过其他文件，之后也可以从该位置取回。
 
 ### 3.2 步骤
 

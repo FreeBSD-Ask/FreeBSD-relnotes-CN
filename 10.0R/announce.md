@@ -6,7 +6,7 @@ FreeBSD 发行工程团队很高兴地宣布 FreeBSD 10.0-RELEASE 现已可用�
 
 部分亮点如下：
 
-- 在以 [clang(1)](https://man.freebsd.org/cgi/man.cgi?query=clang&sektion=1&format=html) 作为默认编译器的架构上，GCC 不再默认安装。
+- 在默认编译器为 [clang(1)](https://man.freebsd.org/cgi/man.cgi?query=clang&sektion=1&format=html) 的架构上，GCC 不再默认安装。
 - Unbound 已作为本地缓存 DNS 解析器导入基本系统。
 - BIND 已从基本系统中移除。
 - [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 已被来自 NetBSD 项目的 [bmake(1)](https://man.freebsd.org/cgi/man.cgi?query=bmake&sektion=1&format=html) 取代。
@@ -49,7 +49,7 @@ FreeBSD 10.0 可从可启动 ISO 镜像或通过网络安装。部分架构还�
 
 **memstick**
 
-可写入 USB 闪存盘（U 盘），用于在可从 USB 驱动器启动的机器上进行安装。还支持启动进入基于“livefs”的救援模式。不含预构建的软件包。
+可写入 USB 闪存盘（U 盘），用于在可从 USB 驱动器启动的机器上安装。还支持启动进入基于“livefs”的救援模式。不含预构建的软件包。
 
 作为使用 memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 

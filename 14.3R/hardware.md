@@ -14,7 +14,7 @@ FreeBSD 支持 AMD64（“Hammer”）和 Intel EM64T 架构。AMD64（也称为
 
 ### 32 位 x86（i386）架构支持
 
-尽管 FreeBSD 持续演进并为现代架构进行优化，我们仍在本发行版中致力于维护对历史悠久的 i386（x86）架构的支持。虽然 i386 硬件日益少见，但对于仍依赖它的用户而言，无论是用于遗留系统还是特定用途，FreeBSD 依然是可靠而通用的选择。
+尽管 FreeBSD 持续演进并为现代架构优化，本发行版仍致力于支持历史悠久的 i386（x86）架构。虽然 i386 硬件日益少见，但对于仍依赖它的用户而言，无论是用于遗留系统还是特定用途，FreeBSD 依然是可靠而通用的选择。
 
 ### 64 位 ARM（aarch64）架构支持
 
@@ -154,7 +154,7 @@ FreeBSD 目前支持以下平台：
 
 本节介绍 FreeBSD 当前已知支持的设备。其他配置也可能可用，但尚未经过测试。欢迎对本列表提出反馈、更新和修正。
 
-在可能的情况下，此处列出适用于各设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），则在此处给出引用。关于所支持的设备、控制器等的具体型号的信息，可在手册页中查阅。
+在可能的情况下，此处列出适用于各设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），就会在此处给出引用。受支持设备、控制器等的具体型号信息，可在手册页中查阅。
 
 > **注意**：本文档中的设备列表由 FreeBSD 手册页自动生成。这意味着部分由多个驱动支持的设备可能会出现多次。
 
@@ -455,7 +455,7 @@ VIA:
 
 上述部分芯片可配置为 AHCI 模式。此时它们改由 **ahci(4)** 驱动支持。
 
-未知的 ATA 芯片组以 PIO 模式支持；如果存在标准的 busmaster DMA 寄存器且其中包含有效配置，也会启用 DMA，但最高模式限制为 UDMA33，因为无法得知芯片组的能力以及如何对其进行编程。
+未知的 ATA 芯片组以 PIO 模式支持；如果存在标准的 busmaster DMA 寄存器且其中包含有效配置，也会启用 DMA，但最高模式限制为 UDMA33，因为无法得知芯片组的能力以及如何为其编程。
 
 **ciss** 驱动支持以下控制器：
 
@@ -857,7 +857,7 @@ Emulex 64/32G FC GEN 7 HBAS
 
 - LSI's 3ware SAS 9750 series
 
-对于所有受支持的 SCSI 控制器，SCSI-I、SCSI-II 和 SCSI-III 外设均可获得完整支持，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 `sysutils/cdrtools` 软件包的一部分。
+对于所有受支持的 SCSI 控制器，SCSI-I、SCSI-II 和 SCSI-III 外设均可获得完整支持，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 `sysutils/cdrtools` 软件包的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -1896,7 +1896,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 | TRENDnet TEW-401PCplus | BCM4306 | CardBus | b/g |
 | US Robotics 5411 | BCM4318 | CardBus | b/g |
 
-**bwi** 驱动使用 Broadcom 固件的旧版 v3。虽然此旧固件确实支持大多数 BCM43xx 部件，但对于其支持的较新芯片，**bwn(4)** 驱动效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），则必须使用 **bwi** 驱动。**bwn(4)** 所使用的 v4 版固件不支持这些芯片。
+**bwi** 驱动使用 Broadcom 固件的旧版 v3。虽然此旧固件确实支持大多数 BCM43xx 部件，但对于其支持的较新芯片，**bwn(4)** 驱动效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），就必须使用 **bwi** 驱动。**bwn(4)** 所使用的 v4 版固件不支持这些芯片。
 
 **bwn** 驱动支持基于 Broadcom BCM43xx 的无线设备，包括：
 

@@ -216,7 +216,7 @@ FreeBSD 支持许多常见的以太网卡；受支持网卡的列表是 FreeBSD 
 
 如果你不知道这些问题的答案，那么在尝试这种安装方式*之前*，你确实应该先与系统管理员沟通。在正在运行的网络上随意选一个 IP 地址或掩码几乎注定无法工作，很可能还会招来系统管理员的一顿说教。
 
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 #### 1.5.5.4 NFS 安装提示
 
@@ -321,13 +321,13 @@ FreeBSD 无法原生运行 NT 应用程序，但能够挂载 NT 分区。
 4. `bin`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被切分为更小的文件，以便（在必要时）轻松打包到软盘上。
 5. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行组件，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以稍后运行其 `install.sh` 脚本安装。
 6. **floppies/** 子目录包含软盘安装镜像；关于如何使用它们的更多信息见[第 1.3 节](https://www.freebsd.org/releases/4.7R/installation-alpha.html#FLOPPIES)。
-7. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可以从 packages 目录运行以下命令安装软件包：
+7. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可以从 packages 目录运行以下命令安装软件包：
 
    ```sh
        #/stand/sysinstall configPackages
    ```
 
-   也可以通过将 `packages`/ 中的单个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。Ports 集合可以像任何其他发行组件一样安装，解包后约需 100MB。关于 ports 集合的更多信息可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行组件，也可在本地 **/usr/share/doc/handbook** 查阅。
+   也可以通过将 `packages`/ 中的单个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。Ports 可以像任何其他发行组件一样安装，解包后约需 100MB。关于 ports 集合的更多信息可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行组件，也可在本地 **/usr/share/doc/handbook** 查阅。
 8. 最后，`tools` 目录包含各种 DOS 工具，用于探测磁盘几何参数、安装引导管理器等。它完全是可选的，仅为方便用户而提供。
 
 典型的发行目录（例如 `info` 发行组件）内部如下所示：
@@ -358,7 +358,7 @@ FreeBSD 无法原生运行 NT 应用程序，但能够挂载 NT 分区。
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从较旧版本 FreeBSD 进行二进制升级的过程。
+这些说明描述了从较旧版本 FreeBSD 二进制升级的过程。
 
 > **警告：** 尽管 FreeBSD 升级过程尽力防止意外数据丢失，但这次安装仍然*完全可能抹掉你的整个磁盘*！在充分备份所有重要数据文件之前，请不要接受最终的确认请求。
 
@@ -372,7 +372,7 @@ FreeBSD 无法原生运行 NT 应用程序，但能够挂载 NT 分区。
 
 ### 3.1.1 升级概览
 
-发行版的升级是通过将新版本组件解压到上一版本之上来完成的。属于旧发行组件的文件不会被删除。
+升级发行版，就是把新版本组件解压到上一版本之上。属于旧发行组件的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的上一版本来保持：
 
@@ -380,7 +380,7 @@ FreeBSD 无法原生运行 NT 应用程序，但能够挂载 NT 分区。
 
 这些文件对应新版本的副本会被移到 **/etc/upgrade/**。系统管理员可以翻阅这些新版本并按需合并各部分。请注意，其中许多文件相互依赖，最佳合并方法是把当前文件中的所有站点特有数据复制到新文件中。
 
-升级过程中，系统会提示管理员选择一个位置来保存 **/etc/** 中的所有文件。如果其他文件做过本地修改，之后可以从该位置取回。
+升级过程中，系统会提示管理员选择一个位置来保存 **/etc/** 中的所有文件。如果本地修改过其他文件，之后也可以从该位置取回。
 
 ## 3.2 步骤
 
@@ -400,7 +400,7 @@ FreeBSD 无法原生运行 NT 应用程序，但能够挂载 NT 分区。
 
 ### 3.2.4 安装之后
 
-安装过程完成后，系统会提示管理员查看新的配置文件。此时应进行检查，确保系统配置有效。尤其应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员查看新的配置文件。此时应检查，确保系统配置有效。尤其应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ## 3.3 从源代码升级
 

@@ -158,8 +158,8 @@ FreeBSD/alpha 需要一块专用磁盘。目前无法与其他操作系统共享
     # tar cvf /dev/rsa0 dist1 .. dist2
 ```
 
-进行安装时，还要确保在某个临时目录（会让你选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储。你应预计所需的临时存储与你写在磁带上的内容一样多。
-> **注意：** 进行安装时，磁带必须在从启动软盘启动之前就放入驱动器。否则安装程序的“探测”可能找不到它。
+安装时，还要确保在某个临时目录（会让你选择）中留出足够空间，以容纳所创建磁带的*完整*内容。由于磁带不支持随机访问，这种安装方式需要相当多的临时存储。你应预计所需的临时存储与你写在磁带上的内容一样多。
+> **注意：** 安装时，磁带必须在从启动软盘启动之前就放入驱动器。否则安装程序的“探测”可能找不到它。
 现在按[第 1.3 节](https://www.freebsd.org/releases/4.8R/installation-alpha.html#FLOPPIES)所述制作一张启动软盘，然后继续安装。
 
 #### 1.5.5 通过 FTP 或 NFS 从网络安装
@@ -182,7 +182,7 @@ SLIP 支持相当简陋，主要限于硬连线链路，例如两台计算机之
 FreeBSD 支持许多常见的以太网卡；受支持卡的表格作为 FreeBSD 硬件说明的一部分提供（参见启动软盘上 Documentation 菜单或 CDROM 顶层目录中的 `HARDWARE.TXT`）。如果你使用受支持的 PCMCIA 以太网卡之一，也请务必在笔记本开机*之前*将其插好。遗憾的是，FreeBSD 目前在安装期间不支持 PCMCIA 卡“热插拔”。
 你还需要知道你在网络上的 IP 地址、子网的 `netmask` 值以及机器名。系统管理员可以告诉你哪些值适合你的特定网络设置。如果你打算用名称而非 IP 地址引用其他主机，还需要一个名称服务器，可能还需要网关地址（如果你使用 PPP，就是提供商的 IP 地址）来与它通信。如果你想通过 HTTP 代理用 FTP 安装（见下文），还需要代理的地址。
 如果你不知道这些问题的答案，那么在尝试这种安装方式*之前*，你真的应该先咨询系统管理员。在活跃网络上随意选择 IP 地址或子网掩码几乎注定无法工作，而且很可能招来这位系统管理员的一顿训斥。
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -212,7 +212,7 @@ FTP 安装可以从任何包含相当新版本 FreeBSD 的镜像站点进行。�
       ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
+  上面 URL 中的 `port` 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串行控制台用户提示
 
@@ -271,16 +271,16 @@ FreeBSD 无法原生运行 NT 应用程序，但它可以挂载 NT 分区。
 1. `*.TXT` 和 `*.HTM` 文件包含文档（例如本文档同时包含在 `INSTALL.TXT` 和 `INSTALL.HTM` 中），应在开始安装前阅读。`*.TXT` 文件是纯文本，而 `*.HTM` 文件是几乎所有 Web 浏览器都能阅读的 HTML 文件。某些发行版还可能包含其他格式的文档，例如 PDF 或 PostScript。
 2. `docbook.css` 是级联样式表（CSS）文件，被某些 Web 浏览器用于格式化 HTML 文档。
 3. `bin`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被分割成较小的文件以便（必要时）打包到软盘上。
-4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含用于兼容旧发行版的发行套件，以单个 gzip 压缩的 tar 文件分发——可以在发行时或之后运行其 `install.sh` 脚本进行安装。
+4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含用于兼容旧发行版的发行套件，以单个 gzip 压缩的 tar 文件分发——可以在发行时或之后运行其 `install.sh` 脚本安装。
 5. The `floppies/` subdirectory contains the floppy installation images; further information on using them can be found in [Section 1.3](https://www.freebsd.org/releases/4.8R/installation-alpha.html#FLOPPIES).
-6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可通过运行以下命令从 packages 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可通过运行以下命令从 packages 目录安装软件包：
 
   ```sh
       #/stand/sysinstall configPackages
   ```
 
 也可以通过把 `packages/` 中的各个文件名传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
-Ports 集合可以像其他任何发行套件一样安装，解包后约需 100MB 空间。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，或在你安装了 `doc` 发行套件的情况下从本地的 **/usr/share/doc/handbook** 获取。
+Ports 可以像其他任何发行套件一样安装，解包后约需 100MB 空间。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，或在你安装了 `doc` 发行套件的情况下从本地的 **/usr/share/doc/handbook** 获取。
 7. 最后，`tools` 目录包含各种用于探测磁盘几何结构、安装引导管理器等的 DOS 工具。它完全是可选的，只是为了方便用户而提供。
 典型的发行目录（例如 `info` 发行套件）内部如下所示：
 
@@ -307,7 +307,7 @@ Ports 集合可以像其他任何发行套件一样安装，解包后约需 100M
 
 ## 3 升级 FreeBSD
 
-这些说明描述了从旧版 FreeBSD 进行二进制升级的过程。
+这些说明描述了从旧版 FreeBSD 二进制升级的过程。
 > **警告：** 虽然 FreeBSD 升级过程尽力防止意外丢失数据，但这次安装仍很可能抹掉你整个磁盘！除非你已充分备份重要数据文件，否则请不要确认最后的确认请求。
 > **重要：** 这些说明假定你使用的是与要升级到的 FreeBSD 版本配套的 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 版本。使用版本不匹配的 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 几乎必然会导致问题，并且已知会让系统陷入不可用状态。这方面最常见的错误，是使用现有安装中的旧 [sysinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=sysinstall&sektion=8&format=html) 副本去升级到更新的 FreeBSD 版本。不建议这样做。
 >
@@ -318,7 +318,7 @@ Ports 集合可以像其他任何发行套件一样安装，解包后约需 100M
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过把新版本的组件解压覆盖到旧版本之上来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是把新版本的组件解压覆盖到旧版本之上。属于旧发行版的文件不会被删除。
 系统配置通过保留并恢复以下文件的旧版本来保存：
 `Xaccel.ini`, `XF86Config`, `adduser.conf`, `aliases`, `aliases.db`, `amd.map`, `crontab`, `csh.cshrc`, `csh.login`, `csh.logout`, `cvsupfile`, `dhclient.conf`, `disktab`, `dm.conf`, `dumpdates`, `exports`, `fbtab`, `fstab`, `ftpusers`, `gettytab`, `gnats`, `group`, `hosts`, `host.conf`, `hosts.allow`, `hosts.equiv`, `hosts.lpd`, `inetd.conf`, `kerberosIV`, `localtime`, `login.access`, `login.conf`, `mail`, `mail.rc`, `make.conf`, `manpath.config`, `master.passwd`, `modems`, `motd`, `namedb`, `networks`, `newsyslog.conf`, `nsmb.conf`, `pam.conf`, `passwd`, `periodic`, `ppp`, `printcap`, `profile`, `pwd.db`, `rc.conf`, `rc.conf.local`, `rc.firewall`, `rc.local`, `remote`, `resolv.conf`, `rmt`, `sendmail.cf`, `sendmail.cw`, `services`, `shells`, `skeykeys`, `spwd.db`, `ssh`, `syslog.conf`, `ttys`, `uucp`
 与新版本对应的这些文件版本会被移到 **/etc/upgrade/**。系统管理员可以查阅这些新版本并按需合并各部分。注意其中许多文件相互依赖，最好的合并方法是将当前文件中的所有站点特定数据复制到新文件中。
@@ -342,7 +342,7 @@ Ports 集合可以像其他任何发行套件一样安装，解包后约需 100M
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被提示检查新的配置文件。此时应进行检查，确保系统配置有效。特别要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应确认系统配置有效，尤其要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

@@ -20,7 +20,7 @@ FreeBSD 14.3-RELEASE 的此发行版属于正式发行版，可从 [https://www.
 
 本文介绍自 14.2-RELEASE 以来 FreeBSD 中对用户最可见的新增或变更功能。一般而言，除非特别标注为已合并（MERGED）的功能，否则此处所述的变更仅存在于 14-STABLE 分支。
 
-典型的发行说明条目记录 14.2-RELEASE 之后发布的安全公告、新增驱动或硬件支持、新增命令或选项、重大缺陷修复，或贡献软件升级。也可能列出对重要 Ports/软件包的变更或发行工程实践的变更。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文主要聚焦于安全公告、用户可见的变更和重大架构改进。
+典型的发行说明条目记录 14.2-RELEASE 之后发布的安全公告、新增驱动或硬件支持、新增命令或选项、重大缺陷修复，或基本系统第三方软件升级。也可能列出对重要 Ports/软件包的变更或发行工程实践的变更。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文主要聚焦于安全公告、用户可见的变更和重大架构改进。
 
 ## 从旧版 FreeBSD 升级
 
@@ -61,7 +61,7 @@ FreeBSD 14.3-RELEASE 的此发行版属于正式发行版，可从 [https://www.
 
 ## 用户空间
 
-本节介绍用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节介绍用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ### 用户空间配置变更
 
@@ -69,7 +69,7 @@ FreeBSD 14.3-RELEASE 的此发行版属于正式发行版，可从 [https://www.
 
 修复 [ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 的 `-U` 标志，使其按真实用户 ID 选择进程。这正是 POSIX 对选项 `-U` 的要求，也可以说这是大多数用户在多数情况下真正需要的行为。此前，`-U` 会按有效用户 ID 选择进程（这是 POSIX 对选项 `-u` 要求的行为）。[a2132d91739d](https://cgit.freebsd.org/src/commit/?id=a2132d91739d)。（由 FreeBSD 基金会赞助）
 
-使 [ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 的 `-O` 更加灵活、行为更可预期。[ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 的显示列列表现在先在不考虑 `-O` 选项的情况下构建。第二步，所有通过 `-O` 传入的列，按其作为 `-O` 选项参数出现的顺序，插入到目前已构建的显示列表的第一个 PID 列之后（若存在 PID 列，否则插入到开头）。[1fc8cb547cd4](https://cgit.freebsd.org/src/commit/?id=1fc8cb547cd4)。（由 FreeBSD 基金会赞助）
+使 [ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 的 `-O` 更加灵活、行为更可预期。[ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 的显示列列表现在先在不考虑 `-O` 选项的情况下构建。第二步，所有通过 `-O` 传入的列，按照它们在 `-O` 选项参数中出现的顺序，插入到目前已构建的显示列表的第一个 PID 列之后（若存在 PID 列，否则插入到开头）。[1fc8cb547cd4](https://cgit.freebsd.org/src/commit/?id=1fc8cb547cd4)。（由 FreeBSD 基金会赞助）
 
 在 [ps(1)](https://man.freebsd.org/cgi/man.cgi?query=ps&sektion=1&format=html) 中移除未显式请求且数据重复的列。在此变更之前，当通过命令行选项在显示中叠加更多列时，如果用户请求添加某些“预置”显示（通过 `-j`、`-l`、`-u` 或 `-v` 选项），其中与已请求列重复（即共享相同关键字，不论其标题是否经过自定义）的列最终会被省略。[7aa2f4826717](https://cgit.freebsd.org/src/commit/?id=7aa2f4826717)。（由 FreeBSD 基金会赞助）
 
@@ -77,7 +77,7 @@ FreeBSD 14.3-RELEASE 的此发行版属于正式发行版，可从 [https://www.
 
 [grep(1)](https://man.freebsd.org/cgi/man.cgi?query=grep&sektion=1&format=html) 在递归搜索时默认不再跟随符号链接。这与手册页中记录的行为一致。[3a2ec5957ea9](https://cgit.freebsd.org/src/commit/?id=3a2ec5957ea9)
 
-### 贡献软件
+### 基本系统第三方软件
 
 llvm、clang、compiler-rt、libc++、libunwind、lld、lldb 和 openmp 更新至 llvm-project llvmorg-19.1.7-0-gcd708029e0b2（[dc3f24ea8a25](https://cgit.freebsd.org/src/commit/?id=dc3f24ea8a25)）。
 
@@ -145,7 +145,7 @@ LinuxKPI：`linux_alloc_pages()` 现遵循 `__GFP_NORETRY`。此举修复了 drm
 
 [mpi3mr(4)](https://man.freebsd.org/cgi/man.cgi?query=mpi3mr&sektion=4&format=html) 驱动版本更新至 8.14.0.2.0（[e6d4b221ba7c](https://cgit.freebsd.org/src/commit/?id=e6d4b221ba7c)）。
 
-[mpi3mr(4)](https://man.freebsd.org/cgi/man.cgi?query=mpi3mr&sektion=4&format=html) 的 MPI 头文件更新至版本 36。这与最新的 MPI 规范保持一致，包括为兼容更新后的固件所需的结构体、字段定义和常量的更新。（[60cf1576501d](https://cgit.freebsd.org/src/commit/?id=60cf1576501d)）。
+[mpi3mr(4)](https://man.freebsd.org/cgi/man.cgi?query=mpi3mr&sektion=4&format=html) 的 MPI 头文件更新至版本 36。这与最新的 MPI 规范保持一致，其中包括为兼容更新后的固件而更新的结构体、字段定义和常量。（[60cf1576501d](https://cgit.freebsd.org/src/commit/?id=60cf1576501d)）。
 
 [mpi3mr(4)](https://man.freebsd.org/cgi/man.cgi?query=mpi3mr&sektion=4&format=html) 驱动现已加入 GENERIC（[e2b8fb2202c2](https://cgit.freebsd.org/src/commit/?id=e2b8fb2202c2)）。
 
@@ -253,15 +253,15 @@ LinuxKPI（尤其是 802.11 相关部分）已增强，以支持加密卸载以�
 
 Lua 版 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 模块的手册页重新措辞了说明，以优化 [apropos(1)](https://man.freebsd.org/cgi/man.cgi?query=apropos&sektion=1&format=html) 的搜索结果。
 
-手册页样式指南 [style.mdoc(5)](https://man.freebsd.org/cgi/man.cgi?query=style.mdoc&sektion=5&format=html) 新增了一节，用于列出受支持的硬件。通过这种方式列出的硬件将会被纳入 [受支持硬件说明](https://www.freebsd.org/releases/14.3R/hardware)。在本次发行中，许多手册页新增或重写了这一部分内容。
+手册页样式指南 [style.mdoc(5)](https://man.freebsd.org/cgi/man.cgi?query=style.mdoc&sektion=5&format=html) 新增了一节，用于列出受支持的硬件。通过这种方式列出的硬件将被纳入 [受支持硬件说明](https://www.freebsd.org/releases/14.3R/hardware)。在本次发行中，许多手册页新增或重写了这一部分内容。
 
 大量工作投入到将 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 和环境变量的信息添加到手册中。你可以使用 `apropos Va=here.is.the.sysctl` 或 `apropos Ev=here_is_the_environment_variable` 进行搜索。
 
 文件格式手册的 [intro(5)](https://man.freebsd.org/cgi/man.cgi?query=intro&sektion=5&format=html) 修订完成，融合了来自 OpenBSD 的改进内容。
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 默认配置文件 **/etc/pkg/FreeBSD.conf** 中新增了 `FreeBSD-kmods` 仓库。该仓库包含专为 14.3-RELEASE 而非 14-STABLE 分支编译的内核模块。从该仓库安装内核模块，可使内核接口不稳定的驱动（尤其是图形驱动）在主 14-STABLE 仓库的软件包仍基于先前发行版构建时也能正常工作。（[a47542f71511](https://cgit.freebsd.org/src/commit/?id=a47542f71511)）。
 

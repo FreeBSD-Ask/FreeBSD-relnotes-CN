@@ -181,7 +181,7 @@ cpu EV4
 
 #### 2.3.2 Personal Workstation（“Miata”）
 
-Miata 是一台打算放在桌子下面的小型塔式机器。Miata 有多个变体。最初的 Miata 是 MX5 型号。由于它存在若干硬件设计缺陷，因此进行了重新设计，产生了 MiataGL。不幸的是，从机箱外观上乍看很难区分这些变体。一个简单的检查方法是看机器背面是否有两个 USB 接口。如果有，那就是 MiataGL。在二手市场上 MX5 型号往往更常见。
+Miata 是一台打算放在桌子下面的小型塔式机器。Miata 有多个变体。最初的 Miata 是 MX5 型号。由于存在若干硬件设计缺陷，后来重新设计，产生了 MiataGL。不幸的是，从机箱外观上乍看很难区分这些变体。一个简单的检查方法是看机器背面是否有两个 USB 接口。如果有，那就是 MiataGL。在二手市场上 MX5 型号往往更常见。
 
 系统名称形如“Personal Workstation 433a”。Personal Workstation 说起来有点拗口，常缩写为 PWS。这表示它有一颗 433 MHz 的 CPU，并且最初是作为 WinNT 工作站出厂的（末尾的“a”）。从第一天起就用于运行 Tru64 Unix 或 OpenVMS 的系统会标为“433au”。WinNT 版 Miata 很可能预装 IDE CDROM 驱动器。因此，系统一般命名为 PWS[433,500,600]a[u]。
 
@@ -1491,7 +1491,7 @@ IDE/ATA 控制器（[ata(4)](https://man.freebsd.org/cgi/man.cgi?query=ata&sekti
 - Tekram DC390W, 390U, 390F, 390U2B, 390U2W, 390U3D, and 390U3W
 - Tyan S1365
 
-所有受支持的 SCSI 控制器都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+所有受支持的 SCSI 控制器都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [**sysutils/cdrtools**](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 

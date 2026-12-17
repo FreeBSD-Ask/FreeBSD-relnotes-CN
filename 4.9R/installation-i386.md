@@ -93,7 +93,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
   在运行安装程序的机器上，进入 Options 菜单，把 Release Name 设为 `any`。然后你可以在 ftp 站点菜单中选择“URL”后，选择介质类型 `FTP` 并输入 `ftp://machine`。
 
-  > **警告：** 这可能允许本地网络（或互联网）上的任何人对此机器进行“匿名 FTP”连接，而这可能并不是你想要的。
+  > **警告：** 这可能允许本地网络（或互联网）上的任何人对此机器发起“匿名 FTP”连接，而这可能并不是你想要的。
 
 - 如果你更想用 NFS 把 CDROM 直接导出给要安装的机器，你需要先在（装有 CDROM 驱动器的机器上的）**/etc/exports** 文件中添加一条记录。下面的示例允许机器 `ziggy.foo.com` 在安装期间直接通过 NFS 挂载 CDROM：
 
@@ -221,7 +221,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
+  上面 URL 中的 `port` 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串口控制台用户提示
 
@@ -272,7 +272,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 在许多情况下，基于 BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续工作足以应付，尽管它仍有一些粗糙之处。如果你有兴趣参与这项工作，请向 [FreeBSD-emulation 邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-emulation)发送邮件，表明你有兴趣加入这项持续的努力！
 
-FreeBSD Ports 集合中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务来运行 DOS 文本模式应用程序。它需要 X Window 系统（XFree86）才能运行。
+FreeBSD Ports 中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务来运行 DOS 文本模式应用程序。它需要 X Window 系统（XFree86）才能运行。
 
 ## 2 发行版格式
 
@@ -297,7 +297,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 3. `bin`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被切分为较小的文件，以便（在必要时）打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含用于兼容旧发行版的发行集，以单个 gzip 压缩的 tar 文件分发——可以在发行时安装，也可以稍后运行各自的 `install.sh` 脚本安装。
 5. **floppies/** 子目录包含软盘安装镜像；使用它们的更多信息可在[第 1.3 节](https://www.freebsd.org/releases/4.9R/installation-i386.html#FLOPPIES)中找到。
-6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    #/stand/sysinstall configPackages
@@ -305,7 +305,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以把 `packages` 中的单个文件名交给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports 集合可以像其他发行版一样安装，解包后约需 100MB。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取；如果你安装了 `doc` 发行集，也可在本地 **/usr/share/doc/handbook** 查阅。
+   Ports 可以像其他发行版一样安装，解包后约需 100MB。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取；如果你安装了 `doc` 发行集，也可在本地 **/usr/share/doc/handbook** 查阅。
 7. 最后，`tools` 目录包含各种用于侦测磁盘几何参数、安装引导管理器等的 DOS 工具。它完全是可选的，只是为了方便用户而提供。
 
 典型的发行目录（例如 `info` 发行集）内部如下：
@@ -336,7 +336,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 ## 3 升级 FreeBSD
 
-这些说明描述从旧版 FreeBSD 进行二进制升级的过程。
+这些说明描述从旧版 FreeBSD 二进制升级的过程。
 
 > **警告：** 尽管 FreeBSD 升级过程会尽力防止意外数据丢失，但此安装仍然完全可能*抹掉你的整个磁盘*！除非你已经充分备份了所有重要数据文件，否则请不要接受最后的确认请求。
 
@@ -350,7 +350,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过在旧版本之上解压新版本的组件来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是在旧版本之上解压新版本的组件。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本来保持：
 
@@ -358,7 +358,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 这些文件与新版本对应的版本会被移到 **/etc/upgrade/**。系统管理员可以查看这些新版本并按需合并各部分。请注意，其中许多文件相互依赖，最好的合并方式是把当前文件中所有站点特定的数据复制到新文件中。
 
-在升级过程中，管理员会被提示选择一个位置，用于保存 **/etc/** 中的所有文件。如果其他文件做过本地修改，之后可以从该位置取回。
+升级过程中，系统会提示管理员选择一个位置，用于保存 **/etc/** 中的所有文件。如果本地修改过其他文件，之后也可以从该位置取回。
 
 ### 3.2 操作步骤
 
@@ -378,7 +378,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被提示检查新的配置文件。此时应检查以确保系统配置有效。尤其应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应确认系统配置有效，尤其要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

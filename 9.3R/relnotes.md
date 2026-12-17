@@ -231,7 +231,7 @@ comconsole 设置更改时，`hw.uart.console` 现在始终会更新。[r260868]
 
 系统时区数据文件已更新至 tzdata2014a 版。[r263042](http://svn.freebsd.org/viewvc/base?view=revision&revision=263042)
 
-为与 FreeBSD Ports Collection 兼容，导入了 NetBSD 的 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 工具 `bmake`。它安装为 `bmake`，而 `make` 仍为 FreeBSD 版本。[r263212](http://svn.freebsd.org/viewvc/base?view=revision&revision=263212)
+为与 FreeBSD Ports 兼容，导入了 NetBSD 的 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 工具 `bmake`。它安装为 `bmake`，而 `make` 仍为 FreeBSD 版本。[r263212](http://svn.freebsd.org/viewvc/base?view=revision&revision=263212)
 
 [fetch(3)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=3&format=html) 库现在支持返回 UTC 而非 GMT 的 `Last-Modified` 时间戳。[r263326](http://svn.freebsd.org/viewvc/base?view=revision&revision=263326)
 
@@ -289,11 +289,11 @@ OpenSSL 已更新至 0.9.8za 版。[r267285](http://svn.freebsd.org/viewvc/base?
 
 > **重要**：致 FreeBSD 桌面用户：请仔细阅读本节，尤其是在升级依赖 Xorg 的 Port 之前。
 
-2014 年 4 月，FreeBSD Ports Collection 切换到支持 KMS（内核模式设置）的较新版本 Xorg。
+2014 年 4 月，FreeBSD Ports 切换到支持 KMS（内核模式设置）的较新版本 Xorg。
 
 从早期 FreeBSD 9.x 或 FreeBSD 8.x 升级的用户应了解与 Xorg 有关的几件事：
 
-- 当应用程序从 FreeBSD Ports Collection 构建，或从 `new_xorg` [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 仓库安装时，会使用较新的、支持 KMS 的 Xorg 版本。
+- 当应用程序从 FreeBSD Ports 构建，或从 `new_xorg` [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 仓库安装时，会使用较新的、支持 KMS 的 Xorg 版本。
 - KMS 版本的 Xorg 在离开 X 桌面环境后不会切回文本模式，系统控制台将不可见。新的 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台驱动支持图形控制台，并在 X 退出后保持控制台可见。[vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 驱动必须编译进内核。9.3-RELEASE 包含一个 `VT` 内核配置示例文件，但默认不编译也不启用。更多信息，请参阅 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 和 [vt(4) wiki 页面](https://wiki.freebsd.org/VT)。
 - KDE4 的软件包在默认（`latest`）[pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 仓库中不可用，但在 `new_xorg` 仓库中可用。关于如何使用 `new_xorg` 仓库的详细信息，请参阅[公告邮件](https://lists.freebsd.org/pipermail/freebsd-announce/2014-July/001570.html)。
 
@@ -301,7 +301,7 @@ OpenSSL 已更新至 0.9.8za 版。[r267285](http://svn.freebsd.org/viewvc/base?
 
 但必须注意，一些较新的应用程序需要较新的 Xorg，无法与旧版本配合使用。建议使用较新的 Xorg，除非它与旧式显卡不兼容，否则应使用较新版本。
 
-如果要在从 FreeBSD Ports Collection 构建时继续使用旧版 Xorg，请在 [make.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=make.conf&sektion=5&format=html) 中设置 `WITHOUT_NEW_XORG=yes`。
+如果要在从 FreeBSD Ports 构建时继续使用旧版 Xorg，请在 [make.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=make.conf&sektion=5&format=html) 中设置 `WITHOUT_NEW_XORG=yes`。
 
 ## 发布工程与集成
 
@@ -317,7 +317,7 @@ OpenSSL 已更新至 0.9.8za 版。[r267285](http://svn.freebsd.org/viewvc/base?
 
 [amd64, i386] RELEASE 版本（以及各安全分支的快照）之间的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。二进制升级过程会更新未修改的用户态工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有互联网连接。
 
-从以前版本进行的基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）可按照 **/usr/src/UPDATING** 中的说明进行。
+支持从以前版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统），请按照 **/usr/src/UPDATING** 中的说明操作。
 
 更具体的升级说明，请参阅 [FreeBSD 9.3-RELEASE 安装说明](installation.md)。
 

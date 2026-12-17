@@ -14,13 +14,13 @@ FreeBSD 手册中的 [安装 FreeBSD](https://docs.freebsd.org/en/books/handbook
 
 ## 从源代码升级
 
-基于源代码进行更新的步骤见[从源代码更新 FreeBSD](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld)。
+基于源代码更新的步骤见[从源代码更新 FreeBSD](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld)。
 
 使用 Git 时请使用 `releng/14.1` 分支，后续的安全公告或勘误通知都将应用于该分支。
 
 ## 使用“FreeBSD Update”升级
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持对运行早期 FreeBSD 版本的 amd64、arm64 和 i386 系统进行二进制升级。运行 13.3-RELEASE 或 14.0-RELEASE 的系统可按如下方式升级：
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具支持二进制升级运行早期 FreeBSD 版本的 amd64、arm64 和 i386 系统。运行 13.3-RELEASE 或 14.0-RELEASE 的系统可按如下方式升级：
 
 ```sh
 # freebsd-update fetch

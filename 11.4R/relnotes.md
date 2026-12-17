@@ -22,7 +22,7 @@ FreeBSD 11.4-RELEASE 的发行说明概要介绍了 11.4-STABLE 开发分支上�
 
 对于 amd64 和 i386 架构，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本之间（以及各安全分支的快照之间）进行二进制升级。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分提供的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具备互联网连接。
 
-根据 **/usr/src/UPDATING** 中的说明，支持从旧版本进行基于源码的升级（即从源码重新编译 FreeBSD 基本系统）。
+根据 **/usr/src/UPDATING** 中的说明，支持从旧版本做基于源码的升级（即从源码重新编译 FreeBSD 基本系统）。
 
 > **重要**：
 >
@@ -204,9 +204,9 @@ ZFS ZIL（ZFS 意图日志）的最大块大小现在可调。[r359554](http://s
 
 [libalias(3)](https://man.freebsd.org/cgi/man.cgi?query=libalias&sektion=3&format=html) 库和 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 数据包过滤器已更新，新增对 RFC 6598/运营商级 NAT 子网的支持。[r359695](http://svn.freebsd.org/viewvc/base?view=revision&revision=359695)
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 

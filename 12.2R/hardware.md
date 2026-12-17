@@ -156,7 +156,7 @@ ACPI 依赖每台机器 BIOS 提供的差异化系统描述表（DSDT）。某�
 
 本节介绍 FreeBSD 目前已知支持的设备。其他配置也可能可用，只是尚未经过测试。欢迎对本列表提出反馈、更新和更正。
 
-在可能的情况下，会列出适用于每种设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该都有），此处会予以引用。有关受支持的特定设备型号、控制器等的信息，可在手册页中找到。
+在可能的情况下，会列出适用于每种设备或设备类别的驱动。如果相关驱动在 FreeBSD 基本发行版中有手册页（大多数应该都有），此处会引用。有关受支持的特定设备型号、控制器等的信息，可在手册页中找到。
 
 > **注意**：
 >
@@ -621,7 +621,7 @@ ACPI 依赖每台机器 BIOS 提供的差异化系统描述表（DSDT）。某�
 - Intel RAID Controller SRCU31 (older revision, not compatible)
 - Intel RAID Controller SRCU31L (older revision, not compatible)
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持的控制器包括：
 
@@ -996,7 +996,7 @@ Gen-IIe (SATA 3Gbps, NCQ, PMP with FBS)：
 - Iomega Jaz Traveller interface
 - Iomega MatchMaker SCSI interface (built-in to Iomega ZIP+ drives)
 
-对所有受支持的 SCSI 控制器，都提供对 SCSI-I、SCSI-II 和 SCSI-III 外设的完整支持，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 **sysutils/cdrtools** Port 的一部分。
+对所有受支持的 SCSI 控制器，都提供对 SCSI-I、SCSI-II 和 SCSI-III 外设的完整支持，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 **sysutils/cdrtools** Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 

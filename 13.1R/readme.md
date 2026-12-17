@@ -14,7 +14,7 @@ FreeBSD 是一款源自 4.4 BSD Lite2 的开源操作系统，适用于 64 位 x
 
 本 FreeBSD 发行版包含运行此类系统所需的一切，包括内核和基本发行版中所有实用工具的完整源代码。安装源代码发行版后，你确实可以用一条命令从头重新编译整个系统，这使其非常适合学生、研究人员，或只是想了解系统运作方式的用户。
 
-本项目还提供大量第三方移植软件（Ports 集合），便于获取并安装你喜爱的各种传统 UNIX 实用工具。每个 Port 都包含一组脚本，用一条命令即可完成软件的获取、配置、构建和安装。从编辑器到编程语言再到图形应用程序，数以万计的 Port 使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的功能。大多数 Port 也提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具快速安装。
+本项目还提供大量第三方移植软件（Ports），便于获取并安装你喜爱的各种传统 UNIX 实用工具。每个 Port 都包含一组脚本，用一条命令即可完成软件的获取、配置、构建和安装。从编辑器到编程语言再到图形应用程序，数以万计的 Port 使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的功能。大多数 Port 也提供预编译的软件包，可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具快速安装。
 
 ## 目标受众
 
@@ -32,7 +32,7 @@ FreeBSD 可通过多种方式获取。最便捷的方式是下载发行版镜像
 
 如果你在跟进 13-STABLE 分支的开发工作，必须加入 [freebsd-stable](https://lists.freebsd.org/mailman/listinfo/freebsd-stable)，以便及时了解可能影响你使用和维护系统方式的近期开发和变更。
 
-作为一个主要由志愿者推动的项目，FreeBSD 项目始终欢迎愿意伸出援手的人——期望实现的增强功能早已远超实现它们所需的时间。如需就技术问题联系开发者，或愿意提供帮助，请发送邮件至 [freebsd-hackers](mailto:freebsd-hackers@FreeBSD.org)。
+FreeBSD 项目主要依靠志愿者推动，始终欢迎愿意伸出援手的人——期望实现的增强功能早已远超实现它们所需的时间。如需就技术问题联系开发者，或愿意提供帮助，请发送邮件至 [freebsd-hackers](mailto:freebsd-hackers@FreeBSD.org)。
 
 请注意，这些邮件列表的流量可能相当大。如果你的邮件访问速度较慢或费用较高，或只关心 FreeBSD 的重大事件，订阅 [freebsd-announce](https://lists.freebsd.org/mailman/listinfo/freebsd-announce) 可能更合适。
 

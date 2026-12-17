@@ -18,7 +18,7 @@
 
 [ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/i386/ISO-IMAGES/4.3-install.iso](ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/i386/ISO-IMAGES/4.3-install.iso) 和 [ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/alpha/ISO-IMAGES/4.3-install.iso](ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/alpha/ISO-IMAGES/4.3-install.iso)
 
-如果你买不起 CD、等不及，或者只是想用它来宣传，那么尽管下载 ISO；否则，请继续通过从 BSDi 购买官方 CD 发行版来支持 FreeBSD 项目。FreeBSD 4.3-RELEASE 可以作为 4 张 CD 的套装从 [FreeBSD Mall](http://www.freebsdmall.com) 订购，很快即可发货。每套 CD 都包含 x86 或 alpha 架构的 FreeBSD 安装程序与应用程序软件包（每种架构各有自己的 CD 套装）。若要获取用于构建 Ports 集合中 Port 的 distfiles 集合，另请参阅 FreeBSD Toolkit，这是一套 6 张 CD，包含再也放不进 4 张 CD 套装的额外内容。你也可以通过电话、邮政信件、传真或电子邮件下单：
+如果你买不起 CD、等不及，或者只是想用它来宣传，那么尽管下载 ISO；否则，请继续通过从 BSDi 购买官方 CD 发行版来支持 FreeBSD 项目。FreeBSD 4.3-RELEASE 可以作为 4 张 CD 的套装从 [FreeBSD Mall](http://www.freebsdmall.com) 订购，很快即可发货。每套 CD 都包含 x86 或 alpha 架构的 FreeBSD 安装程序与应用程序软件包（每种架构各有自己的 CD 套装）。若要获取用于构建 Ports 中 Port 的 distfiles 集合，另请参阅 FreeBSD Toolkit，这是一套 6 张 CD，包含再也放不进 4 张 CD 套装的额外内容。你也可以通过电话、邮政信件、传真或电子邮件下单：
 
 ```sh
   BSDi
@@ -31,7 +31,7 @@
   WWW: http://www.freebsdmall.com/
 ```
 
-**注意：** 尽管 BSDi 的软件资产最近被 Wind River 收购，上述信息在可预见的未来仍然有效，至少不会在 FreeBSD 4.3 产品的生命周期内改变。FreeBSD 产品销售基础设施的任何变化，若发生并得知，将会予以公告。
+**注意：** 尽管 BSDi 的软件资产最近被 Wind River 收购，上述信息在可预见的未来仍然有效，至少不会在 FreeBSD 4.3 产品的生命周期内改变。FreeBSD 产品销售基础设施的任何变化，若发生并得知，将公告。
 
 FreeBSD 还可通过匿名 FTP 从下列国家的镜像站点获取：阿根廷、澳大利亚、奥地利、巴西、保加利亚、加拿大、捷克共和国、丹麦、爱沙尼亚、芬兰、法国、德国、香港、匈牙利、冰岛、爱尔兰、以色列、日本、韩国、拉脱维亚、马来西亚、荷兰、波兰、葡萄牙、罗马尼亚、俄罗斯、斯洛文尼亚、南非、西班牙、瑞典、台湾、泰国、Elbonia、乌克兰和英国等。
 

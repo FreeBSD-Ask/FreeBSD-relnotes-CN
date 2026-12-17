@@ -18,7 +18,7 @@ FreeBSD 支持 AMD64（“Hammer”）和 Intel EM64T 架构。AMD64（又称 x8
 
 ### 64 位 ARM（aarch64）架构支持
 
-FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构予以支持。
+FreeBSD 将 64 位 ARM（又称 arm64 或 AArch64）作为 Tier-1 架构支持。
 
 FreeBSD 目前支持以下设备：
 
@@ -506,7 +506,7 @@ VIA：
 
 上述部分芯片可配置为 AHCI 模式。此时它们改由 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持。
 
-未知的 ATA 芯片组以 PIO 模式支持；如果存在标准的 busmaster DMA 寄存器且其中包含有效的设置，DMA 也会启用，但最高模式限制为 UDMA33，因为无法得知芯片组的能力以及如何对其进行编程。
+未知的 ATA 芯片组以 PIO 模式支持；如果存在标准的 busmaster DMA 寄存器且其中包含有效的设置，DMA 也会启用，但最高模式限制为 UDMA33，因为无法得知芯片组的能力以及如何为其编程。
 
 [ciss(4)](https://man.freebsd.org/cgi/man.cgi?query=ciss&sektion=4&format=html) 驱动支持的控制器包括：
 
@@ -644,7 +644,7 @@ VIA：
 - Intel RAID Controller SRCU31（旧版本，不兼容）
 - Intel RAID Controller SRCU31L（旧版本，不兼容）
 
-SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新进行升级。
+SRCU31 和 SRCU31L 可通过 Intel 提供的固件更新升级。
 
 [ips(4)](https://man.freebsd.org/cgi/man.cgi?query=ips&sektion=4&format=html) 驱动支持的控制器包括：
 
@@ -1000,7 +1000,7 @@ Emulex 64/32G FC GEN 7 HBA
 
 - LSI 的 3ware SAS 9750 系列
 
-在所有受支持的 SCSI 控制器上，均完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 `sysutils/cdrtools` Port 的一部分。
+在所有受支持的 SCSI 控制器上，均完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、介质更换器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 `sysutils/cdrtools` Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -2042,7 +2042,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 | TRENDnet TEW-401PCplus | BCM4306 | CardBus | b/g |
 | US Robotics 5411 | BCM4318 | CardBus | b/g |
 
-[bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动使用 Broadcom 固件的旧 v3 版本。虽然此旧固件支持大多数 BCM43xx 部件，但 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动在其支持的新款芯片上表现更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），则必须使用 [bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动。[bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 使用的 v4 版固件不支持这些芯片。
+[bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动使用 Broadcom 固件的旧 v3 版本。虽然此旧固件支持大多数 BCM43xx 部件，但 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动在其支持的新款芯片上表现更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），就必须使用 [bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动。[bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 使用的 v4 版固件不支持这些芯片。
 
 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动支持基于 Broadcom BCM43xx 的无线设备，包括：
 
@@ -2648,7 +2648,7 @@ Cronyx Tau-PCI-STS1
 
 ### 串行接口
 
-核心组件和内核接口通过硬件接口与硬件通信。该接口作为硬件的抽象，允许使用不同的 UART 进行串行通信。
+核心组件和内核接口通过硬件接口与硬件通信。该接口是硬件的抽象层，允许使用不同的 UART 进行串行通信。
 
 [uart(4)](https://man.freebsd.org/cgi/man.cgi?query=uart&sektion=4&format=html) 驱动支持以下类别的 UART：
 

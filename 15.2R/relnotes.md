@@ -131,7 +131,7 @@ FreeBSD 15.2-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 ## 用户空间
 
-本节介绍用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节介绍用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ### 系统打包变更
 
@@ -155,7 +155,7 @@ FreeBSD 15.2-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 [makefs(8)](https://man.freebsd.org/cgi/man.cgi?query=makefs&sektion=8&format=html) 现接受 autotrim 选项，可将所创建 ZFS 池的 autotrim 属性设为 on 或 off，使导入的池无需另行执行 zpool set 步骤即可开始修剪已释放空间。省略该选项时，池保留默认值 off。[4ff8c71df5de](https://cgit.freebsd.org/src/commit/?id=4ff8c71df5de)。（由 Rubicon Communications, LLC（“Netgate”）赞助）
 
-### 贡献软件
+### 基本系统第三方软件
 
 ATF 更新至 0.26 版本。[040ab05d3617](https://cgit.freebsd.org/src/commit/?id=040ab05d3617)。
 
@@ -245,7 +245,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 新增一项安全开关，可禁用非特权进程访问内核环境（kenv）。启用后，只有特权进程（包括 Jail 内的 root）才能读取内核环境变量，从而限制敏感信息的暴露。[da9d26a215a6](https://cgit.freebsd.org/src/commit/?id=da9d26a215a6)。
 
-[mac_do(4)](https://man.freebsd.org/cgi/man.cgi?query=mac_do&sektion=4&format=html) 安全模块现支持可配置的可执行文件路径，最多可授权八个路径用于凭据变更请求。这使 [mdo(1)](https://man.freebsd.org/cgi/man.cgi?query=mdo&sektion=1&format=html) 不在规范路径上的精简 Jail 场景成为可能，并允许其他用户空间程序使用 [setcred(2)](https://man.freebsd.org/cgi/man.cgi?query=setcred&sektion=2&format=html)。可通过 `security.mac.do.exec_paths` sysctl 和 `mac.do.exec_paths` Jail 参数进行配置。[8cbd56ec1c54](https://cgit.freebsd.org/src/commit/?id=8cbd56ec1c54)。（由 Google LLC（2025 年编程之夏）、FreeBSD 基金会（审阅、提交）赞助）
+[mac_do(4)](https://man.freebsd.org/cgi/man.cgi?query=mac_do&sektion=4&format=html) 安全模块现支持可配置的可执行文件路径，最多可授权八个路径用于凭据变更请求。这使 [mdo(1)](https://man.freebsd.org/cgi/man.cgi?query=mdo&sektion=1&format=html) 不在规范路径上的精简 Jail 场景成为可能，并允许其他用户空间程序使用 [setcred(2)](https://man.freebsd.org/cgi/man.cgi?query=setcred&sektion=2&format=html)。可通过 `security.mac.do.exec_paths` sysctl 和 `mac.do.exec_paths` Jail 参数配置。[8cbd56ec1c54](https://cgit.freebsd.org/src/commit/?id=8cbd56ec1c54)。（由 Google LLC（2025 年编程之夏）、FreeBSD 基金会（审阅、提交）赞助）
 
 内核现默认使用 `-fstack-protector-strong` 构建，受栈金丝雀（stack canary）保护的函数数量约增至原来的四倍。[7dc01dec4c3a](https://cgit.freebsd.org/src/commit/?id=7dc01dec4c3a)。
 
@@ -259,7 +259,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 [aq(4)](https://man.freebsd.org/cgi/man.cgi?query=aq&sektion=4&format=html) 驱动更新为支持 jumbo 帧、LRO、挂起/恢复以及 AQC113“Atlantic 2”设备。[8b08cf8d2032](https://cgit.freebsd.org/src/commit/?id=8b08cf8d2032)。
 
-[em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 和 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 驱动已针对局域网唤醒（Wake-on-LAN）进行重构，包括纠正唤醒能力通告与编程、按控制器处理 NVM、在挂起后恢复接收过滤器，以及更新 man 页文档。现在，82576 和 82574L 等其他控制器支持从 S3 唤醒，而不再通告不受支持的 82541ER 唤醒。[0cab2bc676d7](https://cgit.freebsd.org/src/commit/?id=0cab2bc676d7)。（由 BBOX.io 赞助）
+[em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 和 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 驱动已针对局域网唤醒（Wake-on-LAN）重构，包括纠正唤醒能力通告与编程、按控制器处理 NVM、在挂起后恢复接收过滤器，以及更新 man 页文档。现在，82576 和 82574L 等其他控制器支持从 S3 唤醒，而不再通告不受支持的 82541ER 唤醒。[0cab2bc676d7](https://cgit.freebsd.org/src/commit/?id=0cab2bc676d7)。（由 BBOX.io 赞助）
 
 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 驱动现支持 Intel 82576 和 I350 控制器上的 SR-IOV，每个物理功能（PF）最多可提供七个虚拟功能（VF）。启用 SR-IOV 需要 `options PCI_IOV`、MSI-X，以及一对 PF 发送/接收队列；所需的 loader 可调参数请参阅 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html)。
 
@@ -287,7 +287,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 > **重要**
 >
-> 使用 net/realtek-rge-kmod Port 的用户必须改用基本系统中的驱动，因为该 Port 不适用于 15.2-RELEASE。在重启进入新内核前，请从 **/boot/loader.conf** 中删除 `if_rge_name="/boot/modules/if_rge.ko"` 行。升级后，使用 `pkg delete realtek-rge-kmod` 删除旧软件包。
+> 使用 Port net/realtek-rge-kmod 的用户必须改用基本系统中的驱动，因为该 Port 不适用于 15.2-RELEASE。在重启进入新内核前，请从 **/boot/loader.conf** 中删除 `if_rge_name="/boot/modules/if_rge.ko"` 行。升级后，使用 `pkg delete realtek-rge-kmod` 删除旧软件包。
 
 [b03beddc9664](https://cgit.freebsd.org/src/commit/?id=b03beddc9664)。
 
@@ -299,7 +299,7 @@ EC2 镜像默认启用 IOMMU，使中断使用大于 255 的 APIC ID 时，m8i.m
 
 [ufshci(4)](https://man.freebsd.org/cgi/man.cgi?query=ufshci&sektion=4&format=html) 驱动现可通过 ACPI 挂接，并支持 Qualcomm Snapdragon X Elite 的 UFS 主机控制器。[c4035bfbf17e](https://cgit.freebsd.org/src/commit/?id=c4035bfbf17e)、[8dcd02bdf8a6](https://cgit.freebsd.org/src/commit/?id=8dcd02bdf8a6)。（由 Samsung Electronics 赞助）
 
-[ufshci(4)](https://man.freebsd.org/cgi/man.cgi?query=ufshci&sektion=4&format=html) 驱动新增直通 ioctl，供新的 sysutils/ufs-utils Port 用于管理 UFS 设备。[26ca0a15a8bd](https://cgit.freebsd.org/src/commit/?id=26ca0a15a8bd)。（由 Samsung Electronics 赞助）
+[ufshci(4)](https://man.freebsd.org/cgi/man.cgi?query=ufshci&sektion=4&format=html) 驱动新增直通 ioctl，供新的 Port sysutils/ufs-utils 用于管理 UFS 设备。[26ca0a15a8bd](https://cgit.freebsd.org/src/commit/?id=26ca0a15a8bd)。（由 Samsung Electronics 赞助）
 
 ### 弃用与移除的驱动
 
@@ -323,7 +323,7 @@ msdosfs 文件系统现可处理包含代理对字符的文件名，从而能访
 
 ### 引导加载器变更
 
-UEFI 引导加载器现会更早应用命令行覆盖，使通过 [efibootmgr(8)](https://man.freebsd.org/cgi/man.cgi?query=efibootmgr&sektion=8&format=html) 进行的控制台选择在 GELI 口令提示前生效。这样，在未通过 ConOut 通告串行控制台的系统上也能使用串行控制台。[ea041ed323ee](https://cgit.freebsd.org/src/commit/?id=ea041ed323ee)。
+UEFI 引导加载器现会更早应用命令行覆盖，使通过 [efibootmgr(8)](https://man.freebsd.org/cgi/man.cgi?query=efibootmgr&sektion=8&format=html) 选定的控制台在 GELI 口令提示前生效。这样，在未通过 ConOut 通告串行控制台的系统上也能使用串行控制台。[ea041ed323ee](https://cgit.freebsd.org/src/commit/?id=ea041ed323ee)。
 
 [bhyveload(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyveload&sektion=8&format=html) 现会在执行客体引导脚本前释放其宿主 **/boot** 句柄，从而限制沙箱对宿主 **/boot** 目录的暴露。[84ec2d3b67df](https://cgit.freebsd.org/src/commit/?id=84ec2d3b67df)。
 
@@ -387,13 +387,13 @@ bhyve 的 NVMe 仿真现以正确的字节序存储手动配置的 eui64 值，�
 
 新增 [groups(7)](https://man.freebsd.org/cgi/man.cgi?query=groups&sektion=7&format=html) 手册页，记录 FreeBSD 中使用的标准组名（按 GID 排序，`uucp` 除外）。现有手册页现已交叉引用此新页面。[2c4190609c78](https://cgit.freebsd.org/src/commit/?id=2c4190609c78)。
 
-[ports(7)](https://man.freebsd.org/cgi/man.cgi?query=ports&sektion=7&format=html) 参考手册页经过扩充和重组，关键文件与目录分三个表格记录，使 Ports 集合的布局更易理解。[aa519edfe50a](https://cgit.freebsd.org/src/commit/?id=aa519edfe50a)。
+[ports(7)](https://man.freebsd.org/cgi/man.cgi?query=ports&sektion=7&format=html) 参考手册页经过扩充和重组，关键文件与目录分三个表格记录，使 Ports 的布局更易理解。[aa519edfe50a](https://cgit.freebsd.org/src/commit/?id=aa519edfe50a)。
 
 新增 [tcp_bblog(4)](https://man.freebsd.org/cgi/man.cgi?query=tcp_bblog&sektion=4&format=html) 手册页，记录 TCP Blackbox Logging 机制。它为用于调试和性能分析的按连接 TCP 事件跟踪提供参考文档。[c8e8fa04dc05](https://cgit.freebsd.org/src/commit/?id=c8e8fa04dc05)。
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 

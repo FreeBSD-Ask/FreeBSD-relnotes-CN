@@ -28,7 +28,7 @@ FreeBSD 14.4-RELEASE 属于正式发行版。可以在 [https://www.FreeBSD.org/
 
 RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。请参阅本发行版专用的升级流程，[FreeBSD 14.4-RELEASE 升级信息](https://www.freebsd.org/releases/14.4R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册中的 [二进制升级流程](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。此操作将更新未修改的用户空间实用程序，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具有互联网连接。
 
-从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统源代码）也受支持，请参照 **/usr/src/UPDATING** 中的说明操作。
+从旧版本做基于源码的升级（即重新编译 FreeBSD 基本系统源代码）也受支持，请参照 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**
 >
@@ -161,13 +161,13 @@ RIP 路由协议已弃用，并将在后续版本中移除。更新了 [routed(8
 
 互联网网络号处理库函数 [inet_net_ntop(3)](https://man.freebsd.org/cgi/man.cgi?query=inet_net_ntop&sektion=3&format=html) 和 [inet_net_pton(3)](https://man.freebsd.org/cgi/man.cgi?query=inet_net_pton&sektion=3&format=html) 已更新，可正确处理 IPv6 地址，修复了之前的不正确行为。[b4871be3490d](https://cgit.freebsd.org/src/commit/?id=b4871be3490d)。（由 [https://www.patreon.com/bsdivy](https://www.patreon.com/bsdivy) 赞助）
 
-现在，PAM 库除了 `${LOCALBASE}/lib` 外，还会在 `${LOCALBASE}/lib/security` 中搜索模块。这使得 PAM 库能够找到并使用那些遵循 Linux 目录约定、通过 Ports 安装的 PAM 模块。[65808459e21b](https://cgit.freebsd.org/src/commit/?id=65808459e21b)
+现在，PAM 库除了 `${LOCALBASE}/lib` 外，还会在 `${LOCALBASE}/lib/security` 中搜索模块。由此，PAM 库能够找到并使用那些遵循 Linux 目录约定、通过 Ports 安装的 PAM 模块。[65808459e21b](https://cgit.freebsd.org/src/commit/?id=65808459e21b)
 
 ## 云支持
 
 本节涵盖对云环境支持的变动。
 
-对虚拟机初始化器 [nuageinit(7)](https://man.freebsd.org/cgi/man.cgi?query=nuageinit&sektion=7&format=html) 做了多项改进：执行将被记录；使用完全兼容的 YAML 解析器；改进了对 cloud-init 的兼容性（新增‘runcmd’、‘packages’、‘fqdn’、‘hostname’、‘sudo’、‘write_files’、‘nameservers’、‘tzsetup’、‘doas’）；改进了网络支持并修复多项问题，新增对‘wakeonlan’、‘set-name’和‘match.driver’的支持；使用 [resolvconf(8)](https://man.freebsd.org/cgi/man.cgi?query=resolvconf&sektion=8&format=html)；仅在需要时创建默认用户。增加了对 cloud-init、网络配置和软件包管理的支持。[548d4b2af90b](https://cgit.freebsd.org/src/commit/?id=548d4b2af90b)、[5444803b745e](https://cgit.freebsd.org/src/commit/?id=5444803b745e)、[3a680e954469](https://cgit.freebsd.org/src/commit/?id=3a680e954469)、[cbd62452bff6](https://cgit.freebsd.org/src/commit/?id=cbd62452bff6)、[d056f72c358b](https://cgit.freebsd.org/src/commit/?id=d056f72c358b)、[823f1076c7cd](https://cgit.freebsd.org/src/commit/?id=823f1076c7cd)、[bb3bc92f4df6](https://cgit.freebsd.org/src/commit/?id=bb3bc92f4df6)。（由 OVHCloud 赞助）
+对虚拟机初始化器 [nuageinit(7)](https://man.freebsd.org/cgi/man.cgi?query=nuageinit&sektion=7&format=html) 做了多项改进：现在会记录执行过程；使用完全兼容的 YAML 解析器；改进了对 cloud-init 的兼容性（新增‘runcmd’、‘packages’、‘fqdn’、‘hostname’、‘sudo’、‘write_files’、‘nameservers’、‘tzsetup’、‘doas’）；改进了网络支持并修复多项问题，新增对‘wakeonlan’、‘set-name’和‘match.driver’的支持；使用 [resolvconf(8)](https://man.freebsd.org/cgi/man.cgi?query=resolvconf&sektion=8&format=html)；仅在需要时创建默认用户。增加了对 cloud-init、网络配置和软件包管理的支持。[548d4b2af90b](https://cgit.freebsd.org/src/commit/?id=548d4b2af90b)、[5444803b745e](https://cgit.freebsd.org/src/commit/?id=5444803b745e)、[3a680e954469](https://cgit.freebsd.org/src/commit/?id=3a680e954469)、[cbd62452bff6](https://cgit.freebsd.org/src/commit/?id=cbd62452bff6)、[d056f72c358b](https://cgit.freebsd.org/src/commit/?id=d056f72c358b)、[823f1076c7cd](https://cgit.freebsd.org/src/commit/?id=823f1076c7cd)、[bb3bc92f4df6](https://cgit.freebsd.org/src/commit/?id=bb3bc92f4df6)。（由 OVHCloud 赞助）
 
 ## 内核
 
@@ -175,7 +175,7 @@ RIP 路由协议已弃用，并将在后续版本中移除。更新了 [routed(8
 
 ### 内核通用变更
 
-[jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 系统将在 FreeBSD 15.0 及以后版本中默认限制父 Jail 中的非特权用户对从属 Jail 中的进程进行调度、调试或发送信号。此类跨 Jail 操作需要新的权限 `PRIV_SCHED_DIFFJAIL`、`PRIV_DEBUG_DIFFJAIL` 和 `PRIV_SIGNAL_DIFFJAIL`。**注意**：这引入了新的 Jail 参数 `allow.nounprivileged_parent_tampering`，用于提前启用此新行为，但在 FreeBSD 15.x 中将默认启用，影响依赖跨 Jail 进程管理的开发环境。[5c6949e12ee6](https://cgit.freebsd.org/src/commit/?id=5c6949e12ee6)
+[jail(8)](https://man.freebsd.org/cgi/man.cgi?query=jail&sektion=8&format=html) 系统将在 FreeBSD 15.0 及以后版本中默认限制父 Jail 中的非特权用户调度、调试从属 Jail 中的进程或向其发送信号。此类跨 Jail 操作需要新的权限 `PRIV_SCHED_DIFFJAIL`、`PRIV_DEBUG_DIFFJAIL` 和 `PRIV_SIGNAL_DIFFJAIL`。**注意**：这引入了新的 Jail 参数 `allow.nounprivileged_parent_tampering`，用于提前启用此新行为，但在 FreeBSD 15.x 中将默认启用，影响依赖跨 Jail 进程管理的开发环境。[5c6949e12ee6](https://cgit.freebsd.org/src/commit/?id=5c6949e12ee6)
 
 在 POWER9 上修复了上下文切换代码中的竞态条件，该问题可能导致启动所有 AP 后系统挂起。[666599639cf6](https://cgit.freebsd.org/src/commit/?id=666599639cf6)
 
@@ -233,7 +233,7 @@ EFI 引导加载程序 [loader.efi(8)](https://man.freebsd.org/cgi/man.cgi?query
 
 ### 通用网络
 
-为简化代码库，移除了对 FreeBSD 8 之前 IPFW 版本的兼容性代码。那些仍依赖旧兼容接口的用户或第三方模块必须在更新前进行迁移。[57865e505aef](https://cgit.freebsd.org/src/commit/?id=57865e505aef)。（赞助：FreeBSD 基金会）
+为简化代码库，移除了对 FreeBSD 8 之前 IPFW 版本的兼容性代码。那些仍依赖旧兼容接口的用户或第三方模块必须在更新前迁移。[57865e505aef](https://cgit.freebsd.org/src/commit/?id=57865e505aef)。（赞助：FreeBSD 基金会）
 
 新增了二进制文件 **sbin/ipfw15**，内置了更新后的 KBI，用以兼容 15.0 及以上内核。原始二进制 [ipfw(8)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=8&format=html) 可检测新的 KBI 并自动运行 `ipfw15`，确保在升级期间能够加载防火墙规则。该工具还安装为 **/sbin/dnctl15**，以保证 dummynet 的兼容性。[969e2b406835](https://cgit.freebsd.org/src/commit/?id=969e2b406835)
 

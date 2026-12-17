@@ -149,7 +149,7 @@ FreeBSD 目前支持以下平台：
 
 本节介绍 FreeBSD 当前已知支持的设备。其他配置也可能可用，只是尚未经过测试。欢迎对本列表提出反馈、更新和修正。
 
-在可能的情况下，此处列出适用于各设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），则在此处给出引用。关于所支持的设备、控制器等的具体型号信息，可在手册页中查阅。
+在可能的情况下，此处列出适用于各设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），就会在此处给出引用。关于所支持的设备、控制器等的具体型号信息，可在手册页中查阅。
 
 > **注意**
 >
@@ -452,7 +452,7 @@ VIA：
 
 上述部分芯片可配置为 AHCI 模式。此时它们改由 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动支持。
 
-未知的 ATA 芯片组以 PIO 模式支持；如果存在标准总线主控 DMA 寄存器且其中包含有效设置，也会启用 DMA，但最大模式限于 UDMA33，因为无法得知芯片组的能力以及如何对其进行编程。
+未知的 ATA 芯片组以 PIO 模式支持；如果存在标准总线主控 DMA 寄存器且其中包含有效设置，也会启用 DMA，但最大模式限于 UDMA33，因为无法得知芯片组的能力以及如何为其编程。
 
 [ciss(4)](https://man.freebsd.org/cgi/man.cgi?query=ciss&sektion=4&format=html) 驱动支持以下控制器：
 
@@ -885,7 +885,7 @@ Emulex 64/32G FC GEN 7 HBAS
 
 - LSI 的 3ware SAS 9750 系列
 
-对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换碟机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 `sysutils/cdrtools` Port 的一部分。
+对于所有受支持的 SCSI 控制器，都完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换碟机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 刻录支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 `sysutils/cdrtools` Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -1750,7 +1750,7 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，�
 - Sundance TC9021 Gigabit Ethernet
 - Tamarack TC9021 Gigabit Ethernet
 
-[ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) 驱动支持基于 Alteon Tigon I 和 II 芯片的千兆以太网适配器。[ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) 驱动已使用以下适配器进行测试：
+[ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) 驱动支持基于 Alteon Tigon I 和 II 芯片的千兆以太网适配器。[ti(4)](https://man.freebsd.org/cgi/man.cgi?query=ti&sektion=4&format=html) 驱动已用以下适配器测试：
 
 - 3Com 3c985-SX 千兆以太网适配器（Tigon 1）
 - 3Com 3c985B-SX 千兆以太网适配器（Tigon 2）
@@ -1933,7 +1933,7 @@ Intel Ethernet 700 系列中带 SFP+/SFP28/QSFP+ 插槽的大多数适配器，�
 | TRENDnet TEW-401PCplus | BCM4306 | CardBus | b/g |
 | US Robotics 5411 | BCM4318 | CardBus | b/g |
 
-[bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动使用 Broadcom 固件的较旧 v3 版本。虽然此旧固件确实支持大多数 BCM43xx 部件，但 **bwn(4)** 驱动对其支持的新芯片效果更好。如果使用较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），则必须使用 [bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动。**bwn(4)** 使用的 v4 版固件不支持这些芯片。
+[bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动使用 Broadcom 固件的较旧 v3 版本。虽然此旧固件确实支持大多数 BCM43xx 部件，但 **bwn(4)** 驱动对其支持的新芯片效果更好。如果使用较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），就必须使用 [bwi(4)](https://man.freebsd.org/cgi/man.cgi?query=bwi&sektion=4&format=html) 驱动。**bwn(4)** 使用的 v4 版固件不支持这些芯片。
 
 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动支持基于 Broadcom BCM43xx 的无线设备，包括：
 

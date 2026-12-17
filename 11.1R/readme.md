@@ -14,7 +14,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 AMD64 和 Intel
 
 本 FreeBSD 发行版包含运行此类系统所需的一切，包括内核和基本发行版中所有实用工具的完整源代码。安装源代码发行版后，你只需一条命令就能从零开始重新编译整个系统，这使其成为学生、研究人员或单纯想了解系统运作原理的用户的理想选择。
 
-项目还提供了大量第三方移植软件（“Ports Collection”），便于获取和安装你喜爱的各种传统 UNIX 实用工具。每个“Port”由一组脚本组成，可通过一条命令检索、配置、构建和安装某个软件。超过 24,000 个 Port，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为强大而全面的操作环境，远超许多商业版 UNIX 所提供的内容。大多数 Port 也提供预编译的“软件包”，可通过安装程序快速安装。
+项目还提供了大量第三方移植软件（“Ports”），便于获取和安装你喜爱的各种传统 UNIX 实用工具。每个“Port”由一组脚本组成，可通过一条命令检索、配置、构建和安装某个软件。超过 24,000 个 Port，从编辑器到编程语言再到图形应用程序，使 FreeBSD 成为强大而全面的操作环境，远超许多商业版 UNIX 所提供的内容。大多数 Port 也提供预编译的“软件包”，可通过安装程序快速安装。
 
 ## 目标受众
 
@@ -52,7 +52,7 @@ FreeBSD 发行版可通过 HTTPS 从 <https://download.FreeBSD.org/> 下载，�
 
 如果你正在跟踪 11.1-STABLE 的开发工作，*必须* 加入 [FreeBSD-CURRENT 邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-current)，以便及时了解可能影响你使用和维护系统方式的最新开发和变更。
 
-作为一个主要由志愿者推动的项目，FreeBSD 项目始终欢迎愿意帮忙的人手——期望实现的增强功能远多于实现它们的时间。如需就技术问题联系开发者或提供帮助，请发送邮件至 [FreeBSD 技术讨论邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-hackers)。
+FreeBSD 项目主要由志愿者推动，始终欢迎愿意帮忙的人手——期望实现的增强功能远多于实现它们的时间。如需就技术问题联系开发者或提供帮助，请发送邮件至 [FreeBSD 技术讨论邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-hackers)。
 
 请注意，这些邮件列表可能会产生 *大量* 流量。如果你的邮件访问缓慢或昂贵，或只希望了解 FreeBSD 的重大事件，订阅 [FreeBSD 公告邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-announce) 可能更适合你。
 

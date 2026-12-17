@@ -22,7 +22,7 @@ FreeBSD 11.1-RELEASE 是一个发行版。它可在 `https://www.FreeBSD.org/rel
 
 [amd64, i386] RELEASE 版本（以及各安全分支的快照）之间的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。二进制升级过程将更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机具有互联网连接。
 
-从以前版本进行的基于源码的升级（即通过重新编译 FreeBSD 基本系统的源代码进行升级）受支持，请按照 **/usr/src/UPDATING** 中的说明操作。
+支持从以前版本做基于源码的升级（即重新编译 FreeBSD 基本系统的源代码），请按照 **/usr/src/UPDATING** 中的说明操作。
 
 > **重要**：
 >
@@ -414,9 +414,9 @@ TCP 栈已改为使用估算的 RTT 而非时间戳来进行接收缓冲区自�
 
 已移除对 `UDP_ENCAP_ESPINUDP_NON_IKE` 封装类型的支持。[(r315514)](http://svn.freebsd.org/viewvc/base?view=revision&revision=315514)（由 Yandex LLC 赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节涉及 FreeBSD Ports 集合、软件包基础设施，以及软件包维护和安装工具的变更。
+本节涉及 FreeBSD Ports、软件包基础设施，以及软件包维护和安装工具的变更。
 
 ### 软件包变更
 

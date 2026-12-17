@@ -14,7 +14,7 @@ FreeBSD 是一个可自由获取、提供完整源码、基于 4.4 BSD Lite 的�
 
 FreeBSD 2.0 凝聚了近两年的工作，以及一支国际化开发团队投入的数千个工时。希望你喜欢它！
 
-许多软件包也得到升级或新增，例如 XFree86 3.1、xview 3.2、elm、nntp、mh、InterViews，还有几十个其他杂项工具已被移植，现在作为附加组件提供。完整摘要请参见 Ports 集合（或软件包集合）。
+许多软件包也得到升级或新增，例如 XFree86 3.1、xview 3.2、elm、nntp、mh、InterViews，还有几十个其他杂项工具已被移植，现在作为附加组件提供。完整摘要请参见 Ports（或软件包集合）。
 
 贡献者名单请参见 `CONTRIB.FreeBSD` 文件，它应随你的 bindist 发行包一同提供。
 

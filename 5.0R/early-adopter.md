@@ -54,7 +54,7 @@ FreeBSD 5.0 的新功能也带来一些可能引发问题、至少可能导致�
 
 - 许多功能尚未完成。上文功能列表中的 SMPng 和 KSE 就是例子。
 - 由于内核数据结构和 ABI/API 的变化，第三方二进制设备驱动需要修改才能在 FreeBSD 5.0 下正常工作。在 5-STABLE 分支创建之前，还可能出现更多较小的 ABI/API 变更。
-- FreeBSD 基本系统的若干功能已移至 Ports Collection。显著的例子包括 **Perl**、**UUCP** 和大多数（但并非全部）游戏。虽然这些程序仍受支持，但它们从基本系统中移除可能会造成一些困惑。
+- FreeBSD 基本系统的若干功能已移至 Ports。显著的例子包括 **Perl**、**UUCP** 和大多数（但并非全部）游戏。虽然这些程序仍受支持，但它们从基本系统中移除可能会造成一些困惑。
 - 许多 Port 和软件包在 FreeBSD 5.0 下无法构建或无法正常运行，而它们在 FreeBSD 4-STABLE 下原本工作正常。通常，这些问题源于编译器工具链的变更或头文件的清理。
 - 由于 FreeBSD 5.0 是两年多来 CURRENT 分支的第一个发行版，它的许多功能首次得到广泛接触。其中许多功能（如 SMPng）对内核影响广泛。
 - 仍保留着相当数量的调试和诊断代码，用于追踪 FreeBSD 5.0 新功能中的问题。这可能导致 FreeBSD 5.0 的运行速度比 4-STABLE 慢。
@@ -95,7 +95,7 @@ i386 架构上基于 CDROM 的安装现在使用“无模拟”引导加载器�
 
 ### 6.3 通用说明
 
-**Perl** 已从基本系统中移除，应从预编译软件包或 Ports Collection 安装。将 Perl 作为基本系统的一部分构建会造成许多困难，使更新变得麻烦。使用 Perl 的基本系统工具要么经过重写（如果仍然适用），要么被丢弃（如果已经过时）。[sysinstall(8)](http://www.FreeBSD.org/cgi/man.cgi?query=sysinstall&sektion=8&manpath=FreeBSD+5.0-RELEASE) 现在会在大多数发行集中安装 Perl 软件包，因此大多数用户不会注意到这一变化。
+**Perl** 已从基本系统中移除，应从预编译软件包或 Ports 安装。将 Perl 作为基本系统的一部分构建会造成许多困难，使更新变得麻烦。使用 Perl 的基本系统工具要么经过重写（如果仍然适用），要么被丢弃（如果已经过时）。[sysinstall(8)](http://www.FreeBSD.org/cgi/man.cgi?query=sysinstall&sektion=8&manpath=FreeBSD+5.0-RELEASE) 现在会在大多数发行集中安装 Perl 软件包，因此大多数用户不会注意到这一变化。
 
 通常可以在 5.X 下运行旧的 4.X 可执行文件，但这需要安装 `compat4x` 发行版。因此，使用旧的 Port *或许* 可行。
 

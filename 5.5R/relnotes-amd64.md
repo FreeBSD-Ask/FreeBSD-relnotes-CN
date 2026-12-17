@@ -190,7 +190,7 @@ FreeBSD 5.5-RELEASE 是 5.5-STABLE 分支上计划中的最后一个发行版。
 
 [portsnap(8)](https://man.freebsd.org/cgi/man.cgi?query=portsnap&sektion=8&format=html) 工具（`sysutils/portsnap`）已加入 FreeBSD 基本系统。这是一种安全、易用、快速、轻量且总体上良好的方式，可供用户保持其 Ports 树为最新状态。
 
-移除了 Ports 集合中启动脚本的后缀。这意味着 `foo.sh` 被重命名为 `foo`，而且像 `foo.ORG` 这样命名的脚本现在也会被调用。建议你重新安装会安装此类脚本的软件包，并删除 `local_startup` 目录中的多余文件。
+移除了 Ports 中启动脚本的后缀。这意味着 `foo.sh` 被重命名为 `foo`，而且像 `foo.ORG` 这样命名的脚本现在也会被调用。建议你重新安装会安装此类脚本的软件包，并删除 `local_startup` 目录中的多余文件。
 
 新增了 `rc.conf` 变量 `ldconfig_local_dirs` 和 `ldconfig_local32_dirs`，用于保存本地 [ldconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ldconfig&sektion=8&format=html) 目录的列表。
 

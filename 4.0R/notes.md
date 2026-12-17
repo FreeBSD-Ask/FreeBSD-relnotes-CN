@@ -128,7 +128,7 @@ OpenSSL v0.9.4（通用加密与 SSL2/3/TLSv1 工具包）已集成到基本系�
 
 OpenSSH 1.2 已集成到基本系统中。OpenSSH 是 SSH v1 协议的一个免费（BSD 许可）、功能完整的实现，可与其他 SSH v1 客户端和服务器完全互操作，例如 **/usr/ports/security/ssh** Port。OpenSSH 提供了该 Port 的所有功能——事实上，它基于该软件在许可变得严格之前的较早版本。如果你在 sysinstall 中选择安装 `DES` 加密发行版，FreeBSD 4.0 将开箱即用地提供 SSH 客户端/服务器功能。
 
-Telnet 新增了一种名为 SRA 的加密认证机制。SRA 使用 Diffie-Hellman 交换建立会话密钥，然后用该密钥对用户名和密码进行 DES 加密。作为副作用，会话密钥还用于对会话本身进行 DES 加密。SRA 易受中间人攻击，DH 参数偏小，DES 也已显老态，但其优点是完全无需对机器做任何管理性更改即可工作，至少比明文前进了一步。要使用它，你需要运行 `telnet -ax`，或设置 `.telnetrc` 使其默认启用。
+Telnet 新增了一种名为 SRA 的加密认证机制。SRA 使用 Diffie-Hellman 交换建立会话密钥，然后用该密钥以 DES 加密用户名和密码。作为副作用，会话密钥还用于以 DES 加密会话本身。SRA 易受中间人攻击，DH 参数偏小，DES 也已显老态，但其优点是完全无需对机器做任何管理性更改即可工作，至少比明文前进了一步。要使用它，你需要运行 `telnet -ax`，或设置 `.telnetrc` 使其默认启用。
 
 IPsec 支持已从 KAME 项目导入。这包括 IPsec 隧道模式（通过安全网关实现虚拟专用网络）和 IPsec 传输模式（实现安全的套接字级通信）。此外，内核内部的加密代码已导入 **sys/crypto**，以下用户空间程序也新增了 IPsec 支持：**sbin/ping**、**usr.sbin/inetd**、**usr.sbin/rrenumd**、**usr.sbin/traceroute6**、**usr.sbin/rtadvd**、**usr.sbin/setkey**。
 
@@ -607,7 +607,7 @@ FreeBSD 凝聚了来自世界各地的数十人乃至数百人的累积工作，
 特别感谢：
 
 - 列于 <http://www.FreeBSD.org/handbook/donors.html> 的捐赠者
-- Justin M. Seger <jseger@FreeBSD.org>，几乎凭一己之力将 Ports 集合转换为 ELF。
+- Justin M. Seger <jseger@FreeBSD.org>，几乎凭一己之力将 Ports 转换为 ELF。
 - Doug Rabson <dfr@FreeBSD.org> 和 John Birrell <jb@FreeBSD.org>，使 FreeBSD/alpha 成为现实；以及 NetBSD 项目提供的大量间接帮助。
 - Peter Wemm <peter@FreeBSD.org>，贡献了新的内核模块系统（Doug Rabson 给予了大量帮助）。
 - 以及全世界成千上万的 FreeBSD 用户和测试者，没有他们，这个发行版根本不可能完成。

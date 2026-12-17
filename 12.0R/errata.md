@@ -91,7 +91,7 @@ FreeBSD 12-STABLE 的源码和二进制快照也包含本文档的最新副本�
 
 - [2018-12-13] 部分用户报告 FreeBSD 12.0-RELEASE 的引导消息除 `CPU0` 外不报告其他 CPU。这是 `r333334` 引入的预期行为，从而缩短了引导时间。
 
-- [2018-12-13] FreeBSD 12.0 发行说明提到，现代显卡使用 **graphics/drm-stable-kmod** 和 **graphics/drm-legacy-kmod**。这些 Port 在 Ports 集合中已改为“元 Port”，并将在 `2019Q1` 季度分支中更名，此后应改用 **graphics/drm-kmod**。
+- [2018-12-13] FreeBSD 12.0 发行说明提到，现代显卡使用 **graphics/drm-stable-kmod** 和 **graphics/drm-legacy-kmod**。这些 Port 在 Ports 中已改为“元 Port”，并将在 `2019Q1` 季度分支中更名，此后应改用 **graphics/drm-kmod**。
 
 ## 最新消息
 

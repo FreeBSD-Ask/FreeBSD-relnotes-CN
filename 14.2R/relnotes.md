@@ -24,7 +24,7 @@ FreeBSD 14.2-RELEASE 的此发行版是一份正式发行版，可在 <https://w
 
 使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具可在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。请参阅本发行版专用的升级步骤 [FreeBSD 14.2-RELEASE 升级信息](https://www.freebsd.org/releases/14.2R/installation.html#upgrade-binary)，更多细节见 FreeBSD 手册的[二进制升级步骤](https://docs.freebsd.org/en/books/handbook/cutting-edge/#freebsdupdate-upgrade)。这会更新未经修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未经修改的 GENERIC 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求待升级的主机能够连接互联网。
 
-从旧版本进行基于源码的升级（即重新编译 FreeBSD 基本系统）也是支持的，具体说明见 **/usr/src/UPDATING**。
+从旧版本做基于源码的升级（即重新编译 FreeBSD 基本系统）也是支持的，具体说明见 **/usr/src/UPDATING**。
 
 > **重要**：
 >
@@ -220,9 +220,9 @@ IOAPIC ID 最大值提高到 255，修复了某些高核心数 AMD CPU 上的启
 
 音频栈有大量改进，包括 [mixer(8)](https://man.freebsd.org/cgi/man.cgi?query=mixer&sektion=8&format=html) 对热插拔的支持，以及新增 [mididump(1)](https://man.freebsd.org/cgi/man.cgi?query=mididump&sektion=1&format=html)。[cf9d2fb18433](https://cgit.freebsd.org/src/commit/?id=cf9d2fb18433)。（由 FreeBSD 基金会赞助）[7224e9f2d4af](https://cgit.freebsd.org/src/commit/?id=7224e9f2d4af)。（由 FreeBSD 基金会赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 安装程序
 

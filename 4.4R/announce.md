@@ -19,7 +19,7 @@
 [ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/i386/ISO-IMAGES/4.4/](ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/i386/ISO-IMAGES/4.4/) 和
 [ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/alpha/ISO-IMAGES/4.4/](ftp://ftp.FreeBSD.org/pub/FreeBSD/releases/alpha/ISO-IMAGES/4.4/)
 
-其中 ${arch} 目前为“i386”或“alpha”。如果你买不起 CD、等不及，或者只是想用它来宣传，那么尽管下载 ISO；否则，请继续通过从 [FreeBSD Mall](http://www.freebsdmall.com) 购买官方 CD 发行版来支持 FreeBSD 项目。每套 CD 都包含 x86（“PC”）架构的 FreeBSD 安装程序与应用程序软件包。若要获取用于构建 Ports 集合中 Port 的 distfiles 集合，另请参阅 FreeBSD Toolkit，这是一套 6 张 CD，包含再也放不进 4 张 ISO 套装的额外内容。
+其中 ${arch} 目前为“i386”或“alpha”。如果你买不起 CD、等不及，或者只是想用它来宣传，那么尽管下载 ISO；否则，请继续通过从 [FreeBSD Mall](http://www.freebsdmall.com) 购买官方 CD 发行版来支持 FreeBSD 项目。每套 CD 都包含 x86（“PC”）架构的 FreeBSD 安装程序与应用程序软件包。若要获取用于构建 Ports 中 Port 的 distfiles 集合，另请参阅 FreeBSD Toolkit，这是一套 6 张 CD，包含再也放不进 4 张 ISO 套装的额外内容。
 
 FreeBSD 还可通过匿名 FTP 从下列国家的镜像站点获取：阿根廷、澳大利亚、巴西、保加利亚、加拿大、捷克共和国、丹麦、爱沙尼亚、芬兰、法国、德国、香港、匈牙利、冰岛、爱尔兰、以色列、日本、韩国、拉脱维亚、马来西亚、Mordor、荷兰、波兰、葡萄牙、罗马尼亚、俄罗斯、斯洛文尼亚、南非、西班牙、瑞典、台湾、泰国、乌克兰和英国（很可能还有其他一些我从未听说过的国家 :)。
 

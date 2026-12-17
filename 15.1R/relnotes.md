@@ -87,7 +87,7 @@ FreeBSD 15.1-RELEASE 的发行说明汇总了 15-STABLE 开发分支上的操作
 
 ## 用户空间
 
-本节介绍用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节介绍用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ### 系统打包变更
 
@@ -145,7 +145,7 @@ bsdinstall 脚本现默认执行 pkgbase 安装，组件通过 `COMPONENTS` 变�
 
 [cron(8)](https://man.freebsd.org/cgi/man.cgi?query=cron&sektion=8&format=html) 现为用户作业实现完整的 PAM 会话生命周期，允许 PAM 模块在作业执行前建立凭据和会话。PAM 环境变量会导出到作业进程，用户 crontab 变量优先。**/etc/pam.d/cron** 中新增默认的 pam_permit.so 会话规则，可在不改变默认行为的前提下启用会话支持。[770479c4cea0](https://cgit.freebsd.org/src/commit/?id=770479c4cea0)。
 
-### 贡献软件
+### 基本系统第三方软件
 
 证书颁发机构捆绑包已从 NSS 3.123.1 重新生成，新增若干受信任证书（OISTE Server Root ECC G1、OISTE Server Root RSA G1、SwissSign RSA TLS Root CA 2022、TrustAsia TLS ECC Root CA、TrustAsia TLS RSA Root CA、Certigna Root CA、e-Szigno TLS Root CA 2023、Atos TrustedRoot Root CA ECC G2 2020、Atos TrustedRoot Root CA RSA G2 2020），并移除了若干证书。此前受信任的多家 CA 被移入不受信任状态，同时新增了若干不受信任证书。[5bb9cd154dfa](https://cgit.freebsd.org/src/commit/?id=5bb9cd154dfa)。
 
@@ -391,7 +391,7 @@ IPv6 数据包现会传递给 divert 套接字，消除了此前 divert 套接�
 
 [rtw88(4)](https://man.freebsd.org/cgi/man.cgi?query=rtw88&sektion=4&format=html) 驱动已基于 Linux 7.0 版本更新，为 Realtek 无线设备引入多项修复与改进。部分芯片组存在已知问题。[bcdf750def1d](https://cgit.freebsd.org/src/commit/?id=bcdf750def1d)。（由 FreeBSD 基金会赞助）
 
-RISC-V 系统上启用了对基于 LinuxKPI 的无线驱动（尤其是 [iwlwifi(4)](https://man.freebsd.org/cgi/man.cgi?query=iwlwifi&sektion=4&format=html)）的初步支持。虽然该架构尚未完全支持 ACPI，驱动框架已作调整，以便在可能的情况下编译和运行。注意，由于 ACPI 依赖尚未解决，[rtw89(4)](https://man.freebsd.org/cgi/man.cgi?query=rtw89&sektion=4&format=html) 驱动在 RISC-V 上暂不可用。[7990fa2a819c](https://cgit.freebsd.org/src/commit/?id=7990fa2a819c)、[24777428cbc2](https://cgit.freebsd.org/src/commit/?id=24777428cbc2)、[d301aadc994f](https://cgit.freebsd.org/src/commit/?id=d301aadc994f)、[4a56313c73eb](https://cgit.freebsd.org/src/commit/?id=4a56313c73eb)。（由 FreeBSD 基金会赞助）
+RISC-V 系统上启用了对基于 LinuxKPI 的无线驱动（尤其是 [iwlwifi(4)](https://man.freebsd.org/cgi/man.cgi?query=iwlwifi&sektion=4&format=html)）的初步支持。虽然该架构尚未完全支持 ACPI，驱动框架已作调整，使其在可能的情况下可编译和运行。注意，由于 ACPI 依赖尚未解决，[rtw89(4)](https://man.freebsd.org/cgi/man.cgi?query=rtw89&sektion=4&format=html) 驱动在 RISC-V 上暂不可用。[7990fa2a819c](https://cgit.freebsd.org/src/commit/?id=7990fa2a819c)、[24777428cbc2](https://cgit.freebsd.org/src/commit/?id=24777428cbc2)、[d301aadc994f](https://cgit.freebsd.org/src/commit/?id=d301aadc994f)、[4a56313c73eb](https://cgit.freebsd.org/src/commit/?id=4a56313c73eb)。（由 FreeBSD 基金会赞助）
 
 ## 硬件支持
 
@@ -401,7 +401,7 @@ RISC-V 系统上启用了对基于 LinuxKPI 的无线驱动（尤其是 [iwlwifi
 
 ### 虚拟化支持
 
-新增 Jail 配置开关 `allow.vmm_ppt`，用于控制 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) Jail 中的 PCI 直通访问。此项变更要求对 Jail 中的 PCI 直通功能进行显式配置，取代此前的全面限制。[94066f9a07ad](https://cgit.freebsd.org/src/commit/?id=94066f9a07ad)。（由 FreeBSD 基金会；Klara, Inc. 赞助）
+新增 Jail 配置开关 `allow.vmm_ppt`，用于控制 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) Jail 中的 PCI 直通访问。此项变更要求显式配置 Jail 中的 PCI 直通功能，取代此前的全面限制。[94066f9a07ad](https://cgit.freebsd.org/src/commit/?id=94066f9a07ad)。（由 FreeBSD 基金会；Klara, Inc. 赞助）
 
 virtio GPU 驱动现可配合 Parallels Desktop 工作，通过拆分资源挂接请求，在该虚拟化环境中启用图形支持。[91ce7a19120a](https://cgit.freebsd.org/src/commit/?id=91ce7a19120a)。（由 Arm Ltd 赞助）
 
