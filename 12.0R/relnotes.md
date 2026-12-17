@@ -18,13 +18,13 @@ FreeBSD 12.0-RELEASE 的这一发行版本属于正式发布版本，可在 <htt
 
 本文介绍自 11.2-RELEASE 以来 FreeBSD 中最值得用户注意的新增或变更功能。一般而言，此处所述的变更仅属于 12-STABLE 分支，除非特别标注为已合并（MERGED）的功能。
 
-典型的发行说明条目记录 11.2-RELEASE 之后发布的最新安全公告、新驱动或硬件支持、新命令或选项、重大错误修复或贡献软件升级，也可能列出主要 Ports/软件包的变更或发布工程实践。显然，发行说明无法列出两次发行之间对 FreeBSD 的每一处变更；本文主要关注安全公告、用户可见的变更和重大架构改进。
+典型的发行说明条目记录 11.2-RELEASE 之后发布的最新安全公告、新驱动或硬件支持、新命令或选项、重大错误修复或基本系统第三方软件升级，也可能列出主要 Ports/软件包的变更或发布工程实践。显然，发行说明无法列出两次发行之间对 FreeBSD 的每一处变更；本文主要关注安全公告、用户可见的变更和重大架构改进。
 
 ## 从旧版 FreeBSD 升级
 
 [amd64, i386] RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。二进制升级过程会更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具备互联网连接。
 
-从旧版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统）是受支持的，具体请遵循 **/usr/src/UPDATING** 中的说明。
+支持从旧版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统），具体请遵循 **/usr/src/UPDATING** 中的说明。
 
 > **重要**
 >
@@ -48,7 +48,7 @@ FreeBSD 12.0-RELEASE 的这一发行版本属于正式发布版本，可在 <htt
 
 ## 用户空间
 
-本节涵盖用户空间应用程序、贡献软件和系统工具的变更与新增。
+本节涵盖用户空间应用程序、基本系统第三方软件和系统工具的变更与新增。
 
 ### 用户空间配置变更
 
@@ -112,7 +112,7 @@ armv7 的默认引导链接器已改为 [ld_lld(1)](https://man.freebsd.org/cgi/
 
 [ctm(1)](https://man.freebsd.org/cgi/man.cgi?query=ctm&sektion=1&format=html) 及相关工具已标记为弃用，将于 FreeBSD 13.0 中移除。[r340444](http://svn.freebsd.org/viewvc/base?view=revision&revision=340444)
 
-### 贡献软件
+### 基本系统第三方软件
 
 ELF Tool Chain 已更新至 r3614 版本。[r333063](http://svn.freebsd.org/viewvc/base?view=revision&revision=333063)（由 FreeBSD 基金会赞助）
 
@@ -264,7 +264,7 @@ ACPI 子系统已更新，为支持 ACPI 6.0 实现了 `Device` 对象类型，�
 
 [jedec_ts(4)](https://man.freebsd.org/cgi/man.cgi?query=jedec_ts&sektion=4&format=html) 驱动已在 12.0-RELEASE 中移除，其功能由 [jedec_dimm(4)](https://man.freebsd.org/cgi/man.cgi?query=jedec_dimm&sektion=4&format=html) 取代。[r337033](http://svn.freebsd.org/viewvc/base?view=revision&revision=337033)
 
-现代图形芯片组的 DRM 驱动已标记为弃用，并计划在 FreeBSD 13 中移除。DRM 内核模块可从 Ports 集合中的 **graphics/drm-stable-kmod** 或 **graphics/drm-legacy-kmod** 获取，也可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 获取。此外，这些内核模块已被加入 lua [loader.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=loader.conf&sektion=5&format=html) 的 `module_blacklist`，因为强烈建议从 Ports 集合或 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 安装。[r339218](http://svn.freebsd.org/viewvc/base?view=revision&revision=339218)
+现代图形芯片组的 DRM 驱动已标记为弃用，并计划在 FreeBSD 13 中移除。DRM 内核模块可从 Ports 中的 **graphics/drm-stable-kmod** 或 **graphics/drm-legacy-kmod** 获取，也可通过 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 获取。此外，这些内核模块已被加入 lua [loader.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=loader.conf&sektion=5&format=html) 的 `module_blacklist`，因为强烈建议从 Ports 或 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 安装。[r339218](http://svn.freebsd.org/viewvc/base?view=revision&revision=339218)
 
 下列驱动已在 FreeBSD 12.0 中弃用，在 FreeBSD 13.0 中已不再存在：[ae(4)](https://man.freebsd.org/cgi/man.cgi?query=ae&sektion=4&format=html)、[de(4)](https://man.freebsd.org/cgi/man.cgi?query=de&sektion=4&format=html)、[ed(4)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=4&format=html)、[ep(4)](https://man.freebsd.org/cgi/man.cgi?query=ep&sektion=4&format=html)、[ex(4)](https://man.freebsd.org/cgi/man.cgi?query=ex&sektion=4&format=html)、[fe(4)](https://man.freebsd.org/cgi/man.cgi?query=fe&sektion=4&format=html)、[pcn(4)](https://man.freebsd.org/cgi/man.cgi?query=pcn&sektion=4&format=html)、[sf(4)](https://man.freebsd.org/cgi/man.cgi?query=sf&sektion=4&format=html)、[sn(4)](https://man.freebsd.org/cgi/man.cgi?query=sn&sektion=4&format=html)、[tl(4)](https://man.freebsd.org/cgi/man.cgi?query=tl&sektion=4&format=html)、[tx(4)](https://man.freebsd.org/cgi/man.cgi?query=tx&sektion=4&format=html)、[txp(4)](https://man.freebsd.org/cgi/man.cgi?query=txp&sektion=4&format=html)、[vx(4)](https://man.freebsd.org/cgi/man.cgi?query=vx&sektion=4&format=html)、[wb(4)](https://man.freebsd.org/cgi/man.cgi?query=wb&sektion=4&format=html)、[xe(4)](https://man.freebsd.org/cgi/man.cgi?query=xe&sektion=4&format=html)。[r339735](http://svn.freebsd.org/viewvc/base?view=revision&revision=339735)
 
@@ -278,7 +278,7 @@ ACPI 子系统已更新，为支持 ACPI 6.0 实现了 `Device` 对象类型，�
 
 ### 图形支持
 
-FreeBSD 改变了 amd64 和 i386 上图形驱动的处理方式。现代 ATI/AMD 和 Intel 显卡的图形驱动现可在 Ports 集合中获取。基本系统驱动仍然可用并默认安装，但不支持当前一代的笔记本和台式机系统。
+FreeBSD 改变了 amd64 和 i386 上图形驱动的处理方式。现代 ATI/AMD 和 Intel 显卡的图形驱动现可在 Ports 中获取。基本系统驱动仍然可用并默认安装，但不支持当前一代的笔记本和台式机系统。
 
 多数情况下，从 Ports 或软件包安装 **graphics/drm-kmod** 即可安装适合该系统的驱动，然后在 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 的 `kld_list` 中加入相应的驱动。
 
@@ -417,9 +417,9 @@ lua [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&forma
 
 已移除对 Arcnet 协议的支持。[r332490](http://svn.freebsd.org/viewvc/base?view=revision&revision=332490)（由 DARPA, AFRL 赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节涵盖 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节涵盖 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 

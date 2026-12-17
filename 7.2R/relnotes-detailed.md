@@ -332,7 +332,7 @@ FreeBSD UDF 文件系统现在支持 fifo。
 
 修复了 [pkg_create(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_create&sektion=1&format=html) 工具中的一个错误，该错误导致 `-n` 标志无法工作。
 
-FreeBSD Ports 集合现在在某些受支持的 Port 中支持多个 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 作业。当 Port 被标记为 `MAKE_JOBS_SAFE` 时会自动启用，并通过向供应商的顶层 `Makefile` 传递 `-jX` 选项来提高构建阶段的 CPU 利用率。数字 `X` 默认设置为 CPU 数量，用户可通过 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 变量 `MAKE_JOBS_NUMBER` 设置。更多细节请参阅 `ports/Mk/bsd.port.mk`。
+FreeBSD Ports 现在在某些受支持的 Port 中支持多个 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 作业。当 Port 被标记为 `MAKE_JOBS_SAFE` 时会自动启用，并通过向供应商的顶层 `Makefile` 传递 `-jX` 选项来提高构建阶段的 CPU 利用率。数字 `X` 默认设置为 CPU 数量，用户可通过 [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 变量 `MAKE_JOBS_NUMBER` 设置。更多细节请参阅 `ports/Mk/bsd.port.mk`。
 
 ### 2.6 发布工程与集成
 

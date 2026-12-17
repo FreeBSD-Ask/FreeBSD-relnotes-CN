@@ -94,7 +94,7 @@ TCP 实现不再需要为每个连接分配一个 TCP 模板结构；这应能�
 
 #### 2.1.5 文件系统
 
-新增了内核中的 smbfs（CIFS）支持。相应的用户空间文件系统挂载实用程序可在 FreeBSD Ports 集合中的 Port [net/smbfs](http://www.FreeBSD.org/cgi/url.cgi?ports/net/smbfs/pkg-descr) 中找到。
+新增了内核中的 smbfs（CIFS）支持。相应的用户空间文件系统挂载实用程序可在 FreeBSD Ports 中的 Port [net/smbfs](http://www.FreeBSD.org/cgi/url.cgi?ports/net/smbfs/pkg-descr) 中找到。
 
 新增一个简单的基于哈希的大目录查找优化，称为 `dirhash`。它取决于内核选项 `UFS_DIRHASH`，以消耗一些内存为代价，提高对超大目录操作的速度。
 
@@ -210,7 +210,7 @@ ELF 动态链接器的性能已改善。
 
 [c89(1)](http://www.FreeBSD.org/cgi/man.cgi?query=c89&sektion=1) 已从 shell 脚本转换为可执行二进制文件，修复了一些小错误。
 
-[vidcontrol(1)](http://www.FreeBSD.org/cgi/man.cgi?query=vidcontrol&sektion=1) 现在支持 `-p` 选项，可对 [syscons(4)](http://www.FreeBSD.org/cgi/man.cgi?query=syscons&sektion=4) 视频缓冲区进行快照。这些快照可以由 Ports 集合中的 [graphics/scr2png](http://www.FreeBSD.org/cgi/url.cgi?ports/graphics/scr2png/pkg-descr) 实用程序处理。
+[vidcontrol(1)](http://www.FreeBSD.org/cgi/man.cgi?query=vidcontrol&sektion=1) 现在支持 `-p` 选项，可对 [syscons(4)](http://www.FreeBSD.org/cgi/man.cgi?query=syscons&sektion=4) 视频缓冲区进行快照。这些快照可以由 Ports 中的 [graphics/scr2png](http://www.FreeBSD.org/cgi/url.cgi?ports/graphics/scr2png/pkg-descr) 实用程序处理。
 
 [vidcontrol(1)](http://www.FreeBSD.org/cgi/man.cgi?query=vidcontrol&sektion=1) 现在允许用户在加载字体时省略字号规格，并具有更好的错误处理。
 
@@ -328,9 +328,9 @@ tcpdump 已更新至 3.6.3。
 
 ##### 2.3.1.1 CVSup
 
-CVSup 是 FreeBSD Ports 集合中常用的实用程序，以前可以通过多个 Port 和软件包安装。`net/cvsup-bin` 和 `net/cvsupd-bin` Port/软件包已不再需要或提供；应改用 [net/cvsup](http://www.FreeBSD.org/cgi/url.cgi?ports/net/cvsup/pkg-descr) Port。
+CVSup 是 FreeBSD Ports 中常用的实用程序，以前可以通过多个 Port 和软件包安装。`net/cvsup-bin` 和 `net/cvsupd-bin` Port/软件包已不再需要或提供；应改用 [net/cvsup](http://www.FreeBSD.org/cgi/url.cgi?ports/net/cvsup/pkg-descr) Port。
 
-CVSup 已更新至 16.1_3，在 FreeBSD Ports 集合中作为 [net/cvsup](http://www.FreeBSD.org/cgi/url.cgi?ports/net/cvsup/pkg-descr) 提供。此次更新修复了一个由来已久（但最近才遇到）的错误，它影响 2001 年 9 月 9 日 01:46:40 UTC（UNIX 纪元后 1,000,000,000 秒）之后所有文件的时间戳。
+CVSup 已更新至 16.1_3，在 FreeBSD Ports 中作为 [net/cvsup](http://www.FreeBSD.org/cgi/url.cgi?ports/net/cvsup/pkg-descr) 提供。此次更新修复了一个由来已久（但最近才遇到）的错误，它影响 2001 年 9 月 9 日 01:46:40 UTC（UNIX 纪元后 1,000,000,000 秒）之后所有文件的时间戳。
 
 ##### 2.3.1.2 KAME
 
@@ -344,7 +344,7 @@ IPv6 协议栈现在基于 KAME 项目 2001 年 5 月 28 日的 IPv6 快照。�
 
 [ndp(8)](http://www.FreeBSD.org/cgi/man.cgi?query=ndp&sektion=8) 现在对过期的 NDP 条目实现垃圾回收，如 RFC 2461（Neighbor Discovery for IP Version 6 (IPv6)）所述。
 
-由于许可条件限制，[pim6dd(8)](http://www.FreeBSD.org/cgi/man.cgi?query=pim6dd&sektion=8) 和 [pim6sd(8)](http://www.FreeBSD.org/cgi/man.cgi?query=pim6sd&sektion=8) 已移除。这些程序在 Ports 集合中作为 [net/pim6dd](http://www.FreeBSD.org/cgi/url.cgi?ports/net/pim6dd/pkg-descr) 和 [net/pim6sd](http://www.FreeBSD.org/cgi/url.cgi?ports/net/pim6sd/pkg-descr) 提供。
+由于许可条件限制，[pim6dd(8)](http://www.FreeBSD.org/cgi/man.cgi?query=pim6dd&sektion=8) 和 [pim6sd(8)](http://www.FreeBSD.org/cgi/man.cgi?query=pim6sd&sektion=8) 已移除。这些程序在 Ports 中作为 [net/pim6dd](http://www.FreeBSD.org/cgi/url.cgi?ports/net/pim6dd/pkg-descr) 和 [net/pim6sd](http://www.FreeBSD.org/cgi/url.cgi?ports/net/pim6sd/pkg-descr) 提供。
 
 [route6d(8)](http://www.FreeBSD.org/cgi/man.cgi?query=route6d&sektion=8) 现在支持 `-n` 标志，以避免更新内核转发表。
 

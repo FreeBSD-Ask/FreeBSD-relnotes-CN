@@ -27,7 +27,7 @@ FreeBSD 2.2.7-RELEASE 版本
 
 ### 用户空间功能
 
-- [inetd(8)](https://man.freebsd.org/cgi/man.cgi?query=inetd&sektion=8&format=html) 现在允许对服务进行速率限制。
+- [inetd(8)](https://man.freebsd.org/cgi/man.cgi?query=inetd&sektion=8&format=html) 现在允许限制服务速率。
 - [ppp(8)](https://man.freebsd.org/cgi/man.cgi?query=ppp&sektion=8&format=html) 工具进行了重大更新。详情请参见手册页。
 - 许多（非常多！）手册页和其他文档得到更新与清理。
 - `libc_r`（POSIX pthread 支持的一部分）现在默认随系统提供，并整合了众多错误修复。
@@ -45,7 +45,7 @@ FreeBSD 2.2.7-RELEASE 版本
 
 - XFree86 更新至 3.3.2.3，这是重要的安全版本，包含来自 The Open Group 的变更，封堵了本地用户可能利用来获取 root 权限的多个漏洞。
 - 加密仓库从 3.0 分支更新。
-- Ports 集合中的 popper 和 imap 升级，封堵了一些严重的安全漏洞（请参见 Bugtrax）。
+- Ports 中的 popper 和 imap 升级，封堵了一些严重的安全漏洞（请参见 Bugtrax）。
 - 修复了多个工具（仅举几例，如 [rcp(1)](https://man.freebsd.org/cgi/man.cgi?query=rcp&sektion=1&format=html) 和 [more(1)](https://man.freebsd.org/cgi/man.cgi?query=more&sektion=1&format=html)）中的缓冲区溢出漏洞。
 - BIND 中众多“易受攻击”的位置新增了边界检查，BIND 的许多部分也得到重要更新。
 

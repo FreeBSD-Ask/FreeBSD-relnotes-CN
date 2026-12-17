@@ -14,7 +14,7 @@ FreeBSD 手册中的 [安装 FreeBSD](https://docs.freebsd.org/en/books/handbook
 
 ## 从源代码升级
 
-基于源代码进行更新的步骤见[从源代码更新 FreeBSD](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld)。
+基于源代码更新的步骤见[从源代码更新 FreeBSD](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld)。
 
 使用 Git 时请使用 `releng/14.1` 分支，后续的安全公告或勘误通知都将应用于该分支。
 

@@ -8,7 +8,7 @@
 
 ## 日程
 
-在 main 分支冻结期间，发行工程团队可能会创建 ALPHA 快照以供测试之用。由于 ALPHA 快照的频率和总数取决于 main 分支冻结的时间长度，因此不提供官方时间表。
+在 main 分支冻结期间，发行工程团队可能会创建 ALPHA 快照以供测试之用。ALPHA 快照的频率和总数取决于 main 分支冻结的时间长度，因此不提供官方时间表。
 
 有关 ALPHA 快照可用性的公告将发送至 [freebsd-current](mailto:freebsd-current@FreeBSD.org) 和 [freebsd-snapshots](mailto:freebsd-snapshots@FreeBSD.org) 邮件列表。
 

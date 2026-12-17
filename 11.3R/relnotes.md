@@ -173,7 +173,7 @@ OpenPAM 已更新至最新的上游版本。[r348980](http://svn.freebsd.org/vie
 
 [pcap(3)](https://man.freebsd.org/cgi/man.cgi?query=pcap&sektion=3&format=html) 库已更新至 1.9.0 版本（预发布版）。[r335640](http://svn.freebsd.org/viewvc/base?view=revision&revision=335640)
 
-新增了 [setproctitle_fast(3)](https://man.freebsd.org/cgi/man.cgi?query=setproctitle_fast&sektion=3&format=html) 函数，针对高频进程标题更新进行了优化。[r336449](http://svn.freebsd.org/viewvc/base?view=revision&revision=336449)
+新增了 [setproctitle_fast(3)](https://man.freebsd.org/cgi/man.cgi?query=setproctitle_fast&sektion=3&format=html) 函数，已针对高频进程标题更新做出优化。[r336449](http://svn.freebsd.org/viewvc/base?view=revision&revision=336449)
 
 [kqueue(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2&format=html) 系统调用已更新，允许更新 `EVFILT_TIMER`。[r337418](http://svn.freebsd.org/viewvc/base?view=revision&revision=337418)（由 Dell EMC 赞助）
 
@@ -277,9 +277,9 @@ UEFI 引导 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion
 
 新增了针对 RFC 8221 中弃用的 IPSec 算法的警告。[r348482](http://svn.freebsd.org/viewvc/base?view=revision&revision=348482)
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 软件包变更
 

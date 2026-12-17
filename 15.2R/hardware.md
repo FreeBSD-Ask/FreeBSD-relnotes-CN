@@ -180,7 +180,7 @@ FreeBSD 目前支持以下平台：
 
 ## 支持的设备
 
-本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），则在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
+本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），就会在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
 
 > **注意**：
 >
@@ -2046,7 +2046,7 @@ AX88760：
 | TRENDnet TEW-401PCplus | BCM4306 | CardBus | b/g |
 | US Robotics 5411 | BCM4318 | CardBus | b/g |
 
-**bwi** 驱动使用 Broadcom 固件的旧版 v3。虽然此旧版固件确实支持大多数 BCM43xx 部件，但 **bwn(4)** 驱动在其所支持的新款芯片上表现更好。如果使用较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），则必须使用 **bwi** 驱动。**bwn(4)** 所使用的 v4 版固件不支持这些芯片。
+**bwi** 驱动使用 Broadcom 固件的旧版 v3。虽然此旧版固件确实支持大多数 BCM43xx 部件，但 **bwn(4)** 驱动在其所支持的新款芯片上表现更好。如果使用较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），就必须使用 **bwi** 驱动。**bwn(4)** 所使用的 v4 版固件不支持这些芯片。
 
 [bwn(4)](https://man.freebsd.org/cgi/man.cgi?query=bwn&sektion=4&format=html) 驱动支持基于 Broadcom BCM43xx 的无线设备，包括：
 

@@ -16,7 +16,7 @@ FreeBSD 10.1-RELEASE 的发行说明汇总了 10.1-STABLE 开发分支上对 Fre
 
 本节介绍自 10.0-RELEASE 以来 FreeBSD 中最具用户可见性的新增或变更功能。
 
-典型的发行说明条目会记录 10.0-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或贡献软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
+典型的发行说明条目会记录 10.0-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或基本系统第三方软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
 
 ## 安全公告
 
@@ -522,7 +522,7 @@ FreeBSD 项目已从 GNATS 缺陷跟踪系统迁移到 Bugzilla。用于提交�
 
 每日 [periodic(8)](https://man.freebsd.org/cgi/man.cgi?query=periodic&sektion=8&format=html) 脚本 `110.clean-tmps` 已更新，在清理 **/tmp** 中的文件时不再跨越文件系统挂载边界。[(r272430)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272430)
 
-## 贡献软件
+## 基本系统第三方软件
 
 [xz(1)](https://man.freebsd.org/cgi/man.cgi?query=xz&sektion=1&format=html) 工具已更新至 5.0.5 之后的快照。[(r263285)](http://svn.freebsd.org/viewvc/base?view=revision&revision=263285)
 

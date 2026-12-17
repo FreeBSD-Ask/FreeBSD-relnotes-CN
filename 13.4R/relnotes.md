@@ -121,7 +121,7 @@ LLVM 及 `clang` 编译器升级至 18.1.5 版。
 
 ### 处理器支持
 
-[amdsmn(4)](https://man.freebsd.org/cgi/man.cgi?query=amdsmn&sektion=4&format=html) 和 [amdtemp(4)](https://man.freebsd.org/cgi/man.cgi?query=amdtemp&sektion=4&format=html) 驱动新增对 AMD Ryzen 7 “Phoenix” 处理器（家族 0x19，型号 0x70-0x7f）的支持。这使得可以通过 sysctl 读取这些 CPU 的温度。其传感器功能与 “Raphael” 处理器（型号 0x60-0x6f）相同，仅 PCI 设备 ID 不同。
+[amdsmn(4)](https://man.freebsd.org/cgi/man.cgi?query=amdsmn&sektion=4&format=html) 和 [amdtemp(4)](https://man.freebsd.org/cgi/man.cgi?query=amdtemp&sektion=4&format=html) 驱动新增对 AMD Ryzen 7 “Phoenix” 处理器（家族 0x19，型号 0x70-0x7f）的支持。由此便可通过 sysctl 读取这些 CPU 的温度。传感器功能与 “Raphael” 处理器（型号 0x60-0x6f）相同，仅 PCI 设备 ID 不同。
 
 ## 文档
 

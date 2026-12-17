@@ -58,7 +58,7 @@ FreeBSD 是一个基于 4.4 BSD Lite 的操作系统，适用于 Intel、AMD、C
 
 如果你正在跟踪 -STABLE 的开发工作，你**必须**加入 FreeBSD-STABLE 邮件列表 [freebsd-stable@FreeBSD.org](mailto:freebsd-stable@FreeBSD.org)，以了解可能影响你使用和维护系统的最新开发和更改。
 
-由于 FreeBSD 项目很大程度上由志愿者推动，因此始终欢迎愿意提供帮助的额外人手——期望的改进已远超有时间实现的改进。要就技术事项联系开发者或提供帮助，请发送邮件至 FreeBSD 技术讨论邮件列表 [freebsd-hackers@FreeBSD.org](mailto:freebsd-hackers@FreeBSD.org)。
+FreeBSD 项目很大程度上由志愿者推动，因此始终欢迎愿意提供帮助的额外人手——期望的改进已远超有时间实现的改进。要就技术事项联系开发者或提供帮助，请发送邮件至 FreeBSD 技术讨论邮件列表 [freebsd-hackers@FreeBSD.org](mailto:freebsd-hackers@FreeBSD.org)。
 
 请注意，这些邮件列表可能会有**大量**的流量。如果你的邮件访问速度慢或费用高昂，或仅希望了解主要的 FreeBSD 事件，你可能更适合订阅 FreeBSD 公告邮件列表 [freebsd-announce@FreeBSD.org](mailto:freebsd-announce@FreeBSD.org)。
 

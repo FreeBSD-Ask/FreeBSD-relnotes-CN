@@ -58,7 +58,7 @@ FreeBSD 通常可在基于 i386 的笔记本上运行，但对声音、图形、
 hint.acpi.0.disabled="1"
 ```
 
-调试 ACPI 相关问题的用户可能会发现禁用部分 ACPI 功能很有用。[acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页有关于如何通过 loader 可调参数进行设置的更多信息。
+调试 ACPI 相关问题的用户可能会发现禁用部分 ACPI 功能很有用。[acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页有关于如何通过 loader 可调参数设置的更多信息。
 
 ACPI 依赖每台机器 BIOS 提供的差异化系统描述表（DSDT）。部分机器的 DSDT 有缺陷或不完整，导致 ACPI 无法正常工作。某些机器的替换 DSDT 可在 [ACPI4Linux](http://acpi.sourceforge.net/) 项目网站的 [DSDT](http://acpi.sourceforge.net/dsdt/index.php) 部分找到。FreeBSD 可使用这些 DSDT 覆盖 BIOS 提供的 DSDT；更多信息请参阅 [acpi(4)](https://man.freebsd.org/cgi/man.cgi?query=acpi&sektion=4&format=html) 手册页。
 
@@ -996,7 +996,7 @@ SAS 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4
 - Iomega Jaz Traveller interface
 - Iomega MatchMaker SCSI interface (built-in to Iomega ZIP+ drives)
 
-对于所有受支持的 SCSI 控制器，完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式支持。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 **sysutils/cdrtools** Port 的一部分。
+对于所有受支持的 SCSI 控制器，完全支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换带器、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式支持。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 **sysutils/cdrtools** Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 

@@ -104,7 +104,7 @@ DS10 级系统上的软盘接口支持已损坏。内核能正确探测硬件，
 
 [whois(1)](https://man.freebsd.org/cgi/man.cgi?query=whois&sektion=1&format=html) 现在支持 NORID（挪威顶级注册机构）句柄、德国 whois 名称服务器，以及用于查询 `whois.krnic.net`（韩国国家互联网发展局）的 `-k` 标志，该服务器保存韩国境内 IP 地址分配的详细信息。
 
-### 2.4 贡献软件
+### 2.4 基本系统第三方软件
 
 **CVS** 已从 1.11.5 版更新至 1.11.17 版。
 
@@ -122,7 +122,7 @@ DS10 级系统上的软盘接口支持已损坏。内核能正确探测硬件，
 
 Linux 二进制兼容层所支持的用户空间软件包已从 [linux_base-6](http://www.FreeBSD.org/cgi/url.cgi?ports/linux_base-6/pkg-descr)（基于 Red Hat Linux 7.1）更新至 [linux_base-8](http://www.FreeBSD.org/cgi/url.cgi?ports/linux_base-8/pkg-descr)（基于 Red Hat Linux 8.0）。
 
-受支持的 **X Window System** 版本已更新至 **XFree86** 4.4.0。请注意，Xorg X11R6.8.1 也可在 FreeBSD Ports 集合（[x11/xorg](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/xorg/pkg-descr)）中获取。
+受支持的 **X Window System** 版本已更新至 **XFree86** 4.4.0。请注意，Xorg X11R6.8.1 也可在 FreeBSD Ports（[x11/xorg](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/xorg/pkg-descr)）中获取。
 
 **make.conf** 中的 `NOSECURE` 变量已被移除，因为它已损坏且不再受支持。如果你一直在使用 `NOSECURE`，请改用 `NOCRYPT`。
 

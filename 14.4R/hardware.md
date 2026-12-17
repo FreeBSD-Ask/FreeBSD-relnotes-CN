@@ -180,7 +180,7 @@ FreeBSD 目前支持以下平台：
 
 ## 支持的设备
 
-本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），则在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
+本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），就会在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
 
 > **注意**：
 >
@@ -481,7 +481,7 @@ VIA：
 
 上述部分芯片可配置为 AHCI 模式。在此情况下，它们由 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动替代。
 
-未知 ATA 芯片组以 PIO 模式支持，如果标准 busmaster DMA 寄存器存在且包含有效设置，则也启用 DMA，但最大模式限制为 UDMA33，因为不知道芯片组能做什么以及如何编程。
+未知 ATA 芯片组以 PIO 模式支持，如果标准 busmaster DMA 寄存器存在且包含有效设置，也会启用 DMA，但最大模式限制为 UDMA33，因为不知道芯片组能做什么以及如何编程。
 
 [ciss(4)](https://man.freebsd.org/cgi/man.cgi?query=ciss&sektion=4&format=html) 驱动支持实现 Common Interface for SCSI-3 Support Open Specification v1.04 的控制器，包括：
 
@@ -729,7 +729,7 @@ VIA：
 
 这些系统还包含集成 RAID 镜像和集成 RAID 镜像增强功能，此驱动也支持。
 
-`SAS` 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4100。注意，此控制器可同时驱动 SAS 和 SATA 驱动器或其混合。集成 RAID 镜像可用于这些控制器的支持充其量是有限的。
+`SAS` 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4100。注意，此控制器可同时驱动 SAS 和 SATA 驱动器或其混合。这些控制器提供的集成 RAID 镜像支持充其量也很有限。
 
 `Fibre Channel` 控制器芯片组支持多种速度和系统。`Apple` 光纤通道 HBA 实际上是 `FC949ES` 卡。
 
@@ -1729,7 +1729,7 @@ AX88760:
 *	Netgear GA620 Gigabit Ethernet adapter (1000baseSX)
 *	Netgear GA620T Gigabit Ethernet adapter (1000baseT)
 
-以下适配器也应该被支持，但尚未经过测试：
+以下适配器也应受支持，但尚未经过测试：
 
 *	Asante GigaNIX1000T Gigabit Ethernet adapter
 *	Asante PCI 1000BASE-SX Gigabit Ethernet adapter

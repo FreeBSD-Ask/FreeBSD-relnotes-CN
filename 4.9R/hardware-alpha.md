@@ -255,7 +255,7 @@ cpu EV4
 
 #### 2.3.3 Personal Workstation（“Miata”）
 
-Miata 是一台小型塔式机器，设计用于放在桌下。Miata 有多个变体。最初的 Miata 是 MX5 型号。由于它存在若干硬件设计缺陷，因此进行了重新设计，产生了 MiataGL。遗憾的是，从机箱外部一眼看去并不容易区分这些变体。一个简单的检查方法是看机器背面是否有两个 USB 连接器。如果有，就是 MiataGL。二手市场上 MX5 型号往往更常见。
+Miata 是一台小型塔式机器，设计用于放在桌下。Miata 有多个变体。最初的 Miata 是 MX5 型号。由于存在若干硬件设计缺陷，后来重新设计，产生了 MiataGL。遗憾的是，从机箱外部一眼看去并不容易区分这些变体。一个简单的检查方法是看机器背面是否有两个 USB 连接器。如果有，就是 MiataGL。二手市场上 MX5 型号往往更常见。
 
 系统名称看起来像“Personal Workstation 433a”。Personal Workstation 念起来有点拗口，常缩写为 PWS。这表示它使用 433 MHz CPU，并且最初是作为 WinNT 工作站出厂的（末尾的“a”）。从第一天起就指定运行 Tru64 Unix 或 OpenVMS 的系统会带有“433au”。WinNT 版 Miata 很可能预装了 IDE CDROM 驱动器。因此，系统一般按 PWS[433,500,600]a[u] 这样的方式命名。
 
@@ -462,7 +462,7 @@ Bird 上的声音硬件均不受支持。
 
 TC 机器没有可用的 X-Windows 版本。DEC3000/300 需要串口控制台。DEC3000/500 级也许可以使用图形控制台。我自己的机器是用串口控制台运行的，所以我无法证实这一点。
 
-Bird 可以从清仓销售等渠道获得。由于它们不是基于 PCI 的，因此不再积极维护。如今 TC 扩展板可能很难买到，而且除非你自己编写/调试代码，否则对它们的支持并不太好。TC 板的编程资料也很难找。只有在以下情况下才推荐 Bird：a. 你能便宜地买到；b. 你愿意修改代码来更好地支持它们。
+Bird 可以从清仓销售等渠道获得。由于它们不是基于 PCI 的，已不再积极维护。如今 TC 扩展板可能很难买到，而且除非你自己编写/调试代码，否则对它们的支持并不太好。TC 板的编程资料也很难找。只有在以下情况下才推荐 Bird：a. 你能便宜地买到；b. 你愿意修改代码来更好地支持它们。
 
 对于 DEC3000/[4-9]00 系列机器，内核配置文件必须包含：
 
@@ -1536,7 +1536,7 @@ Qlogic 控制器及其变体（[isp(4)](https://man.freebsd.org/cgi/man.cgi?quer
 - LSI FC909, FC929
 - LSI 53c1020, 53c1030
 
-对于所有受支持的 SCSI 控制器，都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
+所有受支持的 SCSI 控制器都完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（包括 DAT、8mm Exabyte、Mammoth 和 DLT）、换盘机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（例如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 [`sysutils/cdrtools`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/cdrtools/pkg-descr) Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 

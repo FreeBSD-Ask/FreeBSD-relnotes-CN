@@ -157,7 +157,7 @@ FreeBSD [boot(8)](https://man.freebsd.org/cgi/man.cgi?query=boot&sektion=8&forma
 - 它现在支持 BCM 5720 和 BCM 5720C PHY，以及 BCM 57780 1000BASE-T 介质接口。[r229357](http://svn.freebsd.org/viewvc/base?view=revision&revision=229357)、[r229867](http://svn.freebsd.org/viewvc/base?view=revision&revision=229867)、[r232134](http://svn.freebsd.org/viewvc/base?view=revision&revision=232134)
 - 它现在支持 [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&format=html) 可调参数 `dev.bge.N.msi` 以控制 MSI 的使用。默认值为 `1`（启用）。[r231734](http://svn.freebsd.org/viewvc/base?view=revision&revision=231734)
 
-[cxgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=cxgbe&sektion=4&format=html) 和 [cxgb(4)](https://man.freebsd.org/cgi/man.cgi?query=cxgb&sektion=4&format=html) 驱动已更新至固件版本 1.5.2.0。它们现在支持通过纯文本配置文件进行设备配置、IPv6 硬件校验和、IPv6 TSO 和 LRO、[cxgbetool(8)](https://man.freebsd.org/cgi/man.cgi?query=cxgbetool&sektion=8&format=html) 工具中可用于向网卡安装固件的 `loadfw` 命令，以及 `dev.t4nex.N.misc` 下用于各种信息的 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 变量。[r231093](http://svn.freebsd.org/viewvc/base?view=revision&revision=231093)、[r237925](http://svn.freebsd.org/viewvc/base?view=revision&revision=237925)
+[cxgbe(4)](https://man.freebsd.org/cgi/man.cgi?query=cxgbe&sektion=4&format=html) 和 [cxgb(4)](https://man.freebsd.org/cgi/man.cgi?query=cxgb&sektion=4&format=html) 驱动已更新至固件版本 1.5.2.0。它们现在支持通过纯文本配置文件配置设备、IPv6 硬件校验和、IPv6 TSO 和 LRO、[cxgbetool(8)](https://man.freebsd.org/cgi/man.cgi?query=cxgbetool&sektion=8&format=html) 工具中可用于向网卡安装固件的 `loadfw` 命令，以及 `dev.t4nex.N.misc` 下用于各种信息的 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 变量。[r231093](http://svn.freebsd.org/viewvc/base?view=revision&revision=231093)、[r237925](http://svn.freebsd.org/viewvc/base?view=revision&revision=237925)
 
 [dc(4)](https://man.freebsd.org/cgi/man.cgi?query=dc&sektion=4&format=html) 驱动现在支持 NVIDIA（ULi）M5261/M5263 PCI FastEthernet 控制器，它们见于 ULi M1563 南桥和 M1689 桥。[r229334](http://svn.freebsd.org/viewvc/base?view=revision&revision=229334)
 
@@ -452,7 +452,7 @@ GNU [gperf(1)](https://man.freebsd.org/cgi/man.cgi?query=gperf&sektion=1&format=
 
 [amd64, i386] 自 FreeBSD 6.2-RELEASE 起，支持使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具在 RELEASE 版本（以及各安全分支的快照）之间进行二进制升级。二进制升级流程将更新未修改的用户态工具，以及作为 FreeBSD 官方发行版一部分分发的未修改 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有互联网连接。
 
-从旧版本进行的基于源码的升级（即基于从源代码重新编译 FreeBSD 基本系统）可按照 **/usr/src/UPDATING** 中的说明进行。
+支持从旧版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统），请按照 **/usr/src/UPDATING** 中的说明操作。
 
 关于升级说明的更具体信息，请参阅 <http://www.FreeBSD.org/releases/9.1R/installation/>。
 

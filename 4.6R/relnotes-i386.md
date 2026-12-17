@@ -18,7 +18,7 @@ FreeBSD 4.6-RELEASE 的发行说明总结了自 4.5-RELEASE 以来 FreeBSD 基�
 
 ## 2 新特性
 
-本节介绍自 4.5-RELEASE 以来 FreeBSD 中最显著的新增或变更特性。典型的发行说明条目记录新驱动或硬件支持、新命令或选项、重大缺陷修复，或贡献软件升级。4.5-RELEASE 之后发布的适用于基本系统的安全公告也一并列出。
+本节介绍自 4.5-RELEASE 以来 FreeBSD 中最显著的新增或变更特性。典型的发行说明条目记录新驱动或硬件支持、新命令或选项、重大缺陷修复，或基本系统第三方软件升级。4.5-RELEASE 之后发布的适用于基本系统的安全公告也一并列出。
 
 ### 2.1 内核变更
 
@@ -113,7 +113,7 @@ ich 声音驱动现在支持 SiS 7012 芯片组。
 
 [pcm(4)](http://www.FreeBSD.org/cgi/man.cgi?query=pcm&sektion=4&manpath=FreeBSD+4.6-RELEASE) 驱动已与 2002 年 4 月 22 日的 FreeBSD -CURRENT 版本同步。
 
-#### 2.1.9 贡献软件
+#### 2.1.9 基本系统第三方软件
 
 ##### 2.1.9.1 IPFilter
 
@@ -213,7 +213,7 @@ TCP SYN 缓存（“syncache”）实现中修复了一个缺陷，该缺陷在�
 
 区域设置支持已与 FreeBSD -CURRENT 的代码同步。此变更带来了对 `LC_NUMERIC`、`LC_MONETARY` 和 `LC_MESSAGES` 类别的支持，以及对 [strftime(3)](http://www.FreeBSD.org/cgi/man.cgi?query=strftime&sektion=3&manpath=FreeBSD+4.6-RELEASE) 的改进、修订的区域设置定义，还有对许多基本系统程序本地化的改进。
 
-#### 2.3.1 贡献软件
+#### 2.3.1 基本系统第三方软件
 
 **BIND** 已更新至 8.3.2-T1B。
 
@@ -239,7 +239,7 @@ TCP SYN 缓存（“syncache”）实现中修复了一个缺陷，该缺陷在�
 
 #### 2.3.2 Ports／软件包集合
 
-Ports 集合基础设施现在使用 **XFree86** 4.2.0 作为满足依赖关系时 X Window System 的默认版本。要恢复使用 **XFree86** 3.3.6，请将以下行添加到 **/etc/make.conf**：
+Ports 基础设施现在使用 **XFree86** 4.2.0 作为满足依赖关系时 X Window System 的默认版本。要恢复使用 **XFree86** 3.3.6，请将以下行添加到 **/etc/make.conf**：
 
 ```ini
 XFREE86_VERSION=3

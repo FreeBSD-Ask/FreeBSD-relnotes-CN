@@ -292,9 +292,9 @@ clang、llvm、lld、lldb 和 `compiler-rt` 工具以及 `libc++` 已更新至�
 
 [icmp6(4)](https://man.freebsd.org/cgi/man.cgi?query=icmp6&sektion=4&format=html) 协议已更新，修复 ICMPv6 重定向。[r329581](http://svn.freebsd.org/viewvc/base?view=revision&revision=329581)（由 Dell EMC 赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ## 软件包管理变更
 

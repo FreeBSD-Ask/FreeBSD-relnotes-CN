@@ -34,7 +34,7 @@ FreeBSD 15.0 的一项重大变更是引入使用 [pkg(8)](https://man.freebsd.o
 
 安装期间，[bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 会提示用户在两种安装方法之间选择：
 
-1. 分发集（传统方法）：这是以前 FreeBSD 发行版所使用的方法。以此方式安装的系统继续使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序进行更新。计划在 FreeBSD 16 中移除对分发集的支持，但在 FreeBSD 15 稳定分支的生命周期内将继续提供（连同 freebsd-update 支持）。
+1. 分发集（传统方法）：这是以前 FreeBSD 发行版所使用的方法。以此方式安装的系统继续使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 实用程序更新。计划在 FreeBSD 16 中移除对分发集的支持，但在 FreeBSD 15 稳定分支的生命周期内将继续提供（连同 freebsd-update 支持）。
 
 2. 软件包（pkgbase / 新方法）：基本系统作为一组软件包从“FreeBSD-base”仓库安装。以此方式安装的系统完全使用 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 工具管理。所有虚拟机镜像和公有云中发布的镜像默认使用此方法。在 FreeBSD 15.0 中，pkgbase 作为技术预览提供，但预计它将成为未来发行版中管理基本系统安装与升级的标准方法。
 
@@ -62,7 +62,7 @@ FreeBSD 15.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。
 
-作为使用 dvd1 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用 dvd1 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-15.0-RELEASE-amd64-dvd1.iso \
@@ -77,7 +77,7 @@ FreeBSD 15.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。
 
-作为使用 disc1 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用 disc1 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-15.0-RELEASE-amd64-disc1.iso \
@@ -92,7 +92,7 @@ FreeBSD 15.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 bootonly 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用 bootonly 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-15.0-RELEASE-amd64-bootonly.iso \
@@ -105,7 +105,7 @@ FreeBSD 15.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可写入 USB 闪存盘（U 盘），用于在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建的第三方软件包。
 
-作为使用 memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-15.0-RELEASE-amd64-memstick.img \
@@ -118,7 +118,7 @@ FreeBSD 15.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可写入 USB 闪存盘（U 盘）用于启动机器，但介质本身不包含安装分发集，与 bootonly 镜像类似。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 mini-memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用 mini-memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-15.0-RELEASE-amd64-mini-memstick.img \

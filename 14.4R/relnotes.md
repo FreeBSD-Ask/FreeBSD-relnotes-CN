@@ -161,13 +161,13 @@ RIP 路由协议已弃用，并将在后续版本中移除。更新了 [routed(8
 
 互联网网络号处理库函数 [inet_net_ntop(3)](https://man.freebsd.org/cgi/man.cgi?query=inet_net_ntop&sektion=3&format=html) 和 [inet_net_pton(3)](https://man.freebsd.org/cgi/man.cgi?query=inet_net_pton&sektion=3&format=html) 已更新，可正确处理 IPv6 地址，修复了之前的不正确行为。[b4871be3490d](https://cgit.freebsd.org/src/commit/?id=b4871be3490d)。（由 [https://www.patreon.com/bsdivy](https://www.patreon.com/bsdivy) 赞助）
 
-现在，PAM 库除了 `${LOCALBASE}/lib` 外，还会在 `${LOCALBASE}/lib/security` 中搜索模块。这使得 PAM 库能够找到并使用那些遵循 Linux 目录约定、通过 Ports 安装的 PAM 模块。[65808459e21b](https://cgit.freebsd.org/src/commit/?id=65808459e21b)
+现在，PAM 库除了 `${LOCALBASE}/lib` 外，还会在 `${LOCALBASE}/lib/security` 中搜索模块。由此，PAM 库能够找到并使用那些遵循 Linux 目录约定、通过 Ports 安装的 PAM 模块。[65808459e21b](https://cgit.freebsd.org/src/commit/?id=65808459e21b)
 
 ## 云支持
 
 本节涵盖对云环境支持的变动。
 
-对虚拟机初始化器 [nuageinit(7)](https://man.freebsd.org/cgi/man.cgi?query=nuageinit&sektion=7&format=html) 做了多项改进：执行将被记录；使用完全兼容的 YAML 解析器；改进了对 cloud-init 的兼容性（新增‘runcmd’、‘packages’、‘fqdn’、‘hostname’、‘sudo’、‘write_files’、‘nameservers’、‘tzsetup’、‘doas’）；改进了网络支持并修复多项问题，新增对‘wakeonlan’、‘set-name’和‘match.driver’的支持；使用 [resolvconf(8)](https://man.freebsd.org/cgi/man.cgi?query=resolvconf&sektion=8&format=html)；仅在需要时创建默认用户。增加了对 cloud-init、网络配置和软件包管理的支持。[548d4b2af90b](https://cgit.freebsd.org/src/commit/?id=548d4b2af90b)、[5444803b745e](https://cgit.freebsd.org/src/commit/?id=5444803b745e)、[3a680e954469](https://cgit.freebsd.org/src/commit/?id=3a680e954469)、[cbd62452bff6](https://cgit.freebsd.org/src/commit/?id=cbd62452bff6)、[d056f72c358b](https://cgit.freebsd.org/src/commit/?id=d056f72c358b)、[823f1076c7cd](https://cgit.freebsd.org/src/commit/?id=823f1076c7cd)、[bb3bc92f4df6](https://cgit.freebsd.org/src/commit/?id=bb3bc92f4df6)。（由 OVHCloud 赞助）
+对虚拟机初始化器 [nuageinit(7)](https://man.freebsd.org/cgi/man.cgi?query=nuageinit&sektion=7&format=html) 做了多项改进：现在会记录执行过程；使用完全兼容的 YAML 解析器；改进了对 cloud-init 的兼容性（新增‘runcmd’、‘packages’、‘fqdn’、‘hostname’、‘sudo’、‘write_files’、‘nameservers’、‘tzsetup’、‘doas’）；改进了网络支持并修复多项问题，新增对‘wakeonlan’、‘set-name’和‘match.driver’的支持；使用 [resolvconf(8)](https://man.freebsd.org/cgi/man.cgi?query=resolvconf&sektion=8&format=html)；仅在需要时创建默认用户。增加了对 cloud-init、网络配置和软件包管理的支持。[548d4b2af90b](https://cgit.freebsd.org/src/commit/?id=548d4b2af90b)、[5444803b745e](https://cgit.freebsd.org/src/commit/?id=5444803b745e)、[3a680e954469](https://cgit.freebsd.org/src/commit/?id=3a680e954469)、[cbd62452bff6](https://cgit.freebsd.org/src/commit/?id=cbd62452bff6)、[d056f72c358b](https://cgit.freebsd.org/src/commit/?id=d056f72c358b)、[823f1076c7cd](https://cgit.freebsd.org/src/commit/?id=823f1076c7cd)、[bb3bc92f4df6](https://cgit.freebsd.org/src/commit/?id=bb3bc92f4df6)。（由 OVHCloud 赞助）
 
 ## 内核
 
@@ -233,7 +233,7 @@ EFI 引导加载程序 [loader.efi(8)](https://man.freebsd.org/cgi/man.cgi?query
 
 ### 通用网络
 
-为简化代码库，移除了对 FreeBSD 8 之前 IPFW 版本的兼容性代码。那些仍依赖旧兼容接口的用户或第三方模块必须在更新前进行迁移。[57865e505aef](https://cgit.freebsd.org/src/commit/?id=57865e505aef)。（赞助：FreeBSD 基金会）
+为简化代码库，移除了对 FreeBSD 8 之前 IPFW 版本的兼容性代码。那些仍依赖旧兼容接口的用户或第三方模块必须在更新前迁移。[57865e505aef](https://cgit.freebsd.org/src/commit/?id=57865e505aef)。（赞助：FreeBSD 基金会）
 
 新增了二进制文件 **sbin/ipfw15**，内置了更新后的 KBI，用以兼容 15.0 及以上内核。原始二进制 [ipfw(8)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=8&format=html) 可检测新的 KBI 并自动运行 `ipfw15`，确保在升级期间能够加载防火墙规则。该工具还安装为 **/sbin/dnctl15**，以保证 dummynet 的兼容性。[969e2b406835](https://cgit.freebsd.org/src/commit/?id=969e2b406835)
 

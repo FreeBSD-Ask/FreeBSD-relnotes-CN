@@ -132,7 +132,7 @@ FreeBSD 支持许多常见的以太网卡；受支持网卡的表格作为 FreeB
 
 如果你不知道这些问题的答案，那么你真的应该*先*与系统管理员谈谈，再尝试此类安装。在活动网络上使用随机选择的 IP 地址或子网掩码几乎注定行不通，而且很可能会招来系统管理员的一顿说教。
 
-一旦你建立了某种网络连接，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接建立起来，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -167,7 +167,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/ia64/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*port* 是代理 FTP 服务器的端口号。
+  上面 URL 中的 *port* 是代理 FTP 服务器的端口号。
 
 ### 1.6 IA-64 架构用户问答
 
@@ -201,7 +201,7 @@ README.HTM      cdrom.inf       crypto          info            tools
   ```
 
   也可以通过将 `packages`/ 中的单个文件名传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
-  Ports 集合可以像任何其他发行版一样安装，解包后需要约 100MB。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+  Ports 可以像任何其他发行版一样安装，解包后需要约 100MB。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 
 典型的发行版目录（例如 `info` 发行版）内部如下所示：
 
@@ -249,7 +249,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过在先前版本之上解压新版本的组件来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是在先前版本之上解压新版本的组件。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本来保存：
 
@@ -257,7 +257,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 与新版本对应的这些文件版本会被移动到 **/etc/upgrade/**。系统管理员可以研读这些新版本并按要求合并组件。请注意，其中许多文件相互依赖，最好的合并过程是将当前文件中所有站点特定的数据复制到新文件中。
 
-在升级过程中，管理员会被提示选择一个位置，用于保存 **/etc/** 中的所有文件。如果对其他文件做了本地修改，之后可以从该位置取回。
+升级过程中，系统会提示管理员选择一个位置，用于保存 **/etc/** 中的所有文件。如果对其他文件做了本地修改，之后可以从该位置取回。
 
 ### 3.2 步骤
 
@@ -277,7 +277,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被提示检查新的配置文件。此时应检查，确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应确认系统配置有效，尤其要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

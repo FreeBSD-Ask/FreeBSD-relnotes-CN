@@ -62,7 +62,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
   > **警告**
   >
-  > 这可能允许本地网络（或互联网）上的任何人对此机器进行“匿名 FTP”连接，这或许并不理想。
+  > 这可能允许本地网络（或互联网）上的任何人对此机器发起“匿名 FTP”连接，这或许并不理想。
 
 - 如果你更愿意使用 NFS 将 CDROM 直接导出到你要安装的机器，需要先在（带 CDROM 驱动器的机器上的）**/etc/exports** 文件中添加条目。下面的例子允许机器 `ziggy.foo.com` 在安装期间直接通过 NFS 挂载 CDROM：
 
@@ -147,7 +147,7 @@ FreeBSD 支持大多数常见的以太网卡；受支持网卡的表格作为 Fr
 
 如果你不知道这些问题的答案，那么真正应该做的是在尝试此类安装*之前*先询问系统管理员。在活动网络上使用随意选择的 IP 地址或子网掩码几乎肯定无法工作，而且很可能会招致系统管理员的说教。
 
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -185,7 +185,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/ia64/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*port* 是代理 FTP 服务器的端口号。
+  上面 URL 中的 *port* 是代理 FTP 服务器的端口号。
 
 ### 1.6 IA-64 架构用户问答
 
@@ -217,7 +217,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
 5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息见 [第 1.3 节](#FLOPPIES)。
 
-6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包和 Ports Collection。可以通过运行以下命令从 `packages` 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包和 Ports。可以通过运行以下命令从 `packages` 目录安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -225,7 +225,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    软件包也可以通过将 `packages/` 中的各个文件名传给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装。
 
-   Ports Collection 可以像任何其他发行版一样安装，解包后约需 190MB。关于 Ports Collection 的更多信息可以从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，如果你已安装 `doc` 发行版，也可从本地 **/usr/share/doc/handbook** 获取。
+   Ports 可以像任何其他发行版一样安装，解包后约需 190MB。关于 Ports 的更多信息可以从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，如果你已安装 `doc` 发行版，也可从本地 **/usr/share/doc/handbook** 获取。
 
 7. 最后，`tools` 目录包含各种用于发现磁盘几何结构、安装引导管理器等的 DOS 工具。它完全是可选的，仅为方便用户而提供。
 
@@ -281,7 +281,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过将新版本的组件解压覆盖到先前版本之上来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是把新版本的组件解压覆盖到先前版本之上。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本来保持：
 
@@ -289,7 +289,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 这些文件对应于新版本的版本会被移到 **/etc/upgrade/**。系统管理员可以细读这些新版本并按需合并组件。请注意，其中许多文件相互依赖，最好的合并过程是将当前文件中的所有站点特定数据复制到新文件中。
 
-在升级过程中，管理员会被提示选择一个位置，用于保存来自 **/etc/** 的所有文件。如果对其他文件进行了本地修改，之后可以从该位置取回。
+升级过程中，系统会提示管理员选择一个位置，用于保存来自 **/etc/** 的所有文件。如果本地修改过其他文件，之后也可以从该位置取回。
 
 ### 3.2 过程
 
@@ -309,7 +309,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，管理员会被提示检查新的配置文件。此时应检查，以确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应确认系统配置有效，尤其要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

@@ -105,7 +105,7 @@ FreeBSD 安装程序支持直接使用软盘、DOS、磁带、CDROM、FTP、NFS 
 
   > **警告**
   >
-  > 这可能允许本地网络（或互联网）上的任何人对此机器进行“匿名 FTP”连接，这可能不是所希望的。
+  > 这可能允许本地网络（或互联网）上的任何人对此机器发起“匿名 FTP”连接，这可能不是所希望的。
 
 - 如果你更愿意使用 NFS 直接将 CDROM 导出给你要安装的机器，需要先在 **/etc/exports** 文件中（在有 CDROM 驱动器的机器上）添加条目。以下示例允许机器 `ziggy.foo.com` 在安装期间通过 NFS 直接挂载 CDROM：
 
@@ -205,7 +205,7 @@ FreeBSD 支持大多数常见的以太网卡；受支持网卡的列表包含在
 
 如果你不知道这些问题的答案，那么在尝试这种安装方式 *之前* 确实应该先咨询系统管理员。在活动网络上使用随意选择的 IP 地址或子网掩码几乎肯定不会成功，而且还可能招来系统管理员的一顿说教。
 
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -239,7 +239,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*port* 是代理 FTP 服务器的端口号。
+  上面 URL 中的 *port* 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串口控制台用户提示
 
@@ -285,17 +285,17 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 **1.6.4.** 可以在 FreeBSD 下运行 DOS 二进制程序吗？
 
-在许多情况下，BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续开发已足够使用，尽管它仍有一些粗糙之处。FreeBSD Ports Collection 中提供了 [`emulators/doscmd`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr) Port/软件包。如果你有兴趣参与这项工作，请向 [FreeBSD 模拟邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-emulation) 发送邮件，说明你有意加入这项持续进行的工作！
+在许多情况下，BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具的持续开发已足够使用，尽管它仍有一些粗糙之处。FreeBSD Ports 中提供了 [`emulators/doscmd`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr) Port/软件包。如果你有兴趣参与这项工作，请向 [FreeBSD 模拟邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-emulation) 发送邮件，说明你有意加入这项持续进行的工作！
 
-FreeBSD Ports Collection 中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务，用于运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
+FreeBSD Ports 中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务，用于运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
 
 **1.6.5.** 可以在 FreeBSD 下运行 Microsoft® Windows® 应用程序吗？
 
-FreeBSD Ports Collection 中有多个 Port/软件包可以让许多 Windows 应用程序得以使用。[`emulators/wine`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/wine/pkg-descr) Port/软件包在 FreeBSD 之上提供了一层兼容层，使许多 Windows 应用程序能够在 X Windows（XFree86）中运行。
+FreeBSD Ports 中有多个 Port/软件包可以让许多 Windows 应用程序得以使用。[`emulators/wine`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/wine/pkg-descr) Port/软件包在 FreeBSD 之上提供了一层兼容层，使许多 Windows 应用程序能够在 X Windows（XFree86）中运行。
 
 **1.6.6.** 可以在 FreeBSD 下运行其他操作系统吗？
 
-同样，FreeBSD Ports Collection 中有多个 Port/软件包可以模拟“虚拟机”，让其他操作系统运行在 FreeBSD 之上。[`emulators/bochs`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/bochs/pkg-descr) Port/软件包允许在 FreeBSD 桌面的一个窗口中运行 Microsoft Windows、Linux，甚至另一份 FreeBSD。[`emulators/vmware2`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/vmware2/pkg-descr) 和 [`emulators/vmware3`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/vmware3/pkg-descr) Port/软件包则允许在 FreeBSD 上运行商业 VMware 虚拟机软件。
+同样，FreeBSD Ports 中有多个 Port/软件包可以模拟“虚拟机”，让其他操作系统运行在 FreeBSD 之上。[`emulators/bochs`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/bochs/pkg-descr) Port/软件包允许在 FreeBSD 桌面的一个窗口中运行 Microsoft Windows、Linux，甚至另一份 FreeBSD。[`emulators/vmware2`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/vmware2/pkg-descr) 和 [`emulators/vmware3`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/vmware3/pkg-descr) Port/软件包则允许在 FreeBSD 上运行商业 VMware 虚拟机软件。
 
 ## 2 发行版格式
 
@@ -322,7 +322,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行版组件，并被拆分为较小的文件，以便（在需要时）轻松打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——可以在发行时安装，也可以稍后运行其 `install.sh` 脚本安装。
 5. `floppies/` 子目录包含软盘安装镜像；有关使用它们的更多信息，请参阅 [第 1.3 节](https://www.freebsd.org/releases/5.4R/installation-i386.html#FLOPPIES)。
-6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包集合与 Ports Collection。可以通过运行以下命令从 packages 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 的软件包集合与 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    #/stand/sysinstall configPackages
@@ -330,7 +330,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以将 `packages`/ 中的单个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports Collection 可以像任何其他发行版一样安装，解包后约需 190MB。有关 Ports Collection 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取；如果你安装了 `doc` 发行版，也可在本地 **/usr/share/doc/handbook** 中查阅。
+   Ports 可以像任何其他发行版一样安装，解包后约需 190MB。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取；如果你安装了 `doc` 发行版，也可在本地 **/usr/share/doc/handbook** 中查阅。
 7. 最后，`tools` 目录包含各种 DOS 工具，用于探测磁盘几何参数、安装启动管理器等。它完全是可选的，只是为了方便用户而提供。
 
 典型的发行版目录（例如 `info` 发行版）内部如下所示：
@@ -385,7 +385,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过将组件的新版本解压覆盖到旧版本之上来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是把组件的新版本解压覆盖到旧版本之上。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的旧版本来保持：
 

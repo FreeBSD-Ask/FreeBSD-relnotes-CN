@@ -490,7 +490,7 @@ unionfs 文件系统已重新实现。与旧实现相比，此版本解决了许
 
 许多与特定文件系统相关的 `mount_*` 工具已被移除，改用带 `-t` 选项的更通用的 [mount(8)](https://man.freebsd.org/cgi/man.cgi?query=mount&sektion=8&format=html) 命令。具体而言，这些命令是：`mount_devfs`、`mount_ext2fs`、`mount_fdescfs`、`mount_linprocfs`、`mount_procfs`、`mount_std`、`mount_linsysfs`、`mount_reiserfs` 和 `mount_umapfs`。
 
-[mrouted(8)](https://man.freebsd.org/cgi/man.cgi?query=mrouted&sektion=8&format=html) 组播路由守护进程已从 FreeBSD 基本系统中移除。它实现 DVMRP 组播路由协议，而该协议在许多组播部署中已在很大程度上被 PIM 取代。相关的 [map-mbone(8)](https://man.freebsd.org/cgi/man.cgi?query=map-mbone&sektion=8&format=html) 和 [mrinfo(8)](https://man.freebsd.org/cgi/man.cgi?query=mrinfo&sektion=8&format=html) 工具也已被移除。这些程序现在可在 FreeBSD Ports Collection 中以 [net/mrouted](http://www.freebsd.org/cgi/url.cgi?ports/net/mrouted/pkg-descr) 的形式获取。
+[mrouted(8)](https://man.freebsd.org/cgi/man.cgi?query=mrouted&sektion=8&format=html) 组播路由守护进程已从 FreeBSD 基本系统中移除。它实现 DVMRP 组播路由协议，而该协议在许多组播部署中已在很大程度上被 PIM 取代。相关的 [map-mbone(8)](https://man.freebsd.org/cgi/man.cgi?query=map-mbone&sektion=8&format=html) 和 [mrinfo(8)](https://man.freebsd.org/cgi/man.cgi?query=mrinfo&sektion=8&format=html) 工具也已被移除。这些程序现在可在 FreeBSD Ports 中以 [net/mrouted](http://www.freebsd.org/cgi/url.cgi?ports/net/mrouted/pkg-descr) 的形式获取。
 
 [netstat(1)](https://man.freebsd.org/cgi/man.cgi?query=netstat&sektion=1&format=html) 工具现在支持打印 [sctp(4)](https://man.freebsd.org/cgi/man.cgi?query=sctp&sektion=4&format=html) 协议统计信息。
 
@@ -544,7 +544,7 @@ FreeBSD 的 `libc` 中的 DNS 解析器库已更新为 BIND 9.4.1 的版本。
 
 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 工具现在支持 `-q` 标志，以抑制部分警告和错误。
 
-FreeBSD 基本系统中的 tcpslice 已因过时而移除。更新版本可在 Ports Collection 中以 [net/tcpslice](http://www.freebsd.org/cgi/url.cgi?ports/net/tcpslice/pkg-descr) 获取。
+FreeBSD 基本系统中的 tcpslice 已因过时而移除。更新版本可在 Ports 中以 [net/tcpslice](http://www.freebsd.org/cgi/url.cgi?ports/net/tcpslice/pkg-descr) 获取。
 
 [time(1)](https://man.freebsd.org/cgi/man.cgi?query=time&sektion=1&format=html) 工具现在在收到 `SIGINFO` 信号时会打印给定命令已运行的时间。
 

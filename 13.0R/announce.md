@@ -9,12 +9,12 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 13.0-RELEASE 现已发布�
 * clang、lld 和 lldb 实用工具以及 compiler-rt、llvm、libunwind 和 libc++ 库已更新至 11.0.1 版本。
 * 移除了安装在 **/usr/libexec** 中供 [crashinfo(8)](https://man.freebsd.org/cgi/man.cgi?query=crashinfo&sektion=8&format=html) 使用的过时 GNU 调试器版本。详细的内核崩溃信息可通过从 Port 或软件包安装现代 GDB 获得。
 * 移除了源码树中过时的 binutils 2.17 和 [gcc(1)](https://man.freebsd.org/cgi/man.cgi?query=gcc&sektion=1&format=html) 4.2.1。所有受支持的架构现在都使用 LLVM/clang 工具链。
-* 现在默认安装 BSD 版本的 [grep(1)](https://man.freebsd.org/cgi/man.cgi?query=grep&sektion=1&format=html)。此前作为默认版本的过时 GNU 版本已被移除。
+* 现在默认安装 BSD 版本的 [grep(1)](https://man.freebsd.org/cgi/man.cgi?query=grep&sektion=1&format=html)。此前默认的过时 GNU 版本已被移除。
 * 移除了 [libalias(3)](https://man.freebsd.org/cgi/man.cgi?query=libalias&sektion=3&format=html) 中的 CU-SeeMe 支持。
 * [qat(4)](https://man.freebsd.org/cgi/man.cgi?query=qat&sektion=4&format=html) 驱动已添加，支持 Intel QuickAssist（QAT）设备的部分加密加速功能。[qat(4)](https://man.freebsd.org/cgi/man.cgi?query=qat&sektion=4&format=html) 驱动支持集成于 Atom C2000 和 C3000 以及 Xeon C620 和 D-1500 平台的 QAT 设备，以及 Intel QAT Adapter 8950。
 * 移除了若干已弃用的驱动。
 * 若干驱动已移植到 PowerPC64 架构。
-* 内核现在支持在 TCP 套接字上对 TLS 1.0 至 1.3 的传输层安全（TLS）数据进行内核内分帧和加密。通过内核内加密驱动发送卸载，支持使用 AES-CBC 的 MtE 密码套件以及使用 AES-GCM 的 AEAD 密码套件。通过内核内加密驱动接收卸载，支持 TLS 1.2 的 AES-GCM 密码套件。使用 KTLS 需要使用支持 KTLS 的用户空间 SSL 库。基本系统中包含的 OpenSSL 库默认不启用 KTLS 支持，但可以通过使用 `WITH_OPENSSL_KTLS` 选项构建来启用。
+* 内核现在支持在 TCP 套接字上，于内核内分帧并加密 TLS 1.0 至 1.3 的传输层安全（TLS）数据。通过内核内加密驱动发送卸载，支持使用 AES-CBC 的 MtE 密码套件以及使用 AES-GCM 的 AEAD 密码套件。通过内核内加密驱动接收卸载，支持 TLS 1.2 的 AES-GCM 密码套件。使用 KTLS 需要使用支持 KTLS 的用户空间 SSL 库。基本系统中包含的 OpenSSL 库默认不启用 KTLS 支持，但可以通过使用 `WITH_OPENSSL_KTLS` 选项构建来启用。
 * 被称为 arm64 或 AArch64 的 64 位 ARM 架构在 FreeBSD 13 中提升为 Tier-1 状态。
 * 还有更多……
 
@@ -51,7 +51,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。
 
-作为使用该镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-13.0-RELEASE-amd64-dvd1.iso \
@@ -66,7 +66,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用该镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-13.0-RELEASE-amd64-disc1.iso \
@@ -81,7 +81,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，可将其写入 USB 闪存盘（U 盘）用于 amd64 架构，在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用该镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用该镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-13.0-RELEASE-amd64-bootonly.iso \
@@ -94,7 +94,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可写入 USB 闪存盘（U 盘），用于在可从 USB 驱动器启动的机器上安装。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-13.0-RELEASE-amd64-memstick.img \
@@ -107,7 +107,7 @@ FreeBSD 13.0-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可写入 USB 闪存盘（U 盘）用于启动机器，但介质本身不含安装发行版集，与 bootonly 镜像类似。还支持启动到基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 mini-memstick 镜像的示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
+以使用 mini-memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似如下命令应可工作：
 
 ```sh
 # dd if=FreeBSD-13.0-RELEASE-amd64-mini-memstick.img \

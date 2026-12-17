@@ -185,7 +185,7 @@ FreeBSD 支持许多常见的以太网卡；受支持网卡的表格包含在 Fr
 
 如果你不知道这些问题的答案，那么在尝试此类安装之前，你大概真的应该*先*和系统管理员沟通。在活动网络上使用随意选择的 IP 地址或子网掩码几乎肯定无法正常工作，而且很可能招致那位系统管理员的一顿说教。
 
-一旦某种网络连接正常工作，安装就可以通过 NFS 或 FTP 继续进行。
+一旦网络连接能正常工作，安装就可以通过 NFS 或 FTP 继续。
 
 ##### 1.5.5.4 NFS 安装提示
 
@@ -221,7 +221,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
+  上面 URL 中的 `port` 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串口控制台用户提示
 
@@ -272,7 +272,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 在许多情况下，持续开发的 BSDI [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具足以应付，尽管它仍有些粗糙之处。如果你有兴趣参与这项工作，请向 [FreeBSD-emulation 邮件列表](http://lists.freebsd.org/mailman/listinfo/freebsd-emulation)发送邮件，说明你有意加入这项持续的努力！
 
-FreeBSD Ports 集合中的 [emulators/pcemu](http://www.freebsd.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包模拟 8088 及足够的 BIOS 服务，可运行 DOS 文本模式应用程序。它需要 X Window 系统（XFree86）才能运行。
+FreeBSD Ports 中的 [emulators/pcemu](http://www.freebsd.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包模拟 8088 及足够的 BIOS 服务，可运行 DOS 文本模式应用程序。它需要 X Window 系统（XFree86）才能运行。
 
 ## 2 发行格式
 
@@ -297,7 +297,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 3. `bin`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被切分为较小的文件，以便（在需要时）打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——可在发行时或之后运行其 `install.sh` 脚本来安装。
 5. **floppies/** 子目录包含软盘安装镜像；有关使用它们的更多信息，请参见[第 1.3 节](https://www.freebsd.org/releases/4.10R/installation-i386.html#FLOPPIES)。
-6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -305,7 +305,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以通过将 **packages/** 中的单个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports 集合可以像其他任何发行版一样安装，解包后约需 100MB。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，或者如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+   Ports 可以像其他任何发行版一样安装，解包后约需 100MB。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.freebsd.org/ports/) 获取，或者如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 7. 最后，`tools` 目录包含用于探测磁盘几何结构、安装引导管理器等的各种 DOS 工具。它完全是可选的，仅为方便用户而提供。
 
 典型的发行目录（例如 `info` 发行版）内部如下所示：
@@ -350,9 +350,9 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过将新版本的组件解包覆盖到旧版本之上来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是把新版本的组件解包覆盖到旧版本之上。属于旧发行版的文件不会被删除。
 
-系统配置通过保留并恢复以下文件的先前版本而得以保留：
+通过保留并恢复以下文件的先前版本，可以保留系统配置：
 
 `Xaccel.ini`、`XF86Config`、`adduser.conf`、`aliases`、`aliases.db`、`amd.map`、`crontab`、`csh.cshrc`、`csh.login`、`csh.logout`、`cvsupfile`、`dhclient.conf`、`disktab`、`dm.conf`、`dumpdates`、`exports`、`fbtab`、`fstab`、`ftpusers`、`gettytab`、`gnats`、`group`、`hosts`、`host.conf`、`hosts.allow`、`hosts.equiv`、`hosts.lpd`、`inetd.conf`、`kerberosIV`、`localtime`、`login.access`、`login.conf`、`mail`、`mail.rc`、`make.conf`、`manpath.config`、`master.passwd`、`modems`、`motd`、`namedb`、`networks`、`newsyslog.conf`、`nsmb.conf`、`pam.conf`、`passwd`、`periodic`、`ppp`、`printcap`、`profile`、`pwd.db`、`rc.conf`、`rc.conf.local`、`rc.firewall`、`rc.local`、`remote`、`resolv.conf`、`rmt`、`sendmail.cf`、`sendmail.cw`、`services`、`shells`、`skeykeys`、`spwd.db`、`ssh`、`syslog.conf`、`ttys`、`uucp`
 

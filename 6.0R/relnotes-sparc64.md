@@ -569,7 +569,7 @@ moused_ums0_port="/dev/ums0"
 
 [pkg_version(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_version&sektion=1&format=html) 实用程序现在支持 `-I` 标志，使其仅使用 `INDEX` 文件来判断软件包是否过时。[MERGED]
 
-记录 Ports 集合中所有条目的索引文件 `ports/INDEX*` 已从 CVS 仓库中移除。[MERGED] 这些文件只是偶尔生成，因此通常过时且不准确。需要索引文件的用户（例如供 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html) 等程序使用）有两种方式获取副本：
+记录 Ports 中所有条目的索引文件 `ports/INDEX*` 已从 CVS 仓库中移除。[MERGED] 这些文件只是偶尔生成，因此通常过时且不准确。需要索引文件的用户（例如供 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html) 等程序使用）有两种方式获取副本：
 
 - 在 `ports/` 树顶层运行 `make index`，基于当前 Ports 树构建索引文件。
 
@@ -581,7 +581,7 @@ moused_ums0_port="/dev/ums0"
 
 受支持的 **GNOME** 桌面环境版本已从 2.6.2 更新到 2.10.2。有关在 FreeBSD 上运行 **GNOME** 的更多信息，可在 [FreeBSD GNOME 项目](http://www.FreeBSD.org/gnome/)网页上找到。[MERGED]
 
-> **注意：** 旧版本 **GNOME** 桌面（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）的用户在升级时必须特别小心。简单地使用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports Collection 升级它会导致严重问题。**GNOME** 桌面用户应仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq210.html](http://www.FreeBSD.org/gnome/docs/faq210.html) 上的说明，并使用 [gnome_upgrade.sh](http://www.FreeBSD.org/gnome/gnome_upgrade.sh) 脚本正确升级到 **GNOME** 2.10。
+> **注意：** 旧版本 **GNOME** 桌面（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）的用户在升级时必须特别小心。简单地使用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports 升级它会导致严重问题。**GNOME** 桌面用户应仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq210.html](http://www.FreeBSD.org/gnome/docs/faq210.html) 上的说明，并使用 [gnome_upgrade.sh](http://www.FreeBSD.org/gnome/gnome_upgrade.sh) 脚本正确升级到 **GNOME** 2.10。
 
 受支持的 **KDE** 桌面环境版本已从 3.3.0 更新到 3.4.2。有关在 FreeBSD 上运行 **KDE** 的更多信息，可在 [KDE on FreeBSD](http://freebsd.kde.org/) 网页上找到。[MERGED]
 

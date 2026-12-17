@@ -401,7 +401,7 @@ ZFS 现在支持将日志设备离线。相关的 OpenSolaris Bug ID 为 6599442
 
 [newsyslog(8)](https://man.freebsd.org/cgi/man.cgi?query=newsyslog&sektion=8&format=html) 工具现在支持特殊日志文件名 `<include>`，用于处理文件包含。支持文件名中的通配符展开和循环依赖检测。更多细节请参阅 [newsyslog.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=newsyslog.conf&sektion=5&format=html) 手册页。[r215622](http://svn.freebsd.org/viewvc/base?view=revision&revision=215622)
 
-[ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 工具现在使用共享内存参考时钟驱动编译。例如，可通过 Ports 集合中的 `astro/gpsd` 将 GPS 设备用作精确时间源。[r213980](http://svn.freebsd.org/viewvc/base?view=revision&revision=213980)
+[ntpd(8)](https://man.freebsd.org/cgi/man.cgi?query=ntpd&sektion=8&format=html) 工具现在使用共享内存参考时钟驱动编译。例如，可通过 Ports 中的 `astro/gpsd` 将 GPS 设备用作精确时间源。[r213980](http://svn.freebsd.org/viewvc/base?view=revision&revision=213980)
 
 修复了 [pax(1)](https://man.freebsd.org/cgi/man.cgi?query=pax&sektion=1&format=html) 工具在 ustar 文件名过长时的一个差一错误（off-by-one）。[r212848](http://svn.freebsd.org/viewvc/base?view=revision&revision=212848)
 

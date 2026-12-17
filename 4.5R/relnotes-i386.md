@@ -86,7 +86,7 @@ dgm 驱动程序已从 FreeBSD -CURRENT 更新。
 
 新增 [gx(4)](http://www.FreeBSD.org/cgi/man.cgi?query=gx&sektion=4&manpath=FreeBSD+4.5-RELEASE) 驱动程序，支持基于 Intel 82542 和 82543 千兆以太网控制器芯片的 NIC。光纤和铜缆两种类型的卡都受支持。两种板卡都支持 VLAN 标签/插入，82543 还额外支持 TCP/IP 校验和卸载。
 
-新增 sbni 驱动程序，用于支持 Granch SBNI12 系列 ISA 和 PCI 点对点通信接口。FreeBSD Ports 集合中的 Port [sysutil/sbniconfig](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutil/sbniconfig/pkg-descr) 可用于配置这些设备。
+新增 sbni 驱动程序，用于支持 Granch SBNI12 系列 ISA 和 PCI 点对点通信接口。FreeBSD Ports 中的 Port [sysutil/sbniconfig](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutil/sbniconfig/pkg-descr) 可用于配置这些设备。
 
 [sis(4)](http://www.FreeBSD.org/cgi/man.cgi?query=sis&sektion=4&manpath=FreeBSD+4.5-RELEASE) 驱动程序现在支持 SiS 635 和 735 主板芯片组中的 SiS 900 风格板载以太网控制器。
 
@@ -315,7 +315,7 @@ NTP 程序套件已更新至 4.1.0。
 
 [pkg_delete(1)](http://www.FreeBSD.org/cgi/man.cgi?query=pkg_delete&sektion=1&manpath=FreeBSD+4.5-RELEASE) 现在支持 `-r` 选项，用于递归删除软件包。
 
-**XFree86** 4.2.0 版在 FreeBSD 4.5-RELEASE 发行日期前几天才发布。因此，FreeBSD 团队没有时间测试和评估新版本是否适合纳入发行版。所以，FreeBSD 4.5-RELEASE 包含较旧的 4.1.0 版 **XFree86** 软件包。安装更新版本的 **XFree86** 可以使用更新后的（发行后）FreeBSD Ports 集合完成；相关说明见 [FreeBSD 手册](http://www.FreeBSD.org/handbook/)中的[使用 Ports 集合](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/ports-using.html)一节。
+**XFree86** 4.2.0 版在 FreeBSD 4.5-RELEASE 发行日期前几天才发布。因此，FreeBSD 团队没有时间测试和评估新版本是否适合纳入发行版。所以，FreeBSD 4.5-RELEASE 包含较旧的 4.1.0 版 **XFree86** 软件包。安装更新版本的 **XFree86** 可以使用更新后的（发行后）FreeBSD Ports 完成；相关说明见 [FreeBSD 手册](http://www.FreeBSD.org/handbook/)中的[使用 Ports](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/ports-using.html)一节。
 
 ## 3 从旧版 FreeBSD 升级
 

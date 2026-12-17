@@ -16,7 +16,7 @@ FreeBSD 15.0-RELEASE 的发行说明汇总了 15-STABLE 开发线上对 FreeBSD 
 
 本文档描述了自 14.0-RELEASE 以来 FreeBSD 中对用户最可见的新增或变更特性。一般而言，除非特别标记为 MERGED 特性，此处描述的变更均为 15-STABLE 分支所独有。
 
-典型的发行说明条目记录 14.0-RELEASE 之后发布的近期安全公告、新驱动或硬件支持、新命令或选项、主要缺陷修复，或贡献软件升级。它们也可能列出主要 Ports 与软件包或发布工程实践的变更。显然，发行说明无法列出 FreeBSD 在两个发行版本之间的每一项变更；本文档主要聚焦安全公告、用户可见变更以及主要架构改进。
+典型的发行说明条目记录 14.0-RELEASE 之后发布的近期安全公告、新驱动或硬件支持、新命令或选项、主要缺陷修复，或基本系统第三方软件升级。它们也可能列出主要 Ports 与软件包或发布工程实践的变更。显然，发行说明无法列出 FreeBSD 在两个发行版本之间的每一项变更；本文档主要聚焦安全公告、用户可见变更以及主要架构改进。
 
 ## 从旧版 FreeBSD 升级
 
@@ -158,11 +158,11 @@ c368ec8d05654bdaad34742c1d75b9b150bfc3892838cef32f6e5b036b0c0605 /usr/share/keys
 
 ## 架构
 
-i386、armv6 和 32 位 powerpc 这些历史悠久的 32 位硬件平台已退役。32 位应用程序支持通过各自 64 位平台上的 32 位兼容模式得以延续。armv7 平台仍是最后一个受支持的 32 位平台。感谢它们多年来的服务。
+i386、armv6 和 32 位 powerpc 这些历史悠久的 32 位硬件平台已退役。32 位应用程序支持通过各自 64 位平台上的 32 位兼容模式延续。armv7 平台仍是最后一个受支持的 32 位平台。感谢它们多年来的服务。
 
 ## 用户空间
 
-本节介绍用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节介绍用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ### 用户空间配置变更
 
@@ -230,7 +230,7 @@ Kerberos v5 数据库管理程序现在能够以可载入 MIT KDC 的格式转�
 
 [61174ad88e33](https://cgit.freebsd.org/src/commit/?id=61174ad88e33)、[906748d208d3](https://cgit.freebsd.org/src/commit/?id=906748d208d3)、[39d668f1e09e](https://cgit.freebsd.org/src/commit/?id=39d668f1e09e)
 
-### 贡献软件
+### 基本系统第三方软件
 
 One True Awk（[awk(1)](https://man.freebsd.org/cgi/man.cgi?query=awk&sektion=1&format=html)）已更新至第二版，新增 `-csv` 支持和 UTF-8 支持。所用的快照为 20250804。[b45a181a74c8](https://cgit.freebsd.org/src/commit/?id=b45a181a74c8)（由 Netflix 赞助）
 
@@ -314,7 +314,7 @@ C 库中的许多字符串和内存操作现在在 amd64 系统上可用时使�
 
 [asinf(3)](https://man.freebsd.org/cgi/man.cgi?query=asinf&sektion=3&format=html) 与 [acosf(3)](https://man.freebsd.org/cgi/man.cgi?query=acosf&sektion=3&format=html) 的精度得到提升。[33c82f11c267](https://cgit.freebsd.org/src/commit/?id=33c82f11c267)
 
-[setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html) 和 [getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 系统调用以及 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 库函数已作变更，避免设置或报告有效组 ID，现在只处理附加组。此变更的主要目的是通过与 Linux/glibc、OpenBSD、NetBSD 及基于 illumos 的系统保持兼容，从而避免未来的安全问题。因此，几乎所有可移植应用程序都应已符合这一新行为，并将继续正常工作，甚至在这一过程中得到修复（例如，参见 [239e8c98636a](https://cgit.freebsd.org/src/commit/?id=239e8c98636a) 中影响 OpenSSH 的一个例子）。不过，出于谨慎，建议移植者、系统管理员和用户审计其使用 [setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html)、[getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 和 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 的应用程序，注意以下几点。应用程序必须在 [setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html) 或 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 之外，同时使用 [setgid(2)](https://man.freebsd.org/cgi/man.cgi?query=setgid&sektion=2&format=html) 或 [setegid(2)](https://man.freebsd.org/cgi/man.cgi?query=setegid&sektion=2&format=html) 来设置有效组 ID。它们不得对 [getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 返回数组的第一个元素作特殊处理，而应将其视为普通的附加组。更多信息请参阅 [setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html)、[getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 和 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 手册页中新增的 SECURITY CONSIDERATIONS 章节。已提供兼容性系统调用和库函数，因此在 FreeBSD 14 或更早系统上编译的二进制文件和库将继续完全按照以前的方式工作。[9da2fe96ff2e](https://cgit.freebsd.org/src/commit/?id=9da2fe96ff2e)、[8878569103a3](https://cgit.freebsd.org/src/commit/?id=8878569103a3)、[7132fb5edbc9](https://cgit.freebsd.org/src/commit/?id=7132fb5edbc9)、[2932e6f59bff](https://cgit.freebsd.org/src/commit/?id=2932e6f59bff)、[8878569103a3](https://cgit.freebsd.org/src/commit/?id=8878569103a3)（由 FreeBSD 基金会赞助）
+[setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html) 和 [getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 系统调用以及 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 库函数已作变更，避免设置或报告有效组 ID，现在只处理附加组。此变更的主要目的是与 Linux/glibc、OpenBSD、NetBSD 及基于 illumos 的系统保持兼容，从而避免未来出现安全问题。因此，几乎所有可移植应用程序都应已符合这一新行为，并将继续正常工作，甚至在这一过程中得到修复（例如，参见 [239e8c98636a](https://cgit.freebsd.org/src/commit/?id=239e8c98636a) 中影响 OpenSSH 的一个例子）。不过，出于谨慎，建议移植者、系统管理员和用户审计其使用 [setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html)、[getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 和 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 的应用程序，注意以下几点。应用程序必须在 [setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html) 或 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 之外，同时使用 [setgid(2)](https://man.freebsd.org/cgi/man.cgi?query=setgid&sektion=2&format=html) 或 [setegid(2)](https://man.freebsd.org/cgi/man.cgi?query=setegid&sektion=2&format=html) 来设置有效组 ID。它们不得对 [getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 返回数组的第一个元素作特殊处理，而应将其视为普通的附加组。更多信息请参阅 [setgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=setgroups&sektion=2&format=html)、[getgroups(2)](https://man.freebsd.org/cgi/man.cgi?query=getgroups&sektion=2&format=html) 和 [initgroups(3)](https://man.freebsd.org/cgi/man.cgi?query=initgroups&sektion=3&format=html) 手册页中新增的 SECURITY CONSIDERATIONS 章节。已提供兼容性系统调用和库函数，因此在 FreeBSD 14 或更早系统上编译的二进制文件和库将继续完全按照以前的方式工作。[9da2fe96ff2e](https://cgit.freebsd.org/src/commit/?id=9da2fe96ff2e)、[8878569103a3](https://cgit.freebsd.org/src/commit/?id=8878569103a3)、[7132fb5edbc9](https://cgit.freebsd.org/src/commit/?id=7132fb5edbc9)、[2932e6f59bff](https://cgit.freebsd.org/src/commit/?id=2932e6f59bff)、[8878569103a3](https://cgit.freebsd.org/src/commit/?id=8878569103a3)（由 FreeBSD 基金会赞助）
 
 `libc` 包含兼容函数，可运行针对旧版 FreeBSD 编译的可执行文件和库。这些兼容函数本身若使用兼容性系统调用，将无法正确引用它们，导致运行时行为异常。此问题修复完成。[47f5f89dbd27](https://cgit.freebsd.org/src/commit/?id=47f5f89dbd27)（由 FreeBSD 基金会赞助）
 
@@ -360,7 +360,7 @@ Amazon EC2 云中的“shutdown”和“reboot” API 现在可用于 arm64（�
 
 FreeBSD 项目现在发布“small”EC2 镜像；即“base”镜像去除调试符号、测试、32 位库、LLDB 调试器、Amazon SSM Agent 和 AWS CLI 后的版本。[953142d6baf3](https://cgit.freebsd.org/src/commit/?id=953142d6baf3)（由 Amazon 赞助）
 
-FreeBSD 项目现在发布“builder”EC2 镜像；这类镜像引导进入内存盘，将干净的“base”镜像解压到根磁盘（挂载于 **/mnt**）以便在创建 AMI 之前进行定制。[584265890303](https://cgit.freebsd.org/src/commit/?id=584265890303)（由 Amazon 赞助）
+FreeBSD 项目现在发布“builder”EC2 镜像；这类镜像引导进入内存盘，将干净的“base”镜像解压到根磁盘（挂载于 **/mnt**）便于在创建 AMI 之前进行定制。[584265890303](https://cgit.freebsd.org/src/commit/?id=584265890303)（由 Amazon 赞助）
 
 FreeBSD“base”EC2 镜像现在的引导速度比相应的 14.0-RELEASE 镜像快最多 76%，其中 arm64（“Graviton”）实例的改进最大。
 
@@ -472,7 +472,7 @@ amd64 上现在支持多个 PCI MCFG 区域，从而可访问域（段）号不�
 
 [ix(4)](https://man.freebsd.org/cgi/man.cgi?query=ix&sektion=4&format=html)：新增对 1000BASE-BX SFP 模块的支持。新增对 1Gbit BiDi 模块的支持。新增对 Intel Ethernet Network Adapter E610 的支持。[89d4096950c4](https://cgit.freebsd.org/src/commit/?id=89d4096950c4)、[dea5f973d0c8](https://cgit.freebsd.org/src/commit/?id=dea5f973d0c8)
 
-[igc(4)](https://man.freebsd.org/cgi/man.cgi?query=igc&sektion=4&format=html)：修复 I226-K 与 LMVP 设备的挂接。这些设备的设备 ID 原本就在驱动待挂接的 PCI ID 列表中，但从未设置 `igc_set_mac_type()` 来为这些设备设置正确的 MAC 类型。将这些 ID 加入 switch 分支，使其被驱动识别而非返回错误，从而修复此问题。这修复了 ASRock Z790 PG-ITX/TB4 主板上 I226-K LOM 的 [igc(4)](https://man.freebsd.org/cgi/man.cgi?query=igc&sektion=4&format=html) 挂接，使其可被识别并使用。[f034ddd2fa38](https://cgit.freebsd.org/src/commit/?id=f034ddd2fa38)
+[igc(4)](https://man.freebsd.org/cgi/man.cgi?query=igc&sektion=4&format=html)：修复 I226-K 与 LMVP 设备的挂接。这些设备的设备 ID 原本就在驱动待挂接的 PCI ID 列表中，但从未设置 `igc_set_mac_type()` 来为这些设备设置正确的 MAC 类型。将这些 ID 加入 switch 分支，让驱动能够识别它们，而不是返回错误，从而修复此问题。这修复了 ASRock Z790 PG-ITX/TB4 主板上 I226-K LOM 的 [igc(4)](https://man.freebsd.org/cgi/man.cgi?query=igc&sektion=4&format=html) 挂接，使其可被识别并使用。[f034ddd2fa38](https://cgit.freebsd.org/src/commit/?id=f034ddd2fa38)
 
 从 [em(4)](https://man.freebsd.org/cgi/man.cgi?query=em&sektion=4&format=html) 移除旧的 itr sysctl 处理程序。该实现存在多种缺陷：单位换算与缩放有误，且未能正确处理 82574L 或 [igb(4)](https://man.freebsd.org/cgi/man.cgi?query=igb&sektion=4&format=html) 设备。借助新的 AIM 代码，预计大多数用户无需再手动调整此项。[edf50670e215](https://cgit.freebsd.org/src/commit/?id=edf50670e215)（由 BBOX.io 赞助）
 
@@ -741,9 +741,9 @@ lua [loader(8)](https://man.freebsd.org/cgi/man.cgi?query=loader&sektion=8&forma
 
 文件系统层次索引手册 [hier(7)](https://man.freebsd.org/cgi/man.cgi?query=hier&sektion=7&format=html) 经过修订，加入大量交叉引用，并更详细地介绍了 **/usr/local**。
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 默认的 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 配置文件 **/etc/pkg/FreeBSD.conf** 中新增 `FreeBSD-kmods` 仓库。该仓库包含专为 15.0-RELEASE（而非 15-STABLE 分支）编译的内核模块。从此仓库安装内核模块，可使内核接口不稳定的驱动（尤其是显卡驱动）即使在主 15-STABLE 仓库中的软件包基于较早发行版构建时也能正常工作。[a47542f71511](https://cgit.freebsd.org/src/commit/?id=a47542f71511)
 
@@ -755,7 +755,7 @@ FreeBSD 安装器 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdi
 
 ### 软件包变更
 
-bootonly ISO 和 mini-memstick 镜像现在包含 **net/wifi-firmware-iwlwifi-kmod** 与 **net/wifi-firmware-rtw88-kmod** 软件包，使安装可通过无线连接进行（限于这些固件软件包支持的系统）。[655fcdde1aff](https://cgit.freebsd.org/src/commit/?id=655fcdde1aff)（由 FreeBSD 基金会赞助）
+bootonly ISO 和 mini-memstick 镜像现在包含 **net/wifi-firmware-iwlwifi-kmod** 与 **net/wifi-firmware-rtw88-kmod** 软件包，使安装可通过无线连接完成（限于这些固件软件包支持的系统）。[655fcdde1aff](https://cgit.freebsd.org/src/commit/?id=655fcdde1aff)（由 FreeBSD 基金会赞助）
 
 DVD ISO 中新增了 **net/wifi-firmware-kmod@release** 软件包，为更广泛的 Wi-Fi 驱动提供固件。[8c6df7ead19c](https://cgit.freebsd.org/src/commit/?id=8c6df7ead19c)（由 FreeBSD 基金会赞助）
 

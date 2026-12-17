@@ -241,7 +241,7 @@ ifconfig_net0="inet 10.0.0.1/16"
 
 ### 2.5 Ports/软件包集合基础设施
 
-包含 Ports 集合中所有条目索引的 `ports/INDEX*` 文件已从 CVS 仓库中移除。这些文件只是偶尔生成，因此通常过时且不准确。需要索引文件的用户（例如供 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html) 等程序使用）有两种获取副本的方式：
+包含 Ports 中所有条目索引的 `ports/INDEX*` 文件已从 CVS 仓库中移除。这些文件只是偶尔生成，因此通常过时且不准确。需要索引文件的用户（例如供 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html) 等程序使用）有两种获取副本的方式：
 
 - 在 `ports/` 树顶部运行 `make index`，基于当前 Ports 树构建索引文件。
 - 在 `ports/` 树顶部运行 `make fetchindex`，通过网络获取索引文件。此索引文件（通常）精确到一天以内。
@@ -254,7 +254,7 @@ ifconfig_net0="inet 10.0.0.1/16"
 
 > **注意**
 >
-> 使用旧版 **GNOME** 桌面（[`x11/gnome2`](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）的用户在升级时必须格外小心。简单地使用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[`sysutils/portupgrade`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports Collection 升级它会造成严重问题。**GNOME** 桌面用户应仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq210.html](http://www.FreeBSD.org/gnome/docs/faq210.html) 上的说明，并使用 [`gnome_upgrade.sh`](http://www.FreeBSD.org/gnome/gnome_upgrade.sh) 脚本正确升级到 **GNOME** 2.10。
+> 使用旧版 **GNOME** 桌面（[`x11/gnome2`](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)）的用户在升级时必须格外小心。简单地使用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[`sysutils/portupgrade`](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports 升级它会造成严重问题。**GNOME** 桌面用户应仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq210.html](http://www.FreeBSD.org/gnome/docs/faq210.html) 上的说明，并使用 [`gnome_upgrade.sh`](http://www.FreeBSD.org/gnome/gnome_upgrade.sh) 脚本正确升级到 **GNOME** 2.10。
 
 受支持的 **KDE** 桌面环境版本已从 3.3.0 更新到 3.4.0。有关在 FreeBSD 上运行 **KDE** 的更多信息，可在 [KDE on FreeBSD](http://freebsd.kde.org/) 网页上找到。
 

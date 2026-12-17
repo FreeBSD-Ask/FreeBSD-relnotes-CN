@@ -204,9 +204,9 @@ ZFS ZIL（ZFS 意图日志）的最大块大小现在可调。[r359554](http://s
 
 [libalias(3)](https://man.freebsd.org/cgi/man.cgi?query=libalias&sektion=3&format=html) 库和 [ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ipfw&sektion=4&format=html) 数据包过滤器已更新，新增对 RFC 6598/运营商级 NAT 子网的支持。[r359695](http://svn.freebsd.org/viewvc/base?view=revision&revision=359695)
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 

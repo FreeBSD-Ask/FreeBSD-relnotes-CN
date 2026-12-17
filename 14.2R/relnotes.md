@@ -220,9 +220,9 @@ IOAPIC ID 最大值提高到 255，修复了某些高核心数 AMD CPU 上的启
 
 音频栈有大量改进，包括 [mixer(8)](https://man.freebsd.org/cgi/man.cgi?query=mixer&sektion=8&format=html) 对热插拔的支持，以及新增 [mididump(1)](https://man.freebsd.org/cgi/man.cgi?query=mididump&sektion=1&format=html)。[cf9d2fb18433](https://cgit.freebsd.org/src/commit/?id=cf9d2fb18433)。（由 FreeBSD 基金会赞助）[7224e9f2d4af](https://cgit.freebsd.org/src/commit/?id=7224e9f2d4af)。（由 FreeBSD 基金会赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 安装程序
 

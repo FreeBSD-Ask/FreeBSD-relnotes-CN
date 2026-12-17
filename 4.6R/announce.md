@@ -20,7 +20,7 @@ FreeBSD 4.6 中最重要的变更之一，是将 XFree86 4.2.0 定为 X Window S
 
 网络设备驱动进行了多项增强，ATA 存储子系统也已更新。
 
-一些贡献软件已更新，例如 sendmail（更新至 8.12.3）和 ISC DHCP 客户端（更新至 3.0.1RC8）。
+一些基本系统第三方软件已更新，例如 sendmail（更新至 8.12.3）和 ISC DHCP 客户端（更新至 3.0.1RC8）。
 
 有关此 FreeBSD 发行版最重要变更的更多信息，请参阅发行说明：
 
@@ -55,7 +55,7 @@ FreeBSD 4.6-RELEASE 支持 i386 和 alpha 架构，可以使用引导软盘直�
 | FreeBSD Services Ltd. | [http://www.freebsd-services.com/](http://www.freebsd-services.com/) |
 | Daemon News | [http://www.bsdmall.com/freebsd1.html](http://www.bsdmall.com/freebsd1.html) |
 
-每套 CD 或 DVD 都包含适用于 i386（“PC”）架构的 FreeBSD 安装程序与应用程序软件包。如需用于构建 Ports 集合中 Port 的一套 distfiles，请参见 FreeBSD Toolkit（一套 6 张 CD，包含再也无法容纳于 4 张 CD 套装中的额外内容），或 FreeBSD Services Ltd. 的 DVD 发行版。
+每套 CD 或 DVD 都包含适用于 i386（“PC”）架构的 FreeBSD 安装程序与应用程序软件包。如需用于构建 Ports 中 Port 的一套 distfiles，请参见 FreeBSD Toolkit（一套 6 张 CD，包含再也无法容纳于 4 张 CD 套装中的额外内容），或 FreeBSD Services Ltd. 的 DVD 发行版。
 
 FreeBSD 还可通过匿名 FTP 从以下国家的镜像站点获取：阿根廷、澳大利亚、巴西、保加利亚、加拿大、中国、捷克共和国、丹麦、爱沙尼亚、芬兰、法国、德国、香港、匈牙利、冰岛、爱尔兰、以色列、日本、韩国、立陶宛、荷兰、新西兰、波兰、葡萄牙、罗马尼亚、俄罗斯、沙特阿拉伯、南非、斯洛伐克共和国、斯洛文尼亚、西班牙、瑞典、台湾、泰国、Trantor、乌克兰和英国。
 

@@ -6,7 +6,7 @@ FreeBSD 发行工程团队很高兴地宣布 FreeBSD 10.0-RELEASE 现已可用�
 
 部分亮点如下：
 
-- 在以 [clang(1)](https://man.freebsd.org/cgi/man.cgi?query=clang&sektion=1&format=html) 作为默认编译器的架构上，GCC 不再默认安装。
+- 在默认编译器为 [clang(1)](https://man.freebsd.org/cgi/man.cgi?query=clang&sektion=1&format=html) 的架构上，GCC 不再默认安装。
 - Unbound 已作为本地缓存 DNS 解析器导入基本系统。
 - BIND 已从基本系统中移除。
 - [make(1)](https://man.freebsd.org/cgi/man.cgi?query=make&sektion=1&format=html) 已被来自 NetBSD 项目的 [bmake(1)](https://man.freebsd.org/cgi/man.cgi?query=bmake&sektion=1&format=html) 取代。

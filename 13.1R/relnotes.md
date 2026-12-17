@@ -125,7 +125,7 @@ FreeBSD 13.1-RELEASE 的发行说明总结了 13-STABLE 开发分支上对 FreeB
 
 `chroot` 设施现在支持非特权操作，[chroot(8)](https://man.freebsd.org/cgi/man.cgi?query=chroot&sektion=8&format=html) 程序新增了选项 `-n` 以启用该功能。提交见 [460b4b550dc9](https://cgit.freebsd.org/src/commit/?id=460b4b550dc9)（由 EPSRC 赞助）
 
-CAM 库已修改为在解析设备名称之前对其使用 [realpath(3)](https://man.freebsd.org/cgi/man.cgi?query=realpath&sektion=3&format=html)，这使得 [camcontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=camcontrol&sektion=8&format=html) 和 [smartctl(8)](https://man.freebsd.org/cgi/man.cgi?query=smartctl&sektion=8&format=html) 等工具在使用符号链接时更加友好。提交见 [e32acf95ea25](https://cgit.freebsd.org/src/commit/?id=e32acf95ea25)
+CAM 库已修改为在解析设备名称之前对其使用 [realpath(3)](https://man.freebsd.org/cgi/man.cgi?query=realpath&sektion=3&format=html)，这让 [camcontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=camcontrol&sektion=8&format=html) 和 [smartctl(8)](https://man.freebsd.org/cgi/man.cgi?query=smartctl&sektion=8&format=html) 等工具在使用符号链接时更加友好。提交见 [e32acf95ea25](https://cgit.freebsd.org/src/commit/?id=e32acf95ea25)
 
 新增了与 Linux 上同类程序兼容的 [md5sum(1)](https://man.freebsd.org/cgi/man.cgi?query=md5sum&sektion=1&format=html) 及类似的消息摘要程序，其做法是：当程序名以 `sum` 结尾时，让相应的 BSD 程序以选项 `-r` 运行。提交见 [c0d5665be0dc](https://cgit.freebsd.org/src/commit/?id=c0d5665be0dc)（由 Netflix 赞助）
 
@@ -135,7 +135,7 @@ CAM 库已修改为在解析设备名称之前对其使用 [realpath(3)](https:/
 
 使用 [camcontrol(8)](https://man.freebsd.org/cgi/man.cgi?query=camcontrol&sektion=8&format=html) 向设备下载固件后出现的问题已修复，方法是在固件下载完成后强制重新扫描 LUN。提交见 [327da43602cc](https://cgit.freebsd.org/src/commit/?id=327da43602cc)（由 Netflix 赞助）
 
-[bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 的脚本分区编辑器新增了一种模式，用于处理变体磁盘名称。如果在磁盘参数中设置 `DEFAULT` 而不是实际的设备名称，或者没有为 `PARTITIONS` 参数指定磁盘，安装程序将遵循自动分区模式所用的逻辑：如果有多个磁盘，则提供从中选择一个磁盘的选择对话框；如果只有一个磁盘，则自动选择。这简化了为磁盘名称各异的硬件或虚拟机创建全自动安装介质的过程。提交见 [5ec4eb443e81](https://cgit.freebsd.org/src/commit/?id=5ec4eb443e81)
+[bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdinstall&sektion=8&format=html) 的脚本分区编辑器新增了一种模式，用于处理变体磁盘名称。如果在磁盘参数中设置 `DEFAULT` 而不是实际的设备名称，或者没有为 `PARTITIONS` 参数指定磁盘，安装程序将遵循自动分区模式所用的逻辑：如果有多个磁盘，就提供从中选择一个磁盘的选择对话框；如果只有一个磁盘，就自动选择。这简化了为磁盘名称各异的硬件或虚拟机创建全自动安装介质的过程。提交见 [5ec4eb443e81](https://cgit.freebsd.org/src/commit/?id=5ec4eb443e81)
 
 ### 第三方软件
 
@@ -247,7 +247,7 @@ NFSv4 挂载所用的默认次版本号已变更为 NFSv4 服务器支持的最�
 
 ### UFS 变更
 
-在 [5cc52631b3b8](https://cgit.freebsd.org/src/commit/?id=5cc52631b3b8) 之后，[fsck_ffs(8)](https://man.freebsd.org/cgi/man.cgi?query=fsck_ffs&sektion=8&format=html) 在预检模式下执行后台 fsck 时无法正常工作，此情形下 UFS 已针对软更新进行调优但未启用软更新日志。此问题已修复：[fb2feceac34c](https://cgit.freebsd.org/src/commit/?id=fb2feceac34c)
+在 [5cc52631b3b8](https://cgit.freebsd.org/src/commit/?id=5cc52631b3b8) 之后，[fsck_ffs(8)](https://man.freebsd.org/cgi/man.cgi?query=fsck_ffs&sektion=8&format=html) 在预检模式下执行后台 fsck 时无法正常工作，此情形下 UFS 已针对软更新调优但未启用软更新日志。此问题已修复：[fb2feceac34c](https://cgit.freebsd.org/src/commit/?id=fb2feceac34c)
 
 ## 引导加载程序变更
 
@@ -255,7 +255,7 @@ NFSv4 挂载所用的默认次版本号已变更为 NFSv4 服务器支持的最�
 
 ### 引导加载程序变更
 
-amd64 的 UEFI 引导得到改进。加载器会检测所加载的内核能否处理原位暂存区（非复制模式）。默认值为 `copy_staging auto`。自动检测可以被覆盖，例如：设置 `copy_staging enable` 时，无论内核能力如何，加载器都会无条件将暂存区复制到 2M。此外，扩展暂存区的代码更加稳健；要扩展暂存区，不再需要手动调整并重新编译加载器。（由 [FreeBSD 基金会](https://www.freebsdfoundation.org/)赞助）
+amd64 的 UEFI 引导得到改进。加载器会检测所加载的内核能否处理原位暂存区（非复制模式）。默认值为 `copy_staging auto`。也可以覆盖自动检测的结果，例如：设置 `copy_staging enable` 时，无论内核能力如何，加载器都会无条件将暂存区复制到 2M。此外，扩展暂存区的代码更加稳健；要扩展暂存区，不再需要手动调整并重新编译加载器。（由 [FreeBSD 基金会](https://www.freebsdfoundation.org/)赞助）
 
 `boot1` 和 `loader` 在 powerpc64le 上的问题已修复。提交见 [8a62b07bce7](https://cgit.freebsd.org/src/commit/?id=8a62b07bce7)
 
@@ -273,7 +273,7 @@ EC2 镜像现在默认构建为使用 UEFI 而非传统 BIOS 引导。请注意�
 
 ### 通用网络
 
-IPv4（子）网中最低地址（主机 0）的处理方式已变更：除非该地址已被设置为广播地址，否则数据包不再作为广播发送。这使得最低地址可用于主机。可通过 sysctl 项 `net.inet.ip.broadcast_lowest` 恢复旧行为。背景信息请参阅 [https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/](https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/)。提交见 [3ee882bf21af](https://cgit.freebsd.org/src/commit/?id=3ee882bf21af)
+IPv4（子）网中最低地址（主机 0）的处理方式已变更：除非该地址已被设置为广播地址，否则数据包不再作为广播发送。最低地址由此可用于主机。可通过 sysctl 项 `net.inet.ip.broadcast_lowest` 恢复旧行为。背景信息请参阅 [https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/](https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/)。提交见 [3ee882bf21af](https://cgit.freebsd.org/src/commit/?id=3ee882bf21af)
 
 ## 关于后续 FreeBSD 版本的一般说明
 

@@ -362,7 +362,7 @@ SMBFS 客户端现在支持 SMB 请求签名，这可防止“中间人”攻击
 
 修复了 [df(1)](https://man.freebsd.org/cgi/man.cgi?query=df&sektion=1&format=html) 中的一个 bug，该 bug 在指定 `-t` 选项且调用用户无法访问某个挂载点时会打印无效信息。
 
-`doscmd` 实用程序已从 FreeBSD 基本系统中移除。现在可以通过 FreeBSD Ports Collection 中的 [emulators/doscmd](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr) Port 获取。
+`doscmd` 实用程序已从 FreeBSD 基本系统中移除。现在可以通过 FreeBSD Ports 中的 [emulators/doscmd](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr) Port 获取。
 
 [dump(8)](https://man.freebsd.org/cgi/man.cgi?query=dump&sektion=8&format=html) 和 [restore(8)](https://man.freebsd.org/cgi/man.cgi?query=restore&sektion=8&format=html) 现在支持 `-P` 选项，以指定文件和磁带以外的备份方法。该参数会分别连同定义好的 `$DUMP_VOLUME` 或 `$RESTORE_VOLUME` 环境变量传递给普通的 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html) 管道。更多信息请参见 [dump(8)](https://man.freebsd.org/cgi/man.cgi?query=dump&sektion=8&format=html) 和 [restore(8)](https://man.freebsd.org/cgi/man.cgi?query=restore&sektion=8&format=html)。
 
@@ -502,7 +502,7 @@ SMBFS 客户端现在支持 SMB 请求签名，这可防止“中间人”攻击
 
 [resolver(3)](https://man.freebsd.org/cgi/man.cgi?query=resolver&sektion=3&format=html) 使用的配置文件现在支持 `timeout:` 和 `attempts:` 关键字。
 
-[resolver(3)](https://man.freebsd.org/cgi/man.cgi?query=resolver&sektion=3&format=html) 及相关接口现在可重入性和线程安全性大大提高。现在可以同时运行多个 DNS 查询，某些多线程应用程序的性能因此显著改善。某些多线程程序需要重新编译；Ports Collection 中的例子有 [www/mozilla](http://www.FreeBSD.org/cgi/url.cgi?ports/www/mozilla/pkg-descr) 及其变体、[mail/evolution](http://www.FreeBSD.org/cgi/url.cgi?ports/mail/evolution/pkg-descr)、[devel/gnomevfs](http://www.FreeBSD.org/cgi/url.cgi?ports/devel/gnomevfs/pkg-descr) 和 [devel/gnomevfs2](http://www.FreeBSD.org/cgi/url.cgi?ports/devel/gnomevfs2/pkg-descr)。
+[resolver(3)](https://man.freebsd.org/cgi/man.cgi?query=resolver&sektion=3&format=html) 及相关接口现在可重入性和线程安全性大大提高。现在可以同时运行多个 DNS 查询，某些多线程应用程序的性能因此显著改善。某些多线程程序需要重新编译；Ports 中的例子有 [www/mozilla](http://www.FreeBSD.org/cgi/url.cgi?ports/www/mozilla/pkg-descr) 及其变体、[mail/evolution](http://www.FreeBSD.org/cgi/url.cgi?ports/mail/evolution/pkg-descr)、[devel/gnomevfs](http://www.FreeBSD.org/cgi/url.cgi?ports/devel/gnomevfs/pkg-descr) 和 [devel/gnomevfs2](http://www.FreeBSD.org/cgi/url.cgi?ports/devel/gnomevfs2/pkg-descr)。
 
 [rmdir(1)](https://man.freebsd.org/cgi/man.cgi?query=rmdir&sektion=1&format=html) 现在支持 `-v` 标志，使其输出详细信息。
 
@@ -628,7 +628,7 @@ OpenBSD 的数据包过滤器 **pf**（OpenBSD 3.5-stable 版本）已导入 Fre
 
 新增了 distfile 的 `SIZE` 属性（可用于在获取前检查文件大小）并默认启用。`DISABLE_SIZE` 是用户控制开关，用于禁用 distfile 大小检查。这在没有 [fetch(1)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=1&format=html) 对此支持的旧 FreeBSD 版本上，以及对于某些总是报告错误或虚假大小的 FTP 代理时特别有用。
 
-Ports 树中新增了两个文件以跟踪值得注意的变更：**ports/CHANGES** 列出 Ports Collection 及其基础设施的重大变更。**ports/UPDATING** 描述了更新某些 Port 时可能遇到的潜在陷阱，类似于基本系统的 **src/UPDATING**。
+Ports 树中新增了两个文件以跟踪值得注意的变更：**ports/CHANGES** 列出 Ports 及其基础设施的重大变更。**ports/UPDATING** 描述了更新某些 Port 时可能遇到的潜在陷阱，类似于基本系统的 **src/UPDATING**。
 
 系统 `pkg_*` 工具中的版本号解析代码已重写，恢复了与 4.x 和 [sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr) 的兼容性。
 
@@ -654,15 +654,15 @@ FreeBSD 加密支持不再是发行版的可选组件，`crypto` 发行版集现
 
 > **注意**
 >
-> 如果你正在使用较旧的 **GNOME** 桌面本身（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)），直接使用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports Collection 升级它会导致严重问题。如果你是 **GNOME** 桌面用户，请仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq26.html](http://www.freebsd.org/gnome/docs/faq26.html) 上的说明，并使用 `gnome_upgrade.sh` 脚本正确升级到 **GNOME** 2.6。
+> 如果你正在使用较旧的 **GNOME** 桌面本身（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)），直接使用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports 升级它会导致严重问题。如果你是 **GNOME** 桌面用户，请仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq26.html](http://www.freebsd.org/gnome/docs/faq26.html) 上的说明，并使用 `gnome_upgrade.sh` 脚本正确升级到 **GNOME** 2.6。
 >
 > 请注意，如果你只是某些 **GNOME** 库的普通用户，[portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html) 应该足以更新你的 Port。
 
 受支持的 **KDE** 版本已从 3.1.4 更新到 3.3.0。
 
-[security/portaudit](http://www.FreeBSD.org/cgi/url.cgi?ports/security/portaudit/pkg-descr) 实用程序已添加到 FreeBSD Ports Collection。此实用程序将读取包含已知 Port 漏洞的数据库，并向管理员报告。
+[security/portaudit](http://www.FreeBSD.org/cgi/url.cgi?ports/security/portaudit/pkg-descr) 实用程序已添加到 FreeBSD Ports。此实用程序将读取包含已知 Port 漏洞的数据库，并向管理员报告。
 
-FreeBSD 现在使用 **Xorg** 而不是 **XFree86** 作为默认的 X Window System。受支持的版本是 **Xorg** X11R6.7.0。请注意，**XFree86** 也可在 FreeBSD Ports Collection（[x11/XFree86-4](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/XFree86-4/pkg-descr)）中获取。
+FreeBSD 现在使用 **Xorg** 而不是 **XFree86** 作为默认的 X Window System。受支持的版本是 **Xorg** X11R6.7.0。请注意，**XFree86** 也可在 FreeBSD Ports（[x11/XFree86-4](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/XFree86-4/pkg-descr)）中获取。
 
 ### 2.7 文档
 

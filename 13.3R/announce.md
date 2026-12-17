@@ -51,7 +51,7 @@ FreeBSD 13.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，对于 amd64 架构，还可以将其写入 USB 闪存盘，并在能够从 USB 驱动器启动的机器上安装。它还支持引导进入基于“livefs”的救援模式。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-13.3-RELEASE-amd64-dvd1.iso \
@@ -66,7 +66,7 @@ FreeBSD 13.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，对于 amd64 架构，还可以将其写入 USB 闪存盘，并在能够从 USB 驱动器启动的机器上安装。它还支持引导进入基于“livefs”的救援模式。其中没有预构建的软件包。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-13.3-RELEASE-amd64-disc1.iso \
@@ -81,7 +81,7 @@ FreeBSD 13.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，对于 amd64 架构，还可以将其写入 USB 闪存盘，并在能够从 USB 驱动器启动的机器上安装。它还支持引导进入基于“livefs”的救援模式。其中没有预构建的软件包。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-13.3-RELEASE-amd64-bootonly.iso \
@@ -94,7 +94,7 @@ FreeBSD 13.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可以将其写入 USB 闪存盘，并在能够从 USB 驱动器启动的机器上安装。它还支持引导进入基于“livefs”的救援模式。其中没有预构建的软件包。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-13.3-RELEASE-amd64-memstick.img \
@@ -107,7 +107,7 @@ FreeBSD 13.3-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可以将其写入 USB 闪存盘，用于引导机器，但介质本身不包含安装发行集，与 bootonly 镜像类似。它还支持引导进入基于“livefs”的救援模式。其中没有预构建的软件包。
 
-作为使用 mini-memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
+以使用 mini-memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 **/dev/da0**，类似这样的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-13.3-RELEASE-amd64-mini-memstick.img \

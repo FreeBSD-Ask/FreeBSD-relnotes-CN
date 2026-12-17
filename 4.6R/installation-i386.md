@@ -224,7 +224,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，*`port`* 是代理 FTP 服务器的端口号。
+  上面 URL 中的 *`port`* 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串口控制台用户提示
 
@@ -279,7 +279,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/i386/4.2-RELEASE
 
 与 BSDI 的 [doscmd(1)](https://man.freebsd.org/cgi/man.cgi?query=doscmd&sektion=1&format=html) 工具相关的持续工作在许多情况下已经够用，尽管它仍有一些粗糙之处。如果你有兴趣参与这项工作，请发送邮件到 FreeBSD 模拟邮件列表 <freebsd-emulation@FreeBSD.org>，并说明你有兴趣加入这项持续的努力！
 
-FreeBSD Ports 集合中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务，以运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
+FreeBSD Ports 中的 [`emulators/pcemu`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/pcemu/pkg-descr) Port/软件包可模拟 8088 以及足够的 BIOS 服务，以运行 DOS 文本模式应用程序。它需要 X Window System（XFree86）才能运行。
 
 ## 2 发行版格式
 
@@ -311,7 +311,7 @@ README.HTM      cdrom.inf       crypto          kernel
 
 6. **floppies/** 子目录包含软盘安装镜像；有关使用它们的更多信息，请参见[第 1.3 节](https://www.freebsd.org/releases/4.6R/installation-i386.html#FLOPPIES)。
 
-7. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+7. `packages` 和 `ports` 目录包含 FreeBSD 软件包集合和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -319,7 +319,7 @@ README.HTM      cdrom.inf       crypto          kernel
 
    也可以通过将 `packages/` 中的各个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports 集合可以像任何其他发行版一样安装，解包后约需 100MB 空间。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+   Ports 可以像任何其他发行版一样安装，解包后约需 100MB 空间。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你安装了 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 
 8. 最后，`tools` 目录包含用于探测磁盘几何结构、安装引导管理器等的各种 DOS 工具。它完全是可选的，仅为方便用户而提供。
 
@@ -365,7 +365,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概览
 
-发行版的升级是通过在旧版本之上解压新版本的组件来完成的。属于旧发行版的文件不会被删除。
+升级发行版，就是在旧版本之上解压新版本的组件。属于旧发行版的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本得以保留：
 

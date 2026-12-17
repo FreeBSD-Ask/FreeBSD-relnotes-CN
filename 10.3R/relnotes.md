@@ -14,7 +14,7 @@ FreeBSD 10.3-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBS
 
 本文档介绍自 10.2-RELEASE 以来 FreeBSD 中最具用户可见性的新增或变更功能。
 
-典型的发行说明条目会记录 10.2-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或贡献软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
+典型的发行说明条目会记录 10.2-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或基本系统第三方软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
 
 ## 从旧版 FreeBSD 升级
 
@@ -69,7 +69,7 @@ FreeBSD 10.3-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBS
 
 ## 用户空间
 
-本节涵盖用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节涵盖用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ## 用户空间应用程序变更
 
@@ -119,7 +119,7 @@ FreeBSD 10.3-RELEASE 的发行说明汇总了 10.2-STABLE 开发线上对 FreeBS
 
 [ypinit(8)](https://man.freebsd.org/cgi/man.cgi?query=ypinit&sektion=8&format=html) 脚本现在支持 `eui64` NIS 映射文件。[(r287375)](http://svn.freebsd.org/viewvc/base?view=revision&revision=287375)
 
-## 贡献软件
+## 基本系统第三方软件
 
 通过导入变更集 `bf4f6ec64e`，修复了 [libarchive(3)](https://man.freebsd.org/cgi/man.cgi?query=libarchive&sektion=3&format=html) 库中处理 tar 文件稀疏文件条目时可能报告错误的缺陷。[(r286082)](http://svn.freebsd.org/viewvc/base?view=revision&revision=286082)
 

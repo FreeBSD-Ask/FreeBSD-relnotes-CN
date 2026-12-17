@@ -69,7 +69,7 @@
 
   [ftp://ftp.FreeBSD.org/pub/FreeBSD/updates/2.2.6-RELEASE/xterm](ftp://ftp.FreeBSD.org/pub/FreeBSD/updates/2.2.6-RELEASE/xterm)
 
-  或者将**最新**的 Ports 集合获取到你的机器上（参见 <http://www.FreeBSD.org/ports>），并使用 **x11/XFree86** 中的 Port 构建已应用此补丁的 xterm（截至 98/04/06）。补丁本身也可从该 Port 获取：
+  或者将**最新**的 Ports 获取到你的机器上（参见 <http://www.FreeBSD.org/ports>），并使用 **x11/XFree86** 中的 Port 构建已应用此补丁的 xterm（截至 98/04/06）。补丁本身也可从该 Port 获取：
 
   [ftp://ftp.FreeBSD.org/pub/FreeBSD/FreeBSD-current/ports/x11/XFree86/patches/patch-ag](ftp://ftp.FreeBSD.org/pub/FreeBSD/FreeBSD-current/ports/x11/XFree86/patches/patch-ag)
 

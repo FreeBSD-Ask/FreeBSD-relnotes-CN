@@ -80,11 +80,11 @@ IPFW 日志记录现在是动态的。IPFW 日志计数可以重置，任何给�
 
 修复了 amd（自动挂载守护进程）中可被远程利用的 root 漏洞。
 
-wu-ftpd Port 打上了最新补丁，以防可能的远程 root 利用。
+Port wu-ftpd 打上了最新补丁，以防可能的远程 root 利用。
 
-proftpd Port 打上了最新补丁，以防可能的远程 root 利用。
+Port proftpd 打上了最新补丁，以防可能的远程 root 利用。
 
-samba Port 打上了最新补丁，以防可能的远程 root 利用。
+Port samba 打上了最新补丁，以防可能的远程 root 利用。
 
 inn Port 更新到新版本，修正了一些缓冲区溢出。
 

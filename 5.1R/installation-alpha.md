@@ -144,7 +144,7 @@ pqb0.0.1.4.0               PQB0                       PCI EIDE
 
   在运行安装程序的机器上，进入 Options 菜单并将 Release Name 设置为 `any`。然后你可以在 FTP 站点菜单中选择“URL”，选择媒体类型 `FTP`，并输入 `ftp://machine`。
 
-  > **警告：** 这可能允许本地网络（或互联网）上的任何人对此机器进行“匿名 FTP”连接，这可能并不理想。
+  > **警告：** 这可能允许本地网络（或互联网）上的任何人对此机器发起“匿名 FTP”连接，这可能并不理想。
 
 - 如果你更愿意用 NFS 将 CDROM 直接导出给要从中安装的机器，你需要先在（带有 CDROM 驱动器的机器上的）**/etc/exports** 文件中添加一个条目。下面的示例允许机器 `ziggy.foo.com` 在安装期间通过 NFS 直接挂载 CDROM：
 
@@ -257,7 +257,7 @@ ftp://216.66.64.162/pub/FreeBSD/releases/alpha/4.2-RELEASE
   ftp://foo.bar.com:port/pub/FreeBSD
   ```
 
-  在上面的 URL 中，`port` 是代理 FTP 服务器的端口号。
+  上面 URL 中的 `port` 是代理 FTP 服务器的端口号。
 
 #### 1.5.6 串行控制台用户提示
 
@@ -331,7 +331,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 3. `base`、`catpages`、`crypto`、`dict`、`doc`、`games`、`info`、`manpages`、`proflibs` 和 `src` 目录包含 FreeBSD 本身的主要发行组件，并被拆分成较小的文件以便（在必要时）打包到软盘上。
 4. `compat1x`、`compat20`、`compat21`、`compat22`、`compat3x` 和 `compat4x` 目录包含与旧版本兼容的发行版，以单个 gzip 压缩的 tar 文件分发——它们可以在发行时安装，也可以在之后运行其 `install.sh` 脚本来安装。
 5. `floppies/` 子目录包含软盘安装镜像；使用它们的更多信息可在[软盘镜像说明](https://www.freebsd.org/releases/5.1R/installation-alpha.html#FLOPPIES)中找到。
-6. `packages` 和 `ports` 目录包含 FreeBSD 软件包和 Ports 集合。可以通过运行以下命令从 packages 目录安装软件包：
+6. `packages` 和 `ports` 目录包含 FreeBSD 软件包和 Ports。可以通过运行以下命令从 packages 目录安装软件包：
 
    ```sh
    # /stand/sysinstall configPackages
@@ -339,7 +339,7 @@ README.HTM      cdrom.inf       crypto          info            tools
 
    也可以通过将 `packages/` 中的各个文件名提供给 [pkg_add(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_add&sektion=1&format=html) 命令来安装软件包。
 
-   Ports 集合可以像任何其他发行版一样安装，解压后约需 100MB。有关 Ports 集合的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你已安装 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
+   Ports 可以像任何其他发行版一样安装，解压后约需 100MB。有关 Ports 的更多信息，可从 [http://www.FreeBSD.org/ports/](http://www.FreeBSD.org/ports/) 获取，如果你已安装 `doc` 发行版，也可从本地的 **/usr/share/doc/handbook** 获取。
 7. 最后，`tools` 目录包含各种 DOS 工具，用于发现磁盘几何结构、安装引导管理程序等。它完全是可选的，仅为方便用户而提供。
 
 一个典型的发行目录（例如 `info` 发行版）内部如下所示：
@@ -388,7 +388,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.1.1 升级概述
 
-发行版的升级是通过将新版本的组件解压覆盖到先前版本上来进行的。旧发行版中的文件不会被删除。
+升级发行版，就是把新版本的组件解压覆盖到先前版本上。旧发行版中的文件不会被删除。
 
 系统配置通过保留并恢复以下文件的先前版本来保持：
 
@@ -396,7 +396,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 与新版本对应的这些文件版本会被移到 **/etc/upgrade/**。系统管理员可以浏览这些新版本并按需合并组件。请注意，其中许多文件相互依赖，最佳的合并方式是将当前文件中的所有站点特定数据复制到新文件中。
 
-升级过程中，系统管理员会被提示选择一个位置，用于保存 **/etc/** 中的所有文件。如果对其他文件做了本地修改，之后可以从该位置取回。
+升级过程中，系统会提示管理员选择一个位置，用于保存 **/etc/** 中的所有文件。如果对其他文件做了本地修改，之后可以从该位置取回。
 
 ### 3.2 步骤
 
@@ -416,7 +416,7 @@ info.aa         info.ac         info.ae         info.mtree
 
 #### 3.2.4 安装之后
 
-安装过程完成后，系统管理员会被提示检查新的配置文件。此时应检查，确保系统配置有效。特别是应检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
+安装过程完成后，系统会提示管理员检查新的配置文件。此时应确认系统配置有效，尤其要检查 **/etc/rc.conf** 和 **/etc/fstab** 文件。
 
 ### 3.3 从源代码升级
 

@@ -302,7 +302,7 @@ ipv4_addrs_ed0="192.168.0.1/24 192.168.1.1-5/28"
 
 来自 `local_startup` 目录的启动脚本现在会与基本系统中的脚本一起，通过 [rcorder(8)](https://man.freebsd.org/cgi/man.cgi?query=rcorder&sektion=8&format=html) 进行评估。
 
-Ports Collection 中启动脚本的后缀已被移除。这意味着 `foo.sh` 被重命名为 `foo`，并且现在名称为 `foo.ORG` 之类的脚本也会被调用。建议你重新安装安装此类脚本的软件包，并删除 `local_startup` 目录中的多余文件。
+Ports 中启动脚本的后缀已被移除。这意味着 `foo.sh` 被重命名为 `foo`，并且现在名称为 `foo.ORG` 之类的脚本也会被调用。建议你重新安装安装此类脚本的软件包，并删除 `local_startup` 目录中的多余文件。
 
 已添加新的 **rc.conf** 变量 `ldconfig_local_dirs` 和 `ldconfig_local32_dirs`。它们保存本地 [ldconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=ldconfig&sektion=8&format=html) 目录的列表。
 

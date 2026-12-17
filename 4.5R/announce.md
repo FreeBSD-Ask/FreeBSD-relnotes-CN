@@ -37,7 +37,7 @@ FFS 文件系统受益于新的目录布局策略，在遍历大型目录结构�
 | FreeBSD Services Ltd. | [http://www.freebsd-services.com](http://www.freebsd-services.com) |
 | Daemon News | [http://www.bsdmall.com/freebsd1.html](http://www.bsdmall.com/freebsd1.html) |
 
-每套 CD 都包含 i386（“PC”）架构的 FreeBSD 安装程序与应用程序软件包。若要获取用于构建 Ports 集合中 Port 的 distfiles 集合，另请参阅 FreeBSD Toolkit，这是一套 6 张 CD，包含再也放不进 4 张 CD 的额外内容。
+每套 CD 都包含 i386（“PC”）架构的 FreeBSD 安装程序与应用程序软件包。若要获取用于构建 Ports 中 Port 的 distfiles 集合，另请参阅 FreeBSD Toolkit，这是一套 6 张 CD，包含再也放不进 4 张 CD 的额外内容。
 
 FreeBSD 还可通过匿名 FTP 从下列国家的镜像站点获取：阿根廷、澳大利亚、巴西、保加利亚、加拿大、中国、捷克共和国、丹麦、爱沙尼亚、芬兰、法国、德国、香港、匈牙利、冰岛、爱尔兰、以色列、日本、韩国、立陶宛、拉脱维亚、荷兰、波兰、葡萄牙、罗马尼亚、俄罗斯、沙特阿拉伯、南非、斯洛伐克共和国、斯洛文尼亚、西班牙、瑞典、台湾、泰国、乌克兰和英国。
 

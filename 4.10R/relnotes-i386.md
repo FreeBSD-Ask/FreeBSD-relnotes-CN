@@ -128,7 +128,7 @@ TCP 实现现在包含对 RFC 2385（TCP-MD5）摘要支持的部分（仅输出
 
 [which(1)](https://man.freebsd.org/cgi/man.cgi?query=which&sektion=1&format=html) 原先是 Perl 脚本，现已用 C 重新实现。
 
-### 2.4 贡献软件
+### 2.4 基本系统第三方软件
 
 **BIND** 已从 8.3.4 版更新至 8.3.7 版。
 
@@ -140,13 +140,13 @@ TCP 实现现在包含对 RFC 2385（TCP-MD5）摘要支持的部分（仅输出
 
 新增并默认启用了 distfile 的 `SIZE` 属性，可用于在获取文件前检查文件大小。`DISABLE_SIZE` 是用于禁用 distfile 大小检查的用户控制开关。对于不支持此功能的旧版 FreeBSD 上的 [fetch(1)](https://man.freebsd.org/cgi/man.cgi?query=fetch&sektion=1&format=html)，以及某些总是报告错误或虚假大小的 FTP 代理，此功能特别有用。
 
-Ports 树中新增了两个文件来跟踪值得注意的变更：**ports/CHANGES** 列出 Ports 集合及其基础设施的重大变更。**ports/UPDATING** 描述更新某些 Port 时可能遇到的潜在陷阱，类似于基本系统的 **src/UPDATING**。
+Ports 树中新增了两个文件来跟踪值得注意的变更：**ports/CHANGES** 列出 Ports 及其基础设施的重大变更。**ports/UPDATING** 描述更新某些 Port 时可能遇到的潜在陷阱，类似于基本系统的 **src/UPDATING**。
 
 ### 2.6 发布工程与集成
 
 受支持的 **GNOME** 版本已从 2.4 更新至 2.6。
 
-> **注意：** 如果你正在使用较旧的 **GNOME** 桌面本身（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)），直接用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports 集合升级它会导致严重问题。如果你是 **GNOME** 桌面用户，请仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq26.html](http://www.FreeBSD.org/gnome/docs/faq26.html) 上的说明，并使用 `gnome_upgrade.sh` 脚本正确升级到 **GNOME** 2.6。
+> **注意：** 如果你正在使用较旧的 **GNOME** 桌面本身（[x11/gnome2](http://www.FreeBSD.org/cgi/url.cgi?ports/x11/gnome2/pkg-descr)），直接用 [portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html)（[sysutils/portupgrade](http://www.FreeBSD.org/cgi/url.cgi?ports/sysutils/portupgrade/pkg-descr)）从 FreeBSD Ports 升级它会导致严重问题。如果你是 **GNOME** 桌面用户，请仔细阅读 [http://www.FreeBSD.org/gnome/docs/faq26.html](http://www.FreeBSD.org/gnome/docs/faq26.html) 上的说明，并使用 `gnome_upgrade.sh` 脚本正确升级到 **GNOME** 2.6。
 >
 > 请注意，如果你只是某些 **GNOME** 库的普通用户，[portupgrade(1)](https://man.freebsd.org/cgi/man.cgi?query=portupgrade&sektion=1&format=html) 应该足以更新你的 Port。
 

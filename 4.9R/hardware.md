@@ -1,6 +1,6 @@
 # FreeBSD 4.9-RELEASE 硬件兼容列表
 
-FreeBSD 的硬件说明针对不同平台进行了定制，因为对 FreeBSD 所做的某些更改仅适用于特定的处理器架构。
+FreeBSD 的硬件说明针对不同平台定制，因为对 FreeBSD 所做的某些更改仅适用于特定的处理器架构。
 
 FreeBSD 4.9-RELEASE 的硬件说明适用于以下平台：
 

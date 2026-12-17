@@ -414,9 +414,9 @@ TCP 栈已改为使用估算的 RTT 而非时间戳来进行接收缓冲区自�
 
 已移除对 `UDP_ENCAP_ESPINUDP_NON_IKE` 封装类型的支持。[(r315514)](http://svn.freebsd.org/viewvc/base?view=revision&revision=315514)（由 Yandex LLC 赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节涉及 FreeBSD Ports 集合、软件包基础设施，以及软件包维护和安装工具的变更。
+本节涉及 FreeBSD Ports、软件包基础设施，以及软件包维护和安装工具的变更。
 
 ### 软件包变更
 

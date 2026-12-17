@@ -42,7 +42,7 @@ FreeBSD 4.7-RELEASE 支持 i386 和 alpha 架构，可使用启动软盘直接�
 | FreeBSD Mall, Inc. | [http://www.freebsdmall.com/](http://www.freebsdmall.com/) |
 | Daemon News | [http://www.bsdmall.com/freebsd1.html](http://www.bsdmall.com/freebsd1.html) |
 
-每套 CD 或 DVD 包含 i386（“PC”）架构的 FreeBSD 安装程序和应用程序软件包。有关用于在 Ports 集合中构建 port 的一组 distfiles，请参见 FreeBSD Toolkit——这是一套 6 张 CD 的集合，包含已无法容纳在 4 张 CD 集合中的额外文件，或参见 DVD 发行版。
+每套 CD 或 DVD 包含 i386（“PC”）架构的 FreeBSD 安装程序和应用程序软件包。有关用于在 Ports 中构建 port 的一组 distfiles，请参见 FreeBSD Toolkit——这是一套 6 张 CD 的集合，包含已无法容纳在 4 张 CD 集合中的额外文件，或参见 DVD 发行版。
 
 FreeBSD 还可通过以下国家的匿名 FTP 镜像站点获取：阿根廷、澳大利亚、巴西、保加利亚、加拿大、中国、捷克共和国、丹麦、爱沙尼亚、芬兰、法国、德国、香港、匈牙利、冰岛、爱尔兰、日本、韩国、立陶宛、荷兰、新西兰、波兰、葡萄牙、罗马尼亚、俄罗斯、沙特阿拉伯、南非、斯洛伐克共和国、斯洛文尼亚、西班牙、瑞典、台湾、泰国、乌克兰和英国。
 

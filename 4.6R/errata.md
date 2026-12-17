@@ -58,7 +58,7 @@ NFS 服务器代码中的缺陷可能使远程拒绝服务攻击成为可能。�
 
 在 alpha 平台上，[de(4)](http://www.FreeBSD.org/cgi/man.cgi?query=de&sektion=4&manpath=FreeBSD+4.6-stable) 和 [txp(4)](http://www.FreeBSD.org/cgi/man.cgi?query=txp&sektion=4&manpath=FreeBSD+4.6-stable) 驱动已从软盘映像上的引导内核移至 `mfsroot` 软盘上的模块。此更改旨在让 alpha 内核能容纳在引导软盘上。此更改对所有用户都应是透明的，因为 [sysinstall(8)](http://www.FreeBSD.org/cgi/man.cgi?query=sysinstall&sektion=8&manpath=FreeBSD+4.6-stable) 会自动加载它在 `mfsroot` 软盘上找到的任何内核模块。
 
-对 `x11-servers/XFree86-4-Server` 软件包进行了若干最后时刻的补丁。这些补丁使各种服务器配置程序能更好地支持 [moused(8)](http://www.FreeBSD.org/cgi/man.cgi?query=moused&sektion=8&manpath=FreeBSD+4.6-stable) 所支持的 `sysmouse` 设备。CDROM 和 FTP 站点上的二进制软件包已包含此补丁，版本号为 4.2.0_3。然而，发行版中包含的 Ports 集合不含此补丁。要获取更新版本，请使用 **CVSup** 获取更新的 Ports 集合。
+对 `x11-servers/XFree86-4-Server` 软件包进行了若干最后时刻的补丁。这些补丁使各种服务器配置程序能更好地支持 [moused(8)](http://www.FreeBSD.org/cgi/man.cgi?query=moused&sektion=8&manpath=FreeBSD+4.6-stable) 所支持的 `sysmouse` 设备。CDROM 和 FTP 站点上的二进制软件包已包含此补丁，版本号为 4.2.0_3。然而，发行版中包含的 Ports 不含此补丁。要获取更新版本，请使用 **CVSup** 获取更新的 Ports。
 
 一些 FreeBSD/i386 用户在从某些 ATA CDROM 驱动器读取时遇到困难。已观察到此问题的具体型号包括 AOpen 48x、52x 和 56x CDROM 驱动器，以及 Mitsumi Slim CRMC-SR242S CDROM 驱动器。典型症状是控制台和／或 [dmesg(8)](http://www.FreeBSD.org/cgi/man.cgi?query=dmesg&sektion=8&manpath=FreeBSD+4.6-stable) 缓冲区中出现以下错误消息（有时伴随内核 panic）：
 

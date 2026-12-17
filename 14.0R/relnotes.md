@@ -26,11 +26,11 @@ FreeBSD 14.0-RELEASE 的这个发行版本是一个正式的 RELEASE 版本。�
 
 ## 从旧版 FreeBSD 升级
 
-在 RELEASE 版本之间进行二进制升级（以及各种安全分支的快照）是受支持的，可以使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具。二进制升级过程将更新未修改的用户空间工具，以及作为官方 FreeBSD 发行的一部分的未修改的 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求正在升级的主机具有互联网连接。请注意，freebsd-update 不能用于在升级到新的主要版本后回滚到先前版本。
+在 RELEASE 版本之间进行二进制升级（以及各种安全分支的快照）是受支持的，可以使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具。二进制升级过程将更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 **GENERIC** 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求正在升级的主机具有互联网连接。请注意，freebsd-update 不能用于在升级到新的主要版本后回滚到先前版本。
 
 从以前的版本基于源码升级（即重新编译 FreeBSD 基本系统的源代码）也受支持，具体步骤详见 **/usr/src/UPDATING** 中的说明。
 
-引导加载程序已有多项改进，建议在大多数情况下升级引导分区上的引导加载程序，特别是在系统通过 EFI 引导时。如果根文件系统位于 ZFS 文件系统上，则在升级存储池时必须更新引导加载程序，且必须先更新引导加载程序。请注意，在大多数情况下，不建议升级根文件系统的 ZFS 存储池，但更新引导加载程序可以避免将来升级存储池时导致系统无法引导。引导加载程序更新过程取决于引导方式（EFI 或 BIOS）以及磁盘分区方案。以下几节分别加以说明。
+引导加载程序已有多项改进，建议在大多数情况下升级引导分区上的引导加载程序，特别是在系统通过 EFI 引导时。如果根文件系统位于 ZFS 文件系统上，就在升级存储池时必须更新引导加载程序，且必须先更新引导加载程序。请注意，在大多数情况下，不建议升级根文件系统的 ZFS 存储池，但更新引导加载程序可以避免将来升级存储池时导致系统无法引导。引导加载程序更新过程取决于引导方式（EFI 或 BIOS）以及磁盘分区方案。以下几节分别加以说明。
 
 对于通过 EFI 引导的系统（无论使用二进制升级还是源代码升级）：MS-DOS EFI 系统分区（ESP）上有一个或多个引导加载程序的副本，固件使用这些副本引导内核。可以使用命令 `efibootmgr -v` 来确定正在使用的引导加载程序的位置。`BootCurrent` 显示的值应该是用于引导系统的当前引导配置的编号。输出的相应条目应该以 `+` 号开头，例如
 
@@ -41,7 +41,7 @@ FreeBSD 14.0-RELEASE 的这个发行版本是一个正式的 RELEASE 版本。�
 
 ESP 可能已经挂载在 **/boot/efi** 上。否则，可以手动挂载分区，使用 `efibootmgr` 输出中列出的分区（在此情况下为 `nda0p1`）：`mount_msdosfs /dev/nda0p1 /boot/efi`。有关另一个示例，请参阅 [loader.efi(8)](https://man.freebsd.org/cgi/man.cgi?query=loader.efi&sektion=8&format=html)。
 
-在 `efibootmgr -v` 输出的 `File` 字段中的值（本例中为 **\EFI\freebsd\loader.efi**），是 ESP 上正在使用的引导加载程序的 MS-DOS 名称。如果挂载点是 **/boot/efi**，则此文件将对应为 **/boot/efi/efi/freebsd/loader.efi**。（在 MS-DOSFS 文件系统上大小写不敏感；FreeBSD 使用小写。）`File` 的另一个常见值可能是 **\EFI\boot\bootXXX.efi**，其中 `XXX` 是 amd64 的 `x64`、aarch64 的 `aa64` 或 riscv64 的 `riscv64`；如果未配置其他引导加载程序，则此为默认引导加载程序。应该把 **/boot/loader.efi** 复制到 **/boot/efi** 中的正确路径来更新已配置和默认的引导加载程序。
+在 `efibootmgr -v` 输出的 `File` 字段中的值（本例中为 **\EFI\freebsd\loader.efi**），是 ESP 上正在使用的引导加载程序的 MS-DOS 名称。如果挂载点是 **/boot/efi**，此文件就对应为 **/boot/efi/efi/freebsd/loader.efi**。（在 MS-DOSFS 文件系统上大小写不敏感；FreeBSD 使用小写。）`File` 的另一个常见值可能是 **\EFI\boot\bootXXX.efi**，其中 `XXX` 是 amd64 的 `x64`、aarch64 的 `aa64` 或 riscv64 的 `riscv64`；如果未配置其他引导加载程序，它就是默认引导加载程序。应该把 **/boot/loader.efi** 复制到 **/boot/efi** 中的正确路径来更新已配置和默认的引导加载程序。
 
 对于通过 BIOS 引导并使用 GPT 分区方案的系统，除非要升级 ZFS 根存储池（不建议这样做），否则引导加载程序升级是可选的。仅当 `freebsd-boot` 分区至少为 180K 时才能升级。（现在 512K 是标准大小。）可以使用命令 `gpart show` 来确定设备名称和分区索引，例如：
 
@@ -50,7 +50,7 @@ ESP 可能已经挂载在 **/boot/efi** 上。否则，可以手动挂载分区�
           34       1024     1  freebsd-boot  (512K)
 ```
 
-使用 ZFS 时，可以通过运行命令 `gpart bootcode -b /boot/pmbr -p /boot/gptzfsboot -i 1 ada0` 来更新 bootcode。如果是 UFS 根文件系统，可以通过运行命令 `gpart bootcode -b /boot/pmbr -p /boot/gptboot -i 1 ada0` 来更新 bootcode，尽管这通常不是必需的。请注意，`freebsd-boot` 分区大小已接近硬性限制，此方案在未来可能无法支持。使用此类系统的用户应考虑升级到 EFI，可以通过从现有交换分区划分空间来实现。
+使用 ZFS 时，可以通过运行命令 `gpart bootcode -b /boot/pmbr -p /boot/gptzfsboot -i 1 ada0` 来更新 bootcode。如果是 UFS 根文件系统，可以通过运行命令 `gpart bootcode -b /boot/pmbr -p /boot/gptboot -i 1 ada0` 来更新 bootcode，尽管这通常不是必需的。请注意，`freebsd-boot` 分区大小已接近硬性限制，此方案将来可能难以维持。使用此类系统的用户应考虑升级到 EFI，可以通过从现有交换分区划分空间来实现。
 
 如果系统通过 BIOS 引导并使用 MBR 分区方案，或者 GPT `freebsd-boot` 分区小于 180K，则无法更新 bootcode，因此也无法升级根 ZFS 存储池。
 
@@ -91,9 +91,9 @@ FreeBSD 14.0 包含了自 FreeBSD 13.0 发行以来两年半的开发工作。�
 
 新增了 Intel I225 以太网控制器的 [igc(4)](https://man.freebsd.org/cgi/man.cgi?query=igc&sektion=4&format=html) 驱动程序，支持 2.5 Gbps 网卡。[517904de5cca](https://cgit.freebsd.org/src/commit/?id=517904de5cca)（由 Rubicon Communications, LLC (“Netgate”) 赞助）
 
-新增了 [mgb(4)](https://man.freebsd.org/cgi/man.cgi?query=mgb&sektion=4&format=html) 网卡驱动程序，支持 Microchip 设备 LAN7430 PCIe Gigabit Ethernet 控制器带 PHY、LAN7431 PCIe Gigabit Ethernet 控制器带 RGMII 接口。该驱动程序有一些注意事项和限制，但是是功能齐备的。[e0262ffbc6ae](https://cgit.freebsd.org/src/commit/?id=e0262ffbc6ae)（由 FreeBSD 基金会赞助）
+新增了 [mgb(4)](https://man.freebsd.org/cgi/man.cgi?query=mgb&sektion=4&format=html) 网卡驱动程序，支持 Microchip 设备 LAN7430 PCIe Gigabit Ethernet 控制器带 PHY、LAN7431 PCIe Gigabit Ethernet 控制器带 RGMII 接口。该驱动程序有一些注意事项和限制，但可以正常使用。[e0262ffbc6ae](https://cgit.freebsd.org/src/commit/?id=e0262ffbc6ae)（由 FreeBSD 基金会赞助）
 
-两个新的守护进程，[rpc.tlsclntd(8)](https://man.freebsd.org/cgi/man.cgi?query=rpc.tlsclntd&sektion=8&format=html) 和 [rpc.tlsservd(8)](https://man.freebsd.org/cgi/man.cgi?query=rpc.tlsservd&sektion=8&format=html)，现在在 amd64 和 arm64 上默认构建。它们提供了对 NFS-over-TLS 的支持，如《Towards Remote Procedure Call Encryption By Default》中所述。当指定 `WITH_OPENSSL_KTLS` 时，才会构建这些守护进程。它们使用 KTLS 对所有 NFS RPC 消息流量进行加密/解密，并通过 X.509 证书提供可选的机器身份验证。[2b9cbc85d727](https://cgit.freebsd.org/src/commit/?id=2b9cbc85d727) [59f6f5e23c1a](https://cgit.freebsd.org/src/commit/?id=59f6f5e23c1a)
+两个新的守护进程，[rpc.tlsclntd(8)](https://man.freebsd.org/cgi/man.cgi?query=rpc.tlsclntd&sektion=8&format=html) 和 [rpc.tlsservd(8)](https://man.freebsd.org/cgi/man.cgi?query=rpc.tlsservd&sektion=8&format=html)，现在在 amd64 和 arm64 上默认构建。它们提供了对 NFS-over-TLS 的支持，如《Towards Remote Procedure Call Encryption By Default》中所述。当指定 `WITH_OPENSSL_KTLS` 时，才会构建这些守护进程。它们使用 KTLS 加密/解密所有 NFS RPC 消息流量，并通过 X.509 证书提供可选的机器身份验证。[2b9cbc85d727](https://cgit.freebsd.org/src/commit/?id=2b9cbc85d727) [59f6f5e23c1a](https://cgit.freebsd.org/src/commit/?id=59f6f5e23c1a)
 
 针对 amd64 的 UEFI 固件引导兼容性得到改进。详细信息请参阅 [loader.efi(8)](https://man.freebsd.org/cgi/man.cgi?query=loader.efi&sektion=8&format=html) `amd64 Nocopy` 部分。[f75caed644a5](https://cgit.freebsd.org/src/commit/?id=f75caed644a5)（由 [FreeBSD 基金会](https://www.freebsdfoundation.org/) 赞助）
 
@@ -101,13 +101,13 @@ FreeBSD 14.0 包含了自 FreeBSD 13.0 发行以来两年半的开发工作。�
 
 [nvme(4)](https://man.freebsd.org/cgi/man.cgi?query=nvme&sektion=4&format=html) 错误处理得到了显著改进。
 
-IPv4（子）网的最小地址（主机 0）的处理方式已变更，以便在该地址未设置为广播地址的情况下，不将数据包作为广播发送。这使得最小地址可用于主机。可以使用 sysctl 参数 `net.inet.ip.broadcast_lowest` 恢复旧的行为。背景信息请参阅 [https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/](https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/)。[fd0765933c3c](https://cgit.freebsd.org/src/commit/?id=fd0765933c3c)
+IPv4（子）网的最小地址（主机 0）的处理方式已变更，除非该地址已设置为广播地址，否则不将数据包作为广播发送。最小地址由此可用于主机。可以使用 sysctl 参数 `net.inet.ip.broadcast_lowest` 恢复旧的行为。背景信息请参阅 [https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/](https://datatracker.ietf.org/doc/draft-schoen-intarea-unicast-lowest-address/)。[fd0765933c3c](https://cgit.freebsd.org/src/commit/?id=fd0765933c3c)
 
-启动脚本 [growfs(7)](https://man.freebsd.org/cgi/man.cgi?query=growfs&sektion=7&format=html) 现在在扩展根文件系统的同时，如果可能且之前不存在交换分区，则会添加一个交换分区。这在 SD 卡上使用 RAW 镜像安装时特别有用。新增了 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 变量——`growfs_swap_size`，它可以控制必要时的添加。详细信息请参阅 [growfs(7)](https://man.freebsd.org/cgi/man.cgi?query=growfs&sektion=7&format=html)。
+启动脚本 [growfs(7)](https://man.freebsd.org/cgi/man.cgi?query=growfs&sektion=7&format=html) 现在在扩展根文件系统的同时，如果可能且之前不存在交换分区，就会添加一个交换分区。这在 SD 卡上使用 RAW 镜像安装时特别有用。新增了 [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 变量——`growfs_swap_size`，它可以控制必要时的添加。详细信息请参阅 [growfs(7)](https://man.freebsd.org/cgi/man.cgi?query=growfs&sektion=7&format=html)。
 
 新增了 RC 脚本 `zpoolreguid`，它将为一个或多个 zpool 分配新的 GUID，在共享数据集的虚拟化环境中很有用。
 
-如果没有 **/etc/hostid** 文件或来自硬件的有效 UUID，则 `hostid` 启动脚本现在将生成一个随机的（版本 4）UUID。此外，如果没有 **/etc/machine-id** 文件，`hostid_save` 脚本将在 **/etc/machine-id** 中存储 hostid 的紧凑版本（不含连字符）。GLib 等库使用此文件。[62a149bf6219](https://cgit.freebsd.org/src/commit/?id=62a149bf6219) [862aab6281a5](https://cgit.freebsd.org/src/commit/?id=862aab6281a5) [baf1e9713969](https://cgit.freebsd.org/src/commit/?id=baf1e9713969) [ecad3f5c4d92](https://cgit.freebsd.org/src/commit/?id=ecad3f5c4d92) [d6852eed98ed](https://cgit.freebsd.org/src/commit/?id=d6852eed98ed)
+如果没有 **/etc/hostid** 文件或来自硬件的有效 UUID，`hostid` 启动脚本现在会生成一个随机的（版本 4）UUID。此外，如果没有 **/etc/machine-id** 文件，`hostid_save` 脚本将在 **/etc/machine-id** 中存储 hostid 的紧凑版本（不含连字符）。GLib 等库使用此文件。[62a149bf6219](https://cgit.freebsd.org/src/commit/?id=62a149bf6219) [862aab6281a5](https://cgit.freebsd.org/src/commit/?id=862aab6281a5) [baf1e9713969](https://cgit.freebsd.org/src/commit/?id=baf1e9713969) [ecad3f5c4d92](https://cgit.freebsd.org/src/commit/?id=ecad3f5c4d92) [d6852eed98ed](https://cgit.freebsd.org/src/commit/?id=d6852eed98ed)
 
 现在可以使用 `defaultrouter_fibN` 和 `ipv6_defaultrouter_fibN` [rc.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=rc.conf&sektion=5&format=html) 变量为非主要 FIB 添加默认路由。[30659d1dcbcc](https://cgit.freebsd.org/src/commit/?id=30659d1dcbcc)（由 ScaleEngine Inc. 赞助）
 
@@ -171,9 +171,9 @@ root 用户的默认 shell 现在是 [sh(1)](https://man.freebsd.org/cgi/man.cgi
 
 [bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 虚拟化程序现在具有可选的 TPM（可信平台模块）直通支持。这并非直接访问，而是将来自虚拟机的命令转发到物理 TPM。[67c26eb2a57c](https://cgit.freebsd.org/src/commit/?id=67c26eb2a57c)
 
-[bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 中的 GPU 直通已经在 AMD 和 Intel GPU 上得到改进。这是一个正在进行中的工作；直通在所有情况下都不起作用，配置尚未记录。
+[bhyve(8)](https://man.freebsd.org/cgi/man.cgi?query=bhyve&sektion=8&format=html) 中的 GPU 直通已经在 AMD 和 Intel GPU 上得到改进。这项工作仍在进行中；直通在所有情况下都不起作用，配置尚未记录。
 
-工具 [cpuset(1)](https://man.freebsd.org/cgi/man.cgi?query=cpuset&sektion=1&format=html) 已从 **/usr/bin** 移动到 **/bin**，以便在启动处理过程中始终可用。**/usr/bin/cpuset** 现在是一个符号链接。[f05948d4e98d](https://cgit.freebsd.org/src/commit/?id=f05948d4e98d)
+工具 [cpuset(1)](https://man.freebsd.org/cgi/man.cgi?query=cpuset&sektion=1&format=html) 已从 **/usr/bin** 移动到 **/bin**，使其在启动处理过程中始终可用。**/usr/bin/cpuset** 现在是一个符号链接。[f05948d4e98d](https://cgit.freebsd.org/src/commit/?id=f05948d4e98d)
 
 [date(1)](https://man.freebsd.org/cgi/man.cgi?query=date&sektion=1&format=html) 工具现在具有参数 `-z` 用于时区转换。[31edf56b1571](https://cgit.freebsd.org/src/commit/?id=31edf56b1571)
 
@@ -181,7 +181,7 @@ root 用户的默认 shell 现在是 [sh(1)](https://man.freebsd.org/cgi/man.cgi
 
 弃用的 [fmtree(8)](https://man.freebsd.org/cgi/man.cgi?query=fmtree&sektion=8&format=html) 工具已被删除。[e4d63c5d5ff8](https://cgit.freebsd.org/src/commit/?id=e4d63c5d5ff8)
 
-[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 现在说明如果升级未在进行中且不需要回滚，则可以删除 **/var/db/freebsd-update** 下的文件。[80b003e81684](https://cgit.freebsd.org/src/commit/?id=80b003e81684)（由 FreeBSD 基金会赞助）
+[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 现在说明如果没有正在进行的升级且不需要回滚，就可以删除 **/var/db/freebsd-update** 下的文件。[80b003e81684](https://cgit.freebsd.org/src/commit/?id=80b003e81684)（由 FreeBSD 基金会赞助）
 
 新的 [fwget(8)](https://man.freebsd.org/cgi/man.cgi?query=fwget&sektion=8&format=html) 工具会检查系统需要固件的外围设备，并为其安装适当的软件包。目前仅支持 PCI 子系统，目前仅知道 Intel 和 AMD GPU 的显卡固件。[d198b8774d2c](https://cgit.freebsd.org/src/commit/?id=d198b8774d2c) [d198b8774d2c](https://cgit.freebsd.org/src/commit/?id=d198b8774d2c)（由 Beckhoff Automation GmbH & Co. KG 赞助）
 
@@ -257,11 +257,11 @@ Telnet 守护进程，[telnetd(8)](https://man.freebsd.org/cgi/man.cgi?query=tel
 
 ### 已弃用应用程序
 
-[mergemaster(8)](https://man.freebsd.org/cgi/man.cgi?query=mergemaster&sektion=8&format=html) 已被废弃。其替代品是 [etcupdate(8)](https://man.freebsd.org/cgi/man.cgi?query=etcupdate&sektion=8&format=html)。[398b12691b4f](https://cgit.freebsd.org/src/commit/?id=398b12691b4f)（由 FreeBSD 基金会赞助）
+[mergemaster(8)](https://man.freebsd.org/cgi/man.cgi?query=mergemaster&sektion=8&format=html) 已被废弃。替代品是 [etcupdate(8)](https://man.freebsd.org/cgi/man.cgi?query=etcupdate&sektion=8&format=html)。[398b12691b4f](https://cgit.freebsd.org/src/commit/?id=398b12691b4f)（由 FreeBSD 基金会赞助）
 
 ### 运行时库和 API
 
-`libncursesw` 库（参见 [ncurses(3X)](https://man.freebsd.org/cgi/man.cgi?query=ncurses&sektion=3X&format=html)）已拆分为 `libtinfow` 和 `libncursesw`。链接脚本应使其对使用者透明。现在安装了 [pkg-config(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg-config&sektion=8&format=html) 文件，以便使 Port 能够从基本系统检测 `ncurses` 的设置。[396851c20aeb](https://cgit.freebsd.org/src/commit/?id=396851c20aeb)
+`libncursesw` 库（参见 [ncurses(3X)](https://man.freebsd.org/cgi/man.cgi?query=ncurses&sektion=3X&format=html)）已拆分为 `libtinfow` 和 `libncursesw`。链接脚本应使其对使用者透明。现在安装了 [pkg-config(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg-config&sektion=8&format=html) 文件，使 Port 能够从基本系统检测 `ncurses` 的设置。[396851c20aeb](https://cgit.freebsd.org/src/commit/?id=396851c20aeb)
 
 [ncurses(3X)](https://man.freebsd.org/cgi/man.cgi?query=ncurses&sektion=3X&format=html) 库现在能够使用 [terminfo(5)](https://man.freebsd.org/cgi/man.cgi?query=terminfo&sektion=5&format=html) 以及 [termcap(5)](https://man.freebsd.org/cgi/man.cgi?query=termcap&sektion=5&format=html)，并首选使用 terminfo。[61f66a1f4403](https://cgit.freebsd.org/src/commit/?id=61f66a1f4403)
 
@@ -269,7 +269,7 @@ Telnet 守护进程，[telnetd(8)](https://man.freebsd.org/cgi/man.cgi?query=tel
 
 [qsort_r(3)](https://man.freebsd.org/cgi/man.cgi?query=qsort_r&sektion=3&format=html) 的原型已修改以匹配 POSIX，该标准采用了 glibc-based 接口。[af3c78886fd8](https://cgit.freebsd.org/src/commit/?id=af3c78886fd8)
 
-对于 aarch64（arm64），已经实现了 `COMPAT_LIB32` 构建参数，并默认启用。这为 arm64 系统提供了兼容 armv7 32 位的库和头文件，以便构建和运行大多数 armv7 32 位二进制文件。[f1d5183124d3](https://cgit.freebsd.org/src/commit/?id=f1d5183124d3) [d5d97bed4ab6](https://cgit.freebsd.org/src/commit/?id=d5d97bed4ab6) [a1b675731301](https://cgit.freebsd.org/src/commit/?id=a1b675731301)
+对于 aarch64（arm64），已经实现了 `COMPAT_LIB32` 构建参数，并默认启用。这为 arm64 系统提供了兼容 armv7 32 位的库和头文件，使大多数 armv7 32 位二进制文件能够构建和运行。[f1d5183124d3](https://cgit.freebsd.org/src/commit/?id=f1d5183124d3) [d5d97bed4ab6](https://cgit.freebsd.org/src/commit/?id=d5d97bed4ab6) [a1b675731301](https://cgit.freebsd.org/src/commit/?id=a1b675731301)
 
 ## 云支持
 
@@ -317,11 +317,11 @@ FreeBSD 现在重新启动更快。添加了 sysctl `kern.reboot_wait_time` 以�
 
 已从内核开放加密框架（OCF）中删除了对非对称加密操作的支持，因为它们不被现代 OpenSSL 版本使用。[76681661be28](https://cgit.freebsd.org/src/commit/?id=76681661be28)
 
-添加了本机 [timerfd(2)](https://man.freebsd.org/cgi/man.cgi?query=timerfd&sektion=2&format=html) 设施，以便轻松移植使用 timerfd 的 Linux 程序。以前，timerfd 仅在 Linux 仿真下可用。对于仅为 FreeBSD 编写的程序，首选使用 [kqueue(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2&format=html) EVFILT_TIMER 过滤器来建立任意计时器。[af93fea71038](https://cgit.freebsd.org/src/commit/?id=af93fea71038)
+添加了本机 [timerfd(2)](https://man.freebsd.org/cgi/man.cgi?query=timerfd&sektion=2&format=html) 设施，便于移植使用 timerfd 的 Linux 程序。以前，timerfd 仅在 Linux 仿真下可用。对于仅为 FreeBSD 编写的程序，首选使用 [kqueue(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2&format=html) EVFILT_TIMER 过滤器来建立任意计时器。[af93fea71038](https://cgit.freebsd.org/src/commit/?id=af93fea71038)
 
 由 `security.bsd.see_jail_proc` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 开关控制的进程可见性策略已经过加固，防止未经授权的用户随机尝试杀死、变更优先级或调试同一子 Jail 中具有相同（实际）UID 的进程——此前只要猜对 PID，即使这些进程对该用户不可见，此类操作也会成功。它也可以被 MAC 策略覆盖，就像其他进程可见性策略一样。[7e21c691f295](https://cgit.freebsd.org/src/commit/?id=7e21c691f295) [63c01c18a8d3](https://cgit.freebsd.org/src/commit/?id=63c01c18a8d3)（由 Kumacom, SAS 赞助）（由 FreeBSD 基金会赞助）
 
-由 `security.bsd.see_other_gids` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 开关控制的进程可见性策略已修复，以考虑进程的实际组而不是其有效组，以确定试图访问进程的用户是否是进程组的成员。其原理是，某些用户应该继续看到他们启动的进程，即使这些进程通过设置组 ID 位而获得更高的权限，而不应看到由特权用户临时进入其主组所启动的进程。这种新行为与 `security.bsd.see_other_uids` 一直在为用户 ID 执行的操作相一致（即，考虑一些进程的实际用户 ID 而不是有效 ID）。[26ff4836c888](https://cgit.freebsd.org/src/commit/?id=26ff4836c888)（由 Kumacom, SAS 赞助）（由 FreeBSD 基金会赞助）
+由 `security.bsd.see_other_gids` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 开关控制的进程可见性策略已修复，以考虑进程的实际组而不是其有效组，以确定试图访问进程的用户是否是进程组的成员。这样做的理由是，某些用户应该继续看到他们启动的进程，即使这些进程通过设置组 ID 位而获得更高的权限，而不应看到由特权用户临时进入其主组所启动的进程。这种新行为与 `security.bsd.see_other_uids` 一直在为用户 ID 执行的操作相一致（即，考虑一些进程的实际用户 ID 而不是有效 ID）。[26ff4836c888](https://cgit.freebsd.org/src/commit/?id=26ff4836c888)（由 Kumacom, SAS 赞助）（由 FreeBSD 基金会赞助）
 
 现在已自动封堵影响 AMD Zen2 处理器的 Zenbleed 漏洞（通过 chicken bit），防止在受影响的机器上发生错误行为和数据泄漏。如果需要，可以通过 [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) `machdep.mitigations.zenbleed.enable` 开关手动控制是否应用这种缓解措施。更多信息请参阅新的 [mitigations(7)](https://man.freebsd.org/cgi/man.cgi?query=mitigations&sektion=7&format=html) 手册页。[aea76bab1416](https://cgit.freebsd.org/src/commit/?id=aea76bab1416)（由 FreeBSD 基金会赞助）
 
@@ -337,7 +337,7 @@ FreeBSD 现在重新启动更快。添加了 sysctl `kern.reboot_wait_time` 以�
 
 在使用默认的 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 控制台时，默认情况下不再启用可听的响铃。可以使用以下命令启用它：`sysctl kern.vt.enable_bell=1` 和 `kbdcontrol -b normal`。[225639e7db68](https://cgit.freebsd.org/src/commit/?id=225639e7db68)
 
-在 DPAA2（第二代数据路径加速架构，出现在一些 NXP SoC 中的硬件级网络架构）中有所改进。它运行由 NXP 提供的固件，该固件提供 DPAA2 对象作为抽象层，并提供 `dpni` 网络接口。DPAA2 通道之间的分离已经显著改进，以隔离对 DMA 资源和清理操作的访问，并在网络负载较重（1 Gbit/s 链接）时避免内核 panic。其他改进包括 FDT / ACPI MDIO 支持，通过 DPAA2 进行网络启动以及单独的命令门户（DPMCP）支持。
+在 DPAA2（第二代数据路径加速架构，出现在一些 NXP SoC 中的硬件级网络架构）中有所改进。它运行由 NXP 提供的固件，该固件提供 DPAA2 对象作为抽象层，并提供 `dpni` 网络接口。DPAA2 通道之间的分离已经显著改进，以隔离对 DMA 资源和清理操作的访问，并在网络负载较重（1 Gbit/s 链接）时避免内核 panic。其他改进包括 FDT / ACPI MDIO 支持，通过 DPAA2 网络启动以及单独的命令门户（DPMCP）支持。
 
 已添加对 Arm Corelink DMC-620 内存控制器和 CMN-600 一致性网格网络控制器的支持，已添加到 [hwpmc(4)](https://man.freebsd.org/cgi/man.cgi?query=hwpmc&sektion=4&format=html) 和 `libpmc`。请参阅 [pmc.dmc-620(3)](https://man.freebsd.org/cgi/man.cgi?query=pmc.dmc-620&sektion=3&format=html) 和 [pmc.cmn-600(3)](https://man.freebsd.org/cgi/man.cgi?query=pmc.cmn-600&sektion=3&format=html)。[1459a22787ea](https://cgit.freebsd.org/src/commit/?id=1459a22787ea) [59191f3573f6](https://cgit.freebsd.org/src/commit/?id=59191f3573f6)（由 ARM 赞助）（由 Ampere Computing 赞助）
 
@@ -359,7 +359,7 @@ Linux 设备驱动程序的 KPI 稳定性有所修复和增强，以及无线驱
 
 x86 **GENERIC** 内核配置中已删除 [pms(4)](https://man.freebsd.org/cgi/man.cgi?query=pms&sektion=4&format=html) 驱动程序 `pmspcv`，因为它很大且使用不常见。可以通过在 [loader.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=loader.conf&sektion=5&format=html) 中放置 `pmspcv_load="YES"` 来将其加载为模块。[95e4f5ef7cce](https://cgit.freebsd.org/src/commit/?id=95e4f5ef7cce)（由 Rubicon Communications, LLC (“Netgate”) 赞助）
 
-x86 **GENERIC** 和 **MINIMAL** 内核配置中已删除了 VESA 参数。它仍然可用作内核模块。VESA 不被默认控制台 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 使用。[777526ed8382](https://cgit.freebsd.org/src/commit/?id=777526ed8382) [b8cf1c5c30a5](https://cgit.freebsd.org/src/commit/?id=b8cf1c5c30a5)（由 FreeBSD 基金会赞助）
+x86 **GENERIC** 和 **MINIMAL** 内核配置中已删除了 VESA 参数。它仍然可用作内核模块。默认控制台 [vt(4)](https://man.freebsd.org/cgi/man.cgi?query=vt&sektion=4&format=html) 不使用 VESA。[777526ed8382](https://cgit.freebsd.org/src/commit/?id=777526ed8382) [b8cf1c5c30a5](https://cgit.freebsd.org/src/commit/?id=b8cf1c5c30a5)（由 FreeBSD 基金会赞助）
 
 已删除 ISA 声卡的驱动程序。[92e6b4712b53](https://cgit.freebsd.org/src/commit/?id=92e6b4712b53) [df51e63eb5d7](https://cgit.freebsd.org/src/commit/?id=df51e63eb5d7) [aa83e9b189d6](https://cgit.freebsd.org/src/commit/?id=aa83e9b189d6) [754decef384a](https://cgit.freebsd.org/src/commit/?id=754decef384a) [5126e5eeeb5e](https://cgit.freebsd.org/src/commit/?id=5126e5eeeb5e) [716924cb4832](https://cgit.freebsd.org/src/commit/?id=716924cb4832) [9054e296819f](https://cgit.freebsd.org/src/commit/?id=9054e296819f)（由 FreeBSD 基金会赞助）
 
@@ -413,7 +413,7 @@ NFSv4.1/4.2 挂载在使用 `intr` 挂载参数时现在基本可用（尽管不
 
 已向超级块、柱组映射和 inode 添加了校验散列，以检测错误。对于超级块（120）和柱组（20），检查范围远比以前的魔数检查广泛得多。（由 FreeBSD 基金会赞助）
 
-[libufs(3)](https://man.freebsd.org/cgi/man.cgi?query=libufs&sektion=3&format=html) 库已更新以包含这些检查，以便所有文件系统工具现在都会执行这些检查。检查在一个内核文件中实现，该文件也被 libufs 包含。对 libufs 的另一项变更是，查找备用超级块的代码已从 [fsck_ffs(8)](https://man.freebsd.org/cgi/man.cgi?query=fsck_ffs&sektion=8&format=html) 移到了共享文件中，因此它现在可在内核加载器以及所有文件系统工具中使用。（由 FreeBSD 基金会赞助）
+[libufs(3)](https://man.freebsd.org/cgi/man.cgi?query=libufs&sektion=3&format=html) 库已更新以包含这些检查，使所有文件系统工具现在都会执行这些检查。检查在一个内核文件中实现，该文件也被 libufs 包含。对 libufs 的另一项变更是，查找备用超级块的代码已从 [fsck_ffs(8)](https://man.freebsd.org/cgi/man.cgi?query=fsck_ffs&sektion=8&format=html) 移到了共享文件中，因此它现在可在内核加载器以及所有文件系统工具中使用。（由 FreeBSD 基金会赞助）
 
 ### ZFS 变更
 
@@ -468,11 +468,11 @@ EC2 实例现在在可用的情况下使用 UEFI 引导，大大加速了引导�
 
 已删除不推荐使用的 `NgATM`（netgraph ATM 支持）和残余的 ATM 支持。
 
-[pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 包过滤器现在支持使用 OpenBSD 语法和行为清理。如果没有 FreeBSD 清理规则，则全局参数 `set reassemble yes | no [ no-df]` 确定是否进行分组重组。清理，例如设置 tos、ttl 等，可以在匹配和传递规则中完成，这也使这些规则具有状态。与 OpenBSD 一样，现在完全支持匹配规则，不仅适用于 [dummynet(4)](https://man.freebsd.org/cgi/man.cgi?query=dummynet&sektion=4&format=html) 队列。[39282ef356db](https://cgit.freebsd.org/src/commit/?id=39282ef356db)（由 InnoGames GmbH 赞助）
+[pf(4)](https://man.freebsd.org/cgi/man.cgi?query=pf&sektion=4&format=html) 包过滤器现在支持使用 OpenBSD 语法和行为清理。如果没有 FreeBSD 清理规则，全局参数就 `set reassemble yes | no [ no-df]` 确定是否进行分组重组。清理，例如设置 tos、ttl 等，可以在匹配和传递规则中完成，这也使这些规则具有状态。与 OpenBSD 一样，现在完全支持匹配规则，不仅适用于 [dummynet(4)](https://man.freebsd.org/cgi/man.cgi?query=dummynet&sektion=4&format=html) 队列。[39282ef356db](https://cgit.freebsd.org/src/commit/?id=39282ef356db)（由 InnoGames GmbH 赞助）
 
 现在可以使用 IPv6 传输 [pfsync(4)](https://man.freebsd.org/cgi/man.cgi?query=pfsync&sektion=4&format=html)。[6fc7fc2dbb2b](https://cgit.freebsd.org/src/commit/?id=6fc7fc2dbb2b)（由 InnoGames GmbH 赞助）（由 FreeBSD 基金会赞助）
 
-已扩展 [pfsync(4)](https://man.freebsd.org/cgi/man.cgi?query=pfsync&sektion=4&format=html) 数据包格式以改进对排队、清理和路由规则的支持。此格式与旧版本不兼容。可以使用 `ifconfig pfsync0 version 1301` 选择旧格式。如果 pfsync 集群的成员没有同时升级，则这一点尤为重要。
+已扩展 [pfsync(4)](https://man.freebsd.org/cgi/man.cgi?query=pfsync&sektion=4&format=html) 数据包格式以改进对排队、清理和路由规则的支持。此格式与旧版本不兼容。可以使用 `ifconfig pfsync0 version 1301` 选择旧格式。如果 pfsync 集群的成员没有同时升级，这一点就尤为重要。
 
 已将 WiFi 6 支持添加到 wpa（[wpa_supplicant(8)](https://man.freebsd.org/cgi/man.cgi?query=wpa_supplicant&sektion=8&format=html) 和 [hostapd(8)](https://man.freebsd.org/cgi/man.cgi?query=hostapd&sektion=8&format=html)）。[c1d255d3ffdb](https://cgit.freebsd.org/src/commit/?id=c1d255d3ffdb) [3968b47cd974](https://cgit.freebsd.org/src/commit/?id=3968b47cd974) [bd452dcbede6](https://cgit.freebsd.org/src/commit/?id=bd452dcbede6)
 

@@ -20,7 +20,7 @@ FreeBSD 14.5-RELEASE 此发行版属于正式发行版，可从 [https://www.Fre
 
 本文介绍了自 14.4-RELEASE 以来 FreeBSD 中用户最易察觉的新增或变更功能。一般而言，除非特别标记为已合并（MERGED）的功能，本文所述变更均为 14-STABLE 分支所独有。
 
-典型的发行说明条目记录的是 14.4-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新命令或选项、重大缺陷修复，或贡献软件升级。这些条目也可能列出主要 Ports/软件包或发布工程实践的变更。显然，发行说明无法列出两次发行之间的每一处改动；本文主要关注安全公告、用户可见的变更和重大架构改进。
+典型的发行说明条目记录的是 14.4-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新命令或选项、重大缺陷修复，或基本系统第三方软件升级。这些条目也可能列出主要 Ports/软件包或发布工程实践的变更。显然，发行说明无法列出两次发行之间的每一处改动；本文主要关注安全公告、用户可见的变更和重大架构改进。
 
 ## 从旧版本 FreeBSD 升级
 
@@ -109,7 +109,7 @@ FreeBSD 14.5-RELEASE 此发行版属于正式发行版，可从 [https://www.Fre
 
 ## 用户空间
 
-本节介绍用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节介绍用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ### 用户空间配置变更
 
@@ -133,7 +133,7 @@ local-unbound-setup 现在能在仅支持 IPv6 的系统上正确配置 DNS 解�
 
 [daemon(8)](https://man.freebsd.org/cgi/man.cgi?query=daemon&sektion=8&format=html) 工具现支持 `-m` 选项来指定输出文件的模式，使非 root 的日志收集程序也能访问日志文件。[cc35db95eb9e](https://cgit.freebsd.org/src/commit/?id=cc35db95eb9e)。
 
-### 贡献软件
+### 基本系统第三方软件
 
 FreeBSD 上 clang 的默认链接器现为 ld.lld（LLD），而不再沿用通用的 ld 搜索路径。[f81c82a9db12](https://cgit.freebsd.org/src/commit/?id=f81c82a9db12)。
 
@@ -179,7 +179,7 @@ USB 厂商列表已更新至 2025.12.13。[2f866e0547bd](https://cgit.freebsd.or
 
 ### 弃用的应用程序
 
-[lpr(1)](https://man.freebsd.org/cgi/man.cgi?query=lpr&sektion=1&format=html) 系列程序已弃用，可能在 FreeBSD 16.0 之前移除。Ports 集合中提供了维护更完善的替代品（print/cups、sysutils/LPRng）。[b734006cafa1](https://cgit.freebsd.org/src/commit/?id=b734006cafa1)。
+[lpr(1)](https://man.freebsd.org/cgi/man.cgi?query=lpr&sektion=1&format=html) 系列程序已弃用，可能在 FreeBSD 16.0 之前移除。Ports 中提供了维护更完善的替代品（print/cups、sysutils/LPRng）。[b734006cafa1](https://cgit.freebsd.org/src/commit/?id=b734006cafa1)。
 
 ### 运行时库与 API
 
@@ -239,7 +239,7 @@ libc 现已提供 inotify API，包含 [inotify_init(3)](https://man.freebsd.org
 
 ### 引导加载器变更
 
-修复了 amd64 上 [loader.efi(8)](https://man.freebsd.org/cgi/man.cgi?query=loader.efi&sektion=8&format=html) 的一处引导缺陷：在页表计算之后较晚进行的暂存区移动可能导致引导失败，尤其是在加载微码或大量模块时。[8dca7fccfa65](https://cgit.freebsd.org/src/commit/?id=8dca7fccfa65)。（由 Netflix 赞助）
+修复了 amd64 上 [loader.efi(8)](https://man.freebsd.org/cgi/man.cgi?query=loader.efi&sektion=8&format=html) 的一处引导缺陷：在页表计算之后较晚的暂存区移动可能导致引导失败，尤其是在加载微码或大量模块时。[8dca7fccfa65](https://cgit.freebsd.org/src/commit/?id=8dca7fccfa65)。（由 Netflix 赞助）
 
 powerpc64le 上的引导加载器通过添加填充，规避了 QEMU 中的 SLOF 缺陷，修复了小端 PowerPC 系统上的引导问题。[5d2b9a17b9c6](https://cgit.freebsd.org/src/commit/?id=5d2b9a17b9c6)。（由 Netflix 赞助）
 
@@ -305,9 +305,9 @@ GEOM 及相关工具（[gcache(8)](https://man.freebsd.org/cgi/man.cgi?query=gca
 
 [style(9)](https://man.freebsd.org/cgi/man.cgi?query=style&sektion=9&format=html) 新增了 C++ 风格指南一节。[e8a09797dd19](https://cgit.freebsd.org/src/commit/?id=e8a09797dd19)。（由 Chelsio Communications 赞助）
 
-## Ports 集合与软件包基础设施
+## Ports 与软件包基础设施
 
-本节介绍 FreeBSD Ports 集合、软件包基础设施以及软件包维护和安装工具的变更。
+本节介绍 FreeBSD Ports、软件包基础设施以及软件包维护和安装工具的变更。
 
 ### 打包变更
 

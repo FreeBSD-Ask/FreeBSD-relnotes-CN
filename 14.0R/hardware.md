@@ -140,7 +140,7 @@ FreeBSD 目前支持以下平台：
 
 本节介绍 FreeBSD 当前已知支持的设备。其他配置也可能可用，但尚未经过测试。欢迎对本列表提出反馈、更新和修正。
 
-在可能的情况下，此处列出适用于各设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），则在此处给出引用。关于所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
+在可能的情况下，此处列出适用于各设备或设备类的驱动。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），就会在此处给出引用。关于所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
 
 > **注意**：
 >
@@ -303,7 +303,7 @@ FreeBSD 目前支持以下平台：
 
 此外，与 **ata(4)** 的 atamarvell 和 atajmicron 驱动配合，它支持传统 PATA + AHCI-SATA 组合控制器的 AHCI 部分，例如 JMicron JMB36x 和 Marvell 88SE61xx。
 
-[ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动还支持作为 PCI 桥接 **nvme(4)** 的 AHCI 设备，使用 Intel Rapid Storage Technology（RST）。要使用 **nvme(4)** 设备，必须在 BIOS 中将 SATA 模式设置为 AHCI（从 RST 切换），或者接受因中断共享导致 RST 启用时的性能。FreeBSD 会自动检测处于 RST 模式且具有此扩展的 AHCI 设备。当检测到时，[ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 会挂载 **nvme(4)** 子设备到 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 设备。
+[ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 驱动还支持充当 **nvme(4)** PCI 桥接器的 AHCI 设备，使用 Intel Rapid Storage Technology（RST）。要使用 **nvme(4)** 设备，必须在 BIOS 中将 SATA 模式设置为 AHCI（从 RST 切换），或者接受因中断共享导致 RST 启用时的性能。FreeBSD 会自动检测处于 RST 模式且具有此扩展的 AHCI 设备。当检测到时，[ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 会挂载 **nvme(4)** 子设备到 [ahci(4)](https://man.freebsd.org/cgi/man.cgi?query=ahci&sektion=4&format=html) 设备。
 
 [ahd(4)](https://man.freebsd.org/cgi/man.cgi?query=ahd&sektion=4&format=html) 驱动支持以下：
 
@@ -443,7 +443,7 @@ VIA：
 
 上述部分芯片可配置为 AHCI 模式。在此情况下，它们由 **ahci(4)** 驱动替代。
 
-未知 ATA 芯片组以 PIO 模式支持，如果标准 busmaster DMA 寄存器存在且包含有效设置，则也启用 DMA，但最大模式限制为 UDMA33，因为不知道芯片组能做什么以及如何编程。
+未知 ATA 芯片组以 PIO 模式支持，如果标准 busmaster DMA 寄存器存在且包含有效设置，也会启用 DMA，但最大模式限制为 UDMA33，因为不知道芯片组能做什么以及如何编程。
 
 [ciss(4)](https://man.freebsd.org/cgi/man.cgi?query=ciss&sektion=4&format=html) 驱动支持以下控制器：
 
@@ -721,7 +721,7 @@ Qlogic QLE2874（又名 2814）
 
 这些系统还包含集成 RAID 镜像和集成 RAID 镜像增强功能，此驱动也支持。
 
-`SAS` 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4100。注意，此控制器可同时驱动 SAS 和 SATA 驱动器或其混合。集成 RAID 镜像可用于这些控制器的支持充其量是有限的。
+`SAS` 控制器芯片也出现在许多新的 AMD/Opteron 系统上，例如 Sun 4100。注意，此控制器可同时驱动 SAS 和 SATA 驱动器或其混合。这些控制器提供的集成 RAID 镜像支持充其量也很有限。
 
 `Fibre Channel` 控制器芯片组支持多种速度和系统。`Apple` 光纤通道 HBA 实际上是 `FC949ES` 卡。
 
@@ -1695,7 +1695,7 @@ Agere ET1310 千兆以太网适配器（[et(4)](https://man.freebsd.org/cgi/man.
 *	Netgear GA620 Gigabit Ethernet adapter (1000baseSX)
 *	Netgear GA620T Gigabit Ethernet adapter (1000baseT)
 
-以下适配器也应该被支持，但尚未经过测试：
+以下适配器也应受支持，但尚未经过测试：
 
 *	Asante GigaNIX1000T Gigabit Ethernet adapter
 *	Asante PCI 1000BASE-SX Gigabit Ethernet adapter
@@ -2464,7 +2464,7 @@ Marvell 88W8363 IEEE 802.11n 无线网络适配器（[mwl(4)](https://man.freebs
 
 ### 串行接口
 
-核心组件和内核接口通过硬件接口连接。此接口作为硬件的抽象，允许不同的 UART 用于串行通信。
+核心组件和内核接口通过硬件接口连接。此接口是硬件的抽象层，允许不同的 UART 用于串行通信。
 
 [uart(4)](https://man.freebsd.org/cgi/man.cgi?query=uart&sektion=4&format=html) 驱动支持以下类别的 UART：
 

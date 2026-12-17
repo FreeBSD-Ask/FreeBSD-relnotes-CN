@@ -508,7 +508,7 @@ FreeBSD 是来自世界各地数十乃至数百位个人共同努力的结晶，
 
 <http://www.FreeBSD.org/handbook/donors.html> 上列出的捐赠者。
 
-Justin M. Seger，几乎凭一己之力把 Ports 集合转换为 ELF。
+Justin M. Seger，几乎凭一己之力把 Ports 转换为 ELF。
 
 Doug Rabson 和 John Birrell，他们促成了 FreeBSD/alpha 的实现，也感谢 NetBSD 项目的大量间接帮助。
 

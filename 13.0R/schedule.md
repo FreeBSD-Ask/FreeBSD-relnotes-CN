@@ -8,7 +8,7 @@
 
 ## 计划
 
-在 `head` 冻结期间，发布工程团队可能会创建 ALPHA 快照以供测试。由于 ALPHA 快照的频率和总数取决于 `head` 分支冻结时间的长短，因此不提供正式计划。
+在 `head` 冻结期间，发布工程团队可能会创建 ALPHA 快照以供测试。ALPHA 快照的频率和总数取决于 `head` 分支冻结时间的长短，因此不提供正式计划。
 
 有关 ALPHA 快照可用性的公告将发送至 [freebsd-current@FreeBSD.org](mailto:freebsd-current@FreeBSD.org) 和 [freebsd-snapshots@FreeBSD.org](mailto:freebsd-snapshots@FreeBSD.org) 邮件列表。
 

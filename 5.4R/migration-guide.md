@@ -73,7 +73,7 @@ FreeBSD 5.*X* 的一大吸引力在于诸多新功能，通常涉及无法移植
 
 FreeBSD 4.*X* 与 5.*X* 之间的某些差异值得特别提及，因为它们涉及重大架构变化，或在某些方面破坏了向后兼容性。虽然这些变化不太可能导致数据丢失，但可能让不谨慎的用户感到困惑。一些显著的例子如下：
 
-- FreeBSD 基本系统功能中的若干部分已移至 FreeBSD Ports Collection，通常是因为以那种形式更易维护，或因为它们并非系统真正必需的部分。最显著的例子是 **Perl**（在 FreeBSD Ports Collection 中为 [`lang/perl5.8`](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr)），它原先位于基本系统中，使升级变得麻烦。以前依赖 **Perl** 的基本系统工具要么被重写（如果仍然适用），要么被移除（如果已过时）。其他例子包括 **UUCP**（在 Ports Collection 中为 [`net/freebsd-uucp`](http://www.FreeBSD.org/cgi/url.cgi?ports/net/freebsd-uucp/pkg-descr)）、`doscmd` 工具（[`emulators/doscmd`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr)），以及许多传统游戏（[`games/freebsd-games`](http://www.FreeBSD.org/cgi/url.cgi?ports/games/freebsd-games/pkg-descr)）。
+- FreeBSD 基本系统功能中的若干部分已移至 FreeBSD Ports，通常是因为以那种形式更易维护，或因为它们并非系统真正必需的部分。最显著的例子是 **Perl**（在 FreeBSD Ports 中为 [`lang/perl5.8`](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr)），它原先位于基本系统中，使升级变得麻烦。以前依赖 **Perl** 的基本系统工具要么被重写（如果仍然适用），要么被移除（如果已过时）。其他例子包括 **UUCP**（在 Ports 中为 [`net/freebsd-uucp`](http://www.FreeBSD.org/cgi/url.cgi?ports/net/freebsd-uucp/pkg-descr)）、`doscmd` 工具（[`emulators/doscmd`](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr)），以及许多传统游戏（[`games/freebsd-games`](http://www.FreeBSD.org/cgi/url.cgi?ports/games/freebsd-games/pkg-descr)）。
 - 内核数据结构和 ABI/API 的变更意味着许多第三方二进制设备驱动必须修改后才能在 FreeBSD 5.*X* 下正常工作。在某些（希望是罕见的）情况下，用户可见的数据结构发生了变化，需要重新编译应用程序或重装 Ports/软件包。与 4.*X* 系列一样，FreeBSD 开发团队的目标是不允许 5.*X* 分支未来发行版中出现不兼容的变更。
 - 基本系统某些部分因用户和维护者短缺而失修，这些已被移除。例子包括生成 `a.out` 风格的可执行文件、[^1] XNS 网络支持和 X-10 控制器驱动。还发现许多其他旧 ISA 设备的驱动无法工作并将其移除。更多细节见发行说明。
 - 在 FreeBSD/i386 4.*X* 上，ISA 设备的配置最初在内核配置中指定。这些配置可以在启动时用交互式 **UserConfig** 工具修改。在 FreeBSD 5.*X* 上，这两种机制都被 [device.hints(5)](https://man.freebsd.org/cgi/man.cgi?query=device.hints&sektion=5&format=html) 机制取代，从而无需在内核中硬编码 ISA 配置参数。启动时的 ISA 配置不再是菜单驱动，而是通过在引导加载程序命令行提示符输入新参数来完成。
@@ -86,7 +86,7 @@ FreeBSD 4.*X* 与 5.*X* 之间的某些差异值得特别提及，因为它们�
 - X Window System 的 **Xorg** 实现从 5.3-RELEASE 起成为 FreeBSD 5.*X* 的默认实现。截至本文撰写时，**XFree86™** 仍是 FreeBSD 4.*X* 的默认实现。有关这些版本之间差异以及现有系统升级信息的更多内容，可在 FreeBSD 手册的 [X Window System](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/x11.html) 章节中找到。
 - 文档（如 FreeBSD [手册](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/index.html) 和 [FAQ](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/faq/index.html)）仍在更新，以反映最近对 FreeBSD 5.*X* 所做的变更。
 
-更多信息可在各 FreeBSD 5.*X* 发行版的发行说明以及 FreeBSD 源代码树中的 `src/UPDATING` 文件中找到。FreeBSD Ports Collection 的重要变更列在 Ports 树的 `ports/UPDATING` 和 `ports/CHANGES` 文件中。
+更多信息可在各 FreeBSD 5.*X* 发行版的发行说明以及 FreeBSD 源代码树中的 `src/UPDATING` 文件中找到。FreeBSD Ports 的重要变更列在 Ports 树的 `ports/UPDATING` 和 `ports/CHANGES` 文件中。
 
 ## 5 从 FreeBSD 4.*X* 升级的说明
 
@@ -275,11 +275,11 @@ CDROM 的布局已从 4.*X* 系列发生变化。从 5.4-RELEASE 开始，除 ia
 
 19. 重新引导。
 
-升级基本系统后，通常需要升级一些非基本系统组件以恢复正常功能。**Perl** 不再是基本系统的一部分，应当从 Ports Collection（具体来说是 [`lang/perl5.8`](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr) Port）或从软件包安装。此安装后，所有依赖 **Perl** 的 Ports 和/或软件包都需要重新安装。
+升级基本系统后，通常需要升级一些非基本系统组件以恢复正常功能。**Perl** 不再是基本系统的一部分，应当从 Ports（具体来说是 [`lang/perl5.8`](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr) Port）或从软件包安装。此安装后，所有依赖 **Perl** 的 Ports 和/或软件包都需要重新安装。
 
 运行 FreeBSD 4.*X* 二进制文件需要一组兼容性库。这些可以通过安装 [`misc/compat4x`](http://www.FreeBSD.org/cgi/url.cgi?ports/misc/compat4x/pkg-descr) 软件包/Port 来获得。
 
-如前所述，**Xorg** 是 X Window System 的默认实现。Ports Collection（以及软件包）依赖此变更来满足依赖关系。要将已安装的窗口系统从 **XFree86** 转换为 **Xorg**，请参阅 FreeBSD 手册中的 [安装 X11](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/x-install.html) 章节。
+如前所述，**Xorg** 是 X Window System 的默认实现。Ports（以及软件包）依赖此变更来满足依赖关系。要将已安装的窗口系统从 **XFree86** 转换为 **Xorg**，请参阅 FreeBSD 手册中的 [安装 X11](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/x-install.html) 章节。
 
 ## 6 总结
 

@@ -8,7 +8,7 @@
 
 **主题：** FreeBSD 4.9-RELEASE 现已发布
 
-我很高兴地宣布 FreeBSD 4.9-RELEASE 现已发布，这是 FreeBSD -STABLE 开发分支的最新发行版本。自 2003 年 4 月的 FreeBSD 4.8-RELEASE 以来，我们对基本系统中的许多软件程序进行了保守的更新，处理了已知的安全问题，并从 5.1 合并了对采用页地址扩展（PAE）的大内存 i386 机器的支持。
+我很高兴地宣布 FreeBSD 4.9-RELEASE 现已发布，这是 FreeBSD -STABLE 开发分支的最新发行版本。自 2003 年 4 月的 FreeBSD 4.8-RELEASE 以来，我们保守更新了基本系统中的许多软件程序，处理了已知的安全问题，并从 5.1 合并了对采用页地址扩展（PAE）的大内存 i386 机器的支持。
 
 有关新功能和已知问题的完整列表，请参见发行说明和勘误列表，可从以下地址获取：
 
@@ -35,7 +35,7 @@ FreeBSD 4.9-RELEASE 支持 i386 和 alpha 架构，可以使用启动软盘直�
 | FreeBSD Mall, Inc. | [http://www.freebsdmall.com/](http://www.freebsdmall.com/) |
 | Daemon News | [http://www.bsdmall.com/freebsd1.html](http://www.bsdmall.com/freebsd1.html) |
 
-每套 CD 或 DVD 都包含 i386（“PC”）架构的 FreeBSD 安装程序和应用程序软件包。如需用于在 Ports 集合中构建 Port 的 distfiles 集合，请参见 FreeBSD Toolkit，这是一套 6 张 CD，包含 4 张 CD 套装已无法容纳的额外内容，或参见 DVD 发行版。
+每套 CD 或 DVD 都包含 i386（“PC”）架构的 FreeBSD 安装程序和应用程序软件包。如需用于在 Ports 中构建 Port 的 distfiles 集合，请参见 FreeBSD Toolkit，这是一套 6 张 CD，包含 4 张 CD 套装已无法容纳的额外内容，或参见 DVD 发行版。
 
 如果你无力购买介质形式的 FreeBSD，或只是想将其用于推广目的，那就尽管下载 ISO 镜像。我们无法保证所有镜像站点都会提供较大的 ISO 镜像，但至少可以从以下站点获取：
 

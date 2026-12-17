@@ -72,7 +72,7 @@ OpenSSL 已升级到 0.9.5a，包含大量错误修复和改进。
 
 **finger(1)** 现在可以通过 **finger.conf(5)** 文件支持 finger 别名。
 
-RSA Security 已放弃对 RSA 算法的所有专利权（在专利即将到期的两周前）。因此，OpenSSL 对 RSA 算法的原生实现现在默认启用，美国居民不再需要 rsaref Port 和 librsaUSA。
+RSA Security 已放弃对 RSA 算法的所有专利权（在专利即将到期的两周前）。因此，OpenSSL 对 RSA 算法的原生实现现在默认启用，美国居民不再需要 Port rsaref 和 librsaUSA。
 
 新安装中 sshd 现在默认启用。
 
@@ -534,7 +534,7 @@ FreeBSD 凝聚了来自世界各地的数十人乃至数百人的累积工作，
 特别感谢：
 
 - 列于 <http://www.FreeBSD.org/handbook/donors.html> 的捐赠者
-- Justin M. Seger <jseger@FreeBSD.org>，几乎凭一己之力将 Ports 集合转换为 ELF。
+- Justin M. Seger <jseger@FreeBSD.org>，几乎凭一己之力将 Ports 转换为 ELF。
 - Doug Rabson <dfr@FreeBSD.org> 和 John Birrell <jb@FreeBSD.org>，使 FreeBSD/alpha 成为现实；以及 NetBSD 项目提供的大量间接帮助。
 - Peter Wemm <peter@FreeBSD.org>，贡献了新的内核模块系统（Doug Rabson 给予了大量帮助）。
 - 以及全世界成千上万的 FreeBSD 用户和测试者，没有他们，这个发行版根本不可能完成。

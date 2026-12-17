@@ -86,9 +86,9 @@ FreeBSD 5.*X* 的一大主要吸引力在于许多新功能，这些功能通常
 
 FreeBSD 4.*X* 与 5.*X* 之间的一些差异值得特别提及，因为它们涉及重大架构变更，或以某种方式破坏了向后兼容性。虽然这些变更不太可能导致数据丢失，但可能会给粗心的用户带来一些困惑。一些值得注意的例子包括：
 
-- FreeBSD 基本系统的若干功能已被移至 FreeBSD Ports Collection，通常是因为它们以这种形式更易于维护，或者因为它们并非系统的真正必要部分。最明显的例子是 **Perl**（在 FreeBSD Ports Collection 中作为 [lang/perl5.8](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr) 可用），它以前位于基本系统中，使升级变得困难。基本系统中以前依赖 **Perl** 的实用程序已被重写（如果仍然适用）或移除（如果已过时）。
+- FreeBSD 基本系统的若干功能已被移至 FreeBSD Ports，通常是因为它们以这种形式更易于维护，或者因为它们并非系统的真正必要部分。最明显的例子是 **Perl**（在 FreeBSD Ports 中作为 [lang/perl5.8](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr) 可用），它以前位于基本系统中，使升级变得困难。基本系统中以前依赖 **Perl** 的实用程序已被重写（如果仍然适用）或移除（如果已过时）。
 
-  其他例子包括 **UUCP**（在 Ports Collection 中作为 [net/freebsd-uucp](http://www.FreeBSD.org/cgi/url.cgi?ports/net/freebsd-uucp/pkg-descr) 可用）、`doscmd` 实用程序（[emulators/doscmd](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr)），以及许多传统游戏（[games/freebsd-games](http://www.FreeBSD.org/cgi/url.cgi?ports/games/freebsd-games/pkg-descr)）。
+  其他例子包括 **UUCP**（在 Ports 中作为 [net/freebsd-uucp](http://www.FreeBSD.org/cgi/url.cgi?ports/net/freebsd-uucp/pkg-descr) 可用）、`doscmd` 实用程序（[emulators/doscmd](http://www.FreeBSD.org/cgi/url.cgi?ports/emulators/doscmd/pkg-descr)），以及许多传统游戏（[games/freebsd-games](http://www.FreeBSD.org/cgi/url.cgi?ports/games/freebsd-games/pkg-descr)）。
 
 - 内核数据结构和 ABI/API 的变更意味着许多第三方二进制设备驱动程序必须修改后才能在 FreeBSD 5.*X* 下正常工作。在某些（希望是罕见的）情况下，用户可见的数据结构已发生变更，需要重新编译应用程序或重新安装 Port/软件包。与 4.*X* 系列一样，FreeBSD 开发团队的目标是不允许 5.*X* 分支上的未来发行版中出现不兼容的变更。
 
@@ -114,7 +114,7 @@ FreeBSD 4.*X* 与 5.*X* 之间的一些差异值得特别提及，因为它们�
 
 - 文档（例如 FreeBSD [Handbook](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/index.html) 和 [FAQ](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/faq/index.html)）仍在更新中，以反映最近对 FreeBSD 5.*X* 所做的变更。
 
-更多信息可在各种 FreeBSD 5.*X* 发行版的发行说明，以及 FreeBSD 源代码树中的 **src/UPDATING** 文件中找到。FreeBSD Ports Collection 的显著变更列在 Ports 树中的 **ports/UPDATING** 和 **ports/CHANGES** 文件中。
+更多信息可在各种 FreeBSD 5.*X* 发行版的发行说明，以及 FreeBSD 源代码树中的 **src/UPDATING** 文件中找到。FreeBSD Ports 的显著变更列在 Ports 树中的 **ports/UPDATING** 和 **ports/CHANGES** 文件中。
 
 ## 5 从 FreeBSD 4.X 升级的说明
 
@@ -295,11 +295,11 @@ i386 架构的安装 CDROM 现在使用“无仿真”引导加载程序。除�
 
 19. 重新引导。
 
-升级基本系统后，通常需要升级一些非基本系统组件以恢复正常功能。**Perl** 不再是基本系统的一部分，应当从 Ports Collection（具体来说是 [lang/perl5.8](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr) Port）或从软件包安装。此安装后，所有依赖 **Perl** 的 Port 和/或软件包都需要重新安装。
+升级基本系统后，通常需要升级一些非基本系统组件以恢复正常功能。**Perl** 不再是基本系统的一部分，应当从 Ports（具体来说是 [lang/perl5.8](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/perl5.8/pkg-descr) Port）或从软件包安装。此安装后，所有依赖 **Perl** 的 Port 和/或软件包都需要重新安装。
 
 运行 FreeBSD 4.*X* 二进制文件需要一组兼容性库。这些可以通过安装 [misc/compat4x](http://www.FreeBSD.org/cgi/url.cgi?ports/misc/compat4x/pkg-descr) 软件包/Port 来获得。
 
-如前所述，**Xorg** 是 X Window System 的默认实现。Ports Collection（以及软件包）依赖此变更来满足依赖关系。要将已安装的窗口系统从 **XFree86** 转换为 **Xorg**，请参阅 FreeBSD Handbook 中的[安装 X11](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/x-install.html) 章节。
+如前所述，**Xorg** 是 X Window System 的默认实现。Ports（以及软件包）依赖此变更来满足依赖关系。要将已安装的窗口系统从 **XFree86** 转换为 **Xorg**，请参阅 FreeBSD Handbook 中的[安装 X11](http://www.FreeBSD.org/doc/en_US.ISO8859-1/books/handbook/x-install.html) 章节。
 
 ## 6 总结
 
@@ -307,7 +307,7 @@ i386 架构的安装 CDROM 现在使用“无仿真”引导加载程序。除�
 
 ---
 
-[^1]: 请注意，使用 `COMPAT_AOUT` 内核选项，在 i386 和 pc98 上执行 `a.out` 可执行文件仍然受支持。Ports Collection 中的一些编译器（例如 [lang/gcc28](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/gcc28/pkg-descr)）仍然能够生成 `a.out` 格式的可执行文件。
+[^1]: 请注意，使用 `COMPAT_AOUT` 内核选项，在 i386 和 pc98 上执行 `a.out` 可执行文件仍然受支持。Ports 中的一些编译器（例如 [lang/gcc28](http://www.FreeBSD.org/cgi/url.cgi?ports/lang/gcc28/pkg-descr)）仍然能够生成 `a.out` 格式的可执行文件。
 
 ---
 

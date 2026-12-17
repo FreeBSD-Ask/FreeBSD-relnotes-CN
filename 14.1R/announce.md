@@ -6,7 +6,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 14.1-RELEASE 现已发布�
 
 部分亮点：
 
-- C 库现在在 amd64 上拥有字符串和内存操作的 SIMD 实现，性能得以提升。
+- C 库现在在 amd64 上拥有字符串和内存操作的 SIMD 实现，性能随之提升。
 
 - 声音子系统的改进，包括设备热插拔。
 
@@ -51,7 +51,7 @@ FreeBSD 14.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，对于 amd64 架构，还可以将其写入 USB 闪存盘（U 盘），用于在能够从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-14.1-RELEASE-amd64-dvd1.iso \
@@ -66,7 +66,7 @@ FreeBSD 14.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，对于 amd64 架构，还可以将其写入 USB 闪存盘（U 盘），用于在能够从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-14.1-RELEASE-amd64-disc1.iso \
@@ -81,7 +81,7 @@ FreeBSD 14.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 此外，对于 amd64 架构，还可以将其写入 USB 闪存盘（U 盘），用于在能够从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-14.1-RELEASE-amd64-bootonly.iso \
@@ -94,7 +94,7 @@ FreeBSD 14.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可写入 USB 闪存盘（U 盘），用于在能够从 USB 驱动器启动的机器上安装。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
+以使用 memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-14.1-RELEASE-amd64-memstick.img \
@@ -107,7 +107,7 @@ FreeBSD 14.1-RELEASE 可从可启动 ISO 镜像或通过网络安装。部分架
 
 可写入 USB 闪存盘（U 盘）并用于启动机器，但介质本身不包含安装发行集，与 bootonly 镜像类似。它还支持启动进入基于“livefs”的救援模式。不含预构建软件包。
 
-作为使用 mini-memstick 镜像的一个示例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
+以使用 mini-memstick 镜像为例，假设 USB 驱动器在你的机器上显示为 /dev/da0，类似下面的操作应该可行：
 
 ```sh
 # dd if=FreeBSD-14.1-RELEASE-amd64-mini-memstick.img \

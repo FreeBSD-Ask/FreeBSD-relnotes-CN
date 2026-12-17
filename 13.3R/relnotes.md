@@ -145,7 +145,7 @@ RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级
 
 x86 系统现在支持多个 PCI MCFG 区域，从而支持对 0 以外域（段）的 PCI 配置访问。[0fb0306a89ad](https://cgit.freebsd.org/src/commit/?id=0fb0306a89ad)
 
-修复了 `graid` 实现的、使用 4 块或更多磁盘创建的 Promise RAID1 的问题。该阵列此前只能工作到重启为止。[394ceefc2f2f](https://cgit.freebsd.org/src/commit/?id=394ceefc2f2f)
+修复了 `graid` 的 Promise RAID1 实现在使用 4 块或更多磁盘创建时出现的问题。该阵列此前只能工作到重启为止。[394ceefc2f2f](https://cgit.freebsd.org/src/commit/?id=394ceefc2f2f)
 
 面向 Intel 无线接口的 [iwlwifi(4)](https://man.freebsd.org/cgi/man.cgi?query=iwlwifi&sektion=4&format=html) 驱动已更新，支持最高至 BE200 的芯片组。（由 FreeBSD 基金会赞助）（由 minipci.biz 赞助）
 
@@ -161,7 +161,7 @@ x86 系统现在支持多个 PCI MCFG 区域，从而支持对 0 以外域（段
 
 ### 通用存储
 
-在调试并解决通用文件系统代码中 vnode 回收问题的过程中，与 vnode 相关的统计 sysctl 已归入 `vfs.vnode` 之下，以便更易查看。[77a8bd148796](https://cgit.freebsd.org/src/commit/?id=77a8bd148796)
+在调试并解决通用文件系统代码中 vnode 回收问题的过程中，与 vnode 相关的统计 sysctl 已归入 `vfs.vnode` 之下，便于查看。[77a8bd148796](https://cgit.freebsd.org/src/commit/?id=77a8bd148796)
 
 ### NFS 变更
 
@@ -187,7 +187,7 @@ netgraph 的 [ng_ipfw(4)](https://man.freebsd.org/cgi/man.cgi?query=ng_ipfw&sekt
 
 对 IPv6 RFC 4620 nodeinfo 的支持现在默认禁用。[5c4e8a631097](https://cgit.freebsd.org/src/commit/?id=5c4e8a631097)（由 FreeBSD 基金会赞助）
 
-pf 过滤规则现在可以选择性地对本地投递的数据包启用，从而为主机发起的连接启用 pf rdr 规则。这可能改变匹配投递到 `lo0` 的数据包的规则的行为。要启用此功能，请使用命令 `sysctl net.pf.filter_local=1; service pf restart`。启用后，最好确保本地投递的数据包不被过滤，例如添加一条 `set skip on lo` 规则。[6dfb2c2dce0f](https://cgit.freebsd.org/src/commit/?id=6dfb2c2dce0f)
+pf 过滤规则现在可以选择性地对本地投递的数据包启用，从而为主机发起的连接启用 pf rdr 规则。这可能改变规则的行为：这些规则负责匹配投递到 `lo0` 的数据包。要启用此功能，请使用命令 `sysctl net.pf.filter_local=1; service pf restart`。启用后，最好确保本地投递的数据包不被过滤，例如添加一条 `set skip on lo` 规则。[6dfb2c2dce0f](https://cgit.freebsd.org/src/commit/?id=6dfb2c2dce0f)
 
 ## 硬件支持
 

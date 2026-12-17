@@ -14,7 +14,7 @@ FreeBSD 发布工程团队很高兴地宣布 FreeBSD 11.4-RELEASE 现已发布�
 * GNOME 桌面环境已更新至 3.28 版本。
 * 新增对重命名 ZFS 书签的支持。
 * 新增 [certctl(8)](https://man.freebsd.org/cgi/man.cgi?query=certctl&sektion=8&format=html) 工具。
-* 对用户态应用程序进行了多项功能添加和更新。
+* 为用户态应用程序添加并更新了多项功能。
 * 在未来版本中弃用的功能警告现在将在所有 FreeBSD 版本上打印。
 * 新增针对 RFC 6649 和 8429 中弃用的 Kerberos GSS API 算法的警告。
 * 以及更多……

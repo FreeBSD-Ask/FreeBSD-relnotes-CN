@@ -284,7 +284,7 @@ FreeBSD **libc** 库现在包括 [getpagesize(3)](https://man.freebsd.org/cgi/ma
 
 [mergemaster(8)](https://man.freebsd.org/cgi/man.cgi?query=mergemaster&sektion=8&format=html) 工具现在支持变量 `DELETE_STALE_RC_FILES`，该变量在 `mergemaster.rc` 文件中可以自动删除过时的 `rc.d` 脚本。
 
-新增用户空间工具 [mfiutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mfiutil&sektion=8&format=html)，用于管理 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 设备。它包括基本的功能来监控控制器、阵列和磁盘的状态，修改基本属性，创建/删除阵列和备用磁盘，以及刷新控制器固件。请注意，这只是一个小工具，并不是 Ports 集合中官方支持的 MegaCLI 的替代品，后者提供了更多的功能。
+新增用户空间工具 [mfiutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mfiutil&sektion=8&format=html)，用于管理 [mfi(4)](https://man.freebsd.org/cgi/man.cgi?query=mfi&sektion=4&format=html) 设备。它包括基本的功能来监控控制器、阵列和磁盘的状态，修改基本属性，创建/删除阵列和备用磁盘，以及刷新控制器固件。请注意，这只是一个小工具，并不是 Ports 中官方支持的 MegaCLI 的替代品，后者提供了更多的功能。
 
 新增用户空间工具 [mptutil(8)](https://man.freebsd.org/cgi/man.cgi?query=mptutil&sektion=8&format=html)，用于管理 [mpt(4)](https://man.freebsd.org/cgi/man.cgi?query=mpt&sektion=4&format=html) 设备。它包括基本的功能来监控控制器、阵列和磁盘的状态，修改基本属性，以及创建/删除阵列和备用磁盘。
 

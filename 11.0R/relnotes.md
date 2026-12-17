@@ -28,7 +28,7 @@ FreeBSD 11.0-RELEASE 的发行说明汇总了 11.0-STABLE 开发线上 FreeBSD �
 
 [amd64, i386] RELEASE 版本之间（以及各安全分支的快照之间）的二进制升级，可使用 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具完成。二进制升级过程将更新未修改的用户空间工具，以及作为官方 FreeBSD 发行版一部分分发的未修改 `GENERIC` 内核。[freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 工具要求被升级的主机具有互联网连接。
 
-支持从旧版本进行基于源代码的升级（即从源代码重新编译 FreeBSD 基本系统），请遵循 **/usr/src/UPDATING** 中的说明。
+支持从旧版本做基于源码的升级（即从源代码重新编译 FreeBSD 基本系统），请遵循 **/usr/src/UPDATING** 中的说明。
 
 有关通过 [freebsd-update(8)](https://man.freebsd.org/cgi/man.cgi?query=freebsd-update&sektion=8&format=html) 升级的信息，请参阅安装页面中的“二进制升级”部分。
 
@@ -287,7 +287,7 @@ FreeBSD 安装工具 [bsdinstall(8)](https://man.freebsd.org/cgi/man.cgi?query=b
 
 Blowfish [crypt(3)](https://man.freebsd.org/cgi/man.cgi?query=crypt&sektion=3&format=html) 默认格式已更改为 `$2b$`。[(r265995)](http://svn.freebsd.org/viewvc/base?view=revision&revision=265995)
 
-[readline(3)](https://man.freebsd.org/cgi/man.cgi?query=readline&sektion=3&format=html) 库现在在基本系统中的软件里静态链接，不再安装共享库，从而允许 Ports 集合使用该库的现代版本。[(r268461)](http://svn.freebsd.org/viewvc/base?view=revision&revision=268461)
+[readline(3)](https://man.freebsd.org/cgi/man.cgi?query=readline&sektion=3&format=html) 库现在在基本系统中的软件里静态链接，不再安装共享库，从而允许 Ports 使用该库的现代版本。[(r268461)](http://svn.freebsd.org/viewvc/base?view=revision&revision=268461)
 
 [strptime(3)](https://man.freebsd.org/cgi/man.cgi?query=strptime&sektion=3&format=html) 库已更新，新增对 POSIX-2001 特性 `%U` 和 `%W` 的支持。[(r272273)](http://svn.freebsd.org/viewvc/base?view=revision&revision=272273)
 
@@ -313,7 +313,7 @@ Blowfish [crypt(3)](https://man.freebsd.org/cgi/man.cgi?query=crypt&sektion=3&fo
 
 新增了对 MAC 中文件验证的支持。[(r281845)](http://svn.freebsd.org/viewvc/base?view=revision&revision=281845)
 
-`libgomp` 库现在仅在从基本系统构建 GCC 时构建。最新版本可从 Ports 集合中的 `devel/libiomp5-devel` 获取。[(r282973)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282973)（由 FreeBSD 基金会赞助）
+`libgomp` 库现在仅在从基本系统构建 GCC 时构建。最新版本可从 Ports 中的 `devel/libiomp5-devel` 获取。[(r282973)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282973)（由 FreeBSD 基金会赞助）
 
 `stdlib.h` 和 `malloc.h` 头文件已更新，以使用 gcc 的 `alloc_align()` 属性。[(r282988)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282988)
 
@@ -377,7 +377,7 @@ FreeBSD/powerpc64 内核现在构建为位置无关可执行文件，允许内�
 
 新增了用于为 ARM AM335x 系统创建 `dtb` 模块的模块。[(r279824)](http://svn.freebsd.org/viewvc/base?view=revision&revision=279824)
 
-为 FreeBSD/i386 新增 `PAE_TABLES` 内核配置选项，指示 [pmap(9)](https://man.freebsd.org/cgi/man.cgi?query=pmap&sektion=9&format=html) 在页表中使用 PAE 格式，同时在内核其他部分保持 32 位物理地址大小。使用此选项可通过在现代 i386 处理器上创建“不可执行”映射来增强应用程序级安全性。与 `PAE` 选项不同，`PAE_TABLES` 保持与非 `PAE` 内核的内核二进制接口（KBI）兼容性，允许非 `PAE` 内核模块和驱动与启用 `PAE_TABLES` 的内核一起工作。此外，系统限制针对 4GB 最大内存进行了调整，避免内核虚拟地址空间（KVA）耗尽。[(r281495)](http://svn.freebsd.org/viewvc/base?view=revision&revision=281495)（由 FreeBSD 基金会赞助）
+为 FreeBSD/i386 新增 `PAE_TABLES` 内核配置选项，指示 [pmap(9)](https://man.freebsd.org/cgi/man.cgi?query=pmap&sektion=9&format=html) 在页表中使用 PAE 格式，同时在内核其他部分保持 32 位物理地址大小。使用此选项可通过在现代 i386 处理器上创建“不可执行”映射来增强应用程序级安全性。与 `PAE` 选项不同，`PAE_TABLES` 保持与非 `PAE` 内核的内核二进制接口（KBI）兼容性，允许非 `PAE` 内核模块和驱动与启用 `PAE_TABLES` 的内核一起工作。此外，系统限制已针对 4GB 最大内存调整，避免内核虚拟地址空间（KVA）耗尽。[(r281495)](http://svn.freebsd.org/viewvc/base?view=revision&revision=281495)（由 FreeBSD 基金会赞助）
 
 新增 `SIFTR` 内核配置，允许将 [siftr(4)](https://man.freebsd.org/cgi/man.cgi?query=siftr&sektion=4&format=html) 静态构建到内核中。[(r282215)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282215)
 
@@ -407,7 +407,7 @@ ARM 引导加载程序 `ubldr` 现在是可重定位的。此外，`ubldr.bin` �
 
 内核调试符号现在安装到 **/usr/lib/debug/boot/kernel/**。要保留以前的行为，请将 `KERN_DEBUGDIR=""` 添加到 [src.conf(5)](https://man.freebsd.org/cgi/man.cgi?query=src.conf&sektion=5&format=html)。[(r288176)](http://svn.freebsd.org/viewvc/base?view=revision&revision=288176)（由 FreeBSD 基金会赞助）
 
-现在内核默认包含对 POSIX 异步 I/O 的支持。已移除 `VFS_AIO` 内核选项和 `aio.ko` 内核模块。默认允许对套接字、本地文件和磁盘设备进行异步 I/O 操作，但其他文件类型的操作被禁用。更多详情请参阅 [aio(4)](https://man.freebsd.org/cgi/man.cgi?query=aio&sektion=4&format=html) 手册页。[(r296277)](http://svn.freebsd.org/viewvc/base?view=revision&revision=296277)（由 Chelsio Communications 赞助）
+现在内核默认包含对 POSIX 异步 I/O 的支持。已移除 `VFS_AIO` 内核选项和 `aio.ko` 内核模块。默认允许在套接字、本地文件和磁盘设备上执行异步 I/O，但禁用对其他文件类型的操作。更多详情请参阅 [aio(4)](https://man.freebsd.org/cgi/man.cgi?query=aio&sektion=4&format=html) 手册页。[(r296277)](http://svn.freebsd.org/viewvc/base?view=revision&revision=296277)（由 Chelsio Communications 赞助）
 
 [arm64] arm64 已默认切换为使用 `INTRNG`。[(r301565)](http://svn.freebsd.org/viewvc/base?view=revision&revision=301565)（由 FreeBSD 基金会赞助）
 
@@ -793,6 +793,6 @@ Dummynet AQM，这是 ipfw/dummynet 的 CoDel 和 FQ-CoDel 的独立实现，已
 
 发布工程构建工具已更新，包含构建 FreeBSD/arm64 虚拟机和内存棒安装镜像的支持。[(r281802)](http://svn.freebsd.org/viewvc/base?view=revision&revision=281802)（由 FreeBSD 基金会赞助）
 
-发布工程构建工具已更新，支持在 Ports 集合中存在相应 `u-boot` Port 的受支持板卡上，无需外部工具即可构建 FreeBSD/arm 镜像。[(r282693)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282693)（由 FreeBSD 基金会赞助）
+发布工程构建工具已更新，支持在 Ports 中存在相应 `u-boot` Port 的受支持板卡上，无需外部工具即可构建 FreeBSD/arm 镜像。[(r282693)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282693)（由 FreeBSD 基金会赞助）
 
 FreeBSD/i386 内存棒安装镜像现在使用 [mkimg(1)](https://man.freebsd.org/cgi/man.cgi?query=mkimg&sektion=1&format=html) 工具创建，与 FreeBSD/amd64 镜像的创建方式一致。[(r283307)](http://svn.freebsd.org/viewvc/base?view=revision&revision=283307)（由 FreeBSD 基金会赞助）

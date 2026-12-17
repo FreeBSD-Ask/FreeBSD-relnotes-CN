@@ -14,7 +14,7 @@ FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://w
 
 本文档介绍自 10.1-RELEASE 以来 FreeBSD 中最具用户可见性的新增或变更功能。
 
-典型的发行说明条目会记录 10.1-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或贡献软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
+典型的发行说明条目会记录 10.1-RELEASE 之后发布的最新安全公告、新增驱动或硬件支持、新增命令或选项、重要缺陷修复，或基本系统第三方软件升级；也可能列出重要 Ports/软件包的变更或发布工程实践的变化。显然，发行说明无法列出两次发行之间对 FreeBSD 所做的每一项变更；本文档主要关注安全公告、用户可见的变更和重要的架构改进。
 
 ## 从旧版 FreeBSD 升级
 
@@ -73,7 +73,7 @@ FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://w
 
 ## 用户空间
 
-本节涵盖用户空间应用程序、贡献软件和系统工具的变更与新增内容。
+本节涵盖用户空间应用程序、基本系统第三方软件和系统工具的变更与新增内容。
 
 ## 用户空间配置变更
 
@@ -109,7 +109,7 @@ FreeBSD 10.2-RELEASE 的这个发行版是正式发行版。它可从 <https://w
 
 [pw(8)](https://man.freebsd.org/cgi/man.cgi?query=pw&sektion=8&format=html) 工具已更新，新增 `-R` 标志，用于设置该工具操作的根目录。[(r285092)](http://svn.freebsd.org/viewvc/base?view=revision&revision=285092)
 
-## 贡献软件
+## 基本系统第三方软件
 
 [resolvconf(8)](https://man.freebsd.org/cgi/man.cgi?query=resolvconf&sektion=8&format=html) 工具已更新至 3.7.0 版本。[(r282746)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282746)（由 FreeBSD 基金会赞助）
 
@@ -173,7 +173,7 @@ Linux 兼容层版本已更新至 `2.6.18`。在构建 `emulators/linux-c6` 及�
 
 ## 内核配置
 
-为 FreeBSD/i386 新增了 `PAE_TABLES` 内核配置选项，它指示 [pmap(9)](https://man.freebsd.org/cgi/man.cgi?query=pmap&sektion=9&format=html) 对页表使用 PAE 格式，同时在内核其他部分保持 32 位物理地址大小。使用该选项可在现代 i386 处理器上创建“不可执行”映射，从而增强应用级安全性。与 `PAE` 选项不同，`PAE_TABLES` 保持与非 `PAE` 内核的内核二进制接口（KBI）兼容性，使非 `PAE` 内核模块和驱动可与启用了 `PAE_TABLES` 的内核配合使用。此外，系统限制针对最大 4GB 内存进行了调优，避免内核虚拟地址空间（KVA）耗尽。[(r282065)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282065)（由 FreeBSD 基金会赞助）
+为 FreeBSD/i386 新增了 `PAE_TABLES` 内核配置选项，它指示 [pmap(9)](https://man.freebsd.org/cgi/man.cgi?query=pmap&sektion=9&format=html) 对页表使用 PAE 格式，同时在内核其他部分保持 32 位物理地址大小。使用该选项可在现代 i386 处理器上创建“不可执行”映射，从而增强应用级安全性。与 `PAE` 选项不同，`PAE_TABLES` 保持与非 `PAE` 内核的内核二进制接口（KBI）兼容性，使非 `PAE` 内核模块和驱动可与启用了 `PAE_TABLES` 的内核配合使用。此外，系统限制已针对最大 4GB 内存调优，避免内核虚拟地址空间（KVA）耗尽。[(r282065)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282065)（由 FreeBSD 基金会赞助）
 
 新增 `SIFTR` 内核配置，允许将 [siftr(4)](https://man.freebsd.org/cgi/man.cgi?query=siftr&sektion=4&format=html) 静态编译进内核。[(r282826)](http://svn.freebsd.org/viewvc/base?view=revision&revision=282826)
 
@@ -195,7 +195,7 @@ Linux 兼容层版本已更新至 `2.6.18`。在构建 `emulators/linux-c6` 及�
 
 ## 系统调优与控制
 
-通过 ACPI 进行的节流和通过 [device.hints(5)](https://man.freebsd.org/cgi/man.cgi?query=device.hints&sektion=5&format=html) 配置的 P4TCC 现在默认关闭。[(r276986)](http://svn.freebsd.org/viewvc/base?view=revision&revision=276986)
+通过 ACPI 的节流和通过 [device.hints(5)](https://man.freebsd.org/cgi/man.cgi?query=device.hints&sektion=5&format=html) 配置的 P4TCC 现在默认关闭。[(r276986)](http://svn.freebsd.org/viewvc/base?view=revision&revision=276986)
 
 [hwpmc(4)](https://man.freebsd.org/cgi/man.cgi?query=hwpmc&sektion=4&format=html) 的默认和最大调用链深度已增大。默认值从 16 增至 32，最大值从 32 增至 128。[(r278982)](http://svn.freebsd.org/viewvc/base?view=revision&revision=278982)（由 FreeBSD 基金会赞助）
 

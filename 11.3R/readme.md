@@ -14,7 +14,7 @@ FreeBSD 是一款基于 4.4 BSD Lite 的操作系统，适用于基于 AMD64 和
 
 本 FreeBSD 发行版包含运行此类系统所需的全部内容，包括内核和基本发行版中所有实用工具的完整源代码。安装源代码发行版后，你确实可以通过一条命令从头重新编译整个系统，这使其成为学生、研究人员或单纯想了解系统工作原理的用户的理想选择。
 
-此外还提供大量第三方移植软件（“Ports 集合”），便于获取和安装你喜爱的各种传统 UNIX 实用工具。每个“Port”由一组脚本组成，用于通过一条命令检索、配置、构建和安装某个软件。从编辑器到编程语言再到图形应用程序，超过 24,000 个 Port 使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的功能。大多数 Port 还提供预编译的“软件包”，可通过安装程序快速安装。
+此外还提供大量第三方移植软件（“Ports”），便于获取和安装你喜爱的各种传统 UNIX 实用工具。每个“Port”由一组脚本组成，用于通过一条命令检索、配置、构建和安装某个软件。从编辑器到编程语言再到图形应用程序，超过 24,000 个 Port 使 FreeBSD 成为功能强大且全面的操作环境，远超许多商业版 UNIX 所提供的功能。大多数 Port 还提供预编译的“软件包”，可通过安装程序快速安装。
 
 ## 目标受众
 
@@ -26,7 +26,7 @@ FreeBSD 可通过多种方式获取。本节重点介绍主要用于获取完整
 
 ## CDROM 和 DVD
 
-FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。这通常是新安装时获取 FreeBSD 最便捷的方式，因为它提供了一种在必要时快速重装系统的便利方法。部分发行版包含 FreeBSD Ports 集合中的一些可选预编译“软件包”，或其他附加材料。
+FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。这通常是新安装时获取 FreeBSD 最便捷的方式，因为它提供了一种在必要时快速重装系统的便利方法。部分发行版包含 FreeBSD Ports 中的一些可选预编译“软件包”，或其他附加材料。
 
 项目已知的 CDROM 和 DVD 出版商列表见手册的 [获取 FreeBSD](https://docs.freebsd.org/en/books/handbook/mirrors/) 附录。
 
@@ -52,7 +52,7 @@ FreeBSD -RELEASE 发行版可从多家出版商订购 CDROM 或 DVD。这通常�
 
 如果你跟踪 11.3-STABLE 的开发进展，*必须*加入 [FreeBSD-STABLE 邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-current)，以随时了解可能影响系统使用和维护方式的最新开发和变更。
 
-作为主要由志愿者推动的项目，FreeBSD 项目始终欢迎愿意提供帮助的人手——期望实现的增强功能远多于实现它们的时间。如需就技术问题联系开发者或提供帮助，请发送邮件至 [FreeBSD 技术讨论邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-hackers)。
+FreeBSD 项目主要由志愿者推动，始终欢迎愿意提供帮助的人手——期望实现的增强功能远多于实现它们的时间。如需就技术问题联系开发者或提供帮助，请发送邮件至 [FreeBSD 技术讨论邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-hackers)。
 
 请注意，这些邮件列表的流量可能*非常*大。如果你的邮件访问速度较慢或费用较高，或只关注 FreeBSD 的重大事件，可能更适合订阅 [FreeBSD 公告邮件列表](http://lists.FreeBSD.org/mailman/listinfo/freebsd-announce)。
 

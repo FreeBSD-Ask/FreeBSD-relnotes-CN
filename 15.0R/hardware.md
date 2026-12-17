@@ -183,7 +183,7 @@ FreeBSD 目前支持以下平台：
 
 ## 支持的设备
 
-本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），则在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
+本节介绍 FreeBSD 中各设备驱动当前已知支持的设备。如果相关驱动在 FreeBSD 基本系统中拥有手册页（多数驱动都有），就会在此处给出引用。关于用法、配置以及所支持的设备、控制器等的具体型号等信息，可在手册页中查阅。
 
 > **注意**：
 >
@@ -847,7 +847,7 @@ Gen-IIe（SATA 3Gbps、NCQ、支持 FBS 的 PMP）：
 
 **pst** 驱动支持 Promise Supertrak SX6000 ATA 硬件 RAID 控制器。
 
-**sdhci** 驱动支持 SD Host Controller 规范。通过 PCI 总线连接时，控制器会自动配置。许多 SoC 芯片提供直接映射到 I/O 内存的 SDHCI 控制器。对于这些控制器，可使用主板供应商提供的 **fdt(4)** 或 **acpi(4)** 方法进行配置。
+**sdhci** 驱动支持 SD Host Controller 规范。通过 PCI 总线连接时，控制器会自动配置。许多 SoC 芯片提供直接映射到 I/O 内存的 SDHCI 控制器。对于这些控制器，可使用主板供应商提供的 **fdt(4)** 或 **acpi(4)** 方法配置。
 
 与大多数支持通用标准的驱动不同，**sdhci** 需要大量 quirk 来应对硬件缺陷、专有寄存器和规范不完善的电源管理。虽然来自 Intel、Xilinx、Rockchip、Frescale、Ricoh 和 TI 的许多芯片组都有相应条目，但使用某些控制器时仍可能出现性能欠佳的情况。当设备通过 **fdt(4)** 或 **acpi(4)** 配置时，最常需要 quirk 和自定义配置。
 
@@ -901,7 +901,7 @@ Gen-IIe（SATA 3Gbps、NCQ、支持 FBS 的 PMP）：
 
 **ufshci** 驱动同时支持实现 Universal Flash Storage Host Controller Interface 4.1 及更早版本的主机控制器和设备。
 
-对于所有受支持的 SCSI 控制器，均可完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（含 DAT、8mm Exabyte、Mammoth 和 DLT）、换碟机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 集合中 **sysutils/cdrtools** 这个 Port 的一部分。
+对于所有受支持的 SCSI 控制器，均可完整支持 SCSI-I、SCSI-II 和 SCSI-III 外设，包括硬盘、光盘、磁带机（含 DAT、8mm Exabyte、Mammoth 和 DLT）、换碟机、处理器目标设备和 CD-ROM 驱动器。支持 CD-ROM 命令的 WORM 设备可由 CD-ROM 驱动（如 [cd(4)](https://man.freebsd.org/cgi/man.cgi?query=cd&sektion=4&format=html)）以只读方式访问。WORM/CD-R/CD-RW 写入支持由 [cdrecord(1)](https://man.freebsd.org/cgi/man.cgi?query=cdrecord&sektion=1&format=html) 提供，它是 Ports 中 **sysutils/cdrtools** 这个 Port 的一部分。
 
 目前支持以下 CD-ROM 类型系统：
 
@@ -1991,7 +1991,7 @@ AX88760：
 | TRENDnet TEW-401PCplus | BCM4306 | CardBus | b/g |
 | US Robotics 5411 | BCM4318 | CardBus | b/g |
 
-**bwi** 驱动使用较旧的 v3 版 Broadcom 固件。虽然该旧固件支持大多数 BCM43xx 部件，但 **bwn(4)** 驱动对其支持的新款芯片效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），则必须使用 **bwi** 驱动。**bwn(4)** 所用的 v4 版固件不支持这些芯片。
+**bwi** 驱动使用较旧的 v3 版 Broadcom 固件。虽然该旧固件支持大多数 BCM43xx 部件，但 **bwn(4)** 驱动对其支持的新款芯片效果更好。如果你使用的是较旧的 Broadcom 芯片组（BCM4301、BCM4303 和 BCM4306 rev 2），就必须使用 **bwi** 驱动。**bwn(4)** 所用的 v4 版固件不支持这些芯片。
 
 **bwn** 驱动支持基于 Broadcom BCM43xx 的无线设备，包括：
 

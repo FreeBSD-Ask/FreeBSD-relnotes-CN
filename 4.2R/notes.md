@@ -115,11 +115,11 @@ TCP 现在在选择初始序列号时使用更强的随机性（见安全公告 
 
 ### 1.3. 用户空间变化
 
-RSA Security 已放弃对 RSA 算法的所有专利权（在专利即将到期的两周前）。因此，OpenSSL 对 RSA 算法的原生实现现在默认启用，美国居民不再需要 rsaref Port 和 librsaUSA。[4.1.1]
+RSA Security 已放弃对 RSA 算法的所有专利权（在专利即将到期的两周前）。因此，OpenSSL 对 RSA 算法的原生实现现在默认启用，美国居民不再需要 Port rsaref 和 librsaUSA。[4.1.1]
 
 新安装中 sshd 现在默认启用。[4.1.1]
 
-已安装软件包的版本号有了新的（向后兼容的）语法，支持 Ports 集合 Makefile 中的 `PORTREVISION` 和 `PORTEPOCH` 变量。这些更改有助于跟踪 Ports 集合条目中的变化，如安全补丁或 FreeBSD 特有的更新，这些变化并未反映在原始第三方软件发行版中。[pkg_version(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_version&sektion=1&format=html) 现在可以比较这些新式版本号。[4.1.1]
+已安装软件包的版本号有了新的（向后兼容的）语法，支持 Ports Makefile 中的 `PORTREVISION` 和 `PORTEPOCH` 变量。这些更改有助于跟踪 Ports 条目中的变化，如安全补丁或 FreeBSD 特有的更新，这些变化并未反映在原始第三方软件发行版中。[pkg_version(1)](https://man.freebsd.org/cgi/man.cgi?query=pkg_version&sektion=1&format=html) 现在可以比较这些新式版本号。[4.1.1]
 
 sendmail 从 8.9.3 版升级到 8.11.1 版。重要变化包括：新的默认文件位置（见 **/usr/src/contrib/sendmail/cf/README**）；newaliases 仅限 root 和受信任用户使用；STARTTLS 加密；MSA 端口（587）默认开启。更多信息请参阅 **/usr/src/contrib/sendmail/RELEASE_NOTES**。
 
@@ -183,7 +183,7 @@ OpenSSL 升级到 0.9.5a，包含大量错误修复和改进。[4.1.1]
 
 Perl 的内部构建过程有所改变，不再依赖（也不再安装）miniperl。从源代码升级的用户应删除 **/usr/bin/miniperl**。
 
-为提高性能和磁盘利用率，FreeBSD Ports 集合中的“Port 骨架”进行了重组。已安装的 Port 和软件包不应受到影响。
+为提高性能和磁盘利用率，FreeBSD Ports 中的“Port 骨架”进行了重组。已安装的 Port 和软件包不应受到影响。
 
 ncurses 更新到 ncurses-5.1-20001009。
 
